@@ -77,6 +77,33 @@ def _suggest_harness_tools(blob: str, tools: set[str]) -> list[str]:
     # Also allow explicit META.harness_tools candidates if present in snapshot
     return hits
 
+def _existing_equation_hits(
+    meta: dict[str, Any], equations: dict[str, dict[str, Any]], blob: str
+) -> list[str]:
+    """Return stable-identifier matches before advisory name-overlap matches."""
+    hits: list[str] = []
+    for eid in meta.get("candidate_equation_ids") or []:
+        if eid in equations and eid not in hits:
+            hits.append(eid)
+
+    qid = meta.get("wikidata_qid")
+    if qid:
+        for eid, eq in equations.items():
+            if eq.get("wikidata_qid") == qid and eid not in hits:
+                hits.append(eid)
+
+    for eid, eq in equations.items():
+        tokens = re.findall(r"[a-z0-9]+", (eq.get("name") or "").lower())
+        if (
+            tokens
+            and sum(1 for token in tokens if token in blob) >= max(1, len(tokens) // 2)
+            and eid not in hits
+        ):
+            hits.append(eid)
+    return hits
+
+
+
 
 def _domain_token(domain: str) -> str:
     mapping = {
@@ -130,26 +157,7 @@ def main() -> None:
             raw_text[:2000],
         ]
     ).lower()
-    # Prefer stable identifiers over name-overlap suggestions.
-    hits: list[str] = []
-    for eid in meta.get("candidate_equation_ids") or []:
-        if eid in equations and eid not in hits:
-            hits.append(eid)
-    # Match by Wikidata QID.
-    qid = meta.get("wikidata_qid")
-    if qid:
-        for eid, eq in equations.items():
-            if eq.get("wikidata_qid") == qid and eid not in hits:
-                hits.append(eid)
-    # Fuzzy name matching is advisory and must not outrank exact identifiers.
-    for eid, eq in equations.items():
-        tokens = re.findall(r"[a-z0-9]+", (eq.get("name") or "").lower())
-        if (
-            tokens
-            and sum(1 for t in tokens if t in blob) >= max(1, len(tokens) // 2)
-            and eid not in hits
-        ):
-            hits.append(eid)
+    hits = _existing_equation_hits(meta, equations, blob)
 
     meta["existing_equation_hits"] = hits
     if meta.get("status") == "raw":
