@@ -1,0 +1,82 @@
+# Golden retrieval set for tools/eval_retrieval.py
+# target_type: equation | citation | topic
+version: 1
+questions:
+  - id: q-ohms-law
+    question: What is Ohm's law relating voltage current and resistance?
+    target_type: equation
+    target_id: eq.elec.ohms_law
+  - id: q-darcy
+    question: Darcy-Weisbach frictional pressure drop in a pipe
+    target_type: equation
+    target_id: eq.fluids.darcy_weisbach_pressure
+  - id: q-reynolds
+    question: Pipe Reynolds number formula
+    target_type: equation
+    target_id: eq.fluids.reynolds_number_pipe
+  - id: q-fourier
+    question: Fourier's law of heat conduction heat flux
+    target_type: equation
+    target_id: eq.heat.fourier_law
+  - id: q-bernoulli
+    question: Bernoulli equation along a streamline
+    target_type: equation
+    target_id: eq.fluids.bernoulli
+  - id: q-ideal-gas
+    question: Ideal gas law pV = nRT
+    target_type: equation
+    target_id: eq.thermo.ideal_gas
+  - id: q-newton
+    question: Newton's second law F = ma constant mass
+    target_type: equation
+    target_id: eq.mech.newtons_second
+  - id: q-decay
+    question: Exponential radioactive decay dN/dt = -lambda N
+    target_type: equation
+    target_id: eq.nuclear.exponential_decay
+  - id: q-emc2
+    question: Mass energy equivalence E = mc^2
+    target_type: equation
+    target_id: eq.nuclear.mass_energy
+  - id: q-kinetic
+    question: Translational kinetic energy one half m v squared
+    target_type: equation
+    target_id: eq.mech.kinetic_energy
+  - id: q-cite-ohms-wd
+    question: Wikidata citation for Ohm's law
+    target_type: citation
+    target_id: cite.wikidata-ohms-law
+  - id: q-topic-bernoulli
+    question: Bernoulli equation learning topic
+    target_type: topic
+    target_id: bernoulli
+  - id: q-negative-hubble
+    question: Hubble-Lemaitre law cosmological redshift expansion
+    target_type: equation
+    target_id: eq.fluids.reynolds_number_pipe
+    expect_miss: true
+    note: Negative control — must NOT retrieve Reynolds as top hit
+  - id: q-pid
+    question: Ideal PID controller transfer function Kp Ki Kd
+    target_type: equation
+    target_id: eq.controls.pid_controller
+  - id: q-first-order-plant
+    question: First-order plant transfer function K over tau s plus one
+    target_type: equation
+    target_id: eq.controls.first_order_plant
+  - id: q-unity-feedback
+    question: Unity feedback closed-loop transfer function C G over 1 plus C G
+    target_type: equation
+    target_id: eq.controls.unity_feedback_closed_loop
+  - id: q-gain-margin
+    question: Gain margin one over magnitude of L at phase crossover
+    target_type: equation
+    target_id: eq.controls.gain_margin
+  - id: q-topic-pid
+    question: PID control learning topic
+    target_type: topic
+    target_id: pid-control
+  - id: q-concept-feedback
+    question: Negative feedback loop concept
+    target_type: topic
+    target_id: control-systems-overview

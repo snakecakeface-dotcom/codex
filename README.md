@@ -27,8 +27,12 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the three-layer model.
 
 ## Agent workflows
 
-1. **Ingest:** `python tools/inbox_init.py ...` → fill `inbox/.../RAW.md` → see `docs/workflows/01-ingest-raw.md`
+1. **Ingest:** `python tools/inbox_init.py ...` → fill `inbox/.../RAW.md` → see `docs/workflows/01-ingest-raw.md`  
+   Formula-first: `python tools/wikidata_formula_ingest.py --pilot` (Wikidata P2534 → inbox only).
 2. **Incorporate:** `python tools/incorporate_scaffold.py ...` → promote into `knowledge/` + `content/` → `docs/workflows/02-incorporate-knowledge.md`
+
+AI pack entrypoints: [`llms.txt`](llms.txt), [`knowledge/dist/`](knowledge/dist/), [`docs/AI_PACK.md`](docs/AI_PACK.md).  
+Retrieval smoke test: `python tools/eval_retrieval.py`.
 
 ## Build the knowledge layer
 
@@ -55,9 +59,10 @@ Open [http://localhost:8765](http://localhost:8765).
 
 ### What’s in place
 
-- Six domains + prerequisite graph
+- Twenty disciplines on the matrix (core ME/EE/ChemE/nuclear plus civil, controls, robotics, energy, safety, manufacturing, …)
+- **Controls spine** as the reference vertical (`docs/CONTROLS_SPINE.md`) — outline articles citing `eq.*` SSOT
 - Mathematics outlines + notebooks viewer
-- Knowledge kernel seed (math + Darcy/Fourier/Ohm equations)
+- Knowledge kernel + Wikidata-backed equation pack; catalog embeds equation/concept projections
 - Generated catalog from `content/topics/`
 - Harness import + drift warnings
 

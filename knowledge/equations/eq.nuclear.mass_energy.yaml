@@ -1,0 +1,36 @@
+id: eq.nuclear.mass_energy
+name: Mass–energy equivalence
+domain: Nuclear
+blurb: Rest energy associated with a rest mass.
+latex: E = m c^{2}
+symbols:
+- symbol: E
+  meaning: Rest energy
+  si_unit: J
+- symbol: m
+  meaning: Rest mass
+  si_unit: kg
+- symbol: c
+  meaning: Speed of light in vacuum
+  si_unit: m/s
+assumptions:
+- Rest-frame form shown (relativistic total energy includes kinetic terms separately)
+citations:
+- cite.wikidata-mass-energy
+related_topics:
+- fission-basics
+- atomic-nucleus
+canonical: true
+methodologies:
+- conservation-laws
+- constitutive-relations
+wikidata_qid: Q35875
+sources:
+  wikidata:
+    defining_formula: E = m c^2
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Promoted from Wikidata pilot.

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Control systems overview — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../matrix.html">Matrix</a>
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · <a href="../domain.html?name=Controls">Controls</a> · Overview</p>
+        <h1 class="article-title">Control systems overview</h1>
+        <p class="article-lead">Feedback control measures an output, compares it to a reference, and commands a plant so the error shrinks. This page is the entry node of the Controls framework spine.</p>
+        <div class="meta-row">
+          <span class="chip">Controls</span>
+          <span class="chip neutral">outline</span>
+          <span class="chip neutral">framework spine</span>
+        </div>
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#idea">Feedback idea</a></li>
+            <li><a href="#loop">Unity-feedback loop</a></li>
+            <li><a href="#specs">Performance specs</a></li>
+            <li><a href="#path">Learning path</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+
+        <h2 id="idea">Feedback idea</h2>
+        <p>
+          Open-loop commands ignore disturbances and model error. Closing the loop with
+          <code>concept.feedback_loop</code> uses measurements to correct them. Codex stores the
+          algebra under stable <code>eq.*</code> ids — article KaTeX is a rendering of that SSOT.
+        </p>
+
+        <h2 id="loop">Unity-feedback loop</h2>
+        <p>
+          For plant $G(s)$ and controller $C(s)$ with unity negative feedback, the closed-loop map
+          from reference $R$ to output $Y$ is SSOT id <code>eq.controls.unity_feedback_closed_loop</code>:
+        </p>
+        <div class="equation-block">
+          <div class="eq-label">eq.controls.unity_feedback_closed_loop</div>
+          $$
+          T(s)=\frac{C(s)G(s)}{1+C(s)G(s)}
+          $$
+        </div>
+        <p>
+          The product $L(s)=C(s)G(s)$ (<code>eq.controls.open_loop_l</code>) is what Bode/Nyquist
+          methods inspect for margins.
+        </p>
+
+        <h2 id="specs">Performance specs</h2>
+        <ul>
+          <li>Transient — rise time, overshoot, settling time (often via second-order prototypes).</li>
+          <li>Steady-state — error to steps/ramps (final-value theorem on $E=R-Y$).</li>
+          <li>Robustness — gain/phase margins on $L(j\omega)$.</li>
+        </ul>
+
+        <h2 id="path">Learning path</h2>
+        <ol>
+          <li><a href="transfer-functions.html">Transfer functions</a> — plants as $G(s)$.</li>
+          <li><a href="pid-control.html">PID control</a> — a concrete $C(s)$.</li>
+          <li><a href="stability-margins.html">Stability and margins</a> — when the loop is safe.</li>
+        </ol>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="ordinary-differential-equations.html">Ordinary differential equations</a></li>
+          <li><a href="complex-numbers.html">Complex numbers</a></li>
+          <li><a href="rc-rl-transients.html">RC/RL transients</a> (plant intuition)</li>
+        </ul>
+
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li><cite><a href="https://en.wikipedia.org/wiki/Control_theory">Wikipedia — Control theory</a></cite></li>
+          <li><cite><a href="https://ocw.mit.edu/search/?q=feedback+control">MIT OCW — Feedback control</a></cite></li>
+        </ol>
+
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · Controls spine · <a href="../matrix.html">Matrix</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

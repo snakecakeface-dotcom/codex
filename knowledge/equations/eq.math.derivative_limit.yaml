@@ -22,3 +22,8 @@ related_equations:
 canonical: true
 methodologies:
 - calculus-foundations
+
+lifecycle:
+  status: canonical
+  reviewed_at: '2026-12-03'
+  review_notes: Seed equation.

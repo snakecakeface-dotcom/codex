@@ -1,0 +1,25 @@
+title: Reynolds number
+slug: wikidata-reynolds-number
+created: '2026-12-03'
+status: incorporated
+ingested_by: wikidata_formula_ingest
+primary_url: https://www.wikidata.org/wiki/Q178932
+wikidata_qid: Q178932
+domains:
+- Mechanical
+methodologies: []
+candidate_equation_ids:
+- eq.fluids.reynolds_number_pipe
+existing_equation_hits:
+- eq.fluids.reynolds_number_pipe
+license_notes: Wikidata CC0; store formula metadata + attribution only (no Wikipedia
+  prose dump).
+summary: dimensionless quantity that is used to help predict similar flow patterns
+  in different fluid flow situations
+sources:
+  wikidata:
+    defining_formula: \mathit{Re} = \frac{v l}{\nu} = \frac{\rho v l}{\eta}
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+promoted_equation_ids:
+- eq.fluids.reynolds_number_pipe

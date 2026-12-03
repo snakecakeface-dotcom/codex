@@ -1,0 +1,38 @@
+id: eq.controls.first_order_plant
+name: First-order linear plant
+domain: Controls
+blurb: Standard first-order transfer function with static gain K and time constant τ.
+latex: G(s) = \frac{K}{\tau s + 1}
+symbols:
+- symbol: G(s)
+  meaning: Plant transfer function
+  si_unit: '1'
+- symbol: K
+  meaning: Steady-state gain
+  si_unit: '1'
+- symbol: \tau
+  meaning: Time constant
+  si_unit: s
+- symbol: s
+  meaning: Laplace variable
+  si_unit: 1/s
+assumptions:
+- LTI lumped model
+- Zero initial conditions for the transfer-function form
+citations:
+- cite.wikipedia-transfer-function
+- cite.wikipedia-control-theory
+related_topics:
+- transfer-functions
+- control-systems-overview
+- pid-control
+related_equations:
+- eq.controls.unity_feedback_closed_loop
+canonical: true
+methodologies:
+- feedback-control
+- lumped-dynamics
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Controls spine seed for framework quality pass.

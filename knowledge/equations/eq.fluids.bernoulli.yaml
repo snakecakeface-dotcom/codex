@@ -1,0 +1,49 @@
+id: eq.fluids.bernoulli
+name: Bernoulli equation (incompressible, steady)
+domain: Mechanical
+blurb: Along a streamline, kinetic, potential, and pressure terms sum to a constant for steady incompressible inviscid flow.
+latex: \frac{v^{2}}{2} + \Psi + \frac{p}{\rho} = C
+symbols:
+- symbol: v
+  meaning: Flow speed
+  si_unit: m/s
+- symbol: \Psi
+  meaning: Force potential per unit mass (often g z)
+  si_unit: J/kg
+- symbol: p
+  meaning: Static pressure
+  si_unit: Pa
+- symbol: \rho
+  meaning: Fluid density
+  si_unit: kg/m^3
+- symbol: C
+  meaning: Bernoulli constant along a streamline
+  si_unit: J/kg
+assumptions:
+- Steady flow
+- Incompressible (constant density)
+- Inviscid along the streamline (negligible shaft work / friction)
+- Applies along a streamline (or irrotational form with care)
+citations:
+- cite.wikidata-bernoulli
+related_topics:
+- bernoulli
+- continuity-equation
+- hydrostatics
+related_equations:
+- eq.fluids.reynolds_number_pipe
+canonical: true
+methodologies:
+- conservation-laws
+- continuum-fields
+- transport-phenomena
+wikidata_qid: Q181328
+sources:
+  wikidata:
+    defining_formula: \frac{v^2}{2} + \Psi + \frac{p}{\rho} = C
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Promoted from Wikidata pilot; latex accepted with engineering assumptions noted.

@@ -27,6 +27,21 @@
       .join("");
   }
 
+  function fillDomainGrid() {
+    const grid = document.querySelector("[data-domain-grid]");
+    if (!grid) return;
+    const domains = window.CODEX_DOMAINS || [];
+    grid.innerHTML = domains
+      .map(
+        (d) =>
+          `<a class="domain-card" href="domain.html?name=${encodeURIComponent(d.id)}">` +
+          `<h3>${d.id}</h3>` +
+          `<p>${d.blurb || ""}</p>` +
+          `</a>`
+      )
+      .join("");
+  }
+
   function fillSidebar() {
     fillDomainNav();
     const list = document.querySelector("[data-article-nav]");
@@ -57,15 +72,18 @@
       return;
     }
 
-    // Home / utility pages: show a short sampler per domain
+    // Home / utility pages: show a short sampler per domain (prefer catalog order)
     const byDomain = {};
     catalog.forEach((t) => {
       (byDomain[t.domain] ||= []).push(t);
     });
-    list.innerHTML = Object.keys(byDomain)
-      .slice(0, 6)
+    const domainOrder = (window.CODEX_DOMAINS || []).map((d) => d.id);
+    const domainIds = domainOrder.length
+      ? domainOrder.filter((id) => byDomain[id])
+      : Object.keys(byDomain);
+    list.innerHTML = domainIds
       .flatMap((dom) => {
-        const items = byDomain[dom].slice(0, 2);
+        const items = byDomain[dom].slice(0, 1);
         return [
           `<li class="nav-label">${dom}</li>`,
           ...items.map((a) => `<li><a href="${topicHref(a)}">${a.title}</a></li>`),
@@ -252,23 +270,40 @@
     if (!has) return;
     const article = document.querySelector("article.article");
     if (!article || article.querySelector("[data-knowledge-card]")) return;
+    const eqIndex = window.CODEX_EQUATIONS || {};
+    const conceptIndex = window.CODEX_CONCEPTS || {};
     const card = document.createElement("div");
     card.className = "harness-stub";
     card.setAttribute("data-knowledge-card", "");
     const bits = [];
     if (topic.equations?.length) {
-      bits.push(
-        `<p><strong>Equations</strong> (SSOT ids): ${topic.equations
-          .map((e) => `<code>${e}</code>`)
-          .join(" · ")}</p>`
-      );
+      const rows = topic.equations
+        .map((eid) => {
+          const eq = eqIndex[eid];
+          if (!eq) {
+            return `<li><code>${eid}</code> <span class="muted">(missing from pack)</span></li>`;
+          }
+          const life = eq.lifecycle ? ` · ${eq.lifecycle}` : "";
+          return (
+            `<li><code>${eid}</code> — ${eq.name || ""}${life}` +
+            (eq.latex
+              ? `<div class="equation-block" style="margin:0.45rem 0 0"><div class="eq-label">SSOT</div>$$${eq.latex}$$</div>`
+              : "") +
+            `</li>`
+          );
+        })
+        .join("");
+      bits.push(`<p><strong>Equations</strong> (from <code>knowledge/equations</code>)</p><ul>${rows}</ul>`);
     }
     if (topic.concepts?.length) {
-      bits.push(
-        `<p><strong>Concepts:</strong> ${topic.concepts
-          .map((e) => `<code>${e}</code>`)
-          .join(" · ")}</p>`
-      );
+      const rows = topic.concepts
+        .map((cid) => {
+          const c = conceptIndex[cid];
+          if (!c) return `<li><code>${cid}</code></li>`;
+          return `<li><code>${cid}</code> — ${c.name || ""}${c.blurb ? `: ${c.blurb}` : ""}</li>`;
+        })
+        .join("");
+      bits.push(`<p><strong>Concepts</strong></p><ul>${rows}</ul>`);
     }
     if (topic.harness_tools?.length) {
       bits.push(
@@ -277,10 +312,20 @@
           .join(" · ")}</p>`
       );
     }
-    card.innerHTML = `<h3>Knowledge kernel</h3>${bits.join("")}<p class="muted" style="margin:0.4rem 0 0">Defined under <code>knowledge/</code>; do not treat article KaTeX as a second source of truth.</p>`;
+    card.innerHTML =
+      `<h3>Knowledge kernel</h3>${bits.join("")}` +
+      `<p class="muted" style="margin:0.4rem 0 0">Article KaTeX is a rendering; ids above are the SSOT.</p>`;
     const anchor = article.querySelector(".meta-row") || article.querySelector(".article-lead");
     if (anchor?.nextSibling) article.insertBefore(card, anchor.nextSibling);
     else article.appendChild(card);
+    if (window.renderMathInElement) {
+      window.renderMathInElement(card, {
+        delimiters: [
+          { left: "$$", right: "$$", display: true },
+          { left: "$", right: "$", display: false },
+        ],
+      });
+    }
   }
 
   function enrichWebSources() {
@@ -315,6 +360,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     fillSidebar();
+    fillDomainGrid();
     fillHomeList();
     fillStats();
     wireSearch();

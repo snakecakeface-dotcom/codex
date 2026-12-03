@@ -1,0 +1,24 @@
+title: Fourier's law of heat conduction
+slug: wikidata-fourier-law
+created: '2026-12-03'
+status: incorporated
+ingested_by: wikidata_formula_ingest
+primary_url: https://www.wikidata.org/wiki/Q12016821
+wikidata_qid: Q12016821
+domains:
+- Chemical
+methodologies: []
+candidate_equation_ids:
+- eq.heat.fourier_law
+existing_equation_hits:
+- eq.heat.fourier_law
+license_notes: Wikidata CC0; store formula metadata + attribution only (no Wikipedia
+  prose dump).
+summary: ''
+sources:
+  wikidata:
+    defining_formula: null
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+promoted_equation_ids:
+- eq.heat.fourier_law

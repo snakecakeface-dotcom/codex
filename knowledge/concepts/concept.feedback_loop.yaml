@@ -1,0 +1,15 @@
+id: concept.feedback_loop
+name: Negative feedback loop
+blurb: Measure the output, compare to a reference, and act through a controller on the plant so the error is driven toward zero.
+domain: Controls
+equations:
+- eq.controls.unity_feedback_closed_loop
+- eq.controls.open_loop_l
+- eq.controls.pid_controller
+topics:
+- control-systems-overview
+- transfer-functions
+- pid-control
+- stability-margins
+citations:
+- cite.wikipedia-control-theory

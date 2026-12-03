@@ -32,6 +32,7 @@ citations:
 - cite.wikipedia-darcy-weisbach
 - cite.wikipedia-moody-chart
 - cite.wikipedia-friction-factor-formulae
+- cite.wikidata-darcy-weisbach
 related_topics:
 - darcy-weisbach
 - reynolds-number
@@ -43,3 +44,13 @@ methodologies:
 - constitutive-relations
 - dimensionless-correlations
 - transport-phenomena
+wikidata_qid: Q1142285
+sources:
+  wikidata:
+    defining_formula: \Delta h = \xi \cdot \frac{V^{2}}{2g}
+    retrieved_at: '2026-12-03'
+    query_hash: pilot-darcy-weisbach
+lifecycle:
+  status: canonical
+  reviewed_at: '2026-12-03'
+  review_notes: Seed equation; Wikidata used as provenance only.

@@ -4,10 +4,12 @@ from __future__ import annotations
 
 import json
 from collections import defaultdict
+from datetime import datetime, timezone
 from pathlib import Path
 
 from codex_knowledge import (
     DIST,
+    ROOT,
     WEB_JS,
     load_citations,
     load_concepts,
@@ -39,7 +41,12 @@ def _emit_sources(topic: dict, citations: dict) -> list[dict]:
 
 
 def generate_catalog_js(
-    topics: dict, domains: list, citations: dict, methodologies: list
+    topics: dict,
+    domains: list,
+    citations: dict,
+    methodologies: list,
+    equations: dict | None = None,
+    concepts: dict | None = None,
 ) -> str:
     lines = [
         "/**",
@@ -94,9 +101,11 @@ def generate_catalog_js(
         eqs = t.get("equations") or []
         if eqs:
             lines.append(f"    equations: [{', '.join(_js_string(x) for x in eqs)}],")
-        concepts = t.get("concepts") or []
-        if concepts:
-            lines.append(f"    concepts: [{', '.join(_js_string(x) for x in concepts)}],")
+        topic_concepts = t.get("concepts") or []
+        if topic_concepts:
+            lines.append(
+                f"    concepts: [{', '.join(_js_string(x) for x in topic_concepts)}],"
+            )
         tools = t.get("harness_tools") or []
         if tools:
             lines.append(f"    harness_tools: [{', '.join(_js_string(x) for x in tools)}],")
@@ -132,8 +141,45 @@ def generate_catalog_js(
     lines.append("    if (topic.path) return p + topic.path;")
     lines.append('    return p + "topic.html?id=" + encodeURIComponent(topic.id);')
     lines.append("  },")
+    lines.append("  equation(id) {")
+    lines.append("    return (window.CODEX_EQUATIONS || {})[id] || null;")
+    lines.append("  },")
+    lines.append("  concept(id) {")
+    lines.append("    return (window.CODEX_CONCEPTS || {})[id] || null;")
+    lines.append("  },")
     lines.append("};")
     lines.append("")
+    if equations is not None:
+        eq_browser = {
+            eid: {
+                "id": e["id"],
+                "name": e.get("name"),
+                "latex": e.get("latex"),
+                "domain": e.get("domain"),
+                "blurb": e.get("blurb"),
+                "lifecycle": (e.get("lifecycle") or {}).get("status"),
+                "harness_tools": e.get("harness_tools") or [],
+            }
+            for eid, e in equations.items()
+        }
+        lines.append(
+            f"window.CODEX_EQUATIONS = {json.dumps(eq_browser, ensure_ascii=False, indent=2)};"
+        )
+        lines.append("")
+    if concepts is not None:
+        concept_browser = {
+            cid: {
+                "id": c["id"],
+                "name": c.get("name"),
+                "blurb": c.get("blurb"),
+                "equations": c.get("equations") or [],
+            }
+            for cid, c in concepts.items()
+        }
+        lines.append(
+            f"window.CODEX_CONCEPTS = {json.dumps(concept_browser, ensure_ascii=False, indent=2)};"
+        )
+        lines.append("")
     return "\n".join(lines)
 
 
@@ -205,10 +251,12 @@ def main() -> None:
     if not topics:
         raise SystemExit("No topics in content/topics — run migrate_catalog_to_topics.py first")
 
-    catalog = generate_catalog_js(topics, domains, citations, methodologies)
+    catalog = generate_catalog_js(
+        topics, domains, citations, methodologies, equations, concepts
+    )
     out = WEB_JS / "catalog.js"
     out.write_text(catalog, encoding="utf-8")
-    print(f"wrote {out} ({len(topics)} topics)")
+    print(f"wrote {out} ({len(topics)} topics, {len(equations)} equations)")
 
     matrix_js = generate_matrix_data_js(topics, equations, domains, methodologies)
     matrix_path = WEB_JS / "matrix-data.js"
@@ -243,8 +291,25 @@ def main() -> None:
         encoding="utf-8",
     )
 
+    generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    files = [
+        "equations.jsonl",
+        "topics.jsonl",
+        "citations.jsonl",
+        "concepts.jsonl",
+        "methodologies.json",
+        "matrix.json",
+        "pack_manifest.json",
+    ]
+    retrieval_guidance = (
+        "Resolve eq.*/concept.*/cite.*/topic ids from this pack before inventing formulas. "
+        "Treat knowledge/equations latex as SSOT; sources.wikidata is provenance only. "
+        "Prefer lifecycle.status reviewed|canonical. Navigate by domain × methodologies (matrix). "
+        "For arithmetic, call engineering-harness tools named on harness_tools — never silent substitution."
+    )
     pack = {
-        "version": 1,
+        "version": 2,
+        "generated_at": generated_at,
         "counts": {
             "topics": len(topics),
             "equations": len(equations),
@@ -252,25 +317,113 @@ def main() -> None:
             "concepts": len(concepts),
             "methodologies": len(methodologies),
         },
-        "files": [
-            "equations.jsonl",
-            "topics.jsonl",
-            "citations.jsonl",
-            "concepts.jsonl",
-            "methodologies.json",
-            "matrix.json",
-        ],
+        "files": files,
         "ssot": "knowledge/equations/*.yaml is the only authoritative equation store",
-        "usage": (
-            "Retrieve equation/concept/topic by id before answering quantitatively; "
-            "navigate by domain or methodologies (matrix); "
-            "call engineering-harness tools listed on equations/topics for arithmetic."
-        ),
+        "usage": retrieval_guidance,
     }
     DIST.mkdir(parents=True, exist_ok=True)
     (DIST / "index.json").write_text(json.dumps(pack, indent=2), encoding="utf-8")
+
+    manifest = {
+        "name": "codex-knowledge-pack",
+        "version": 2,
+        "generated_at": generated_at,
+        "counts": pack["counts"],
+        "ssot": pack["ssot"],
+        "retrieval_guidance": retrieval_guidance,
+        "entrypoints": {
+            "index": "knowledge/dist/index.json",
+            "equations": "knowledge/dist/equations.jsonl",
+            "topics": "knowledge/dist/topics.jsonl",
+            "matrix": "knowledge/dist/matrix.json",
+            "llms_txt": "llms.txt",
+        },
+        "id_patterns": {
+            "equation": "eq.<domain>.<name>",
+            "citation": "cite.<slug>",
+            "concept": "concept.<slug>",
+            "topic": "<slug>",
+        },
+        "files": files,
+    }
+    (DIST / "pack_manifest.json").write_text(
+        json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+
+    eq_lines = []
+    for e in sorted(equations.values(), key=lambda x: x["id"]):
+        life = (e.get("lifecycle") or {}).get("status") or ""
+        qid = e.get("wikidata_qid") or ""
+        eq_lines.append(
+            f"- `{e['id']}` — {e.get('name')} "
+            f"(domain={e.get('domain')}; lifecycle={life or 'n/a'}; wikidata={qid or '-'})"
+        )
+    llms = "\n".join(
+        [
+            "# Codex knowledge pack",
+            "",
+            "> Engineering learning wiki + AI reference layer. Equations are SSOT under knowledge/equations/.",
+            "",
+            "## Entry points",
+            "",
+            "- Pack index: knowledge/dist/index.json",
+            "- Pack manifest: knowledge/dist/pack_manifest.json",
+            "- Equations JSONL: knowledge/dist/equations.jsonl",
+            "- Topics JSONL: knowledge/dist/topics.jsonl",
+            "- Matrix: knowledge/dist/matrix.json / web/matrix.html",
+            "- Agent workflows: AGENTS.md",
+            "",
+            "## Retrieval contract",
+            "",
+            "1. Look up `eq.*` / `concept.*` / topic slug by id before quantitative claims.",
+            "2. Cite the equation id; do not treat KaTeX HTML as authority.",
+            "3. Use `sources.wikidata` only as provenance; Codex `latex` wins on conflict.",
+            "4. Call harness tools listed in `harness_tools` for unit-safe arithmetic.",
+            "",
+            "## Equations in pack",
+            "",
+            *eq_lines,
+            "",
+            "## Full dump",
+            "",
+            "See llms-full.txt for concatenated JSONL summaries.",
+            "",
+        ]
+    )
+    (ROOT / "llms.txt").write_text(llms, encoding="utf-8")
+
+    full_chunks = [
+        "# Codex llms-full",
+        "",
+        f"generated_at: {generated_at}",
+        "",
+        "## equations.jsonl",
+        "",
+    ]
+    for e in sorted(equations.values(), key=lambda x: x["id"]):
+        full_chunks.append(json.dumps(e, ensure_ascii=False))
+    full_chunks += ["", "## topics.jsonl (ids)", ""]
+    for t in sorted(topics.values(), key=lambda x: x["id"]):
+        slim = {
+            "id": t["id"],
+            "title": t.get("title"),
+            "domain": t.get("domain"),
+            "status": t.get("status"),
+            "equations": t.get("equations") or [],
+            "methodologies": t.get("methodologies") or [],
+            "requires": t.get("requires") or [],
+            "citations": t.get("citations") or [],
+            "harness_tools": t.get("harness_tools") or [],
+            "blurb": t.get("blurb"),
+        }
+        full_chunks.append(json.dumps(slim, ensure_ascii=False))
+    (ROOT / "llms-full.txt").write_text("\n".join(full_chunks) + "\n", encoding="utf-8")
+
     print(f"wrote {DIST} AI dist pack")
+    print(f"wrote {ROOT / 'llms.txt'}")
+    print(f"wrote {ROOT / 'llms-full.txt'}")
 
 
 if __name__ == "__main__":
     main()
+

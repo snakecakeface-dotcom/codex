@@ -1,4 +1,4 @@
-# Domain index for the learning graph
+# Domain index for the learning graph (discipline axis of the matrix)
 domains:
   - id: Mathematics
     blurb: Foundations every engineering path builds on.
@@ -7,10 +7,10 @@ domains:
     blurb: Computation, units, plots, and harness tooling.
     order: 1
   - id: Mechanical
-    blurb: Fluids, thermo, machines.
+    blurb: Fluids, thermo, machines, solid mechanics.
     order: 2
   - id: Electrical
-    blurb: Circuits and the thermal–electrical analogy.
+    blurb: Circuits, power, and the thermal–electrical analogy.
     order: 3
   - id: Chemical
     blurb: Balances, transport, process heat.
@@ -18,3 +18,45 @@ domains:
   - id: Nuclear
     blurb: Fission heat, fuel, and channel thermal hydraulics.
     order: 5
+  - id: Civil
+    blurb: Structures, geotech, water resources, and infrastructure.
+    order: 6
+  - id: Controls
+    blurb: Feedback, dynamics, and system stability.
+    order: 7
+  - id: Mechatronics
+    blurb: Sensors, actuators, and embedded electromechanical systems.
+    order: 8
+  - id: Robotics
+    blurb: Kinematics, dynamics, perception, and motion planning.
+    order: 9
+  - id: Environmental
+    blurb: Air, water, waste, and environmental process systems.
+    order: 10
+  - id: Energy
+    blurb: Power systems, renewables, storage, and energy conversion.
+    order: 11
+  - id: Safety
+    blurb: Hazard analysis, functional safety, and risk reduction.
+    order: 12
+  - id: Manufacturing
+    blurb: Processes, quality, CNC/additive, and production systems.
+    order: 13
+  - id: Reliability
+    blurb: Failure modes, life data, maintainability, and RAM.
+    order: 14
+  - id: Petrochemical
+    blurb: Oil/gas processing, refining, and large-scale continuous plants.
+    order: 15
+  - id: Computational
+    blurb: Modeling, simulation, CFD/FEA workflows, and HPC practice.
+    order: 16
+  - id: Aerospace
+    blurb: Flight mechanics, propulsion, aerostructures, and avionics.
+    order: 17
+  - id: Materials
+    blurb: Structure–property links, selection, and failure of materials.
+    order: 18
+  - id: Systems
+    blurb: Requirements, architecture, integration, and V&V of systems.
+    order: 19

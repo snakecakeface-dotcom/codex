@@ -1,0 +1,23 @@
+title: kinetic energy
+slug: wikidata-kinetic-energy
+created: '2026-12-03'
+status: incorporated
+ingested_by: wikidata_formula_ingest
+primary_url: https://www.wikidata.org/wiki/Q46276
+wikidata_qid: Q46276
+domains:
+- Mechanical
+methodologies: []
+candidate_equation_ids:
+- eq.mech.kinetic_energy
+existing_equation_hits: []
+license_notes: Wikidata CC0; store formula metadata + attribution only (no Wikipedia
+  prose dump).
+summary: energy of a moving physical body
+sources:
+  wikidata:
+    defining_formula: T = \frac{1}{2} m v^2
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+promoted_equation_ids:
+- eq.mech.kinetic_energy

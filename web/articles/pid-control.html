@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PID control — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../matrix.html">Matrix</a>
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · <a href="../domain.html?name=Controls">Controls</a> · PID</p>
+        <h1 class="article-title">PID control</h1>
+        <p class="article-lead">PID is the workhorse SISO controller: proportional action for present error, integral for accumulated error, derivative for trend — with clear practical caveats.</p>
+        <div class="meta-row">
+          <span class="chip">Controls</span>
+          <span class="chip neutral">outline</span>
+          <span class="chip neutral">framework spine</span>
+        </div>
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#form">Ideal parallel form</a></li>
+            <li><a href="#loop">In the loop</a></li>
+            <li><a href="#tuning">Tuning intuition</a></li>
+            <li><a href="#limits">Limits of the ideal form</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+
+        <h2 id="form">Ideal parallel form</h2>
+        <div class="equation-block">
+          <div class="eq-label">eq.controls.pid_controller</div>
+          $$
+          C(s)=K_p+\frac{K_i}{s}+K_d s
+          $$
+        </div>
+
+        <h2 id="loop">In the loop</h2>
+        <p>
+          With plant $G$, the open loop is $L=CG$ (<code>eq.controls.open_loop_l</code>) and the
+          complementary sensitivity is <code>eq.controls.unity_feedback_closed_loop</code>.
+        </p>
+
+        <h2 id="tuning">Tuning intuition</h2>
+        <ul>
+          <li>$K_p$ — faster response, can increase overshoot.</li>
+          <li>$K_i$ — kills steady-state step error; can destabilize if too large.</li>
+          <li>$K_d$ — damps; amplifies measurement noise in the ideal form.</li>
+        </ul>
+
+        <h2 id="limits">Limits of the ideal form</h2>
+        <p>
+          Real derivative terms use a low-pass filter; integrators need anti-windup. Those implementation
+          details stay in pedagogy — the SSOT id above remains the ideal teaching form.
+        </p>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="transfer-functions.html">Transfer functions</a></li>
+          <li><a href="stability-margins.html">Stability and margins</a></li>
+          <li><a href="embedded-control-loops.html">Embedded control loops</a></li>
+        </ul>
+
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li><cite><a href="https://en.wikipedia.org/wiki/PID_controller">Wikipedia — PID controller</a></cite></li>
+        </ol>
+
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · Controls spine · <a href="../matrix.html">Matrix</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

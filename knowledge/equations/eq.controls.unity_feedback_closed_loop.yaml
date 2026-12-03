@@ -1,0 +1,41 @@
+id: eq.controls.unity_feedback_closed_loop
+name: Unity-feedback closed-loop map
+domain: Controls
+blurb: Closed-loop transfer from reference to output for plant G and controller C under unity negative feedback.
+latex: T(s) = \frac{C(s) G(s)}{1 + C(s) G(s)}
+symbols:
+- symbol: T(s)
+  meaning: Closed-loop complementary sensitivity (Y/R)
+  si_unit: '1'
+- symbol: C(s)
+  meaning: Controller transfer function
+  si_unit: '1'
+- symbol: G(s)
+  meaning: Plant transfer function
+  si_unit: '1'
+- symbol: s
+  meaning: Laplace variable
+  si_unit: 1/s
+assumptions:
+- Unity negative feedback (H = 1)
+- Single-loop SISO interconnection
+- Compatible LTI models
+citations:
+- cite.wikipedia-control-theory
+- cite.wikipedia-transfer-function
+related_topics:
+- control-systems-overview
+- transfer-functions
+- pid-control
+- stability-margins
+related_equations:
+- eq.controls.pid_controller
+- eq.controls.open_loop_l
+canonical: true
+methodologies:
+- feedback-control
+- lumped-dynamics
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Controls spine seed.

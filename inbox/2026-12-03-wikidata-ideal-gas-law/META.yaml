@@ -1,0 +1,23 @@
+title: ideal gas law
+slug: wikidata-ideal-gas-law
+created: '2026-12-03'
+status: incorporated
+ingested_by: wikidata_formula_ingest
+primary_url: https://www.wikidata.org/wiki/Q191785
+wikidata_qid: Q191785
+domains:
+- Chemical
+methodologies: []
+candidate_equation_ids:
+- eq.thermo.ideal_gas
+existing_equation_hits: []
+license_notes: Wikidata CC0; store formula metadata + attribution only (no Wikipedia
+  prose dump).
+summary: equation of state of a hypothetical ideal gas
+sources:
+  wikidata:
+    defining_formula: p V = n R T
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+promoted_equation_ids:
+- eq.thermo.ideal_gas

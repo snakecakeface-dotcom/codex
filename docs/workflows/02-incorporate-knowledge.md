@@ -47,3 +47,16 @@ If the batch is low quality: set `status: rejected` with a one-line reason. Do n
 ## Matrix tagging
 
 Every new equation and updated topic should set `methodologies` so it appears in the discipline × methodology matrix (`web/matrix.html`).
+
+## Wikidata formula promote rules
+
+When the batch came from `wikidata_formula_ingest.py`:
+
+1. Map item → `eq.<domain>.<snake_name>` (use `META.candidate_equation_ids` when present).
+2. **Accept or edit** latex — Wikidata P2534 is evidence only; Codex `latex` is SSOT.
+3. Copy `wikidata_qid` + `sources.wikidata` from META; add `cite.wikidata-*`.
+4. Fill `symbols` from RAW P527 hints when present; leave empty `si_unit` until reviewed.
+5. Scaffold writes `lifecycle.status: draft` only — promote to `reviewed`/`canonical` after review. Never auto-canonical from the tool alone.
+6. Set `harness_tools` **only** when the name exists in `imports/harness-equations.json` (scaffold keyword-matches against the snapshot).
+7. Reuse an existing `eq.*` if `wikidata_qid` or latex already matches — do not fork.
+8. Create a thin topic stub only when no suitable `related_topics` target exists; do not mass-write articles in the formula bootstrap phase.

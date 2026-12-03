@@ -1,0 +1,35 @@
+id: eq.controls.open_loop_l
+name: Open-loop transfer function
+domain: Controls
+blurb: Loop transfer L = CG used for Nyquist, Bode, and margin analysis under unity feedback.
+latex: L(s) = C(s) G(s)
+symbols:
+- symbol: L(s)
+  meaning: Open-loop (loop) transfer function
+  si_unit: '1'
+- symbol: C(s)
+  meaning: Controller
+  si_unit: '1'
+- symbol: G(s)
+  meaning: Plant
+  si_unit: '1'
+assumptions:
+- Unity feedback sensor path
+- SISO cascade controller–plant
+citations:
+- cite.wikipedia-control-theory
+- cite.wikipedia-gain-margin
+related_topics:
+- stability-margins
+- transfer-functions
+- pid-control
+related_equations:
+- eq.controls.gain_margin
+- eq.controls.unity_feedback_closed_loop
+canonical: true
+methodologies:
+- feedback-control
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Controls spine seed.

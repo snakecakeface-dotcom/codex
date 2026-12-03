@@ -8,6 +8,10 @@ tags:
 - fission
 methodologies:
 - nuclear-methods
+equations:
+- eq.nuclear.mass_energy
+citations:
+- cite.wikidata-mass-energy
 requires:
 - atomic-nucleus
 - first-law-thermo

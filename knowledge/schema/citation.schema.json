@@ -12,7 +12,12 @@
     "note": { "type": "string" },
     "kind": {
       "type": "string",
-      "enum": ["textbook", "course", "standard", "paper", "docs", "encyclopedia", "agency", "other"]
+      "enum": ["textbook", "course", "standard", "paper", "docs", "encyclopedia", "agency", "wikidata", "other"]
+    },
+    "wikidata_qid": {
+      "type": "string",
+      "pattern": "^Q[0-9]+$",
+      "description": "When this citation is a Wikidata item"
     },
     "harness_prior_art": { "type": "string", "description": "Optional path/id under engineering-harness docs/wiki/prior-art" }
   }

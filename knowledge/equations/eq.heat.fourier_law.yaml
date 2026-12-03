@@ -20,6 +20,7 @@ harness_tools:
 - fourier_heat_flux
 citations:
 - cite.wikipedia-thermal-conduction
+- cite.wikidata-fourier-law
 related_topics:
 - fourier-conduction
 - thermal-resistance
@@ -31,3 +32,13 @@ methodologies:
 - constitutive-relations
 - continuum-fields
 - transport-phenomena
+wikidata_qid: Q12016821
+sources:
+  wikidata:
+    defining_formula: \mathbf{q}=-k\nabla T
+    retrieved_at: '2026-12-03'
+    query_hash: pilot-fourier
+lifecycle:
+  status: canonical
+  reviewed_at: '2026-12-03'
+  review_notes: Seed equation; confirm Wikidata QID on next review.

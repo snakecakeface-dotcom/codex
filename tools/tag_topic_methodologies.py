@@ -26,6 +26,7 @@ RULES: list[tuple[list[str], list[str]]] = [
     (["nuclear", "fission", "neutron", "fuel-rod", "criticality", "atomic", "two-phase-boiling"], ["nuclear-methods"]),
     (["python", "jupyter", "matplotlib", "git", "json-tool", "calling-engineering", "sympy", "pint"], ["computational-workflow"]),
     (["convection", "heat-exchanger", "effectiveness", "darcy", "pipe", "pump", "porous"], ["transport-phenomena"]),
+    (["control", "pid", "transfer-function", "stability-margin", "feedback"], ["feedback-control"]),
 ]
 
 DOMAIN_DEFAULTS = {
@@ -35,6 +36,20 @@ DOMAIN_DEFAULTS = {
     "Electrical": ["circuit-analysis"],
     "Chemical": ["transport-phenomena"],
     "Nuclear": ["nuclear-methods"],
+    "Civil": ["structural-mechanics"],
+    "Controls": ["feedback-control"],
+    "Mechatronics": ["feedback-control"],
+    "Robotics": ["feedback-control"],
+    "Environmental": ["transport-phenomena"],
+    "Energy": ["thermodynamic-cycles"],
+    "Safety": ["risk-safety"],
+    "Manufacturing": ["manufacturing-process"],
+    "Reliability": ["reliability-methods"],
+    "Petrochemical": ["transport-phenomena"],
+    "Computational": ["optimization-simulation"],
+    "Aerospace": ["continuum-fields"],
+    "Materials": ["constitutive-relations"],
+    "Systems": ["systems-engineering"],
 }
 
 

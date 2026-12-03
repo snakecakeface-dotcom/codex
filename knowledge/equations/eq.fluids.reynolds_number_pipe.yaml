@@ -21,6 +21,7 @@ harness_tools:
 citations:
 - cite.wikipedia-reynolds-number
 - cite.nasa-reynolds
+- cite.wikidata-reynolds-number
 related_topics:
 - reynolds-number
 - darcy-weisbach
@@ -29,3 +30,13 @@ canonical: true
 methodologies:
 - dimensional-analysis
 - transport-phenomena
+wikidata_qid: Q178932
+sources:
+  wikidata:
+    defining_formula: Re = \frac{v l}{\nu} = \frac{\rho v l}{\eta}
+    retrieved_at: '2026-12-03'
+    query_hash: pilot-reynolds
+lifecycle:
+  status: canonical
+  reviewed_at: '2026-12-03'
+  review_notes: Codex pipe form is SSOT; Wikidata general Re is provenance.

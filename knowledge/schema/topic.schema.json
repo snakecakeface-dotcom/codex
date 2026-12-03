@@ -10,7 +10,28 @@
     "title": { "type": "string" },
     "domain": {
       "type": "string",
-      "enum": ["Mathematics", "Coding", "Mechanical", "Electrical", "Chemical", "Nuclear"]
+      "enum": [
+        "Mathematics",
+        "Coding",
+        "Mechanical",
+        "Electrical",
+        "Chemical",
+        "Nuclear",
+        "Civil",
+        "Controls",
+        "Mechatronics",
+        "Robotics",
+        "Environmental",
+        "Energy",
+        "Safety",
+        "Manufacturing",
+        "Reliability",
+        "Petrochemical",
+        "Computational",
+        "Aerospace",
+        "Materials",
+        "Systems"
+      ]
     },
     "status": { "type": "string", "enum": ["stub", "outline", "draft", "stable"] },
     "path": { "type": "string" },

@@ -1,0 +1,37 @@
+id: eq.mech.kinetic_energy
+name: Translational kinetic energy
+domain: Mechanical
+blurb: Kinetic energy of a point mass (or mass center) moving at speed v.
+latex: T = \frac{1}{2} m v^{2}
+symbols:
+- symbol: T
+  meaning: Kinetic energy
+  si_unit: J
+- symbol: m
+  meaning: Mass
+  si_unit: kg
+- symbol: v
+  meaning: Speed
+  si_unit: m/s
+assumptions:
+- Non-relativistic speeds
+- Point mass or rigid-body translation of the mass center (no rotational KE term)
+citations:
+- cite.wikidata-kinetic-energy
+related_topics:
+- first-law-thermo
+- bernoulli
+canonical: true
+methodologies:
+- conservation-laws
+- lumped-dynamics
+wikidata_qid: Q46276
+sources:
+  wikidata:
+    defining_formula: T = \frac{1}{2} m v^2
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Promoted from Wikidata pilot.

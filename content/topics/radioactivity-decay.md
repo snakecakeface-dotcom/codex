@@ -9,6 +9,10 @@ tags:
 - ODE
 methodologies:
 - lumped-dynamics
+equations:
+- eq.nuclear.exponential_decay
+citations:
+- cite.wikidata-exponential-decay
 requires:
 - atomic-nucleus
 - ordinary-differential-equations

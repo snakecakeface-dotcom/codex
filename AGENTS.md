@@ -5,8 +5,9 @@ Codex has **two agent workflows**. Do not mix them in one undirected pass.
 ## Workflow A — Ingest (research → inbox)
 
 1. Read `docs/workflows/01-ingest-raw.md`.
-2. `python tools/inbox_init.py --slug ... --title ... --url ...`
-3. Fill `RAW.md`, `LINKS.md`, `META.yaml`.
+2. `python tools/inbox_init.py --slug ... --title ... --url ...`  
+   Or formula-first: `python tools/wikidata_formula_ingest.py --pilot`
+3. Fill `RAW.md`, `LINKS.md`, `META.yaml` (Wikidata path auto-fills a triaged batch).
 4. Stop at `status: triaged` or `ready`.
 5. **Do not** edit `knowledge/equations/` here.
 
@@ -41,6 +42,10 @@ Knowledge is a **discipline × methodology** matrix:
 - UI: `web/matrix.html`
 
 Every equation/topic should be findable on **both** axes.
+
+## Reference vertical (framework quality)
+
+When deepening a domain, follow the **Controls spine** pattern in [`docs/CONTROLS_SPINE.md`](docs/CONTROLS_SPINE.md): equations → citations/concepts → topic front matter → outline HTML citing `eq.*` → rebuild/validate/eval.
 
 ## Harness boundary
 

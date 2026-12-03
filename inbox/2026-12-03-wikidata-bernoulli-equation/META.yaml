@@ -1,0 +1,23 @@
+title: Bernoulli's principle
+slug: wikidata-bernoulli-equation
+created: '2026-12-03'
+status: incorporated
+ingested_by: wikidata_formula_ingest
+primary_url: https://www.wikidata.org/wiki/Q181328
+wikidata_qid: Q181328
+domains:
+- Mechanical
+methodologies: []
+candidate_equation_ids:
+- eq.fluids.bernoulli
+existing_equation_hits: []
+license_notes: Wikidata CC0; store formula metadata + attribution only (no Wikipedia
+  prose dump).
+summary: principle relating to fluid dynamics
+sources:
+  wikidata:
+    defining_formula: \frac{v^2}{2} + \Psi + \frac{p}{\rho} = C
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+promoted_equation_ids:
+- eq.fluids.bernoulli

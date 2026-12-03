@@ -1,0 +1,37 @@
+id: eq.mech.newtons_second
+name: Newton's second law (constant mass)
+domain: Mechanical
+blurb: Net force equals mass times acceleration for a body of constant mass.
+latex: \vec{F} = m\,\vec{a}
+symbols:
+- symbol: \vec{F}
+  meaning: Net force
+  si_unit: N
+- symbol: m
+  meaning: Mass
+  si_unit: kg
+- symbol: \vec{a}
+  meaning: Acceleration of the mass center
+  si_unit: m/s^2
+assumptions:
+- Constant mass (no open-system mass flux)
+- Inertial frame
+citations:
+- cite.wikidata-newtons-second
+related_topics:
+- continuum-and-properties
+- dimensional-analysis
+canonical: true
+methodologies:
+- conservation-laws
+- lumped-dynamics
+wikidata_qid: Q2397319
+sources:
+  wikidata:
+    defining_formula: \vec{F} = m \cdot \vec{a}
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Promoted from Wikidata pilot.

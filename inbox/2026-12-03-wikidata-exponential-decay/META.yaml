@@ -1,0 +1,23 @@
+title: exponential decay
+slug: wikidata-exponential-decay
+created: '2026-12-03'
+status: incorporated
+ingested_by: wikidata_formula_ingest
+primary_url: https://www.wikidata.org/wiki/Q574576
+wikidata_qid: Q574576
+domains:
+- Nuclear
+methodologies: []
+candidate_equation_ids:
+- eq.nuclear.exponential_decay
+existing_equation_hits: []
+license_notes: Wikidata CC0; store formula metadata + attribution only (no Wikipedia
+  prose dump).
+summary: probability density
+sources:
+  wikidata:
+    defining_formula: \frac{dN}{dt} = -\lambda N
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+promoted_equation_ids:
+- eq.nuclear.exponential_decay

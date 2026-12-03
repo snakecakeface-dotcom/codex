@@ -7,12 +7,26 @@
 {"id": "cite.numpy-eig", "title": "NumPy — linalg.eig", "url": "https://numpy.org/doc/stable/reference/generated/numpy.linalg.eig.html", "kind": "docs"}
 {"id": "cite.openstax-calc-1", "title": "OpenStax — Calculus Volume 1", "url": "https://openstax.org/details/books/calculus-volume-1", "kind": "textbook", "note": "CC textbook; limits, derivatives, integrals"}
 {"id": "cite.sympy-ode", "title": "SymPy — ODE solvers", "url": "https://docs.sympy.org/latest/modules/solvers/ode.html", "kind": "docs"}
+{"id": "cite.wikidata-bernoulli", "title": "Wikidata — Bernoulli's principle (Q181328)", "url": "https://www.wikidata.org/wiki/Q181328", "kind": "wikidata", "wikidata_qid": "Q181328", "note": "Defining-formula provenance for eq.fluids.bernoulli."}
+{"id": "cite.wikidata-darcy-weisbach", "title": "Wikidata — Darcy–Weisbach equation (Q1142285)", "url": "https://www.wikidata.org/wiki/Q1142285", "kind": "wikidata", "wikidata_qid": "Q1142285", "note": "Defining-formula provenance for eq.fluids.darcy_weisbach_pressure."}
+{"id": "cite.wikidata-exponential-decay", "title": "Wikidata — exponential decay (Q574576)", "url": "https://www.wikidata.org/wiki/Q574576", "kind": "wikidata", "wikidata_qid": "Q574576", "note": "Defining-formula provenance for eq.nuclear.exponential_decay."}
+{"id": "cite.wikidata-fourier-law", "title": "Wikidata — Fourier's law of heat conduction (Q12016821)", "url": "https://www.wikidata.org/wiki/Q12016821", "kind": "wikidata", "wikidata_qid": "Q12016821", "note": "Defining-formula provenance for eq.heat.fourier_law."}
+{"id": "cite.wikidata-ideal-gas-law", "title": "Wikidata — ideal gas law (Q191785)", "url": "https://www.wikidata.org/wiki/Q191785", "kind": "wikidata", "wikidata_qid": "Q191785", "note": "Defining-formula provenance for eq.thermo.ideal_gas."}
+{"id": "cite.wikidata-kinetic-energy", "title": "Wikidata — kinetic energy (Q46276)", "url": "https://www.wikidata.org/wiki/Q46276", "kind": "wikidata", "wikidata_qid": "Q46276", "note": "Defining-formula provenance for eq.mech.kinetic_energy."}
+{"id": "cite.wikidata-mass-energy", "title": "Wikidata — mass–energy equivalence (Q35875)", "url": "https://www.wikidata.org/wiki/Q35875", "kind": "wikidata", "wikidata_qid": "Q35875", "note": "Defining-formula provenance for eq.nuclear.mass_energy."}
+{"id": "cite.wikidata-newtons-second", "title": "Wikidata — Newton's second law for constant mass (Q2397319)", "url": "https://www.wikidata.org/wiki/Q2397319", "kind": "wikidata", "wikidata_qid": "Q2397319", "note": "Defining-formula provenance for eq.mech.newtons_second."}
+{"id": "cite.wikidata-ohms-law", "title": "Wikidata — Ohm's law (Q41591)", "url": "https://www.wikidata.org/wiki/Q41591", "kind": "wikidata", "wikidata_qid": "Q41591", "note": "Defining-formula provenance for eq.elec.ohms_law; latex SSOT remains Codex."}
+{"id": "cite.wikidata-reynolds-number", "title": "Wikidata — Reynolds number (Q178932)", "url": "https://www.wikidata.org/wiki/Q178932", "kind": "wikidata", "wikidata_qid": "Q178932", "note": "Defining-formula provenance for eq.fluids.reynolds_number_pipe."}
+{"id": "cite.wikipedia-control-theory", "title": "Wikipedia — Control theory", "url": "https://en.wikipedia.org/wiki/Control_theory", "kind": "encyclopedia", "note": "Survey of feedback control concepts."}
 {"id": "cite.wikipedia-darcy-weisbach", "title": "Wikipedia — Darcy–Weisbach equation", "url": "https://en.wikipedia.org/wiki/Darcy%E2%80%93Weisbach_equation", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-derivative", "title": "Wikipedia — Derivative", "url": "https://en.wikipedia.org/wiki/Derivative", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-eigen", "title": "Wikipedia — Eigenvalues and eigenvectors", "url": "https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-friction-factor-formulae", "title": "Wikipedia — Darcy friction factor formulae", "url": "https://en.wikipedia.org/wiki/Darcy_friction_factor_formulae", "kind": "encyclopedia", "harness_prior_art": "prior-art/churchill-1977.md"}
+{"id": "cite.wikipedia-gain-margin", "title": "Wikipedia — Gain margin", "url": "https://en.wikipedia.org/wiki/Gain_margin", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-moody-chart", "title": "Wikipedia — Moody chart", "url": "https://en.wikipedia.org/wiki/Moody_chart", "kind": "encyclopedia", "harness_prior_art": "prior-art/moody-1944.md"}
 {"id": "cite.wikipedia-ohms-law", "title": "Wikipedia — Ohm's law", "url": "https://en.wikipedia.org/wiki/Ohm%27s_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-pid", "title": "Wikipedia — PID controller", "url": "https://en.wikipedia.org/wiki/PID_controller", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-reynolds-number", "title": "Wikipedia — Reynolds number", "url": "https://en.wikipedia.org/wiki/Reynolds_number", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-thermal-conduction", "title": "Wikipedia — Thermal conduction", "url": "https://en.wikipedia.org/wiki/Thermal_conduction", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-thermal-resistance", "title": "Wikipedia — Thermal resistance", "url": "https://en.wikipedia.org/wiki/Thermal_resistance", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-transfer-function", "title": "Wikipedia — Transfer function", "url": "https://en.wikipedia.org/wiki/Transfer_function", "kind": "encyclopedia"}

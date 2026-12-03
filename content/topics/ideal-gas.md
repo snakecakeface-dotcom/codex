@@ -9,6 +9,10 @@ tags:
 - gas
 methodologies:
 - constitutive-relations
+equations:
+- eq.thermo.ideal_gas
+citations:
+- cite.wikidata-ideal-gas-law
 requires:
 - first-law-thermo
 - algebra-essentials

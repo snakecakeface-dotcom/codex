@@ -1,0 +1,41 @@
+id: eq.controls.pid_controller
+name: Ideal PID controller
+domain: Controls
+blurb: Parallel ideal PID in the Laplace domain.
+latex: C(s) = K_{p} + \frac{K_{i}}{s} + K_{d} s
+symbols:
+- symbol: C(s)
+  meaning: Controller transfer function
+  si_unit: '1'
+- symbol: K_{p}
+  meaning: Proportional gain
+  si_unit: '1'
+- symbol: K_{i}
+  meaning: Integral gain
+  si_unit: 1/s
+- symbol: K_{d}
+  meaning: Derivative gain
+  si_unit: s
+- symbol: s
+  meaning: Laplace variable
+  si_unit: 1/s
+assumptions:
+- Ideal (non-filtered) derivative term
+- Parallel form; series/ISA forms are algebraically related but not identical gains
+citations:
+- cite.wikipedia-pid
+- cite.wikipedia-control-theory
+related_topics:
+- pid-control
+- transfer-functions
+- stability-margins
+related_equations:
+- eq.controls.unity_feedback_closed_loop
+- eq.controls.first_order_plant
+canonical: true
+methodologies:
+- feedback-control
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Controls spine seed; practical implementations add derivative filter.

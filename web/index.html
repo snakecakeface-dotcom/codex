@@ -40,9 +40,9 @@
         <p class="breadcrumb">Codex</p>
         <h1 class="article-title">Engineering, interconnected</h1>
         <p class="article-lead">
-          A Wikipedia-style learning resource — now with dedicated <strong>Mathematics</strong> and
-          <strong>Coding</strong> tracks feeding mechanical, electrical, chemical, and nuclear topics.
-          Stubs encode prerequisites and web sources; depth fills in along the graph.
+          A Wikipedia-style learning resource — <strong>Mathematics</strong> and <strong>Coding</strong>
+          foundations plus a wide engineering matrix (mechanical through civil, controls, energy, safety,
+          manufacturing, and more). Stubs encode prerequisites and web sources; depth fills in along the graph.
         </p>
         <div class="meta-row">
           <span class="chip">Knowledge DAG</span>
@@ -55,32 +55,7 @@
       </section>
 
       <section id="domains">
-        <div class="domain-grid">
-          <a class="domain-card" href="domain.html?name=Mathematics">
-            <h3>Mathematics</h3>
-            <p>Units → calculus → ODEs/linear algebra → numerics &amp; dimensional analysis.</p>
-          </a>
-          <a class="domain-card" href="domain.html?name=Coding">
-            <h3>Coding</h3>
-            <p>Python, units (Pint), plots, tests, and calling the engineering harness.</p>
-          </a>
-          <a class="domain-card" href="domain.html?name=Mechanical">
-            <h3>Mechanical</h3>
-            <p>Fluids and thermo building from continuity through Darcy and cycles.</p>
-          </a>
-          <a class="domain-card" href="domain.html?name=Electrical">
-            <h3>Electrical</h3>
-            <p>From charge to Ohm/Kirchhoff to phasors — and the thermal analogy.</p>
-          </a>
-          <a class="domain-card" href="domain.html?name=Chemical">
-            <h3>Chemical</h3>
-            <p>Balances, Fourier/convection, and heat-exchanger methods.</p>
-          </a>
-          <a class="domain-card" href="domain.html?name=Nuclear">
-            <h3>Nuclear</h3>
-            <p>Nucleus → fission → fuel-rod heat → two-phase channel stubs.</p>
-          </a>
-        </div>
+        <div class="domain-grid" data-domain-grid></div>
       </section>
 
       <section class="article">
@@ -89,8 +64,8 @@
         <ol>
           <li>Mathematics: SI units → algebra → calculus → ODEs / linear algebra</li>
           <li>Coding in parallel: Python → Pint + NumPy → harness dispatch</li>
-          <li>Pick a domain spine (e.g. Reynolds → Bernoulli → Darcy → pumps)</li>
-          <li>Cross-link analogies (Ohm ↔ thermal resistance ↔ fuel rod)</li>
+          <li>Pick a domain spine (e.g. Reynolds → Bernoulli → Darcy, or Controls → PID)</li>
+          <li>Cross-link analogies and shared methods via the <a href="matrix.html">matrix</a></li>
         </ol>
         <h2>Topics</h2>
         <ul class="article-list" data-home-articles></ul>

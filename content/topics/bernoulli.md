@@ -10,6 +10,11 @@ tags:
 - energy
 methodologies:
 - conservation-laws
+equations:
+- eq.fluids.bernoulli
+- eq.mech.kinetic_energy
+citations:
+- cite.wikidata-bernoulli
 requires:
 - continuity-equation
 - hydrostatics

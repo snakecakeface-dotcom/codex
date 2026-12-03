@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Transfer functions — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../matrix.html">Matrix</a>
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · <a href="../domain.html?name=Controls">Controls</a> · Transfer functions</p>
+        <h1 class="article-title">Transfer functions</h1>
+        <p class="article-lead">Transfer functions encode LTI input–output behavior in the Laplace domain so loops can be composed with algebra instead of re-deriving ODEs each time.</p>
+        <div class="meta-row">
+          <span class="chip">Controls</span>
+          <span class="chip neutral">outline</span>
+          <span class="chip neutral">framework spine</span>
+        </div>
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#definition">Definition</a></li>
+            <li><a href="#first-order">First-order plant</a></li>
+            <li><a href="#blocks">Block algebra</a></li>
+            <li><a href="#worked">Worked example</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+
+        <h2 id="definition">Definition</h2>
+        <p>
+          For zero initial conditions, $G(s)=Y(s)/U(s)$. Poles/zeros summarize free and forced response.
+          Codex SSOT for a common plant template is <code>eq.controls.first_order_plant</code>.
+        </p>
+
+        <h2 id="first-order">First-order plant</h2>
+        <div class="equation-block">
+          <div class="eq-label">eq.controls.first_order_plant</div>
+          $$
+          G(s)=\frac{K}{\tau s+1}
+          $$
+        </div>
+        <p>
+          $K$ is the steady-state gain to a unit step; $\tau$ is the time to $\approx 63\%$ of the
+          final value for a first-order step response.
+        </p>
+
+        <h2 id="blocks">Block algebra</h2>
+        <ul>
+          <li>Series — multiply transfer functions.</li>
+          <li>Parallel — add.</li>
+          <li>Unity feedback — use <code>eq.controls.unity_feedback_closed_loop</code>.</li>
+        </ul>
+
+        <h2 id="worked">Worked example</h2>
+        <div class="worked">
+          <div class="worked-header">Step response of $G=2/(5s+1)$</div>
+          <div class="worked-body">
+            <div class="step">
+              <div class="step-num">1</div>
+              <div class="step-body"><p>Identify $K=2$, $\tau=5\,\mathrm{s}$ from <code>eq.controls.first_order_plant</code>.</p></div>
+            </div>
+            <div class="step">
+              <div class="step-num">2</div>
+              <div class="step-body"><p>Steady output to a unit step is $K=2$; time constant $5\,\mathrm{s}$.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="control-systems-overview.html">Control systems overview</a></li>
+          <li><a href="pid-control.html">PID control</a></li>
+          <li><a href="ordinary-differential-equations.html">ODEs</a></li>
+        </ul>
+
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li><cite><a href="https://en.wikipedia.org/wiki/Transfer_function">Wikipedia — Transfer function</a></cite></li>
+        </ol>
+
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · Controls spine · <a href="../matrix.html">Matrix</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

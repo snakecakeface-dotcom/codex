@@ -1,0 +1,45 @@
+id: eq.thermo.ideal_gas
+name: Ideal gas law
+domain: Chemical
+blurb: Equation of state relating pressure, volume, amount, and temperature for an ideal gas.
+latex: p V = n R T
+symbols:
+- symbol: p
+  meaning: Absolute pressure
+  si_unit: Pa
+- symbol: V
+  meaning: Volume
+  si_unit: m^3
+- symbol: n
+  meaning: Amount of substance
+  si_unit: mol
+- symbol: R
+  meaning: Molar gas constant
+  si_unit: J/(mol*K)
+- symbol: T
+  meaning: Absolute temperature
+  si_unit: K
+assumptions:
+- Ideal-gas equation of state (negligible intermolecular forces and volume)
+- Equilibrium thermodynamic state
+citations:
+- cite.wikidata-ideal-gas-law
+related_topics:
+- ideal-gas
+- first-law-thermo
+- steam-tables
+canonical: true
+methodologies:
+- constitutive-relations
+- property-models
+- thermodynamic-cycles
+wikidata_qid: Q191785
+sources:
+  wikidata:
+    defining_formula: p V = n R T
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Promoted from Wikidata pilot.

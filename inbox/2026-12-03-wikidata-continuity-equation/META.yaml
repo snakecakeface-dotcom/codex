@@ -1,0 +1,22 @@
+title: continuity equation
+slug: wikidata-continuity-equation
+created: '2026-12-03'
+status: triaged
+ingested_by: wikidata_formula_ingest
+primary_url: https://www.wikidata.org/wiki/Q217219
+wikidata_qid: Q217219
+domains:
+- Mechanical
+methodologies: []
+candidate_equation_ids:
+- eq.fluids.continuity
+existing_equation_hits: []
+license_notes: Wikidata CC0; store formula metadata + attribution only (no Wikipedia
+  prose dump).
+summary: equation constraining a quantity to flow only via adjacent locations; can
+  express a locality principle
+sources:
+  wikidata:
+    defining_formula: null
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b

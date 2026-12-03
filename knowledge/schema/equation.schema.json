@@ -11,7 +11,29 @@
     "latex": { "type": "string", "minLength": 1 },
     "domain": {
       "type": "string",
-      "enum": ["Mathematics", "Coding", "Mechanical", "Electrical", "Chemical", "Nuclear", "General"]
+      "enum": [
+        "Mathematics",
+        "Coding",
+        "Mechanical",
+        "Electrical",
+        "Chemical",
+        "Nuclear",
+        "Civil",
+        "Controls",
+        "Mechatronics",
+        "Robotics",
+        "Environmental",
+        "Energy",
+        "Safety",
+        "Manufacturing",
+        "Reliability",
+        "Petrochemical",
+        "Computational",
+        "Aerospace",
+        "Materials",
+        "Systems",
+        "General"
+      ]
     },
     "blurb": { "type": "string" },
     "symbols": {
@@ -39,6 +61,45 @@
     "canonical": {
       "type": "boolean",
       "description": "Always true for knowledge/equations records; presentation layers must cite this id"
+    },
+    "wikidata_qid": {
+      "type": "string",
+      "pattern": "^Q[0-9]+$",
+      "description": "Optional Wikidata item id for provenance; latex remains Codex SSOT"
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "External evidence snapshots — not a second formula authority",
+      "properties": {
+        "wikidata": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "defining_formula": {
+              "type": "string",
+              "description": "P2534 snapshot at retrieve time"
+            },
+            "retrieved_at": { "type": "string", "description": "ISO-8601 date or datetime" },
+            "query_hash": {
+              "type": "string",
+              "description": "Hash or id of the SPARQL/API query used"
+            }
+          }
+        }
+      }
+    },
+    "lifecycle": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["draft", "reviewed", "canonical"]
+        },
+        "reviewed_at": { "type": "string" },
+        "review_notes": { "type": "string" }
+      }
     }
   }
 }

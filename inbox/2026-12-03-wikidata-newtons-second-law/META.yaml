@@ -1,0 +1,23 @@
+title: Newton's second law of motion for constant mass
+slug: wikidata-newtons-second-law
+created: '2026-12-03'
+status: incorporated
+ingested_by: wikidata_formula_ingest
+primary_url: https://www.wikidata.org/wiki/Q2397319
+wikidata_qid: Q2397319
+domains:
+- Mechanical
+methodologies: []
+candidate_equation_ids:
+- eq.mech.newtons_second
+existing_equation_hits: []
+license_notes: Wikidata CC0; store formula metadata + attribution only (no Wikipedia
+  prose dump).
+summary: law stating that force equals mass times acceleration
+sources:
+  wikidata:
+    defining_formula: \vec{F} = m \cdot \vec{a}
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+promoted_equation_ids:
+- eq.mech.newtons_second

@@ -18,6 +18,7 @@ assumptions:
 citations:
 - cite.aac-ohms-law
 - cite.wikipedia-ohms-law
+- cite.wikidata-ohms-law
 related_topics:
 - ohms-law
 - thermal-resistance
@@ -27,3 +28,13 @@ methodologies:
 - constitutive-relations
 - circuit-analysis
 - network-analogy
+wikidata_qid: Q41591
+sources:
+  wikidata:
+    defining_formula: V = R \cdot I
+    retrieved_at: '2026-12-03'
+    query_hash: pilot-ohms-law
+lifecycle:
+  status: canonical
+  reviewed_at: '2026-12-03'
+  review_notes: Seed equation; Wikidata P2534 used as provenance only.

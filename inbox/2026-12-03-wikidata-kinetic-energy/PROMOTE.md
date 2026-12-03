@@ -1,0 +1,11 @@
+# Promote plan
+
+Fill during Workflow 02 (Wikidata formula path).
+
+## Candidate equation
+
+- `eq.mech.kinetic_energy`
+
+## Existing hit
+
+- `(none)`

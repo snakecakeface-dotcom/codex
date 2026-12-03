@@ -49,3 +49,24 @@ methodologies:
   - id: computational-workflow
     name: Computational workflow
     blurb: Coding, units, testing, tool schemas, harness dispatch.
+  - id: feedback-control
+    name: Feedback control
+    blurb: Transfer functions, stability, PID, state-space control.
+  - id: structural-mechanics
+    name: Structural mechanics
+    blurb: Stress, strain, beams, frames, and load paths.
+  - id: risk-safety
+    name: Risk and safety
+    blurb: Hazards, barriers, SIL/LOPA, and consequence analysis.
+  - id: manufacturing-process
+    name: Manufacturing process
+    blurb: Process capability, machining/additive routes, and shop-floor flow.
+  - id: reliability-methods
+    name: Reliability methods
+    blurb: Failure distributions, FMEA/FTA, maintainability, RAM.
+  - id: systems-engineering
+    name: Systems engineering
+    blurb: Requirements, architecture, interfaces, integration, and V&V.
+  - id: optimization-simulation
+    name: Optimization and simulation
+    blurb: Model-based design, CFD/FEA workflows, and numerical optimization.

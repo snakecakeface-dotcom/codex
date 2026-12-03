@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 import sys
 from collections import defaultdict
+from pathlib import Path
 
 from codex_knowledge import (
     TOPIC_EQUATION_MAP,
@@ -43,6 +44,7 @@ def main() -> int:
         errors.append("no methodologies in knowledge/methodologies.yaml")
 
     latex_owners: dict[str, str] = {}
+    qid_owners: dict[str, str] = {}
     for eid, eq in equations.items():
         if not eid.startswith("eq."):
             errors.append(f"equation id must start with eq.: {eid}")
@@ -59,6 +61,25 @@ def main() -> int:
                 )
             else:
                 latex_owners[key] = eid
+        qid = eq.get("wikidata_qid")
+        if qid:
+            if not re.fullmatch(r"Q[0-9]+", str(qid)):
+                errors.append(f"equation {eid}: invalid wikidata_qid {qid}")
+            elif qid in qid_owners and qid_owners[qid] != eid:
+                errors.append(
+                    f"duplicate wikidata_qid {qid} on {qid_owners[qid]} and {eid}"
+                )
+            else:
+                qid_owners[qid] = eid
+        life = eq.get("lifecycle") or {}
+        life_status = life.get("status")
+        if life_status and life_status not in ("draft", "reviewed", "canonical"):
+            errors.append(f"equation {eid}: bad lifecycle.status {life_status}")
+        if life_status == "canonical" or eq.get("canonical") is True:
+            if not (eq.get("citations") or []):
+                warnings.append(f"equation {eid}: canonical without citations")
+            if not (eq.get("symbols") or []):
+                warnings.append(f"equation {eid}: canonical without symbols")
         for mid in eq.get("methodologies") or []:
             if mid not in methodologies:
                 errors.append(f"equation {eid}: unknown methodology {mid}")
@@ -78,6 +99,20 @@ def main() -> int:
                 warnings.append(
                     f"equation {eid}: harness tool {tool} not in import snapshot"
                 )
+
+    cite_qids: dict[str, str] = {}
+    for cid, cite in citations.items():
+        cq = cite.get("wikidata_qid")
+        if not cq:
+            continue
+        if not re.fullmatch(r"Q[0-9]+", str(cq)):
+            errors.append(f"citation {cid}: invalid wikidata_qid {cq}")
+        elif cq in cite_qids and cite_qids[cq] != cid:
+            errors.append(
+                f"duplicate citation wikidata_qid {cq} on {cite_qids[cq]} and {cid}"
+            )
+        else:
+            cite_qids[cq] = cid
 
     for tid, t in topics.items():
         for req in t.get("requires") or []:
@@ -129,6 +164,29 @@ def main() -> int:
             missing = [e for e in eids if e not in have]
             if missing:
                 warnings.append(f"topic {tid}: expected equations {missing}")
+
+    # Golden retrieval targets must exist in the pack (when dist is present)
+    eval_path = Path(__file__).resolve().parents[1] / "knowledge" / "evals" / "retrieval_questions.yaml"
+    if eval_path.exists():
+        try:
+            import yaml  # local import to keep module light if unused
+
+            ev = yaml.safe_load(eval_path.read_text(encoding="utf-8")) or {}
+            for q in ev.get("questions") or []:
+                if q.get("expect_miss"):
+                    continue
+                tid = q.get("target_id")
+                ttype = q.get("target_type")
+                if not tid or not ttype:
+                    continue
+                if ttype == "equation" and tid not in equations:
+                    errors.append(f"eval {q.get('id')}: missing equation {tid}")
+                elif ttype == "citation" and tid not in citations:
+                    errors.append(f"eval {q.get('id')}: missing citation {tid}")
+                elif ttype == "topic" and topics and tid not in topics:
+                    errors.append(f"eval {q.get('id')}: missing topic {tid}")
+        except Exception as exc:  # noqa: BLE001 — surface as validation error
+            errors.append(f"eval file unreadable: {exc}")
 
     for w in warnings:
         print("WARN:", w)

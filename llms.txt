@@ -1,0 +1,47 @@
+# Codex knowledge pack
+
+> Engineering learning wiki + AI reference layer. Equations are SSOT under knowledge/equations/.
+
+## Entry points
+
+- Pack index: knowledge/dist/index.json
+- Pack manifest: knowledge/dist/pack_manifest.json
+- Equations JSONL: knowledge/dist/equations.jsonl
+- Topics JSONL: knowledge/dist/topics.jsonl
+- Matrix: knowledge/dist/matrix.json / web/matrix.html
+- Agent workflows: AGENTS.md
+
+## Retrieval contract
+
+1. Look up `eq.*` / `concept.*` / topic slug by id before quantitative claims.
+2. Cite the equation id; do not treat KaTeX HTML as authority.
+3. Use `sources.wikidata` only as provenance; Codex `latex` wins on conflict.
+4. Call harness tools listed in `harness_tools` for unit-safe arithmetic.
+
+## Equations in pack
+
+- `eq.controls.first_order_plant` — First-order linear plant (domain=Controls; lifecycle=reviewed; wikidata=-)
+- `eq.controls.gain_margin` — Gain margin (domain=Controls; lifecycle=reviewed; wikidata=-)
+- `eq.controls.open_loop_l` — Open-loop transfer function (domain=Controls; lifecycle=reviewed; wikidata=-)
+- `eq.controls.pid_controller` — Ideal PID controller (domain=Controls; lifecycle=reviewed; wikidata=-)
+- `eq.controls.unity_feedback_closed_loop` — Unity-feedback closed-loop map (domain=Controls; lifecycle=reviewed; wikidata=-)
+- `eq.elec.ohms_law` — Ohm’s law (domain=Electrical; lifecycle=canonical; wikidata=Q41591)
+- `eq.fluids.bernoulli` — Bernoulli equation (incompressible, steady) (domain=Mechanical; lifecycle=reviewed; wikidata=Q181328)
+- `eq.fluids.darcy_weisbach_pressure` — Darcy–Weisbach pressure drop (domain=Mechanical; lifecycle=canonical; wikidata=Q1142285)
+- `eq.fluids.reynolds_number_pipe` — Pipe Reynolds number (domain=Mechanical; lifecycle=canonical; wikidata=Q178932)
+- `eq.heat.fourier_law` — Fourier’s law of conduction (domain=Chemical; lifecycle=canonical; wikidata=Q12016821)
+- `eq.heat.plane_wall_resistance` — Plane-wall conduction resistance (domain=Chemical; lifecycle=canonical; wikidata=-)
+- `eq.math.derivative_limit` — Derivative as a limit (domain=Mathematics; lifecycle=canonical; wikidata=-)
+- `eq.math.eigen_equation` — Eigenvalue equation (domain=Mathematics; lifecycle=canonical; wikidata=-)
+- `eq.math.fundamental_theorem_calculus` — Fundamental theorem of calculus (domain=Mathematics; lifecycle=canonical; wikidata=-)
+- `eq.math.linear_first_order_ode` — Linear first-order ODE (integrating factor) (domain=Mathematics; lifecycle=canonical; wikidata=-)
+- `eq.math.separable_ode` — Separable first-order ODE (domain=Mathematics; lifecycle=canonical; wikidata=-)
+- `eq.mech.kinetic_energy` — Translational kinetic energy (domain=Mechanical; lifecycle=reviewed; wikidata=Q46276)
+- `eq.mech.newtons_second` — Newton's second law (constant mass) (domain=Mechanical; lifecycle=reviewed; wikidata=Q2397319)
+- `eq.nuclear.exponential_decay` — Exponential decay law (domain=Nuclear; lifecycle=reviewed; wikidata=Q574576)
+- `eq.nuclear.mass_energy` — Mass–energy equivalence (domain=Nuclear; lifecycle=reviewed; wikidata=Q35875)
+- `eq.thermo.ideal_gas` — Ideal gas law (domain=Chemical; lifecycle=reviewed; wikidata=Q191785)
+
+## Full dump
+
+See llms-full.txt for concatenated JSONL summaries.

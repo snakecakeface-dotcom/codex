@@ -1,0 +1,24 @@
+title: Darcy–Weisbach equation
+slug: wikidata-darcy-weisbach
+created: '2026-12-03'
+status: incorporated
+ingested_by: wikidata_formula_ingest
+primary_url: https://www.wikidata.org/wiki/Q1142285
+wikidata_qid: Q1142285
+domains:
+- Mechanical
+methodologies: []
+candidate_equation_ids:
+- eq.fluids.darcy_weisbach_pressure
+existing_equation_hits:
+- eq.fluids.darcy_weisbach_pressure
+license_notes: Wikidata CC0; store formula metadata + attribution only (no Wikipedia
+  prose dump).
+summary: equation in fluid dynamics
+sources:
+  wikidata:
+    defining_formula: \Delta h = \xi \cdot \frac{V^2}{2g}
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+promoted_equation_ids:
+- eq.fluids.darcy_weisbach_pressure

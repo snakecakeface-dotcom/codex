@@ -555,10 +555,10 @@ a:hover {
 
 .domain-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr));
   gap: 0.85rem;
   margin: 1.25rem 0 2rem;
-  max-width: 48rem;
+  max-width: 56rem;
 }
 
 .domain-card {

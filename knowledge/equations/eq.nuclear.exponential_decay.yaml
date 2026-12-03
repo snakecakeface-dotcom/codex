@@ -1,0 +1,37 @@
+id: eq.nuclear.exponential_decay
+name: Exponential decay law
+domain: Nuclear
+blurb: First-order decay of a population (e.g. radionuclide inventory) with constant decay constant.
+latex: \frac{dN}{dt} = -\lambda N
+symbols:
+- symbol: N
+  meaning: Number of entities (e.g. nuclei)
+  si_unit: '1'
+- symbol: t
+  meaning: Time
+  si_unit: s
+- symbol: \lambda
+  meaning: Decay constant
+  si_unit: 1/s
+assumptions:
+- Constant \lambda (no time-varying environment effects)
+- Single species / single decay mode in the balance shown
+citations:
+- cite.wikidata-exponential-decay
+related_topics:
+- radioactivity-decay
+- decay-heat-intro
+canonical: true
+methodologies:
+- lumped-dynamics
+- conservation-laws
+wikidata_qid: Q574576
+sources:
+  wikidata:
+    defining_formula: \frac{dN}{dt} = -\lambda N
+    retrieved_at: '2026-12-03T16:05:44Z'
+    query_hash: 296e35b106dbf79b
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Promoted from Wikidata pilot; nuclear application emphasized in related topics.

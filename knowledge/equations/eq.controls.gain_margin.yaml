@@ -1,0 +1,33 @@
+id: eq.controls.gain_margin
+name: Gain margin
+domain: Controls
+blurb: Reciprocal of open-loop magnitude at the phase-crossover frequency (where angle L = −180°).
+latex: \mathrm{GM} = \frac{1}{\lvert L(j\omega_{\mathrm{pc}})\rvert}
+symbols:
+- symbol: \mathrm{GM}
+  meaning: Gain margin (often reported in dB as 20 log10 GM)
+  si_unit: '1'
+- symbol: L
+  meaning: Open-loop transfer function
+  si_unit: '1'
+- symbol: \omega_{\mathrm{pc}}
+  meaning: Phase-crossover frequency
+  si_unit: rad/s
+assumptions:
+- Stable open-loop or standard SISO margin interpretation applies
+- Phase crossover uniquely defined for the loop of interest
+citations:
+- cite.wikipedia-gain-margin
+- cite.wikipedia-control-theory
+related_topics:
+- stability-margins
+- transfer-functions
+related_equations:
+- eq.controls.open_loop_l
+canonical: true
+methodologies:
+- feedback-control
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Controls spine seed; phase margin is the companion concept (topic narrative).
