@@ -130,20 +130,26 @@ def main() -> None:
             raw_text[:2000],
         ]
     ).lower()
+    # Prefer stable identifiers over name-overlap suggestions.
     hits: list[str] = []
-    for eid, eq in equations.items():
-        tokens = re.findall(r"[a-z0-9]+", (eq.get("name") or "").lower())
-        if tokens and sum(1 for t in tokens if t in blob) >= max(1, len(tokens) // 2):
-            hits.append(eid)
     for eid in meta.get("candidate_equation_ids") or []:
         if eid in equations and eid not in hits:
             hits.append(eid)
-    # Match by Wikidata QID
+    # Match by Wikidata QID.
     qid = meta.get("wikidata_qid")
     if qid:
         for eid, eq in equations.items():
             if eq.get("wikidata_qid") == qid and eid not in hits:
                 hits.append(eid)
+    # Fuzzy name matching is advisory and must not outrank exact identifiers.
+    for eid, eq in equations.items():
+        tokens = re.findall(r"[a-z0-9]+", (eq.get("name") or "").lower())
+        if (
+            tokens
+            and sum(1 for t in tokens if t in blob) >= max(1, len(tokens) // 2)
+            and eid not in hits
+        ):
+            hits.append(eid)
 
     meta["existing_equation_hits"] = hits
     if meta.get("status") == "raw":
