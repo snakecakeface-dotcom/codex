@@ -1,0 +1,29 @@
+id: eq.elec.ohms_law
+name: Ohm’s law
+domain: Electrical
+blurb: Voltage across a linear resistor equals current times resistance.
+latex: V = I R
+symbols:
+- symbol: V
+  meaning: Voltage
+  si_unit: V
+- symbol: I
+  meaning: Current
+  si_unit: A
+- symbol: R
+  meaning: Resistance
+  si_unit: ohm
+assumptions:
+- Lumped linear resistor at the operating condition of interest
+citations:
+- cite.aac-ohms-law
+- cite.wikipedia-ohms-law
+related_topics:
+- ohms-law
+- thermal-resistance
+- series-parallel-resistors
+canonical: true
+methodologies:
+- constitutive-relations
+- circuit-analysis
+- network-analogy

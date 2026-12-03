@@ -1,0 +1,18 @@
+id: eq.math.linear_first_order_ode
+name: Linear first-order ODE (integrating factor)
+domain: Mathematics
+blurb: Standard form y' + P(x)y = Q(x) solved with μ = exp ∫P dx.
+latex: y' + P(x)y = Q(x),\quad \mu = e^{\int P\,dx},\quad (\mu y)' = \mu Q
+assumptions:
+- P and Q continuous on the interval of interest
+citations:
+- cite.mit-18.03sc
+- cite.libretexts-ode
+- cite.sympy-ode
+related_topics:
+- ordinary-differential-equations
+related_equations:
+- eq.math.separable_ode
+canonical: true
+methodologies:
+- lumped-dynamics

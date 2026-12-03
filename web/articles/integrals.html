@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Integrals (integration) — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+      <a class="hide-sm" href="../harness.html">Harness</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · <a href="../domain.html?name=Mathematics">Mathematics</a> · Calculus</p>
+        <h1 class="article-title">Integrals (integration)</h1>
+        <p class="article-lead">Integration accumulates — area, mass, charge, energy, and the “undo” of differentiation. The fundamental theorem links definite integrals to antiderivatives.</p>
+        <div class="meta-row">
+          <span class="chip">Mathematics</span>
+          <span class="chip neutral">outline</span>
+          <span class="chip neutral">calculus</span>
+          <span class="chip neutral">integration</span>
+        </div>
+
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#antiderivative">Antiderivatives</a></li>
+            <li><a href="#ftc">Fundamental theorem</a></li>
+            <li><a href="#techniques">Technique playbook</a></li>
+            <li><a href="#worked">Step-by-step examples</a></li>
+            <li><a href="#engineering">In engineering derivations</a></li>
+            <li><a href="#tools">Coding tools</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+
+        <h2 id="antiderivative">Antiderivatives</h2>
+        <p>An antiderivative of $f$ is any $F$ with $F'=f$. Indefinite integral: $\int f(x)\,dx = F(x)+C$.</p>
+
+        <h2 id="ftc">Fundamental theorem of calculus</h2>
+        <div class="equation-block">
+          <div class="eq-label">FTC</div>
+          $$
+          \int_a^b f(x)\,dx = F(b)-F(a),\quad F'=f
+          $$
+        </div>
+        <p>Also $\dfrac{d}{dx}\int_a^x f(t)\,dt = f(x)$ under mild conditions.</p>
+
+        <h2 id="techniques">Technique playbook</h2>
+        <ol>
+          <li><strong>Recognize</strong> a standard form (power, exp, sin/cos).</li>
+          <li><strong>Substitution</strong> $u=g(x)$, $du=g'(x)dx$.</li>
+          <li><strong>Parts:</strong> $\int u\,dv = uv - \int v\,du$.</li>
+          <li><strong>Partial fractions</strong> for rational functions.</li>
+          <li><strong>Trig / hyperbolic substitutions</strong> for $\sqrt{a^2\pm x^2}$ patterns.</li>
+          <li><strong>Numeric quadrature</strong> when no elementary antiderivative exists (SciPy).</li>
+        </ol>
+
+        <h2 id="worked">Step-by-step examples</h2>
+        <div class="worked">
+          <div class="worked-header">Substitution</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>Compute $\int 2x\,e^{x^2}\,dx$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>Set $u=x^2$, $du=2x\,dx$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>Integral becomes $\int e^{u}\,du = e^{u}+C = e^{x^2}+C$.</p>
+            </div></div>
+          </div>
+        </div>
+        <div class="worked">
+          <div class="worked-header">Integration by parts</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>$\int x\cos x\,dx$. Choose $u=x$ (poly), $dv=\cos x\,dx$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>$du=dx$, $v=\sin x$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>$x\sin x - \int \sin x\,dx = x\sin x + \cos x + C$.</p>
+            </div></div>
+          </div>
+        </div>
+
+        <h2 id="engineering">In engineering derivations</h2>
+        <ul>
+          <li><strong>Work / energy:</strong> $W=\int F\,dx$; first-law balances often integrate rates over time.</li>
+          <li><strong>Centroid / moment of inertia:</strong> $\int x\,dA$, $\int x^2\,dA$.</li>
+          <li><strong>Mean values:</strong> $\frac{1}{b-a}\int_a^b f$ — RMS uses $\sqrt{\frac{1}{T}\int f^2}$.</li>
+          <li><strong>ODE solving:</strong> separating variables ends in integrals — see <a href="ordinary-differential-equations.html">ODEs</a>.</li>
+        </ul>
+
+        
+        <div class="tools-box" id="tools">
+          <h3>Open-source tools to code this</h3>
+          <ul>
+            <li><a href="https://docs.sympy.org/" target="_blank" rel="noopener">SymPy</a> — symbolic derivatives, integrals, ODE solve, matrices</li>
+            <li><a href="https://numpy.org/doc/stable/" target="_blank" rel="noopener">NumPy</a> — arrays, <code>linalg</code> for numeric linear algebra</li>
+            <li><a href="https://docs.scipy.org/doc/scipy/reference/" target="_blank" rel="noopener">SciPy</a> — <code>integrate</code>, <code>linalg</code>, <code>optimize</code></li>
+            <li><a href="https://jupyter.org/" target="_blank" rel="noopener">Jupyter</a> — literate notebooks for worked examples</li>
+            <li><a href="https://www.gnu.org/software/octave/" target="_blank" rel="noopener">GNU Octave</a> — MATLAB-compatible numeric environment</li>
+            <li><a href="https://maxima.sourceforge.io/" target="_blank" rel="noopener">Maxima</a> — open computer algebra system</li>
+            <li><a href="https://www.geogebra.org/" target="_blank" rel="noopener">GeoGebra</a> / <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos</a> — interactive graphs</li>
+          </ul>
+        </div>
+
+        <pre class="code-sample">import sympy as sp
+x = sp.symbols('x')
+print(sp.integrate(x * sp.cos(x), x))
+import numpy as np
+from scipy.integrate import quad
+print(quad(lambda t: np.exp(-t**2), 0, 1))</pre>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="derivatives.html">Derivatives</a></li>
+          <li><a href="ordinary-differential-equations.html">ODEs</a></li>
+          <li><a href="multivariable-calculus.html">Multivariable calculus</a></li>
+          <li><a href="numerical-methods.html">Numerical methods</a></li>
+        </ul>
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li><cite><a href="https://openstax.org/details/books/calculus-volume-1" target="_blank" rel="noopener">OpenStax Calculus Vol. 1</a></cite></li>
+          <li><cite><a href="https://docs.scipy.org/doc/scipy/reference/integrate.html" target="_blank" rel="noopener">SciPy integrate</a></cite></li>
+          <li><cite><a href="https://docs.sympy.org/latest/modules/integrals/integrals.html" target="_blank" rel="noopener">SymPy integrals</a></cite></li>
+        </ol>
+
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · Mathematics · <a href="../graph.html?domain=Mathematics">Math graph</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/notebooks-catalog.js"></script>
+  <script src="../js/notebook-viewer.js"></script>
+</body>
+</html>

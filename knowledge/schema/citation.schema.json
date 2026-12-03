@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codex.local/schema/citation.schema.json",
+  "title": "CodexCitation",
+  "type": "object",
+  "required": ["id", "title", "url"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^cite\\.[a-z0-9_.:-]+$" },
+    "title": { "type": "string" },
+    "url": { "type": "string" },
+    "note": { "type": "string" },
+    "kind": {
+      "type": "string",
+      "enum": ["textbook", "course", "standard", "paper", "docs", "encyclopedia", "agency", "other"]
+    },
+    "harness_prior_art": { "type": "string", "description": "Optional path/id under engineering-harness docs/wiki/prior-art" }
+  }
+}

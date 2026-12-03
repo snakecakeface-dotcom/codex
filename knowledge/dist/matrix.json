@@ -1,0 +1,98 @@
+{
+  "domains": [
+    "Mathematics",
+    "Coding",
+    "Mechanical",
+    "Electrical",
+    "Chemical",
+    "Nuclear"
+  ],
+  "methodologies": [
+    "calculus-foundations",
+    "linear-algebra-methods",
+    "lumped-dynamics",
+    "continuum-fields",
+    "conservation-laws",
+    "constitutive-relations",
+    "dimensional-analysis",
+    "dimensionless-correlations",
+    "network-analogy",
+    "circuit-analysis",
+    "thermodynamic-cycles",
+    "transport-phenomena",
+    "property-models",
+    "numerical-approximation",
+    "nuclear-methods",
+    "computational-workflow"
+  ],
+  "topics": {
+    "Electrical": {
+      "circuit-analysis": 6,
+      "constitutive-relations": 1,
+      "lumped-dynamics": 1,
+      "network-analogy": 1
+    },
+    "Mechanical": {
+      "dimensional-analysis": 2,
+      "conservation-laws": 4,
+      "continuum-fields": 2,
+      "transport-phenomena": 5,
+      "dimensionless-correlations": 4,
+      "constitutive-relations": 2,
+      "thermodynamic-cycles": 1,
+      "property-models": 1
+    },
+    "Mathematics": {
+      "calculus-foundations": 13,
+      "dimensional-analysis": 2,
+      "linear-algebra-methods": 2,
+      "conservation-laws": 1,
+      "numerical-approximation": 1,
+      "lumped-dynamics": 2
+    },
+    "Nuclear": {
+      "nuclear-methods": 6,
+      "lumped-dynamics": 2
+    },
+    "Coding": {
+      "computational-workflow": 9,
+      "linear-algebra-methods": 1,
+      "property-models": 1,
+      "calculus-foundations": 1,
+      "numerical-approximation": 1
+    },
+    "Chemical": {
+      "continuum-fields": 4,
+      "transport-phenomena": 7,
+      "conservation-laws": 2,
+      "constitutive-relations": 1,
+      "dimensional-analysis": 1,
+      "dimensionless-correlations": 1,
+      "network-analogy": 1
+    }
+  },
+  "equations": {
+    "Electrical": {
+      "constitutive-relations": 1,
+      "circuit-analysis": 1,
+      "network-analogy": 1
+    },
+    "Mechanical": {
+      "constitutive-relations": 1,
+      "dimensionless-correlations": 1,
+      "transport-phenomena": 2,
+      "dimensional-analysis": 1
+    },
+    "Chemical": {
+      "constitutive-relations": 2,
+      "continuum-fields": 1,
+      "transport-phenomena": 2,
+      "network-analogy": 1
+    },
+    "Mathematics": {
+      "calculus-foundations": 2,
+      "linear-algebra-methods": 1,
+      "lumped-dynamics": 3
+    }
+  }
+}

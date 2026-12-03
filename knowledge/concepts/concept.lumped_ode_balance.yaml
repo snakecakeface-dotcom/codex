@@ -1,0 +1,12 @@
+id: concept.lumped_ode_balance
+name: Lumped balance → ODE
+blurb: Write a conservation balance, insert constitutive laws, choose one state → first-order ODE (cooling, RC, decay).
+domain: General
+equations:
+  - eq.math.separable_ode
+  - eq.math.linear_first_order_ode
+topics:
+  - ordinary-differential-equations
+  - radioactivity-decay
+citations:
+  - cite.mit-18.03sc

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Derivatives (differentiation) — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+      <a class="hide-sm" href="../harness.html">Harness</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · <a href="../domain.html?name=Mathematics">Mathematics</a> · Calculus</p>
+        <h1 class="article-title">Derivatives (differentiation)</h1>
+        <p class="article-lead">The derivative is the instantaneous rate of change — slope of the tangent, velocity from position, sensitivity of an output to an input. Differentiation rules turn models into linearizations and ODEs.</p>
+        <div class="meta-row">
+          <span class="chip">Mathematics</span>
+          <span class="chip neutral">outline</span>
+          <span class="chip neutral">calculus</span>
+          <span class="chip neutral">differentiation</span>
+        </div>
+
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#definition">Definition</a></li>
+            <li><a href="#rules">Rules checklist</a></li>
+            <li><a href="#worked">Step-by-step examples</a></li>
+            <li><a href="#engineering">In engineering derivations</a></li>
+            <li><a href="#tools">Coding tools</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+
+        <h2 id="definition">Definition</h2>
+        <div class="equation-block">
+          <div class="eq-label">Derivative as a limit</div>
+          $$
+          f'(x) = \lim_{\Delta x \to 0} \frac{f(x+\Delta x)-f(x)}{\Delta x}
+          $$
+        </div>
+        <p>Notation: $f'(x)$, $\dfrac{df}{dx}$, $\dot{x}$ (time derivative). Higher derivatives $f''$, $f^{(n)}$ appear in curvature, acceleration, and beam equations.</p>
+
+        <h2 id="rules">Rules checklist</h2>
+        <ul>
+          <li><strong>Linearity:</strong> $(af+bg)' = af'+bg'$</li>
+          <li><strong>Product:</strong> $(uv)' = u'v + uv'$</li>
+          <li><strong>Quotient:</strong> $(u/v)' = (u'v - uv')/v^2$</li>
+          <li><strong>Chain:</strong> $(f(g(x)))' = f'(g(x))\,g'(x)$</li>
+          <li><strong>Power:</strong> $(x^n)' = n x^{n-1}$</li>
+          <li><strong>Exp/log:</strong> $(e^{u})' = e^{u} u'$, $(\ln u)' = u'/u$</li>
+          <li><strong>Trig:</strong> $(\sin u)' = \cos u\, u'$, $(\cos u)' = -\sin u\, u'$</li>
+        </ul>
+
+        <h2 id="worked">Step-by-step examples</h2>
+        <div class="worked">
+          <div class="worked-header">Chain + product</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>Differentiate $y = x^2 \sin(3x)$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>Product rule with $u=x^2$, $v=\sin(3x)$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>$u'=2x$. For $v$, chain rule: $\cos(3x)\cdot 3 = 3\cos(3x)$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">4</div><div class="step-body">
+              <p>$y' = 2x\sin(3x) + 3x^2\cos(3x)$.</p>
+            </div></div>
+          </div>
+        </div>
+        <div class="worked">
+          <div class="worked-header">Implicit differentiation</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>Given $x^2 + y^2 = R^2$, find $dy/dx$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>Differentiate both sides w.r.t. $x$: $2x + 2y\,y' = 0$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>$y' = -x/y$ (for $y\neq 0$) — slope of a circle.</p>
+            </div></div>
+          </div>
+        </div>
+
+        <h2 id="engineering">In engineering derivations</h2>
+        <ul>
+          <li><strong>Kinematics:</strong> $v = dx/dt$, $a = dv/dt$.</li>
+          <li><strong>Fourier conduction:</strong> flux uses $\partial T/\partial x$ — see <a href="fourier-conduction.html">Fourier’s law</a>.</li>
+          <li><strong>Linearization:</strong> $f(x)\approx f(x_0)+f'(x_0)(x-x_0)$ for small-signal models.</li>
+          <li><strong>Optimization:</strong> set $f'=0$ for stationary points (with second-derivative or physical checks).</li>
+        </ul>
+
+        
+        <div class="tools-box" id="tools">
+          <h3>Open-source tools to code this</h3>
+          <ul>
+            <li><a href="https://docs.sympy.org/" target="_blank" rel="noopener">SymPy</a> — symbolic derivatives, integrals, ODE solve, matrices</li>
+            <li><a href="https://numpy.org/doc/stable/" target="_blank" rel="noopener">NumPy</a> — arrays, <code>linalg</code> for numeric linear algebra</li>
+            <li><a href="https://docs.scipy.org/doc/scipy/reference/" target="_blank" rel="noopener">SciPy</a> — <code>integrate</code>, <code>linalg</code>, <code>optimize</code></li>
+            <li><a href="https://jupyter.org/" target="_blank" rel="noopener">Jupyter</a> — literate notebooks for worked examples</li>
+            <li><a href="https://www.gnu.org/software/octave/" target="_blank" rel="noopener">GNU Octave</a> — MATLAB-compatible numeric environment</li>
+            <li><a href="https://maxima.sourceforge.io/" target="_blank" rel="noopener">Maxima</a> — open computer algebra system</li>
+            <li><a href="https://www.geogebra.org/" target="_blank" rel="noopener">GeoGebra</a> / <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos</a> — interactive graphs</li>
+          </ul>
+        </div>
+
+        <pre class="code-sample">import sympy as sp
+x = sp.symbols('x')
+y = x**2 * sp.sin(3*x)
+print(sp.diff(y, x))
+# NumPy: finite differences for tabulated data
+import numpy as np
+x = np.linspace(0, 1, 50); y = np.sin(3*x)
+dy = np.gradient(y, x)</pre>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="limits-continuity.html">Limits and continuity</a></li>
+          <li><a href="integrals.html">Integrals</a></li>
+          <li><a href="ordinary-differential-equations.html">Ordinary differential equations</a></li>
+          <li><a href="trigonometry.html">Trigonometry</a></li>
+        </ul>
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li><cite><a href="https://openstax.org/details/books/calculus-volume-1" target="_blank" rel="noopener">OpenStax Calculus Vol. 1</a></cite></li>
+          <li><cite><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/" target="_blank" rel="noopener">MIT OCW 18.01SC</a></cite></li>
+          <li><cite><a href="https://docs.sympy.org/latest/tutorials/intro-tutorial/calculus.html" target="_blank" rel="noopener">SymPy calculus tutorial</a></cite></li>
+          <li><cite><a href="https://en.wikipedia.org/wiki/Derivative" target="_blank" rel="noopener">Wikipedia — Derivative</a></cite></li>
+        </ol>
+
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · Mathematics · <a href="../graph.html?domain=Mathematics">Math graph</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/notebooks-catalog.js"></script>
+  <script src="../js/notebook-viewer.js"></script>
+</body>
+</html>

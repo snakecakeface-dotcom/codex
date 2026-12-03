@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Limits and continuity — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+      <a class="hide-sm" href="../harness.html">Harness</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · <a href="../domain.html?name=Mathematics">Mathematics</a> · Calculus</p>
+        <h1 class="article-title">Limits and continuity</h1>
+        <p class="article-lead">Limits describe the value a function approaches; continuity says you can draw the graph without lifting the pen. Together they justify differentiation and integration.</p>
+        <div class="meta-row">
+          <span class="chip">Mathematics</span>
+          <span class="chip neutral">outline</span>
+          <span class="chip neutral">calculus</span>
+          <span class="chip neutral">foundations</span>
+        </div>
+
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#idea">Idea of a limit</a></li>
+            <li><a href="#rules">Limit rules</a></li>
+            <li><a href="#continuity">Continuity</a></li>
+            <li><a href="#worked">Worked example</a></li>
+            <li><a href="#tools">Coding tools</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+
+        <h2 id="idea">Idea of a limit</h2>
+        <p>We write $\lim_{x \to a} f(x) = L$ when $f(x)$ can be made arbitrarily close to $L$ by taking $x$ sufficiently close to $a$ (from both sides, unless a one-sided limit is specified).</p>
+        <div class="equation-block">
+          <div class="eq-label">Definition (informal)</div>
+          $$
+          \lim_{x \to a} f(x) = L
+          $$
+        </div>
+        <p>Engineering use: instantaneous rates (derivatives), improper integrals, and asymptotic approximations all rest on limits.</p>
+
+        <h2 id="rules">Limit rules</h2>
+        <p>If the individual limits exist, sums, products, and quotients (denominator $\neq 0$) pass inside the limit. Standard “plug-in” works for polynomials and rational functions away from poles. Indeterminate forms $0/0$ need algebra, conjugates, or L’Hôpital after derivatives exist.</p>
+
+        <h2 id="continuity">Continuity</h2>
+        <p>$f$ is continuous at $a$ when $\lim_{x\to a} f(x) = f(a)$. Continuous models are the default for continuum mechanics; jumps need careful formulation (shocks, switches).</p>
+
+        <h2 id="worked">Worked example</h2>
+        <div class="worked">
+          <div class="worked-header">Rational limit</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>Evaluate $\lim_{x\to 2} \dfrac{x^2-4}{x-2}$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>Direct substitution gives $0/0$. Factor: $x^2-4=(x-2)(x+2)$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>Cancel $x-2$ for $x\neq 2$: limit equals $\lim_{x\to 2}(x+2)=4$.</p>
+            </div></div>
+          </div>
+        </div>
+
+        
+        <div class="tools-box" id="tools">
+          <h3>Open-source tools to code this</h3>
+          <ul>
+            <li><a href="https://docs.sympy.org/" target="_blank" rel="noopener">SymPy</a> — symbolic derivatives, integrals, ODE solve, matrices</li>
+            <li><a href="https://numpy.org/doc/stable/" target="_blank" rel="noopener">NumPy</a> — arrays, <code>linalg</code> for numeric linear algebra</li>
+            <li><a href="https://docs.scipy.org/doc/scipy/reference/" target="_blank" rel="noopener">SciPy</a> — <code>integrate</code>, <code>linalg</code>, <code>optimize</code></li>
+            <li><a href="https://jupyter.org/" target="_blank" rel="noopener">Jupyter</a> — literate notebooks for worked examples</li>
+            <li><a href="https://www.gnu.org/software/octave/" target="_blank" rel="noopener">GNU Octave</a> — MATLAB-compatible numeric environment</li>
+            <li><a href="https://maxima.sourceforge.io/" target="_blank" rel="noopener">Maxima</a> — open computer algebra system</li>
+            <li><a href="https://www.geogebra.org/" target="_blank" rel="noopener">GeoGebra</a> / <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos</a> — interactive graphs</li>
+          </ul>
+        </div>
+
+        <pre class="code-sample">import sympy as sp
+x = sp.symbols('x')
+print(sp.limit((x**2 - 4)/(x - 2), x, 2))  # 4</pre>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="derivatives.html">Derivatives</a></li>
+          <li><a href="functions-graphs.html">Functions and graphs</a></li>
+          <li><a href="integrals.html">Integrals</a></li>
+        </ul>
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li><cite><a href="https://openstax.org/details/books/calculus-volume-1" target="_blank" rel="noopener">OpenStax Calculus Vol. 1</a></cite> — limits &amp; continuity chapters.</li>
+          <li><cite><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/" target="_blank" rel="noopener">MIT OCW 18.01SC</a></cite></li>
+          <li><cite><a href="https://docs.sympy.org/latest/modules/series.html" target="_blank" rel="noopener">SymPy limits</a></cite></li>
+        </ol>
+
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · Mathematics · <a href="../graph.html?domain=Mathematics">Math graph</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/notebooks-catalog.js"></script>
+  <script src="../js/notebook-viewer.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+id: eq.math.derivative_limit
+name: Derivative as a limit
+domain: Mathematics
+blurb: Instantaneous rate of change of f at x.
+latex: f'(x) = \lim_{\Delta x \to 0} \frac{f(x+\Delta x)-f(x)}{\Delta x}
+symbols:
+- symbol: f'(x)
+  meaning: Derivative of f at x
+- symbol: \Delta x
+  meaning: Increment in the independent variable
+assumptions:
+- f is defined in a neighborhood of x (one-sided limits for endpoints)
+citations:
+- cite.openstax-calc-1
+- cite.mit-18.01sc
+- cite.wikipedia-derivative
+related_topics:
+- derivatives
+- limits-continuity
+related_equations:
+- eq.math.fundamental_theorem_calculus
+canonical: true
+methodologies:
+- calculus-foundations

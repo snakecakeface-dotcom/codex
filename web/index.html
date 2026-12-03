@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Codex — Engineering Learning Resource</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="matrix.html">Matrix</a>
+      <a href="notebooks.html">Notebooks</a>
+      <a href="graph.html">Graph</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Sampler</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <section class="hero-compact article">
+        <p class="breadcrumb">Codex</p>
+        <h1 class="article-title">Engineering, interconnected</h1>
+        <p class="article-lead">
+          A Wikipedia-style learning resource — now with dedicated <strong>Mathematics</strong> and
+          <strong>Coding</strong> tracks feeding mechanical, electrical, chemical, and nuclear topics.
+          Stubs encode prerequisites and web sources; depth fills in along the graph.
+        </p>
+        <div class="meta-row">
+          <span class="chip">Knowledge DAG</span>
+          <span class="chip neutral" data-catalog-stats></span>
+        </div>
+        <p>
+          <a href="matrix.html">Discipline × methodology matrix</a> ·
+          <a href="graph.html">Prerequisite graph</a>
+        </p>
+      </section>
+
+      <section id="domains">
+        <div class="domain-grid">
+          <a class="domain-card" href="domain.html?name=Mathematics">
+            <h3>Mathematics</h3>
+            <p>Units → calculus → ODEs/linear algebra → numerics &amp; dimensional analysis.</p>
+          </a>
+          <a class="domain-card" href="domain.html?name=Coding">
+            <h3>Coding</h3>
+            <p>Python, units (Pint), plots, tests, and calling the engineering harness.</p>
+          </a>
+          <a class="domain-card" href="domain.html?name=Mechanical">
+            <h3>Mechanical</h3>
+            <p>Fluids and thermo building from continuity through Darcy and cycles.</p>
+          </a>
+          <a class="domain-card" href="domain.html?name=Electrical">
+            <h3>Electrical</h3>
+            <p>From charge to Ohm/Kirchhoff to phasors — and the thermal analogy.</p>
+          </a>
+          <a class="domain-card" href="domain.html?name=Chemical">
+            <h3>Chemical</h3>
+            <p>Balances, Fourier/convection, and heat-exchanger methods.</p>
+          </a>
+          <a class="domain-card" href="domain.html?name=Nuclear">
+            <h3>Nuclear</h3>
+            <p>Nucleus → fission → fuel-rod heat → two-phase channel stubs.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="article">
+        <h2>Suggested spine</h2>
+        <p class="muted">A default learning workflow encoded in prerequisite edges:</p>
+        <ol>
+          <li>Mathematics: SI units → algebra → calculus → ODEs / linear algebra</li>
+          <li>Coding in parallel: Python → Pint + NumPy → harness dispatch</li>
+          <li>Pick a domain spine (e.g. Reynolds → Bernoulli → Darcy → pumps)</li>
+          <li>Cross-link analogies (Ohm ↔ thermal resistance ↔ fuel rod)</li>
+        </ol>
+        <h2>Topics</h2>
+        <ul class="article-list" data-home-articles></ul>
+        <p><a href="graph.html">See all relationships on the graph</a></p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · every stub lists web sources ·
+    <a href="harness.html">Harness integration</a>
+  </footer>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

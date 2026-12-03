@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Domain — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="graph.html">Graph</a>
+      <a href="about.html">About</a>
+      <a class="hide-sm" href="harness.html">Harness</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+    <main class="main">
+      <article class="article" data-domain-root></article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · <a href="graph.html">Knowledge graph</a>
+  </footer>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const name = new URLSearchParams(location.search).get("name") || "Mathematics";
+      const meta = (window.CODEX_DOMAINS || []).find((d) => d.id === name);
+      const topics = (window.CODEX_CATALOG || []).filter((t) => t.domain === name);
+      document.title = `${name} — Codex`;
+      const root = document.querySelector("[data-domain-root]");
+      root.innerHTML = `
+        <p class="breadcrumb"><a href="index.html">Codex</a> · ${name}</p>
+        <h1 class="article-title">${name}</h1>
+        <p class="article-lead">${meta?.blurb || ""}</p>
+        <p><a href="graph.html?domain=${encodeURIComponent(name)}">Open ${name} in knowledge graph</a></p>
+        <ul class="article-list">
+          ${topics
+            .map(
+              (a) => `<li><a href="${window.CODEX.topicHref(a)}">
+                <div class="list-title">${a.title} <span class="chip neutral">${a.status}</span></div>
+                <p class="list-blurb">${a.blurb}</p>
+                <p class="list-blurb">Requires: ${(a.requires || []).join(", ") || "—"}</p>
+              </a></li>`
+            )
+            .join("")}
+        </ul>
+      `;
+    });
+  </script>
+</body>
+</html>

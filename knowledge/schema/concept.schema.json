@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codex.local/schema/concept.schema.json",
+  "title": "CodexConcept",
+  "type": "object",
+  "required": ["id", "name", "blurb"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^concept\\.[a-z0-9_.-]+$" },
+    "name": { "type": "string" },
+    "blurb": { "type": "string" },
+    "domain": { "type": "string" },
+    "equations": { "type": "array", "items": { "type": "string", "pattern": "^eq\\." } },
+    "topics": { "type": "array", "items": { "type": "string" } },
+    "citations": { "type": "array", "items": { "type": "string", "pattern": "^cite\\." } }
+  }
+}

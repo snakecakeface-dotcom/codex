@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Matrix algebra — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+      <a class="hide-sm" href="../harness.html">Harness</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · <a href="../domain.html?name=Mathematics">Mathematics</a> · Linear algebra</p>
+        <h1 class="article-title">Matrix algebra</h1>
+        <p class="article-lead">Matrices encode linear maps and systems of equations — circuit networks, discretized PDEs, least squares, and coupled ODEs. This page covers core matrix algebra; eigenvalues get their own deep dive.</p>
+        <div class="meta-row">
+          <span class="chip">Mathematics</span>
+          <span class="chip neutral">outline</span>
+          <span class="chip neutral">matrices</span>
+          <span class="chip neutral">systems</span>
+        </div>
+
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#objects">Vectors & matrices</a></li>
+            <li><a href="#ops">Operations</a></li>
+            <li><a href="#systems">Linear systems</a></li>
+            <li><a href="#det-inv">Determinant & inverse</a></li>
+            <li><a href="#worked">Step-by-step Gaussian elimination</a></li>
+            <li><a href="#tools">Coding tools</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+
+        <h2 id="objects">Vectors &amp; matrices</h2>
+        <p>A vector $\mathbf{x}\in\mathbb{R}^n$ is an ordered list. An $m\times n$ matrix $A$ maps $\mathbb{R}^n\to\mathbb{R}^m$ by $\mathbf{y}=A\mathbf{x}$.</p>
+
+        <h2 id="ops">Operations</h2>
+        <ul>
+          <li><strong>Addition</strong> entrywise (same shape).</li>
+          <li><strong>Scalar multiply</strong> entrywise.</li>
+          <li><strong>Product</strong> $(AB)_{ik} = \sum_j A_{ij} B_{jk}$ — columns of $B$ transformed by $A$.</li>
+          <li><strong>Transpose</strong> $A^T$: rows ↔ columns. Symmetric: $A=A^T$.</li>
+          <li><strong>Identity</strong> $I$ with $AI=IA=A$.</li>
+        </ul>
+
+        <h2 id="systems">Linear systems</h2>
+        <div class="equation-block">
+          $$
+          A\mathbf{x} = \mathbf{b}
+          $$
+        </div>
+        <p>Unique solution when $A$ is invertible (square, full rank). Under/over-determined systems use rank and least squares.</p>
+
+        <h2 id="det-inv">Determinant &amp; inverse</h2>
+        <ul>
+          <li>$\det A \neq 0 \Leftrightarrow A$ invertible.</li>
+          <li>$A^{-1}A = I$; solve via $A^{-1}\mathbf{b}$ or, better, factorization (LU) without forming $A^{-1}$ explicitly.</li>
+          <li>$2\times 2$: $\det\begin{bmatrix}a&amp;b\\c&amp;d\end{bmatrix}=ad-bc$, inverse $\frac{1}{ad-bc}\begin{bmatrix}d&amp;-b\\-c&amp;a\end{bmatrix}$.</li>
+        </ul>
+
+        <h2 id="worked">Step-by-step Gaussian elimination</h2>
+        <div class="worked">
+          <div class="worked-header">Solve a 2×2 system</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>System: $2x+y=5$, $x-y=1$. Augmented matrix $\left[\begin{array}{cc|c}2&amp;1&amp;5\\1&amp;-1&amp;1\end{array}\right]$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>R2 ← R2 − ½ R1 → $\left[\begin{array}{cc|c}2&amp;1&amp;5\\0&amp;-3/2&amp;-3/2\end{array}\right]$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>Back-substitute: $-\tfrac{3}{2}y=-\tfrac{3}{2}$ → $y=1$; then $2x+1=5$ → $x=2$.</p>
+            </div></div>
+          </div>
+        </div>
+
+        
+        <div class="tools-box" id="tools">
+          <h3>Open-source tools to code this</h3>
+          <ul>
+            <li><a href="https://docs.sympy.org/" target="_blank" rel="noopener">SymPy</a> — symbolic derivatives, integrals, ODE solve, matrices</li>
+            <li><a href="https://numpy.org/doc/stable/" target="_blank" rel="noopener">NumPy</a> — arrays, <code>linalg</code> for numeric linear algebra</li>
+            <li><a href="https://docs.scipy.org/doc/scipy/reference/" target="_blank" rel="noopener">SciPy</a> — <code>integrate</code>, <code>linalg</code>, <code>optimize</code></li>
+            <li><a href="https://jupyter.org/" target="_blank" rel="noopener">Jupyter</a> — literate notebooks for worked examples</li>
+            <li><a href="https://www.gnu.org/software/octave/" target="_blank" rel="noopener">GNU Octave</a> — MATLAB-compatible numeric environment</li>
+            <li><a href="https://maxima.sourceforge.io/" target="_blank" rel="noopener">Maxima</a> — open computer algebra system</li>
+            <li><a href="https://www.geogebra.org/" target="_blank" rel="noopener">GeoGebra</a> / <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos</a> — interactive graphs</li>
+          </ul>
+        </div>
+
+        <pre class="code-sample">import numpy as np
+A = np.array([[2.0, 1.0], [1.0, -1.0]])
+b = np.array([5.0, 1.0])
+print(np.linalg.solve(A, b))          # preferred
+print(np.linalg.det(A), np.linalg.inv(A))
+
+import sympy as sp
+A_s = sp.Matrix([[2,1],[1,-1]])
+print(A_s.rref())  # exact rational row reduction</pre>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="eigenvalues-eigenvectors.html">Eigenvalues &amp; eigenvectors</a></li>
+          <li><a href="ordinary-differential-equations.html">ODEs</a></li>
+          <li><a href="../topic.html?id=kirchhoff-laws">Kirchhoff’s laws</a></li>
+          <li><a href="numerical-methods.html">Numerical methods</a></li>
+        </ul>
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li><cite><a href="https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/" target="_blank" rel="noopener">MIT OCW 18.06</a></cite> — Strang lectures.</li>
+          <li><cite><a href="https://www.3blue1brown.com/topics/linear-algebra" target="_blank" rel="noopener">3Blue1Brown — Essence of LA</a></cite></li>
+          <li><cite><a href="https://numpy.org/doc/stable/reference/routines.linalg.html" target="_blank" rel="noopener">NumPy linalg</a></cite></li>
+          <li><cite><a href="https://docs.sympy.org/latest/modules/matrices/matrices.html" target="_blank" rel="noopener">SymPy matrices</a></cite></li>
+        </ol>
+
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · Mathematics · <a href="../graph.html?domain=Mathematics">Math graph</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/notebooks-catalog.js"></script>
+  <script src="../js/notebook-viewer.js"></script>
+</body>
+</html>

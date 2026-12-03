@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nuclear fuel-rod temperatures — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+      <a class="hide-sm" href="../harness.html">Harness</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Articles</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · Nuclear · Fuel</p>
+        <h1 class="article-title">Nuclear fuel-rod temperatures</h1>
+        <p class="article-lead">
+          Fission heat generated in the fuel pellet conducts radially through the pellet, gap, and
+          cladding to the coolant. The temperature rise is a
+          <a href="thermal-resistance.html">resistance network</a> built on
+          <a href="fourier-conduction.html">Fourier’s law</a> with volumetric generation in the pellet.
+        </p>
+        <div class="meta-row">
+          <span class="chip">Nuclear</span>
+          <span class="chip neutral">Harness: nuclear domain tools</span>
+        </div>
+
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#generation">Generation &amp; conduction</a></li>
+            <li><a href="#network">Resistance path</a></li>
+            <li><a href="#worked">Worked outline</a></li>
+            <li><a href="#harness">Harness call (stub)</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="generation">Generation &amp; conduction</h2>
+        <div class="equation-block">
+          <div class="eq-label">Pellet centerline rise (uniform q̇‴, constant k)</div>
+          $$
+          T(0) - T(r_f) = \frac{\dot{q}''' r_f^{2}}{4 k_f}
+          $$
+        </div>
+        <p>
+          Outside the pellet, drop across gap, clad conduction, and coolant film each add a
+          $\Delta T = Q R_i$ term. Linear heat rate $q' = \dot{q}''' \pi r_f^{2}$ is the usual
+          design input.
+        </p>
+
+        <h2 id="network">Resistance path</h2>
+        <p>
+          $T_{\mathrm{cl}} \rightarrow R_{\mathrm{fuel}} \rightarrow R_{\mathrm{gap}} \rightarrow
+          R_{\mathrm{clad}} \rightarrow R_{\mathrm{film}} \rightarrow T_{\mathrm{coolant}}$.
+          This is the same network algebra as process heat transfer — which is why Codex keeps
+          nuclear articles linked to chemical/mechanical conduction pages.
+        </p>
+
+        <h2 id="worked">Worked outline</h2>
+        <div class="worked">
+          <div class="worked-header">From linear heat rate to centerline temperature</div>
+          <div class="worked-body">
+            <div class="step">
+              <div class="step-num">1</div>
+              <div class="step-body">
+                <p>Specify $q'$, geometry ($r_f$, gap, clad radii), $k_f$, $k_c$, $h$, and bulk coolant $T_b$.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">2</div>
+              <div class="step-body">
+                <p>Build $R_{\mathrm{th}}$ for each layer; $Q$ per unit length is $q'$.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">3</div>
+              <div class="step-body">
+                <p>Sum $\Delta T$ from coolant inward; add pellet parabolic rise for centerline.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="harness-stub" id="harness">
+          <h3>One-way harness stub</h3>
+          <p>Use existing nuclear-domain tools in engineering-harness (see catalog); do not fork formulas into the frontend.</p>
+          <pre>dispatch_tool("fuel_rod_temperatures", { ... })  // name from EQUATIONS.md
+→ audit: method, assumptions, warnings (e.g. property limits)</pre>
+        </div>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="fourier-conduction.html">Fourier’s law</a></li>
+          <li><a href="thermal-resistance.html">Thermal resistance networks</a></li>
+          <li><a href="darcy-weisbach.html">Darcy–Weisbach equation</a></li>
+        </ul>
+
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li>
+            Todreas &amp; Kazimi, <em>Nuclear Systems</em> (cite edition) — fuel-temperature chapters.
+          </li>
+          <li>
+            Open course notes on LWR thermal hydraulics (e.g. university OCW); harness
+            <code>nuclear.py</code> / catalog for implemented correlations.
+          </li>
+        </ol>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex MVP · <a href="../index.html">Home</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

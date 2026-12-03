@@ -1,0 +1,19 @@
+id: eq.math.separable_ode
+name: Separable first-order ODE
+domain: Mathematics
+blurb: Form dy/dx = g(x) h(y); separate and integrate.
+latex: \frac{dy}{dx} = g(x) h(y) \quad\Rightarrow\quad \int \frac{dy}{h(y)} = \int
+  g(x)\,dx
+assumptions:
+- h(y) ≠ 0 on the solution branch of interest
+- integrals exist on the interval considered
+citations:
+- cite.mit-18.03sc
+- cite.libretexts-ode
+related_topics:
+- ordinary-differential-equations
+related_equations:
+- eq.math.linear_first_order_ode
+canonical: true
+methodologies:
+- lumped-dynamics

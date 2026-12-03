@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Algebra essentials — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+      <a class="hide-sm" href="../harness.html">Harness</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · <a href="../domain.html?name=Mathematics">Mathematics</a> · Foundations</p>
+        <h1 class="article-title">Algebra essentials</h1>
+        <p class="article-lead">Fluent algebra — rearranging formulas, exponents, logarithms, and polynomials — is the mechanical skill underneath every derivation in this wiki.</p>
+        <div class="meta-row">
+          <span class="chip">Mathematics</span>
+          <span class="chip neutral">outline</span>
+          <span class="chip neutral">algebra</span>
+        </div>
+
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#rearrange">Rearranging formulas</a></li>
+            <li><a href="#exp-log">Exponents and logs</a></li>
+            <li><a href="#worked">Worked example</a></li>
+            <li><a href="#tools">Coding tools</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+
+        <h2 id="rearrange">Rearranging formulas</h2>
+        <p>Treat equations as balanced scales: add/subtract/multiply/divide the same quantity on both sides; invert invertible functions. Isolate the unknown before substituting numbers.</p>
+        <div class="equation-block">
+          <div class="eq-label">Example pattern</div>
+          $$
+          \Delta p = f\frac{L}{D}\frac{\rho V^2}{2}
+          \;\Rightarrow\;
+          V = \sqrt{\frac{2\Delta p\, D}{f L \rho}}
+          $$
+        </div>
+
+        <h2 id="exp-log">Exponents and logs</h2>
+        <ul>
+          <li>$a^m a^n = a^{m+n}$, $(a^m)^n = a^{mn}$, $a^{-n} = 1/a^n$</li>
+          <li>$\log(xy)=\log x+\log y$, $\log(x^p)=p\log x$</li>
+          <li>Change of base: $\log_b x = \ln x / \ln b$</li>
+        </ul>
+        <p>Logs linearize power laws and turn multiplicative uncertainty into additive form.</p>
+
+        <h2 id="worked">Worked example</h2>
+        <div class="worked">
+          <div class="worked-header">Solve for time in exponential decay</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>$N = N_0 e^{-\lambda t}$. Find $t$ when $N=N_0/2$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>$1/2 = e^{-\lambda t}$ → take $\ln$: $\ln(1/2) = -\lambda t$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>$t = \ln 2 / \lambda$ (half-life).</p>
+            </div></div>
+          </div>
+        </div>
+
+        
+        <div class="tools-box" id="tools">
+          <h3>Open-source tools to code this</h3>
+          <ul>
+            <li><a href="https://docs.sympy.org/" target="_blank" rel="noopener">SymPy</a> — symbolic derivatives, integrals, ODE solve, matrices</li>
+            <li><a href="https://numpy.org/doc/stable/" target="_blank" rel="noopener">NumPy</a> — arrays, <code>linalg</code> for numeric linear algebra</li>
+            <li><a href="https://docs.scipy.org/doc/scipy/reference/" target="_blank" rel="noopener">SciPy</a> — <code>integrate</code>, <code>linalg</code>, <code>optimize</code></li>
+            <li><a href="https://jupyter.org/" target="_blank" rel="noopener">Jupyter</a> — literate notebooks for worked examples</li>
+            <li><a href="https://www.gnu.org/software/octave/" target="_blank" rel="noopener">GNU Octave</a> — MATLAB-compatible numeric environment</li>
+            <li><a href="https://maxima.sourceforge.io/" target="_blank" rel="noopener">Maxima</a> — open computer algebra system</li>
+            <li><a href="https://www.geogebra.org/" target="_blank" rel="noopener">GeoGebra</a> / <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos</a> — interactive graphs</li>
+          </ul>
+        </div>
+
+        <pre class="code-sample">import sympy as sp
+N0, lam, t = sp.symbols('N0 lambda t', positive=True)
+eq = sp.Eq(N0/2, N0 * sp.exp(-lam*t))
+print(sp.solve(eq, t))</pre>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="functions-graphs.html">Functions and graphs</a></li>
+          <li><a href="trigonometry.html">Trigonometry</a></li>
+          <li><a href="linear-algebra.html">Matrix algebra</a></li>
+        </ul>
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li><cite><a href="https://openstax.org/details/books/elementary-algebra-2e" target="_blank" rel="noopener">OpenStax Elementary Algebra</a></cite></li>
+          <li><cite><a href="https://www.khanacademy.org/math/algebra" target="_blank" rel="noopener">Khan Academy Algebra</a></cite></li>
+        </ol>
+
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · Mathematics · <a href="../graph.html?domain=Mathematics">Math graph</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/notebooks-catalog.js"></script>
+  <script src="../js/notebook-viewer.js"></script>
+</body>
+</html>

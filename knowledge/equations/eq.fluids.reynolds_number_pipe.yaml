@@ -1,0 +1,31 @@
+id: eq.fluids.reynolds_number_pipe
+name: Pipe Reynolds number
+domain: Mechanical
+blurb: Ratio of inertial to viscous forces using diameter as length scale.
+latex: \mathrm{Re}_{D} = \frac{\rho V D}{\mu} = \frac{V D}{\nu}
+symbols:
+- symbol: \mathrm{Re}_{D}
+  meaning: Reynolds number
+  si_unit: '1'
+- symbol: \mu
+  meaning: Dynamic viscosity
+  si_unit: Pa*s
+- symbol: \nu
+  meaning: Kinematic viscosity
+  si_unit: m^2/s
+assumptions:
+- Continuum Newtonian fluid
+- D is hydraulic diameter for non-circular ducts when extended
+harness_tools:
+- reynolds_number
+citations:
+- cite.wikipedia-reynolds-number
+- cite.nasa-reynolds
+related_topics:
+- reynolds-number
+- darcy-weisbach
+- dimensional-analysis
+canonical: true
+methodologies:
+- dimensional-analysis
+- transport-phenomena

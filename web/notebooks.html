@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Notebooks — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="notebooks.html">Notebooks</a>
+      <a href="graph.html">Graph</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Sampler</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="index.html">Codex</a></p>
+        <h1 class="article-title">Interactive notebooks</h1>
+        <p class="article-lead">
+          Jupyter demos paired with wiki articles. View cells in the browser now; run them locally
+          for full interactivity. In-browser <strong>JupyterLite</strong> is the planned next step
+          so nothing needs installing.
+        </p>
+
+        <div class="notebook-card">
+          <h3>How interaction works</h3>
+          <ol>
+            <li><strong>View here</strong> — read markdown + code (and any saved outputs).</li>
+            <li><strong>Run locally</strong> — <code>python -m notebook notebooks</code> from the Codex repo.</li>
+            <li><strong>Later: JupyterLite</strong> — same notebooks, kernel in the browser (see repo <code>docs/NOTEBOOKS.md</code>).</li>
+          </ol>
+        </div>
+
+        <h2>Codex notebooks</h2>
+        <ul class="article-list" data-notebook-index></ul>
+
+        <h2>Harness lessons (read-only)</h2>
+        <p class="muted">
+          Existing engineering worked examples in <code>engineering-harness/learning/</code>.
+          Codex links to them but does not modify the harness.
+        </p>
+        <ul class="article-list" data-harness-notebooks></ul>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · <a href="graph.html">Knowledge graph</a>
+  </footer>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/notebooks-catalog.js"></script>
+  <script src="js/notebook-viewer.js"></script>
+</body>
+</html>

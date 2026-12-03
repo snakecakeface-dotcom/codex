@@ -1,0 +1,14 @@
+id: concept.thermal_electrical_analogy
+name: Thermal–electrical analogy
+blurb: Steady heat flow maps to Ohm’s law with Q ↔ I and ΔT ↔ V; thermal resistances combine like electrical ones.
+domain: General
+equations:
+  - eq.elec.ohms_law
+  - eq.heat.plane_wall_resistance
+topics:
+  - ohms-law
+  - thermal-resistance
+  - fourier-conduction
+citations:
+  - cite.wikipedia-thermal-resistance
+  - cite.aac-ohms-law

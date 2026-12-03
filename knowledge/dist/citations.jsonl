@@ -1,0 +1,18 @@
+{"id": "cite.aac-ohms-law", "title": "All About Circuits — Ohm’s law", "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/ohms-law/", "kind": "textbook"}
+{"id": "cite.libretexts-ode", "title": "LibreTexts — Differential Equations bookshelf", "url": "https://math.libretexts.org/Bookshelves/Differential_Equations", "kind": "textbook"}
+{"id": "cite.mit-18.01sc", "title": "MIT OCW — 18.01SC Single Variable Calculus", "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/", "kind": "course"}
+{"id": "cite.mit-18.03sc", "title": "MIT OCW — 18.03SC Differential Equations", "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/", "kind": "course"}
+{"id": "cite.mit-18.06", "title": "MIT OCW — 18.06 Linear Algebra", "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/", "kind": "course"}
+{"id": "cite.nasa-reynolds", "title": "NASA Glenn — Reynolds number", "url": "https://www.grc.nasa.gov/www/k-12/airplane/reynolds.html", "kind": "agency"}
+{"id": "cite.numpy-eig", "title": "NumPy — linalg.eig", "url": "https://numpy.org/doc/stable/reference/generated/numpy.linalg.eig.html", "kind": "docs"}
+{"id": "cite.openstax-calc-1", "title": "OpenStax — Calculus Volume 1", "url": "https://openstax.org/details/books/calculus-volume-1", "kind": "textbook", "note": "CC textbook; limits, derivatives, integrals"}
+{"id": "cite.sympy-ode", "title": "SymPy — ODE solvers", "url": "https://docs.sympy.org/latest/modules/solvers/ode.html", "kind": "docs"}
+{"id": "cite.wikipedia-darcy-weisbach", "title": "Wikipedia — Darcy–Weisbach equation", "url": "https://en.wikipedia.org/wiki/Darcy%E2%80%93Weisbach_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-derivative", "title": "Wikipedia — Derivative", "url": "https://en.wikipedia.org/wiki/Derivative", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-eigen", "title": "Wikipedia — Eigenvalues and eigenvectors", "url": "https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-friction-factor-formulae", "title": "Wikipedia — Darcy friction factor formulae", "url": "https://en.wikipedia.org/wiki/Darcy_friction_factor_formulae", "kind": "encyclopedia", "harness_prior_art": "prior-art/churchill-1977.md"}
+{"id": "cite.wikipedia-moody-chart", "title": "Wikipedia — Moody chart", "url": "https://en.wikipedia.org/wiki/Moody_chart", "kind": "encyclopedia", "harness_prior_art": "prior-art/moody-1944.md"}
+{"id": "cite.wikipedia-ohms-law", "title": "Wikipedia — Ohm's law", "url": "https://en.wikipedia.org/wiki/Ohm%27s_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-reynolds-number", "title": "Wikipedia — Reynolds number", "url": "https://en.wikipedia.org/wiki/Reynolds_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-thermal-conduction", "title": "Wikipedia — Thermal conduction", "url": "https://en.wikipedia.org/wiki/Thermal_conduction", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-thermal-resistance", "title": "Wikipedia — Thermal resistance", "url": "https://en.wikipedia.org/wiki/Thermal_resistance", "kind": "encyclopedia"}

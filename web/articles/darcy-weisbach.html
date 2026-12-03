@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Darcy–Weisbach equation — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+      <a class="hide-sm" href="../harness.html">Harness</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Articles</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · Mechanical · Fluids</p>
+        <h1 class="article-title">Darcy–Weisbach equation</h1>
+        <p class="article-lead">
+          The Darcy–Weisbach equation relates frictional pressure (or head) loss in a straight pipe
+          to length, diameter, mean velocity, fluid density, and a dimensionless friction factor.
+          It is the standard engineering model for major losses in internal flow.
+        </p>
+        <div class="meta-row">
+          <span class="chip">Mechanical</span>
+          <span class="chip neutral">Harness: pressure-loss tools</span>
+        </div>
+
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#equation">Equation</a></li>
+            <li><a href="#friction">Friction factor</a></li>
+            <li><a href="#plot">Demo plot</a></li>
+            <li><a href="#worked">Worked example</a></li>
+            <li><a href="#harness">Harness call (stub)</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="equation">Equation</h2>
+        <p>
+          For incompressible flow in a circular pipe of length $L$ and diameter $D$, the frictional
+          pressure drop is
+        </p>
+        <div class="equation-block">
+          <div class="eq-label">Major loss (pressure form)</div>
+          $$
+          \Delta p = f\,\frac{L}{D}\,\frac{\rho V^{2}}{2}
+          $$
+        </div>
+        <p>
+          Equivalently, the head loss is $h_f = f (L/D)\,(V^{2}/2g)$. Here $f$ is the Darcy friction
+          factor (four times the Fanning factor), $\rho$ is density, and $V$ is bulk mean velocity.
+          Minor losses from fittings are often written as $K\,\rho V^{2}/2$ and added in series.
+        </p>
+
+        <h2 id="friction">Friction factor</h2>
+        <p>
+          In laminar flow ($\mathrm{Re} \lesssim 2300$), $f = 64/\mathrm{Re}$. In turbulent flow,
+          $f$ depends on $\mathrm{Re}$ and relative roughness $\varepsilon/D$, and is obtained from
+          the Colebrook–White implicit equation or an explicit approximation (e.g. Churchill).
+          See <a href="reynolds-number.html">Reynolds number</a> for regime criteria.
+        </p>
+
+        <h2 id="plot">Demo plot</h2>
+        <figure class="plot-panel">
+          <canvas data-plot="moody" width="560" height="260" aria-label="Friction factor versus Reynolds number"></canvas>
+          <figcaption>
+            Client-side demo of $f$ vs $\mathrm{Re}$ for three relative roughnesses (Swamee–Jain
+            turbulent branch). Production pages will request this curve from the harness plotting API
+            so units and audit metadata stay consistent.
+          </figcaption>
+        </figure>
+
+        <h2 id="worked">Worked example</h2>
+        <div class="worked">
+          <div class="worked-header">Pressure drop in a water line</div>
+          <div class="worked-body">
+            <div class="step">
+              <div class="step-num">1</div>
+              <div class="step-body">
+                <p><strong>Given.</strong> Water at ~20 °C in a steel pipe: $L = 100\,\mathrm{m}$,
+                $D = 100\,\mathrm{mm}$, $V = 2\,\mathrm{m/s}$, $\varepsilon \approx 0.045\,\mathrm{mm}$.
+                Take $\rho = 998\,\mathrm{kg/m^{3}}$, $\mu = 1.0\,\mathrm{mPa\cdot s}$.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">2</div>
+              <div class="step-body">
+                <p><strong>Reynolds number.</strong>
+                $\mathrm{Re} = \rho V D / \mu \approx 1.996\times 10^{5}$ → turbulent.
+                Relative roughness $\varepsilon/D \approx 4.5\times 10^{-4}$.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">3</div>
+              <div class="step-body">
+                <p><strong>Friction factor.</strong> Churchill (or Colebrook) yields
+                $f \approx 0.019$–$0.020$ for these conditions.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">4</div>
+              <div class="step-body">
+                <p><strong>Pressure drop.</strong>
+                $\Delta p = f (L/D) \rho V^{2}/2 \approx 40\,\mathrm{kPa}$ order of magnitude
+                for $f \approx 0.02$. Use the harness for the audited numeric result.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2 id="harness">Harness call (stub)</h2>
+        <div class="harness-stub" id="harness">
+          <h3>One-way use of engineering-harness</h3>
+          <p>
+            Codex will call into <code>C:\code\engineering-harness</code> for the calculation and
+            optional plot; it will not modify harness source. Example dispatch shape:
+          </p>
+          <pre>{
+  "tool": "calculate_pressure_loss",
+  "arguments": {
+    "length": "100 m",
+    "diameter": "100 mm",
+    "density": "998 kg/m^3",
+    "dynamic_viscosity": "1.0 mPa*s",
+    "absolute_roughness": "0.045 mm",
+    "velocity": "2 m/s"
+  }
+}
+→ audit record: inputs, f, Re, Δp, method, warnings</pre>
+        </div>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="reynolds-number.html">Reynolds number</a></li>
+          <li><a href="bernoulli.html">Bernoulli equation</a></li>
+          <li><a href="thermal-resistance.html">Thermal resistance networks</a></li>
+        </ul>
+
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li>
+            <cite>Colebrook, C. F. (1939).</cite>
+            Turbulent flow in pipes, with particular reference to the transition region between the
+            smooth and rough pipe laws. <em>Journal of the Institution of Civil Engineers</em>.
+            (Open historical discussion; see harness prior-art notes.)
+          </li>
+          <li>
+            <cite>Churchill, S. W. (1977).</cite>
+            Friction-factor equation spans all fluid-flow regimes.
+            <em>Chemical Engineering</em>, 84(24), 91–92.
+          </li>
+          <li>
+            <cite>Moody, L. F. (1944).</cite>
+            Friction factors for pipe flow. <em>Transactions of the ASME</em>, 66, 671–684.
+          </li>
+          <li>
+            Engineering harness catalog entry for pressure-loss tools —
+            <code>EQUATIONS.md</code> in <code>engineering-harness</code> (generated, not edited here).
+          </li>
+        </ol>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex MVP · <a href="../index.html">Home</a> ·
+    <a href="../harness.html">Harness integration</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

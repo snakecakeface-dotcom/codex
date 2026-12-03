@@ -1,0 +1,26 @@
+id: eq.math.eigen_equation
+name: Eigenvalue equation
+domain: Mathematics
+blurb: Av = λv for eigenvector v ≠ 0; λ from det(A − λI) = 0.
+latex: A\mathbf{v} = \lambda \mathbf{v},\quad \det(A-\lambda I)=0
+symbols:
+- symbol: A
+  meaning: Square matrix / linear operator
+- symbol: \lambda
+  meaning: Eigenvalue (stretch factor)
+- symbol: \mathbf{v}
+  meaning: Eigenvector (invariant direction)
+assumptions:
+- A is n×n over ℝ or ℂ
+citations:
+- cite.mit-18.06
+- cite.wikipedia-eigen
+- cite.numpy-eig
+related_topics:
+- eigenvalues-eigenvectors
+- linear-algebra
+- ordinary-differential-equations
+canonical: true
+methodologies:
+- linear-algebra-methods
+- lumped-dynamics

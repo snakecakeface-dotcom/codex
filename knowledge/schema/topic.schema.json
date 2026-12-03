@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codex.local/schema/topic.schema.json",
+  "title": "CodexTopic",
+  "type": "object",
+  "required": ["id", "title", "domain", "status", "blurb"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "title": { "type": "string" },
+    "domain": {
+      "type": "string",
+      "enum": ["Mathematics", "Coding", "Mechanical", "Electrical", "Chemical", "Nuclear"]
+    },
+    "status": { "type": "string", "enum": ["stub", "outline", "draft", "stable"] },
+    "path": { "type": "string" },
+    "blurb": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "methodologies": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Ids from knowledge/methodologies.yaml — matrix method axis"
+    },
+    "requires": { "type": "array", "items": { "type": "string" } },
+    "equations": { "type": "array", "items": { "type": "string", "pattern": "^eq\\." } },
+    "concepts": { "type": "array", "items": { "type": "string", "pattern": "^concept\\." } },
+    "harness_tools": { "type": "array", "items": { "type": "string" } },
+    "notebooks": { "type": "array", "items": { "type": "string" } },
+    "citations": { "type": "array", "items": { "type": "string", "pattern": "^cite\\." } },
+    "sources": {
+      "type": "array",
+      "description": "Legacy inline sources; prefer citations[] ids",
+      "items": {
+        "type": "object",
+        "required": ["title", "url"],
+        "properties": {
+          "title": { "type": "string" },
+          "url": { "type": "string" },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

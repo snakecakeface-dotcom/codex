@@ -1,0 +1,20 @@
+# Domain index for the learning graph
+domains:
+  - id: Mathematics
+    blurb: Foundations every engineering path builds on.
+    order: 0
+  - id: Coding
+    blurb: Computation, units, plots, and harness tooling.
+    order: 1
+  - id: Mechanical
+    blurb: Fluids, thermo, machines.
+    order: 2
+  - id: Electrical
+    blurb: Circuits and the thermal–electrical analogy.
+    order: 3
+  - id: Chemical
+    blurb: Balances, transport, process heat.
+    order: 4
+  - id: Nuclear
+    blurb: Fission heat, fuel, and channel thermal hydraulics.
+    order: 5

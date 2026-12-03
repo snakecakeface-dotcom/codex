@@ -1,0 +1,23 @@
+id: eq.math.fundamental_theorem_calculus
+name: Fundamental theorem of calculus
+domain: Mathematics
+blurb: Definite integrals evaluate via antiderivatives.
+latex: \int_a^b f(x)\,dx = F(b)-F(a)\quad (F'=f)
+symbols:
+- symbol: F
+  meaning: Any antiderivative of f
+- symbol: a,b
+  meaning: Integration limits
+assumptions:
+- f continuous on [a, b] (sufficient condition; weaker forms exist)
+citations:
+- cite.openstax-calc-1
+- cite.mit-18.01sc
+related_topics:
+- integrals
+- derivatives
+related_equations:
+- eq.math.derivative_limit
+canonical: true
+methodologies:
+- calculus-foundations

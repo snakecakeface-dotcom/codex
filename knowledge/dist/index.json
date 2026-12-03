@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "counts": {
+    "topics": 73,
+    "equations": 10,
+    "citations": 18,
+    "concepts": 2,
+    "methodologies": 16
+  },
+  "files": [
+    "equations.jsonl",
+    "topics.jsonl",
+    "citations.jsonl",
+    "concepts.jsonl",
+    "methodologies.json",
+    "matrix.json"
+  ],
+  "ssot": "knowledge/equations/*.yaml is the only authoritative equation store",
+  "usage": "Retrieve equation/concept/topic by id before answering quantitatively; navigate by domain or methodologies (matrix); call engineering-harness tools listed on equations/topics for arithmetic."
+}

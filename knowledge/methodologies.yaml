@@ -1,0 +1,51 @@
+# Second axis of the knowledge matrix (discipline × methodology).
+# Topics and equations tag one or more methodology ids.
+methodologies:
+  - id: calculus-foundations
+    name: Calculus foundations
+    blurb: Limits, derivatives, integrals, multivariable calculus.
+  - id: linear-algebra-methods
+    name: Linear algebra methods
+    blurb: Matrices, linear systems, eigenvalues, modal decoupling.
+  - id: lumped-dynamics
+    name: Lumped dynamics (ODEs)
+    blurb: First/second-order ODEs from balances on finite control volumes.
+  - id: continuum-fields
+    name: Continuum / field methods
+    blurb: Gradients, fluxes, PDEs, distributed parameter models.
+  - id: conservation-laws
+    name: Conservation laws
+    blurb: Mass, momentum, energy, charge balances.
+  - id: constitutive-relations
+    name: Constitutive relations
+    blurb: Material/device laws (Fourier, Ohm, Newton viscosity, equations of state).
+  - id: dimensional-analysis
+    name: Dimensional analysis
+    blurb: Buckingham Π, similarity, scaling.
+  - id: dimensionless-correlations
+    name: Dimensionless correlations
+    blurb: Empirical/semi-empirical Nu(Re,Pr), friction factor charts, etc.
+  - id: network-analogy
+    name: Network / resistance analogy
+    blurb: Series-parallel networks; thermal–electrical analogy.
+  - id: circuit-analysis
+    name: Circuit analysis
+    blurb: KCL/KVL, phasors, impedance, linear circuits.
+  - id: thermodynamic-cycles
+    name: Thermodynamic cycles
+    blurb: Cycle analysis, efficiency limits, process paths.
+  - id: transport-phenomena
+    name: Transport phenomena
+    blurb: Heat, mass, and momentum transport as a unified methodology.
+  - id: property-models
+    name: Property models
+    blurb: EOS, steam tables, CoolProp/IAPWS-style lookups.
+  - id: numerical-approximation
+    name: Numerical approximation
+    blurb: Discretization, root finding, quadrature, ODE/PDE steppers.
+  - id: nuclear-methods
+    name: Nuclear methods
+    blurb: Fission, decay, neutronics concepts, fuel thermal models.
+  - id: computational-workflow
+    name: Computational workflow
+    blurb: Coding, units, testing, tool schemas, harness dispatch.

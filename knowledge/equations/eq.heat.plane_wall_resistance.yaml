@@ -1,0 +1,31 @@
+id: eq.heat.plane_wall_resistance
+name: Plane-wall conduction resistance
+domain: Chemical
+blurb: Thermal resistance of a plane layer; Ohm’s-law analog Q = ΔT/R.
+latex: R = \frac{L}{k A},\quad Q = \frac{\Delta T}{R}
+symbols:
+- symbol: R
+  meaning: Thermal resistance
+  si_unit: K/W
+- symbol: L
+  meaning: Thickness
+  si_unit: m
+- symbol: A
+  meaning: Area normal to heat flow
+  si_unit: m^2
+assumptions:
+- Steady, one-dimensional, constant k, no generation
+harness_tools:
+- plane_wall_resistance
+- heat_rate_through_resistance
+citations:
+- cite.wikipedia-thermal-resistance
+related_topics:
+- thermal-resistance
+- fourier-conduction
+- ohms-law
+canonical: true
+methodologies:
+- constitutive-relations
+- network-analogy
+- transport-phenomena

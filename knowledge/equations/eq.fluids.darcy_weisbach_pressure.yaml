@@ -1,0 +1,45 @@
+id: eq.fluids.darcy_weisbach_pressure
+name: Darcy–Weisbach pressure drop
+domain: Mechanical
+blurb: Major frictional pressure loss in a straight circular pipe.
+latex: \Delta p = f\,\frac{L}{D}\,\frac{\rho V^{2}}{2}
+symbols:
+- symbol: \Delta p
+  meaning: Frictional pressure drop
+  si_unit: Pa
+- symbol: f
+  meaning: Darcy friction factor
+  si_unit: '1'
+- symbol: L
+  meaning: Pipe length
+  si_unit: m
+- symbol: D
+  meaning: Inner diameter
+  si_unit: m
+- symbol: \rho
+  meaning: Fluid density
+  si_unit: kg/m^3
+- symbol: V
+  meaning: Bulk mean velocity
+  si_unit: m/s
+assumptions:
+- Incompressible (or density evaluated at a reference state)
+- Fully developed circular-pipe major loss
+- f from an appropriate laminar/turbulent correlation
+harness_tools:
+- calculate_pressure_loss
+citations:
+- cite.wikipedia-darcy-weisbach
+- cite.wikipedia-moody-chart
+- cite.wikipedia-friction-factor-formulae
+related_topics:
+- darcy-weisbach
+- reynolds-number
+- friction-factor
+related_equations:
+- eq.fluids.reynolds_number_pipe
+canonical: true
+methodologies:
+- constitutive-relations
+- dimensionless-correlations
+- transport-phenomena

@@ -1,0 +1,33 @@
+id: eq.heat.fourier_law
+name: Fourier’s law of conduction
+domain: Chemical
+blurb: Conductive heat flux proportional to the negative temperature gradient.
+latex: \mathbf{q}'' = -k\,\nabla T
+symbols:
+- symbol: \mathbf{q}''
+  meaning: Heat flux vector
+  si_unit: W/m^2
+- symbol: k
+  meaning: Thermal conductivity
+  si_unit: W/(m*K)
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+assumptions:
+- Continuum medium
+- Isotropic form shown (tensor k for anisotropic solids)
+harness_tools:
+- fourier_heat_flux
+citations:
+- cite.wikipedia-thermal-conduction
+related_topics:
+- fourier-conduction
+- thermal-resistance
+- fuel-rod-conduction
+related_equations:
+- eq.heat.plane_wall_resistance
+canonical: true
+methodologies:
+- constitutive-relations
+- continuum-fields
+- transport-phenomena

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ordinary differential equations — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+      <a class="hide-sm" href="../harness.html">Harness</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · <a href="../domain.html?name=Mathematics">Mathematics</a> · Differential equations</p>
+        <h1 class="article-title">Ordinary differential equations</h1>
+        <p class="article-lead">ODEs relate a function to its derivatives. Almost every lumped engineering model — cooling, circuits, reactors, vibration — is an ODE. This page is a step-by-step playbook plus how ODEs appear when you derive core concepts.</p>
+        <div class="meta-row">
+          <span class="chip">Mathematics</span>
+          <span class="chip neutral">outline</span>
+          <span class="chip neutral">ODE</span>
+          <span class="chip neutral">playbook</span>
+        </div>
+
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#classify">Step 0 — Classify</a></li>
+            <li><a href="#separable">Separable first-order</a></li>
+            <li><a href="#linear1">Linear first-order</a></li>
+            <li><a href="#second">Second-order constant coefficients</a></li>
+            <li><a href="#derive">Deriving ODEs from physics</a></li>
+            <li><a href="#worked-eng">Engineering walk-throughs</a></li>
+            <li><a href="#tools">Coding tools</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+
+        <h2 id="classify">Step 0 — Classify</h2>
+        <ol>
+          <li><strong>Order</strong> — highest derivative present.</li>
+          <li><strong>Linear vs nonlinear</strong> — linear if unknown and derivatives appear to the first power, no products of them.</li>
+          <li><strong>Autonomous?</strong> — explicit time dependence or not.</li>
+          <li><strong>ICs / BCs</strong> — initial values $y(0)$, $y'(0)$ vs boundary values.</li>
+        </ol>
+
+        <h2 id="separable">Separable first-order</h2>
+        <p>Form: $\dfrac{dy}{dx} = g(x)h(y)$.</p>
+        <div class="method-card">
+          <h3>Method</h3>
+          <ol>
+            <li>Write $\dfrac{dy}{h(y)} = g(x)\,dx$ (assume $h(y)\neq 0$).</li>
+            <li>Integrate both sides.</li>
+            <li>Solve for $y$ if possible; apply IC for the constant.</li>
+            <li>Check singular solutions $h(y)=0$.</li>
+          </ol>
+        </div>
+        <div class="worked">
+          <div class="worked-header">Example — exponential growth</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>$\dot{N} = k N$, $N(0)=N_0$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>$dN/N = k\,dt$ → $\ln|N| = kt + C$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>$N = N_0 e^{kt}$.</p>
+            </div></div>
+          </div>
+        </div>
+
+        <h2 id="linear1">Linear first-order</h2>
+        <div class="equation-block">
+          <div class="eq-label">Standard form</div>
+          $$
+          y' + P(x)y = Q(x)
+          $$
+        </div>
+        <div class="method-card">
+          <h3>Integrating-factor method</h3>
+          <ol>
+            <li>Compute $\mu(x) = \exp\int P(x)\,dx$.</li>
+            <li>Multiply through: $(\mu y)' = \mu Q$.</li>
+            <li>Integrate: $\mu y = \int \mu Q\,dx + C$.</li>
+            <li>$y = \mu^{-1}(\cdots)$.</li>
+          </ol>
+        </div>
+        <div class="worked">
+          <div class="worked-header">Example</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>$y' + 2y = e^{-x}$, write $P=2$, $Q=e^{-x}$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>$\mu = e^{\int 2dx} = e^{2x}$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>$(e^{2x} y)' = e^{x}$ → $e^{2x} y = e^{x} + C$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">4</div><div class="step-body">
+              <p>$y = e^{-x} + C e^{-2x}$.</p>
+            </div></div>
+          </div>
+        </div>
+
+        <h2 id="second">Second-order linear, constant coefficients</h2>
+        <div class="equation-block">
+          $$
+          y'' + a y' + b y = g(x)
+          $$
+        </div>
+        <div class="method-card">
+          <h3>Homogeneous solution ($g=0$)</h3>
+          <ol>
+            <li>Characteristic equation $r^2 + a r + b = 0$.</li>
+            <li><strong>Two real roots</strong> $r_1\neq r_2$: $y_h = c_1 e^{r_1 x} + c_2 e^{r_2 x}$.</li>
+            <li><strong>Repeated root</strong> $r$: $y_h = (c_1 + c_2 x)e^{rx}$.</li>
+            <li><strong>Complex</strong> $\alpha\pm i\omega$: $y_h = e^{\alpha x}(c_1\cos\omega x + c_2\sin\omega x)$.</li>
+          </ol>
+          <h3>Particular solution</h3>
+          <p>Undetermined coefficients when $g$ is poly/exp/sin/cos; variation of parameters otherwise. Full solution $y=y_h+y_p$.</p>
+        </div>
+
+        <h2 id="derive">Deriving ODEs from physics</h2>
+        <p>Pattern used across Codex:</p>
+        <ol>
+          <li>Write a <strong>balance</strong> (mass, energy, charge, momentum) on a lumped control volume.</li>
+          <li>Express rates with constitutive laws (Ohm, Fourier, Newton cooling, Hooke…).</li>
+          <li>Introduce a single state variable → one ODE (or a system → <a href="linear-algebra.html">matrices</a> / eigenvalues for modes).</li>
+        </ol>
+
+        <h2 id="worked-eng">Engineering walk-throughs</h2>
+        <div class="worked">
+          <div class="worked-header">Newton cooling / lumped thermal mass</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>Energy: $mc\dfrac{dT}{dt} = -hA(T-T_\infty)$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>Separable in $\theta=T-T_\infty$: $\dot{\theta} = -(hA/mc)\theta$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>$T(t)=T_\infty + (T_0-T_\infty)e^{-t/\tau}$, $\tau=mc/(hA)$.</p>
+            </div></div>
+          </div>
+        </div>
+        <div class="worked">
+          <div class="worked-header">RC circuit</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>KVL: $V_R + V_C = V_s$ → $R\dot{q} + q/C = V_s$ or $RC\,\dot{v}+v=V_s$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>Linear first-order; integrating factor $e^{t/RC}$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>Same math as cooling — see <a href="../topic.html?id=rc-rl-transients">RC/RL transients</a>.</p>
+            </div></div>
+          </div>
+        </div>
+        <div class="worked">
+          <div class="worked-header">Mass–spring–damper</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>Newton: $m\ddot{x} + c\dot{x} + kx = F(t)$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>Characteristic $mr^2+cr+k=0$ → over / critical / under-damped from discriminant.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>Under-damped: oscillation at $\omega_d = \sqrt{\omega_n^2-\zeta^2\omega_n^2}$.</p>
+            </div></div>
+          </div>
+        </div>
+        <div class="worked">
+          <div class="worked-header">Radioactive decay</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>$\dot{N}=-\lambda N$ → $N=N_0 e^{-\lambda t}$ — see <a href="../topic.html?id=radioactivity-decay">radioactivity</a>.</p>
+            </div></div>
+          </div>
+        </div>
+
+        
+        <div class="tools-box" id="tools">
+          <h3>Open-source tools to code this</h3>
+          <ul>
+            <li><a href="https://docs.sympy.org/" target="_blank" rel="noopener">SymPy</a> — symbolic derivatives, integrals, ODE solve, matrices</li>
+            <li><a href="https://numpy.org/doc/stable/" target="_blank" rel="noopener">NumPy</a> — arrays, <code>linalg</code> for numeric linear algebra</li>
+            <li><a href="https://docs.scipy.org/doc/scipy/reference/" target="_blank" rel="noopener">SciPy</a> — <code>integrate</code>, <code>linalg</code>, <code>optimize</code></li>
+            <li><a href="https://jupyter.org/" target="_blank" rel="noopener">Jupyter</a> — literate notebooks for worked examples</li>
+            <li><a href="https://www.gnu.org/software/octave/" target="_blank" rel="noopener">GNU Octave</a> — MATLAB-compatible numeric environment</li>
+            <li><a href="https://maxima.sourceforge.io/" target="_blank" rel="noopener">Maxima</a> — open computer algebra system</li>
+            <li><a href="https://www.geogebra.org/" target="_blank" rel="noopener">GeoGebra</a> / <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos</a> — interactive graphs</li>
+          </ul>
+        </div>
+
+        <pre class="code-sample">import sympy as sp
+x = sp.symbols('x')
+y = sp.Function('y')
+ode = sp.diff(y(x), x) + 2*y(x) - sp.exp(-x)
+print(sp.dsolve(ode, y(x)))
+
+# Numeric IVP
+from scipy.integrate import solve_ivp
+import numpy as np
+f = lambda t, y: -0.5*y
+sol = solve_ivp(f, [0, 10], [1.0], dense_output=True)</pre>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="derivatives.html">Derivatives</a></li>
+          <li><a href="integrals.html">Integrals</a></li>
+          <li><a href="linear-algebra.html">Matrix algebra</a></li>
+          <li><a href="eigenvalues-eigenvectors.html">Eigenvalues &amp; eigenvectors</a></li>
+          <li><a href="numerical-methods.html">Numerical methods</a></li>
+        </ul>
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li><cite><a href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/" target="_blank" rel="noopener">MIT OCW 18.03SC</a></cite></li>
+          <li><cite><a href="https://math.libretexts.org/Bookshelves/Differential_Equations" target="_blank" rel="noopener">LibreTexts Differential Equations</a></cite></li>
+          <li><cite><a href="https://docs.sympy.org/latest/modules/solvers/ode.html" target="_blank" rel="noopener">SymPy ODE solvers</a></cite></li>
+          <li><cite><a href="https://docs.scipy.org/doc/scipy/reference/integrate.html" target="_blank" rel="noopener">SciPy integrate / solve_ivp</a></cite></li>
+        </ol>
+
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · Mathematics · <a href="../graph.html?domain=Mathematics">Math graph</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/notebooks-catalog.js"></script>
+  <script src="../js/notebook-viewer.js"></script>
+</body>
+</html>

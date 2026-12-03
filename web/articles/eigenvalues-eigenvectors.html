@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eigenvalues and eigenvectors — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+      <a class="hide-sm" href="../harness.html">Harness</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · <a href="../domain.html?name=Mathematics">Mathematics</a> · Linear algebra</p>
+        <h1 class="article-title">Eigenvalues and eigenvectors</h1>
+        <p class="article-lead">An eigenvector is a direction a linear map stretches without rotating; the eigenvalue is the stretch factor. Modes of vibration, principal stresses, and stability of linear ODE systems are eigenvalue problems.</p>
+        <div class="meta-row">
+          <span class="chip">Mathematics</span>
+          <span class="chip neutral">outline</span>
+          <span class="chip neutral">eigen</span>
+          <span class="chip neutral">modes</span>
+        </div>
+
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#definition">Definition</a></li>
+            <li><a href="#compute">How to compute (step-by-step)</a></li>
+            <li><a href="#worked">Worked 2×2</a></li>
+            <li><a href="#why">Why engineers care</a></li>
+            <li><a href="#ode">Link to ODE systems</a></li>
+            <li><a href="#tools">Coding tools</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+
+        <h2 id="definition">Definition</h2>
+        <div class="equation-block">
+          <div class="eq-label">Eigen-equation</div>
+          $$
+          A\mathbf{v} = \lambda \mathbf{v},\quad \mathbf{v}\neq \mathbf{0}
+          $$
+        </div>
+        <p>Equivalently $(A-\lambda I)\mathbf{v}=0$ needs a nontrivial nullspace ⇒ $\det(A-\lambda I)=0$.</p>
+
+        <h2 id="compute">How to compute (step-by-step)</h2>
+        <div class="method-card">
+          <ol>
+            <li>Form $A-\lambda I$ (symbolic $\lambda$).</li>
+            <li>Compute characteristic polynomial $p(\lambda)=\det(A-\lambda I)$.</li>
+            <li>Solve $p(\lambda)=0$ for eigenvalues $\lambda_i$.</li>
+            <li>For each $\lambda_i$, solve $(A-\lambda_i I)\mathbf{v}=0$ (nullspace) and normalize if desired.</li>
+            <li>If $A$ is symmetric/Hermitian, expect real $\lambda$ and orthogonal eigenvectors.</li>
+          </ol>
+        </div>
+
+        <h2 id="worked">Worked 2×2</h2>
+        <div class="worked">
+          <div class="worked-header">Find eigenpairs of $A=\begin{bmatrix}2&amp;1\\1&amp;2\end{bmatrix}$</div>
+          <div class="worked-body">
+            <div class="step"><div class="step-num">1</div><div class="step-body">
+              <p>$A-\lambda I = \begin{bmatrix}2-\lambda&amp;1\\1&amp;2-\lambda\end{bmatrix}$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">2</div><div class="step-body">
+              <p>$\det=(2-\lambda)^2-1 = \lambda^2-4\lambda+3=(\lambda-1)(\lambda-3)$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">3</div><div class="step-body">
+              <p>$\lambda_1=1$, $\lambda_2=3$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">4</div><div class="step-body">
+              <p>For $\lambda=1$: $(A-I)\mathbf{v}=\begin{bmatrix}1&amp;1\\1&amp;1\end{bmatrix}\mathbf{v}=0$ → $v_1=-v_2$, e.g. $\mathbf{v}_1=(1,-1)$.</p>
+            </div></div>
+            <div class="step"><div class="step-num">5</div><div class="step-body">
+              <p>For $\lambda=3$: $\mathbf{v}_2=(1,1)$. Note $A$ symmetric ⇒ eigenvectors orthogonal.</p>
+            </div></div>
+          </div>
+        </div>
+
+        <h2 id="why">Why engineers care</h2>
+        <ul>
+          <li><strong>Vibration / buckling:</strong> natural frequencies from $K\mathbf{v}=\omega^2 M\mathbf{v}$ (generalized eigenproblem).</li>
+          <li><strong>Principal axes:</strong> stress/strain tensors diagonalize in an eigenbasis.</li>
+          <li><strong>PCA / data:</strong> covariance eigenvectors = principal components.</li>
+          <li><strong>Markov / graphs:</strong> spectral gap controls mixing and connectivity.</li>
+        </ul>
+
+        <h2 id="ode">Link to ODE systems</h2>
+        <p>For $\dot{\mathbf{x}} = A\mathbf{x}$, solutions involve $e^{\lambda t}$ along eigenvectors. Stability: all $\mathrm{Re}(\lambda)&lt;0$. Diagonalizable $A=V\Lambda V^{-1}$ decouples modes — this is why ODEs and matrix algebra meet.</p>
+
+        
+        <div class="tools-box" id="tools">
+          <h3>Open-source tools to code this</h3>
+          <ul>
+            <li><a href="https://docs.sympy.org/" target="_blank" rel="noopener">SymPy</a> — symbolic derivatives, integrals, ODE solve, matrices</li>
+            <li><a href="https://numpy.org/doc/stable/" target="_blank" rel="noopener">NumPy</a> — arrays, <code>linalg</code> for numeric linear algebra</li>
+            <li><a href="https://docs.scipy.org/doc/scipy/reference/" target="_blank" rel="noopener">SciPy</a> — <code>integrate</code>, <code>linalg</code>, <code>optimize</code></li>
+            <li><a href="https://jupyter.org/" target="_blank" rel="noopener">Jupyter</a> — literate notebooks for worked examples</li>
+            <li><a href="https://www.gnu.org/software/octave/" target="_blank" rel="noopener">GNU Octave</a> — MATLAB-compatible numeric environment</li>
+            <li><a href="https://maxima.sourceforge.io/" target="_blank" rel="noopener">Maxima</a> — open computer algebra system</li>
+            <li><a href="https://www.geogebra.org/" target="_blank" rel="noopener">GeoGebra</a> / <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos</a> — interactive graphs</li>
+          </ul>
+        </div>
+
+        <pre class="code-sample">import numpy as np
+A = np.array([[2.0, 1.0], [1.0, 2.0]])
+w, V = np.linalg.eig(A)
+print('eigenvalues', w)
+print('eigenvectors (columns)\n', V)
+
+import sympy as sp
+A_s = sp.Matrix([[2,1],[1,2]])
+print(A_s.eigenvals())
+print(A_s.eigenvects())</pre>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="linear-algebra.html">Matrix algebra</a></li>
+          <li><a href="ordinary-differential-equations.html">ODEs</a></li>
+          <li><a href="complex-numbers.html">Complex numbers</a></li>
+          <li><a href="numerical-methods.html">Numerical methods</a></li>
+        </ul>
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li><cite><a href="https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors" target="_blank" rel="noopener">Wikipedia — Eigenvalues and eigenvectors</a></cite></li>
+          <li><cite><a href="https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/" target="_blank" rel="noopener">MIT OCW 18.06</a></cite> — eigenvalue lectures.</li>
+          <li><cite><a href="https://numpy.org/doc/stable/reference/generated/numpy.linalg.eig.html" target="_blank" rel="noopener">numpy.linalg.eig</a></cite></li>
+          <li><cite><a href="https://docs.scipy.org/doc/scipy/reference/linalg.html" target="_blank" rel="noopener">SciPy linalg</a></cite> — generalized eigenproblems.</li>
+        </ol>
+
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · Mathematics · <a href="../graph.html?domain=Mathematics">Math graph</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/notebooks-catalog.js"></script>
+  <script src="../js/notebook-viewer.js"></script>
+</body>
+</html>
