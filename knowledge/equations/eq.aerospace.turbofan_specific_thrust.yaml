@@ -1,0 +1,31 @@
+id: eq.aerospace.turbofan_specific_thrust
+name: Turbofan specific thrust
+domain: Aerospace
+blurb: Net thrust per unit inlet-air mass flow, useful for first-pass engine airflow sizing.
+latex: 'F_s = \frac{F_N}{\dot{m}_0}'
+symbols:
+- symbol: F_s
+  meaning: Net specific thrust based on total inlet-air flow
+  si_unit: m/s
+- symbol: F_N
+  meaning: Uninstalled net engine thrust
+  si_unit: N
+- symbol: \dot{m}_0
+  meaning: Total inlet-air mass flow rate, core plus bypass
+  si_unit: kg/s
+assumptions:
+- Thrust and inlet airflow refer to the same flight condition and engine rating
+- Installation forces and bleed corrections are excluded unless included in F_N and the mass-flow definition
+citations:
+- cite.aerospace-nasa-turbofan-cycle-analysis
+related_topics:
+- turbofan-cycle-design-point
+- aircraft-performance
+canonical: true
+methodologies:
+- conservation-laws
+- dimensional-analysis
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Defined as cycle net thrust divided by inlet-air mass flow, consistent with on-design cycle-analysis output terminology.

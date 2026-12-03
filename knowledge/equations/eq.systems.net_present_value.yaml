@@ -1,0 +1,39 @@
+id: eq.systems.net_present_value
+name: Net present value with terminal value
+domain: Systems
+latex: \mathrm{NPV}=-C_{0}+\sum_{t=1}^{N}\frac{B_t-C_t}{(1+r)^t}+\frac{S_N}{(1+r)^N}
+blurb: Present value of incremental benefits and costs over an analysis period, including a terminal value.
+symbols:
+- symbol: C_{0}
+  meaning: Initial incremental investment at the analysis start
+  si_unit: USD
+- symbol: B_t
+  meaning: Incremental benefit or avoided cost during period t
+  si_unit: USD
+- symbol: C_t
+  meaning: Incremental cost during period t, including operations and maintenance
+  si_unit: USD
+- symbol: r
+  meaning: Discount rate consistent with the cash-flow basis
+  si_unit: 1
+- symbol: N
+  meaning: Number of periods in the analysis horizon
+  si_unit: 1
+- symbol: S_N
+  meaning: Net terminal value in period N, including residual value less decommissioning costs where applicable
+  si_unit: USD
+assumptions:
+- Cash flows are incremental relative to an explicit baseline and use a consistent real or nominal basis
+- Discount rate, period, tax treatment, escalation, replacement, and terminal-value assumptions are stated consistently
+- Cash flows are expressed in the same currency and price basis
+citations:
+- cite.datacenter.nist-lcc
+related_topics:
+- data-center-techno-economic-analysis
+methodologies:
+- techno-economic-analysis
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: General discounted cash-flow identity; project-specific accounting and tax rules are not embedded.
+canonical: true

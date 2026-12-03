@@ -1,0 +1,38 @@
+id: eq.aerospace.drag_force
+name: Aerodynamic drag force
+domain: Aerospace
+blurb: Drag scales with dynamic pressure, a declared reference area, and a condition-dependent drag coefficient.
+latex: D = \frac{1}{2}\rho V^2 S C_D
+symbols:
+- symbol: D
+  meaning: Aerodynamic drag force opposite the freestream
+  si_unit: N
+- symbol: \rho
+  meaning: Freestream air density
+  si_unit: kg/m^3
+- symbol: V
+  meaning: Freestream speed relative to the body
+  si_unit: m/s
+- symbol: S
+  meaning: Declared aerodynamic reference area
+  si_unit: m^2
+- symbol: C_D
+  meaning: Drag coefficient for the specified geometry and flow condition, based on S
+  si_unit: '1'
+assumptions:
+- The coefficient and reference area use the same documented convention
+- Flow condition, configuration, and attitude are sufficiently specified for C_D to be meaningful
+citations:
+- cite.aerospace-nasa-drag-equation
+related_topics:
+- aerodynamics-fundamentals
+- aircraft-performance
+- flight-mechanics-intro
+canonical: true
+methodologies:
+- dimensional-analysis
+- continuum-fields
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Checked against NASA Glenn's drag-equation treatment, including reference-area and coefficient qualifications.

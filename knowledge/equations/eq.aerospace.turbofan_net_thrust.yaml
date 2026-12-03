@@ -1,0 +1,63 @@
+id: eq.aerospace.turbofan_net_thrust
+name: Separate-flow turbofan net thrust
+domain: Aerospace
+blurb: One-dimensional momentum balance for core and bypass exhaust streams with exit-pressure corrections.
+latex: 'F_N = \dot{m}_{9} V_{9} + \dot{m}_{19} V_{19} - (\dot{m}_{c} + \dot{m}_{b}) V_0 + (p_9-p_0)A_9 + (p_{19}-p_0)A_{19}'
+symbols:
+- symbol: F_N
+  meaning: Uninstalled net engine thrust along the engine axis
+  si_unit: N
+- symbol: \dot{m}_{9}
+  meaning: Core exhaust mass flow at the core nozzle exit, including fuel added to the core
+  si_unit: kg/s
+- symbol: V_{9}
+  meaning: Core exhaust speed relative to the engine at its nozzle exit
+  si_unit: m/s
+- symbol: \dot{m}_{19}
+  meaning: Bypass exhaust mass flow at the bypass nozzle exit
+  si_unit: kg/s
+- symbol: V_{19}
+  meaning: Bypass exhaust speed relative to the engine at its nozzle exit
+  si_unit: m/s
+- symbol: \dot{m}_{c}
+  meaning: Core air mass flow at the engine inlet
+  si_unit: kg/s
+- symbol: \dot{m}_{b}
+  meaning: Bypass air mass flow at the engine inlet
+  si_unit: kg/s
+- symbol: V_0
+  meaning: Freestream speed relative to the engine
+  si_unit: m/s
+- symbol: p_9
+  meaning: Static pressure at core nozzle exit
+  si_unit: Pa
+- symbol: p_{19}
+  meaning: Static pressure at bypass nozzle exit
+  si_unit: Pa
+- symbol: p_0
+  meaning: Ambient static pressure
+  si_unit: Pa
+- symbol: A_9
+  meaning: Core nozzle exit area
+  si_unit: m^2
+- symbol: A_{19}
+  meaning: Bypass nozzle exit area
+  si_unit: m^2
+assumptions:
+- Steady one-dimensional flow with area-averaged exit properties
+- Separate core and bypass exhausts with no mixer
+- No bleed, leakage, installation, or external-force correction is included
+- Exit pressure terms are measured relative to ambient pressure
+citations:
+- cite.aerospace-nasa-turbofan-thrust
+related_topics:
+- turbofan-cycle-design-point
+- propulsion-intro
+canonical: true
+methodologies:
+- conservation-laws
+- thermodynamic-cycles
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Rewritten from NASA Glenn's separate-flow stream balance with fuel mass included in core exhaust flow.

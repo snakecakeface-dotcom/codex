@@ -70,3 +70,6 @@ methodologies:
   - id: optimization-simulation
     name: Optimization and simulation
     blurb: Model-based design, CFD/FEA workflows, and numerical optimization.
+  - id: techno-economic-analysis
+    name: Techno-economic analysis
+    blurb: Capital and operating costs, life-cycle value, scenarios, and investment trade studies.

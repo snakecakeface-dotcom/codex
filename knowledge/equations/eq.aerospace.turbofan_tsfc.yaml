@@ -1,0 +1,31 @@
+id: eq.aerospace.turbofan_tsfc
+name: Turbofan thrust-specific fuel consumption
+domain: Aerospace
+blurb: Fuel mass flow divided by net thrust at a specified operating condition.
+latex: '\mathrm{TSFC} = \frac{\dot{m}_{f}}{F_N}'
+symbols:
+- symbol: \mathrm{TSFC}
+  meaning: Thrust-specific fuel consumption
+  si_unit: kg/(N*s)
+- symbol: \dot{m}_{f}
+  meaning: Fuel mass flow rate
+  si_unit: kg/s
+- symbol: F_N
+  meaning: Uninstalled net engine thrust
+  si_unit: N
+assumptions:
+- Fuel flow and net thrust refer to the same steady operating condition
+- Fuel flow includes the combustor fuel represented by the selected engine rating
+citations:
+- cite.aerospace-nasa-tsfc
+related_topics:
+- turbofan-cycle-design-point
+- aircraft-performance
+canonical: true
+methodologies:
+- thermodynamic-cycles
+- dimensional-analysis
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: "NASA Glenn definition: fuel mass flow divided by engine thrust, using SI units."

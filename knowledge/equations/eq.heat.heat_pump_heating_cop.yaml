@@ -1,0 +1,27 @@
+id: eq.heat.heat_pump_heating_cop
+name: Heating coefficient of performance
+domain: Energy
+latex: \mathrm{COP}_{H}=\frac{\dot{Q}_{\mathrm{delivered}}}{\dot{W}_{\mathrm{input}}}
+blurb: Useful heating rate delivered by a heat pump per unit of driving power or work rate.
+symbols:
+- symbol: \dot{Q}_{\mathrm{delivered}}
+  meaning: Useful heat delivered at the heat-pump sink
+  si_unit: W
+- symbol: \dot{W}_{\mathrm{input}}
+  meaning: Power or work rate supplied to the heat-pump driver
+  si_unit: W
+assumptions:
+- Heating-mode energy rates are measured on a consistent basis at the stated operating condition
+- Auxiliary pumps, fans, and other parasitic loads are included when assessing system-level COP
+citations:
+- cite.datacenter.doe-heatpump-guide
+related_topics:
+- data-center-district-heating
+methodologies:
+- thermodynamic-cycles
+- conservation-laws
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Definition matches DOE heating coefficient of performance; system boundary must be stated.
+canonical: true

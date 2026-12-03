@@ -20,8 +20,14 @@
 
 ## Equations in pack
 
+- `eq.aerospace.drag_force` — Aerodynamic drag force (domain=Aerospace; lifecycle=reviewed; wikidata=-)
 - `eq.aerospace.lift_force` — Aerodynamic lift force (domain=Aerospace; lifecycle=reviewed; wikidata=-)
 - `eq.aerospace.rocket_thrust` — Rocket thrust with exit-pressure correction (domain=Aerospace; lifecycle=reviewed; wikidata=-)
+- `eq.aerospace.turbofan_bypass_ratio` — Turbofan bypass ratio (domain=Aerospace; lifecycle=reviewed; wikidata=-)
+- `eq.aerospace.turbofan_net_thrust` — Separate-flow turbofan net thrust (domain=Aerospace; lifecycle=reviewed; wikidata=-)
+- `eq.aerospace.turbofan_pressure_ratios` — Turbofan fan and overall pressure ratios (domain=Aerospace; lifecycle=reviewed; wikidata=-)
+- `eq.aerospace.turbofan_specific_thrust` — Turbofan specific thrust (domain=Aerospace; lifecycle=reviewed; wikidata=-)
+- `eq.aerospace.turbofan_tsfc` — Turbofan thrust-specific fuel consumption (domain=Aerospace; lifecycle=reviewed; wikidata=-)
 - `eq.chem.percent_yield` — Percent reaction yield (domain=Chemical; lifecycle=reviewed; wikidata=-)
 - `eq.chem.reaction_extent` — Species amount from reaction extent (domain=Chemical; lifecycle=reviewed; wikidata=-)
 - `eq.chemical.fick_first_law` — Fick's first law (domain=Chemical; lifecycle=reviewed; wikidata=-)

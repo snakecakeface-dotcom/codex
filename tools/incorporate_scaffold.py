@@ -168,6 +168,7 @@ def main() -> None:
     drafts.mkdir(exist_ok=True)
 
     url = meta.get("primary_url") or ""
+    qid = meta.get("wikidata_qid")
     cite_id = None
     if qid:
         cite_id = f"cite.wikidata-{meta.get('slug', 'item').removeprefix('wikidata-')}"

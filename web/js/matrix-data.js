@@ -88,7 +88,7 @@ window.CODEX_MATRIX = {
     },
     {
       "id": "Aerospace",
-      "blurb": "Flight mechanics, propulsion, aerostructures, and avionics.",
+      "blurb": "Aeronautics and astronautics, including flight mechanics, propulsion, and aerostructures.",
       "order": 17
     },
     {
@@ -100,6 +100,16 @@ window.CODEX_MATRIX = {
       "id": "Systems",
       "blurb": "Requirements, architecture, integration, and V&V of systems.",
       "order": 19
+    },
+    {
+      "id": "Biomedical",
+      "blurb": "Engineering methods for medical devices, biomechanics, physiological systems, and biomaterials.",
+      "order": 20
+    },
+    {
+      "id": "Automotive",
+      "blurb": "Vehicle requirements, design, production, validation, operation, and circularity.",
+      "order": 21
     }
   ],
   "methodologies": [
@@ -247,6 +257,24 @@ window.CODEX_MATRIX = {
       "path": null
     },
     {
+      "id": "aerodynamics-fundamentals",
+      "title": "Aerodynamics fundamentals",
+      "domain": "Aerospace",
+      "methodologies": [
+        "continuum-fields",
+        "dimensional-analysis",
+        "transport-phenomena"
+      ],
+      "equations": [
+        "eq.aerospace.lift_force",
+        "eq.aerospace.drag_force",
+        "eq.fluids.reynolds_number_pipe",
+        "eq.fluids.mach_number"
+      ],
+      "status": "outline",
+      "path": null
+    },
+    {
       "id": "aerospace-overview",
       "title": "Aerospace engineering overview",
       "domain": "Aerospace",
@@ -287,6 +315,40 @@ window.CODEX_MATRIX = {
       "path": null
     },
     {
+      "id": "aircraft-performance",
+      "title": "Aircraft performance",
+      "domain": "Aerospace",
+      "methodologies": [
+        "conservation-laws",
+        "dimensional-analysis",
+        "optimization-simulation"
+      ],
+      "equations": [
+        "eq.aerospace.lift_force",
+        "eq.aerospace.drag_force",
+        "eq.aerospace.rocket_thrust",
+        "eq.mech.newtons_second"
+      ],
+      "status": "outline",
+      "path": null
+    },
+    {
+      "id": "aircraft-stability-control",
+      "title": "Aircraft stability and control",
+      "domain": "Aerospace",
+      "methodologies": [
+        "feedback-control",
+        "structural-mechanics",
+        "systems-engineering"
+      ],
+      "equations": [
+        "eq.mech.newtons_second",
+        "eq.aerospace.lift_force"
+      ],
+      "status": "outline",
+      "path": null
+    },
+    {
       "id": "algebra-essentials",
       "title": "Algebra essentials",
       "domain": "Mathematics",
@@ -309,6 +371,67 @@ window.CODEX_MATRIX = {
       "path": null
     },
     {
+      "id": "automotive-circularity-recycling",
+      "title": "Automotive recycling and circularity",
+      "domain": "Automotive",
+      "methodologies": [
+        "systems-engineering",
+        "manufacturing-process",
+        "conservation-laws",
+        "optimization-simulation"
+      ],
+      "equations": [],
+      "status": "outline",
+      "path": null
+    },
+    {
+      "id": "automotive-engineering-overview",
+      "title": "Automotive lifecycle engineering",
+      "domain": "Automotive",
+      "methodologies": [
+        "systems-engineering",
+        "manufacturing-process",
+        "reliability-methods",
+        "risk-safety",
+        "optimization-simulation"
+      ],
+      "equations": [],
+      "status": "outline",
+      "path": null
+    },
+    {
+      "id": "automotive-manufacturing-quality",
+      "title": "Automotive manufacturing and quality",
+      "domain": "Automotive",
+      "methodologies": [
+        "systems-engineering",
+        "manufacturing-process",
+        "reliability-methods",
+        "risk-safety"
+      ],
+      "equations": [],
+      "status": "outline",
+      "path": null
+    },
+    {
+      "id": "automotive-powertrain-systems",
+      "title": "Automotive powertrain systems",
+      "domain": "Automotive",
+      "methodologies": [
+        "thermodynamic-cycles",
+        "conservation-laws",
+        "circuit-analysis",
+        "optimization-simulation"
+      ],
+      "equations": [
+        "eq.thermo.steady_energy_balance",
+        "eq.elec.electrical_power",
+        "eq.mech.newtons_second"
+      ],
+      "status": "outline",
+      "path": null
+    },
+    {
       "id": "bernoulli",
       "title": "Bernoulli equation",
       "domain": "Mechanical",
@@ -321,6 +444,67 @@ window.CODEX_MATRIX = {
       ],
       "status": "outline",
       "path": "articles/bernoulli.html"
+    },
+    {
+      "id": "biomaterials-device-materials",
+      "title": "Biomaterials and device materials",
+      "domain": "Biomedical",
+      "methodologies": [
+        "constitutive-relations",
+        "structural-mechanics",
+        "manufacturing-process",
+        "risk-safety",
+        "reliability-methods"
+      ],
+      "equations": [],
+      "status": "outline",
+      "path": null
+    },
+    {
+      "id": "biomechanics",
+      "title": "Biomechanics",
+      "domain": "Biomedical",
+      "methodologies": [
+        "structural-mechanics",
+        "conservation-laws",
+        "continuum-fields"
+      ],
+      "equations": [
+        "eq.mech.newtons_second"
+      ],
+      "status": "outline",
+      "path": null
+    },
+    {
+      "id": "biomedical-engineering-overview",
+      "title": "Biomedical engineering overview",
+      "domain": "Biomedical",
+      "methodologies": [
+        "systems-engineering",
+        "risk-safety",
+        "computational-workflow"
+      ],
+      "equations": [],
+      "status": "outline",
+      "path": null
+    },
+    {
+      "id": "biomedical-instrumentation",
+      "title": "Biomedical instrumentation",
+      "domain": "Biomedical",
+      "methodologies": [
+        "circuit-analysis",
+        "constitutive-relations",
+        "computational-workflow",
+        "risk-safety"
+      ],
+      "equations": [
+        "eq.elec.ohms_law",
+        "eq.elec.impedance",
+        "eq.elec.charge_current"
+      ],
+      "status": "outline",
+      "path": null
     },
     {
       "id": "calling-engineering-harness",
@@ -1216,6 +1400,24 @@ window.CODEX_MATRIX = {
       "path": null
     },
     {
+      "id": "physiological-fluid-mechanics",
+      "title": "Physiological fluid mechanics",
+      "domain": "Biomedical",
+      "methodologies": [
+        "continuum-fields",
+        "conservation-laws",
+        "transport-phenomena",
+        "dimensional-analysis"
+      ],
+      "equations": [
+        "eq.fluids.continuity",
+        "eq.fluids.laminar_friction",
+        "eq.fluids.reynolds_number_pipe"
+      ],
+      "status": "outline",
+      "path": null
+    },
+    {
       "id": "pid-control",
       "title": "PID control",
       "domain": "Controls",
@@ -1689,6 +1891,30 @@ window.CODEX_MATRIX = {
       "path": "articles/trigonometry.html"
     },
     {
+      "id": "turbofan-cycle-design-point",
+      "title": "Conceptual turbofan cycle and design point",
+      "domain": "Aerospace",
+      "methodologies": [
+        "thermodynamic-cycles",
+        "conservation-laws",
+        "property-models",
+        "dimensional-analysis",
+        "optimization-simulation",
+        "systems-engineering"
+      ],
+      "equations": [
+        "eq.aerospace.turbofan_bypass_ratio",
+        "eq.aerospace.turbofan_pressure_ratios",
+        "eq.aerospace.turbofan_net_thrust",
+        "eq.aerospace.turbofan_specific_thrust",
+        "eq.aerospace.turbofan_tsfc",
+        "eq.thermo.steady_energy_balance",
+        "eq.thermo.ideal_gas"
+      ],
+      "status": "outline",
+      "path": null
+    },
+    {
       "id": "two-phase-boiling-channel",
       "title": "Two-phase flow in heated channels",
       "domain": "Nuclear",
@@ -1708,6 +1934,64 @@ window.CODEX_MATRIX = {
       "domain": "Mathematics",
       "methodologies": [
         "calculus-foundations"
+      ],
+      "equations": [],
+      "status": "outline",
+      "path": null
+    },
+    {
+      "id": "vehicle-dynamics-chassis",
+      "title": "Vehicle dynamics and chassis",
+      "domain": "Automotive",
+      "methodologies": [
+        "conservation-laws",
+        "structural-mechanics",
+        "feedback-control",
+        "optimization-simulation"
+      ],
+      "equations": [
+        "eq.mech.newtons_second",
+        "eq.aerospace.drag_force"
+      ],
+      "status": "outline",
+      "path": null
+    },
+    {
+      "id": "vehicle-operation-maintenance",
+      "title": "Vehicle operation, maintenance, and field reliability",
+      "domain": "Automotive",
+      "methodologies": [
+        "reliability-methods",
+        "risk-safety",
+        "systems-engineering"
+      ],
+      "equations": [],
+      "status": "outline",
+      "path": null
+    },
+    {
+      "id": "vehicle-requirements-architecture",
+      "title": "Vehicle requirements and architecture",
+      "domain": "Automotive",
+      "methodologies": [
+        "systems-engineering",
+        "risk-safety",
+        "optimization-simulation"
+      ],
+      "equations": [],
+      "status": "outline",
+      "path": null
+    },
+    {
+      "id": "vehicle-validation-testing",
+      "title": "Vehicle validation and testing",
+      "domain": "Automotive",
+      "methodologies": [
+        "systems-engineering",
+        "risk-safety",
+        "reliability-methods",
+        "computational-workflow",
+        "feedback-control"
       ],
       "equations": [],
       "status": "outline",
@@ -1740,6 +2024,22 @@ window.CODEX_MATRIX = {
   ],
   "equations": [
     {
+      "id": "eq.aerospace.drag_force",
+      "name": "Aerodynamic drag force",
+      "domain": "Aerospace",
+      "methodologies": [
+        "dimensional-analysis",
+        "continuum-fields"
+      ],
+      "latex": "D = \\frac{1}{2}\\rho V^2 S C_D",
+      "harness_tools": [],
+      "related_topics": [
+        "aerodynamics-fundamentals",
+        "aircraft-performance",
+        "flight-mechanics-intro"
+      ]
+    },
+    {
       "id": "eq.aerospace.lift_force",
       "name": "Aerodynamic lift force",
       "domain": "Aerospace",
@@ -1766,6 +2066,81 @@ window.CODEX_MATRIX = {
       "related_topics": [
         "propulsion-intro",
         "aerospace-overview"
+      ]
+    },
+    {
+      "id": "eq.aerospace.turbofan_bypass_ratio",
+      "name": "Turbofan bypass ratio",
+      "domain": "Aerospace",
+      "methodologies": [
+        "thermodynamic-cycles",
+        "dimensional-analysis"
+      ],
+      "latex": "\\alpha = \\frac{\\dot{m}_{b}}{\\dot{m}_{c}}",
+      "harness_tools": [],
+      "related_topics": [
+        "turbofan-cycle-design-point",
+        "propulsion-intro"
+      ]
+    },
+    {
+      "id": "eq.aerospace.turbofan_net_thrust",
+      "name": "Separate-flow turbofan net thrust",
+      "domain": "Aerospace",
+      "methodologies": [
+        "conservation-laws",
+        "thermodynamic-cycles"
+      ],
+      "latex": "F_N = \\dot{m}_{9} V_{9} + \\dot{m}_{19} V_{19} - (\\dot{m}_{c} + \\dot{m}_{b}) V_0 + (p_9-p_0)A_9 + (p_{19}-p_0)A_{19}",
+      "harness_tools": [],
+      "related_topics": [
+        "turbofan-cycle-design-point",
+        "propulsion-intro"
+      ]
+    },
+    {
+      "id": "eq.aerospace.turbofan_pressure_ratios",
+      "name": "Turbofan fan and overall pressure ratios",
+      "domain": "Aerospace",
+      "methodologies": [
+        "thermodynamic-cycles",
+        "property-models"
+      ],
+      "latex": "\\pi_f = \\frac{p_{t,13}}{p_{t,2}}, \\qquad \\pi_{c,\\mathrm{overall}} = \\frac{p_{t,3}}{p_{t,2}}",
+      "harness_tools": [],
+      "related_topics": [
+        "turbofan-cycle-design-point",
+        "propulsion-intro"
+      ]
+    },
+    {
+      "id": "eq.aerospace.turbofan_specific_thrust",
+      "name": "Turbofan specific thrust",
+      "domain": "Aerospace",
+      "methodologies": [
+        "conservation-laws",
+        "dimensional-analysis"
+      ],
+      "latex": "F_s = \\frac{F_N}{\\dot{m}_0}",
+      "harness_tools": [],
+      "related_topics": [
+        "turbofan-cycle-design-point",
+        "aircraft-performance"
+      ]
+    },
+    {
+      "id": "eq.aerospace.turbofan_tsfc",
+      "name": "Turbofan thrust-specific fuel consumption",
+      "domain": "Aerospace",
+      "methodologies": [
+        "thermodynamic-cycles",
+        "dimensional-analysis"
+      ],
+      "latex": "\\mathrm{TSFC} = \\frac{\\dot{m}_{f}}{F_N}",
+      "harness_tools": [],
+      "related_topics": [
+        "turbofan-cycle-design-point",
+        "aircraft-performance"
       ]
     },
     {
@@ -2607,11 +2982,16 @@ window.CODEX_MATRIX = {
       "reliability-methods": 1
     },
     "Aerospace": {
-      "continuum-fields": 1,
-      "systems-engineering": 1,
-      "dimensional-analysis": 1,
-      "conservation-laws": 2,
-      "thermodynamic-cycles": 1
+      "continuum-fields": 2,
+      "dimensional-analysis": 4,
+      "transport-phenomena": 1,
+      "systems-engineering": 3,
+      "conservation-laws": 4,
+      "optimization-simulation": 2,
+      "feedback-control": 1,
+      "structural-mechanics": 1,
+      "thermodynamic-cycles": 2,
+      "property-models": 1
     },
     "Mechanical": {
       "dimensional-analysis": 2,
@@ -2640,6 +3020,33 @@ window.CODEX_MATRIX = {
       "nuclear-methods": 7,
       "lumped-dynamics": 2,
       "conservation-laws": 1
+    },
+    "Automotive": {
+      "systems-engineering": 6,
+      "manufacturing-process": 3,
+      "conservation-laws": 3,
+      "optimization-simulation": 5,
+      "reliability-methods": 4,
+      "risk-safety": 5,
+      "thermodynamic-cycles": 1,
+      "circuit-analysis": 1,
+      "structural-mechanics": 1,
+      "feedback-control": 2,
+      "computational-workflow": 1
+    },
+    "Biomedical": {
+      "constitutive-relations": 2,
+      "structural-mechanics": 2,
+      "manufacturing-process": 1,
+      "risk-safety": 3,
+      "reliability-methods": 1,
+      "conservation-laws": 2,
+      "continuum-fields": 2,
+      "systems-engineering": 1,
+      "computational-workflow": 2,
+      "circuit-analysis": 1,
+      "transport-phenomena": 1,
+      "dimensional-analysis": 1
     },
     "Coding": {
       "computational-workflow": 9,
@@ -2726,8 +3133,11 @@ window.CODEX_MATRIX = {
   },
   "equation_matrix": {
     "Aerospace": {
-      "dimensional-analysis": 1,
-      "conservation-laws": 2
+      "dimensional-analysis": 5,
+      "continuum-fields": 1,
+      "conservation-laws": 4,
+      "thermodynamic-cycles": 4,
+      "property-models": 1
     },
     "Chemical": {
       "conservation-laws": 3,

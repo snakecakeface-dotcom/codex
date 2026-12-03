@@ -19,7 +19,9 @@
     "Computational",
     "Aerospace",
     "Materials",
-    "Systems"
+    "Systems",
+    "Biomedical",
+    "Automotive"
   ],
   "methodologies": [
     "calculus-foundations",
@@ -61,11 +63,16 @@
       "reliability-methods": 1
     },
     "Aerospace": {
-      "continuum-fields": 1,
-      "systems-engineering": 1,
-      "dimensional-analysis": 1,
-      "conservation-laws": 2,
-      "thermodynamic-cycles": 1
+      "continuum-fields": 2,
+      "dimensional-analysis": 4,
+      "transport-phenomena": 1,
+      "systems-engineering": 3,
+      "conservation-laws": 4,
+      "optimization-simulation": 2,
+      "feedback-control": 1,
+      "structural-mechanics": 1,
+      "thermodynamic-cycles": 2,
+      "property-models": 1
     },
     "Mechanical": {
       "dimensional-analysis": 2,
@@ -94,6 +101,33 @@
       "nuclear-methods": 7,
       "lumped-dynamics": 2,
       "conservation-laws": 1
+    },
+    "Automotive": {
+      "systems-engineering": 6,
+      "manufacturing-process": 3,
+      "conservation-laws": 3,
+      "optimization-simulation": 5,
+      "reliability-methods": 4,
+      "risk-safety": 5,
+      "thermodynamic-cycles": 1,
+      "circuit-analysis": 1,
+      "structural-mechanics": 1,
+      "feedback-control": 2,
+      "computational-workflow": 1
+    },
+    "Biomedical": {
+      "constitutive-relations": 2,
+      "structural-mechanics": 2,
+      "manufacturing-process": 1,
+      "risk-safety": 3,
+      "reliability-methods": 1,
+      "conservation-laws": 2,
+      "continuum-fields": 2,
+      "systems-engineering": 1,
+      "computational-workflow": 2,
+      "circuit-analysis": 1,
+      "transport-phenomena": 1,
+      "dimensional-analysis": 1
     },
     "Coding": {
       "computational-workflow": 9,
@@ -180,8 +214,11 @@
   },
   "equations": {
     "Aerospace": {
-      "dimensional-analysis": 1,
-      "conservation-laws": 2
+      "dimensional-analysis": 5,
+      "continuum-fields": 1,
+      "conservation-laws": 4,
+      "thermodynamic-cycles": 4,
+      "property-models": 1
     },
     "Chemical": {
       "conservation-laws": 3,

@@ -1,0 +1,31 @@
+id: eq.aerospace.turbofan_bypass_ratio
+name: Turbofan bypass ratio
+domain: Aerospace
+blurb: Ratio of bypass-stream air mass flow to core-stream air mass flow.
+latex: '\alpha = \frac{\dot{m}_{b}}{\dot{m}_{c}}'
+symbols:
+- symbol: \alpha
+  meaning: Turbofan bypass ratio
+  si_unit: '1'
+- symbol: \dot{m}_{b}
+  meaning: Bypass air mass flow rate
+  si_unit: kg/s
+- symbol: \dot{m}_{c}
+  meaning: Core air mass flow rate upstream of fuel addition
+  si_unit: kg/s
+assumptions:
+- Both mass flow rates refer to the same steady operating point
+- Bypass ratio is defined using air flow, not core exhaust flow including fuel
+citations:
+- cite.aerospace-nasa-turbofan
+related_topics:
+- turbofan-cycle-design-point
+- propulsion-intro
+canonical: true
+methodologies:
+- thermodynamic-cycles
+- dimensional-analysis
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Checked against NASA Glenn's bypass-to-core air-flow definition.

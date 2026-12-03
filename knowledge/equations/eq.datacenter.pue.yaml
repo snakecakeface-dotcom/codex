@@ -1,0 +1,26 @@
+id: eq.datacenter.pue
+name: Data-center power usage effectiveness
+domain: Data Centers
+latex: \mathrm{PUE}=\frac{E_{\mathrm{facility}}}{E_{\mathrm{IT}}}
+blurb: Ratio of total facility energy to IT equipment energy over the same measurement boundary and period.
+symbols:
+- symbol: E_{\mathrm{facility}}
+  meaning: Total energy consumed within the defined data-center facility boundary
+  si_unit: J
+- symbol: E_{\mathrm{IT}}
+  meaning: Energy consumed by IT equipment within the matching boundary and period
+  si_unit: J
+assumptions:
+- Facility and IT energy use cover the same time interval and consistently defined measurement boundary
+- PUE is an infrastructure efficiency metric, not a measure of useful compute output or total sustainability
+citations:
+- cite.datacenter.doe-design-guide
+related_topics:
+- data-center-thermal-loads-and-metrics
+methodologies:
+- conservation-laws
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Energy ratio using aligned measurement periods and boundaries.
+canonical: true

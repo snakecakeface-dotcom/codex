@@ -1,0 +1,38 @@
+id: eq.aerospace.turbofan_pressure_ratios
+name: Turbofan fan and overall pressure ratios
+domain: Aerospace
+blurb: Total-pressure ratios used to state a turbofan cycle design point with explicit station locations.
+latex: '\pi_f = \frac{p_{t,13}}{p_{t,2}}, \qquad \pi_{c,\mathrm{overall}} = \frac{p_{t,3}}{p_{t,2}}'
+symbols:
+- symbol: \pi_f
+  meaning: Fan total-pressure ratio from fan face to fan exit
+  si_unit: '1'
+- symbol: \pi_{c,\mathrm{overall}}
+  meaning: Overall core-path total-pressure ratio from fan face to core compressor exit
+  si_unit: '1'
+- symbol: p_{t,2}
+  meaning: Total pressure at the fan face after inlet recovery
+  si_unit: Pa
+- symbol: p_{t,13}
+  meaning: Total pressure at the fan exit
+  si_unit: Pa
+- symbol: p_{t,3}
+  meaning: Total pressure at the core compressor exit before the combustor
+  si_unit: Pa
+assumptions:
+- Station 2 denotes fan face, 13 fan exit, and 3 core compressor exit in this topic's convention
+- Total-pressure locations and conventions are stated consistently in component maps and cycle data
+- The overall core-path ratio includes fan and core compression; it is not the core-compressor-only ratio
+citations:
+- cite.aerospace-nasa-turbofan-cycle-analysis
+related_topics:
+- turbofan-cycle-design-point
+- propulsion-intro
+canonical: true
+methodologies:
+- thermodynamic-cycles
+- property-models
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Station locations are explicit; ratio convention follows the selected cycle-analysis stations.

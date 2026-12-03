@@ -52,7 +52,7 @@ domains:
     blurb: Modeling, simulation, CFD/FEA workflows, and HPC practice.
     order: 16
   - id: Aerospace
-    blurb: Flight mechanics, propulsion, aerostructures, and avionics.
+    blurb: Aeronautics and astronautics, including flight mechanics, propulsion, and aerostructures.
     order: 17
   - id: Materials
     blurb: Structure–property links, selection, and failure of materials.
@@ -60,3 +60,12 @@ domains:
   - id: Systems
     blurb: Requirements, architecture, integration, and V&V of systems.
     order: 19
+  - id: Biomedical
+    blurb: Engineering methods for medical devices, biomechanics, physiological systems, and biomaterials.
+    order: 20
+  - id: Automotive
+    blurb: Vehicle requirements, design, production, validation, operation, and circularity.
+    order: 21
+  - id: Data Centers
+    blurb: Compute infrastructure, cooling, energy reuse, resilience, and facility economics.
+    order: 22

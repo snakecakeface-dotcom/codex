@@ -1,11 +1,11 @@
 {
   "name": "codex-knowledge-pack",
   "version": 2,
-  "generated_at": "2026-12-03T17:12:49Z",
+  "generated_at": "2026-12-03T18:23:30Z",
   "counts": {
-    "topics": 118,
-    "equations": 57,
-    "citations": 115,
+    "topics": 135,
+    "equations": 63,
+    "citations": 138,
     "concepts": 3,
     "methodologies": 23
   },
