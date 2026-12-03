@@ -1,0 +1,28 @@
+id: eq.math.buckingham_pi
+name: Buckingham Pi theorem group count
+domain: Mathematics
+blurb: The number of independent dimensionless groups equals the number of variables minus the rank of their dimensional matrix.
+latex: k = n - r
+symbols:
+- symbol: k
+  meaning: Number of independent dimensionless groups
+  si_unit: "1"
+- symbol: n
+  meaning: Number of dimensional variables in the relation
+  si_unit: "1"
+- symbol: r
+  meaning: Rank of the dimensional matrix, equivalently the number of independent base dimensions represented
+  si_unit: "1"
+assumptions:
+- The relation includes all relevant dimensional variables.
+- Dimensional dependencies are represented by a dimension matrix of rank r.
+- The physical relation is dimensionally homogeneous.
+citations:
+- cite.topic-dimensional-analysis-nasa
+related_topics:
+- dimensional-analysis
+methodologies:
+- dimensional-analysis
+canonical: true
+lifecycle:
+  status: draft

@@ -1,0 +1,5 @@
+id: cite.topic-jsonschema-guide
+title: JSON Schema — Creating your first schema
+url: https://json-schema.org/learn/getting-started-step-by-step
+kind: docs
+note: Official guide to describing and validating JSON instances.

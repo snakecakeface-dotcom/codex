@@ -1,0 +1,31 @@
+id: eq.heat.lmtd
+name: Log-mean temperature difference
+domain: Chemical
+blurb: Effective mean terminal temperature difference for exchanger analysis.
+latex: \Delta T_{lm}=\frac{\Delta T_1-\Delta T_2}{\ln(\Delta T_1/\Delta T_2)}
+symbols:
+- symbol: \Delta T_{lm}
+  meaning: Log-mean temperature difference
+  si_unit: K
+- symbol: \Delta T_1
+  meaning: Positive terminal temperature difference at end 1
+  si_unit: K
+- symbol: \Delta T_2
+  meaning: Positive terminal temperature difference at end 2
+  si_unit: K
+assumptions:
+- Steady operation with terminal differences of the same sign
+- Heat-capacity rates and overall heat-transfer coefficient are approximately constant along the exchanger
+- Correct terminal differences are assigned for the flow arrangement
+citations:
+- cite.mechchem-doe-exchangers
+related_topics:
+- heat-exchangers-lmtd
+- effectiveness-ntu
+methodologies:
+- transport-phenomena
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Defined by integrating local transfer under standard exchanger assumptions.
+canonical: true

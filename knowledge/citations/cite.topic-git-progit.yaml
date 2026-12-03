@@ -1,0 +1,5 @@
+id: cite.topic-git-progit
+title: Pro Git, second edition
+url: https://git-scm.com/book/en/v2
+kind: textbook
+note: Officially hosted book covering repositories, staging, commits, branches, and remotes.

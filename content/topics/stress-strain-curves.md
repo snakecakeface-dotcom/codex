@@ -2,7 +2,7 @@
 id: stress-strain-curves
 title: Stress–strain curves
 domain: Materials
-status: stub
+status: outline
 blurb: Elastic modulus, yield, ultimate strength, and toughness from tests.
 tags:
 - mechanics
@@ -13,19 +13,18 @@ methodologies:
 requires:
 - materials-overview
 - strength-of-materials
-sources:
-- title: Wikipedia — Stress–strain curve
-  url: https://en.wikipedia.org/wiki/Stress%E2%80%93strain_curve
-  note: Survey
-- title: Wikipedia — Young's modulus
-  url: https://en.wikipedia.org/wiki/Young%27s_modulus
-  note: Elastic modulus
+citations:
+- cite.civilmaterials.nist_materials_design
 ---
 
 # Stress–strain curves
 
-Elastic modulus, yield, ultimate strength, and toughness from tests.
+A stress–strain curve records a material’s response during a controlled mechanical test. In tension, force and extension are converted to engineering stress and strain using original area and gauge length. The initial approximately linear portion supports an elastic modulus estimate; its slope describes stiffness, not strength.
 
-Add `equations:` ids from `knowledge/equations/` as this topic deepens.
+Beyond the elastic range, many ductile metals deform plastically. Yield strength marks a specified onset criterion for permanent deformation, often using an offset convention when there is no sharp yield point. Ultimate tensile strength is the maximum engineering stress reached; after necking, engineering stress can fall even as local true stress rises. The area under a curve up to fracture relates to energy absorbed per unit volume, but toughness comparisons depend on specimen, rate, temperature, and test protocol.
 
-Narrative HTML under `web/articles/` remains the current rendered outline; this Markdown file is the structural source for the topic graph and AI index.
+**Checkable example.** If an initial straight portion rises by 100 MPa over a strain increase of 0.0005, the slope is 200 GPa. Confirm the points lie in the linear elastic region and strain is dimensionless before calling this modulus.
+
+## Limits
+
+Curves depend on test direction, geometry, preparation, temperature, strain rate, and material condition. A small coupon does not guarantee component performance. See [Strength of materials](topic.html?id=strength-of-materials) and [Materials selection intro](topic.html?id=materials-selection-intro).

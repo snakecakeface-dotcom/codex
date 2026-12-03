@@ -1,0 +1,30 @@
+id: eq.elec.electrical_power
+name: Instantaneous electrical power
+latex: p = vi
+domain: Electrical
+blurb: Under the passive sign convention, voltage-current product is power absorbed by a circuit element.
+symbols:
+  - symbol: p
+    meaning: Instantaneous power absorbed
+    si_unit: W
+  - symbol: v
+    meaning: Voltage across the element, positive at the terminal where reference current enters
+    si_unit: V
+  - symbol: i
+    meaning: Reference current entering the positive-voltage terminal
+    si_unit: A
+assumptions:
+  - Lumped-element voltage and current use the passive sign convention.
+methodologies:
+  - circuit-analysis
+  - conservation-laws
+citations:
+- cite.electrical-aac-power
+related_topics:
+  - electrical-power
+  - charge-current-voltage
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Instantaneous form; average AC power requires averaging over a cycle and cannot generally use RMS magnitudes without power factor.

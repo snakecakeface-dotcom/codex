@@ -1,0 +1,28 @@
+id: eq.fluids.laminar_friction
+name: Laminar circular-pipe Darcy friction factor
+domain: Mechanical
+latex: f_D=\frac{64}{\mathrm{Re}_D}
+blurb: Fully developed laminar flow Darcy friction factor for a circular pipe.
+symbols:
+- symbol: f_D
+  meaning: Darcy friction factor
+  si_unit: '1'
+- symbol: \mathrm{Re}_D
+  meaning: Reynolds number based on pipe diameter
+  si_unit: '1'
+assumptions:
+- Steady, fully developed laminar flow in a circular pipe
+- Newtonian fluid with constant properties
+citations:
+- cite.mechchem-doe-head-loss
+- cite.mechchem-doe-flow-regimes
+related_topics:
+- friction-factor
+- darcy-weisbach
+methodologies:
+- dimensionless-correlations
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Poiseuille-flow result using Darcy, not Fanning, friction factor.
+canonical: true

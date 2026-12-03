@@ -227,8 +227,11 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "circuit-analysis"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.elec.capacitor_constitutive",
+        "eq.elec.inductor_constitutive"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -240,7 +243,7 @@ window.CODEX_MATRIX = {
         "constitutive-relations"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -251,8 +254,11 @@ window.CODEX_MATRIX = {
         "continuum-fields",
         "systems-engineering"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.aerospace.lift_force",
+        "eq.aerospace.rocket_thrust"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -262,8 +268,10 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "dimensional-analysis"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.mechanical.pump_affinity"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -275,7 +283,7 @@ window.CODEX_MATRIX = {
         "continuum-fields"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -297,7 +305,7 @@ window.CODEX_MATRIX = {
         "nuclear-methods"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -322,7 +330,7 @@ window.CODEX_MATRIX = {
         "computational-workflow"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -330,10 +338,14 @@ window.CODEX_MATRIX = {
       "title": "Capacitors and inductors",
       "domain": "Electrical",
       "methodologies": [
-        "circuit-analysis"
+        "circuit-analysis",
+        "constitutive-relations"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.elec.capacitor_constitutive",
+        "eq.elec.inductor_constitutive"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -344,8 +356,10 @@ window.CODEX_MATRIX = {
         "optimization-simulation",
         "transport-phenomena"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.fluids.reynolds_number_pipe"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -353,10 +367,14 @@ window.CODEX_MATRIX = {
       "title": "Charge, current, and voltage",
       "domain": "Electrical",
       "methodologies": [
-        "circuit-analysis"
+        "circuit-analysis",
+        "conservation-laws"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.elec.charge_current",
+        "eq.elec.ohms_law"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -368,7 +386,7 @@ window.CODEX_MATRIX = {
         "systems-engineering"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -390,8 +408,12 @@ window.CODEX_MATRIX = {
         "continuum-fields",
         "transport-phenomena"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.fluids.continuity",
+        "eq.thermo.ideal_gas",
+        "eq.fluids.mach_number"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -403,7 +425,7 @@ window.CODEX_MATRIX = {
         "numerical-approximation"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -413,8 +435,10 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "conservation-laws"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.fluids.continuity"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -425,8 +449,10 @@ window.CODEX_MATRIX = {
         "continuum-fields",
         "transport-phenomena"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.fluids.reynolds_number_pipe"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -452,8 +478,10 @@ window.CODEX_MATRIX = {
         "continuum-fields",
         "transport-phenomena"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.heat.convection_newton"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -463,8 +491,10 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "nuclear-methods"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.nuclear.effective_multiplication"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -486,10 +516,13 @@ window.CODEX_MATRIX = {
       "title": "Decay heat (intro)",
       "domain": "Nuclear",
       "methodologies": [
-        "lumped-dynamics"
+        "lumped-dynamics",
+        "nuclear-methods"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.nuclear.exponential_decay"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -512,8 +545,10 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "dimensional-analysis"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.math.buckingham_pi"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -525,7 +560,7 @@ window.CODEX_MATRIX = {
         "property-models"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -535,8 +570,11 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "transport-phenomena"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.heat.ntu",
+        "eq.heat.effectiveness"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -557,10 +595,14 @@ window.CODEX_MATRIX = {
       "title": "Electrical power and energy",
       "domain": "Electrical",
       "methodologies": [
-        "circuit-analysis"
+        "circuit-analysis",
+        "conservation-laws"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.elec.electrical_power",
+        "eq.elec.ohms_law"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -571,8 +613,11 @@ window.CODEX_MATRIX = {
         "feedback-control",
         "computational-workflow"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.controls.pid_controller",
+        "eq.controls.first_order_plant"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -582,8 +627,10 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "conservation-laws"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.thermo.steady_energy_balance"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -595,7 +642,7 @@ window.CODEX_MATRIX = {
         "systems-engineering"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -607,7 +654,7 @@ window.CODEX_MATRIX = {
         "systems-engineering"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -619,7 +666,7 @@ window.CODEX_MATRIX = {
         "conservation-laws"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -630,7 +677,7 @@ window.CODEX_MATRIX = {
         "reliability-methods"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -642,7 +689,7 @@ window.CODEX_MATRIX = {
         "risk-safety"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -654,7 +701,7 @@ window.CODEX_MATRIX = {
         "continuum-fields"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -665,8 +712,12 @@ window.CODEX_MATRIX = {
         "continuum-fields",
         "transport-phenomena"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.chemical.fick_first_law",
+        "eq.chemical.fick_second_law",
+        "eq.chemical.mass_balance"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -676,8 +727,12 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "conservation-laws"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.thermo.steady_energy_balance",
+        "eq.thermo.closed_first_law",
+        "eq.thermo.ideal_gas"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -690,7 +745,7 @@ window.CODEX_MATRIX = {
       "equations": [
         "eq.nuclear.mass_energy"
       ],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -701,8 +756,11 @@ window.CODEX_MATRIX = {
         "dimensional-analysis",
         "conservation-laws"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.aerospace.lift_force",
+        "eq.fluids.reynolds_number_pipe"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -728,7 +786,7 @@ window.CODEX_MATRIX = {
         "calculus-foundations"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -738,8 +796,12 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "dimensionless-correlations"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.fluids.laminar_friction",
+        "eq.fluids.reynolds_number_pipe",
+        "eq.fluids.darcy_weisbach_pressure"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -762,7 +824,7 @@ window.CODEX_MATRIX = {
         "feedback-control"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -784,7 +846,7 @@ window.CODEX_MATRIX = {
         "computational-workflow"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -795,7 +857,7 @@ window.CODEX_MATRIX = {
         "risk-safety"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -805,8 +867,12 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "transport-phenomena"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.heat.exchanger_duty",
+        "eq.heat.lmtd",
+        "eq.heat.convection_newton"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -816,8 +882,10 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "transport-phenomena"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.fluids.hydrostatic_pressure"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -825,12 +893,13 @@ window.CODEX_MATRIX = {
       "title": "Ideal gas model",
       "domain": "Mechanical",
       "methodologies": [
-        "constitutive-relations"
+        "constitutive-relations",
+        "property-models"
       ],
       "equations": [
         "eq.thermo.ideal_gas"
       ],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -840,8 +909,12 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "circuit-analysis"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.elec.impedance",
+        "eq.elec.capacitor_constitutive",
+        "eq.elec.inductor_constitutive"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -865,7 +938,7 @@ window.CODEX_MATRIX = {
         "computational-workflow"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -876,7 +949,7 @@ window.CODEX_MATRIX = {
         "computational-workflow"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -884,10 +957,14 @@ window.CODEX_MATRIX = {
       "title": "Kirchhoff’s laws",
       "domain": "Electrical",
       "methodologies": [
-        "circuit-analysis"
+        "circuit-analysis",
+        "conservation-laws"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.elec.kcl",
+        "eq.elec.kvl"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -923,7 +1000,7 @@ window.CODEX_MATRIX = {
         "systems-engineering"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -933,8 +1010,11 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "conservation-laws"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.chemical.mass_balance",
+        "eq.fluids.continuity"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -946,7 +1026,7 @@ window.CODEX_MATRIX = {
         "property-models"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -958,7 +1038,7 @@ window.CODEX_MATRIX = {
         "optimization-simulation"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -969,7 +1049,7 @@ window.CODEX_MATRIX = {
         "computational-workflow"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -982,7 +1062,7 @@ window.CODEX_MATRIX = {
         "systems-engineering"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -992,8 +1072,11 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "dimensionless-correlations"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.fluids.minor_loss",
+        "eq.fluids.darcy_weisbach_pressure"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1005,7 +1088,7 @@ window.CODEX_MATRIX = {
         "computational-workflow"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1027,7 +1110,7 @@ window.CODEX_MATRIX = {
         "nuclear-methods"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1049,7 +1132,7 @@ window.CODEX_MATRIX = {
         "linear-algebra-methods"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1060,8 +1143,11 @@ window.CODEX_MATRIX = {
         "dimensional-analysis",
         "dimensionless-correlations"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.heat.nusselt_definition",
+        "eq.fluids.reynolds_number_pipe"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1085,8 +1171,11 @@ window.CODEX_MATRIX = {
         "transport-phenomena",
         "dimensional-analysis"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.fluids.bernoulli",
+        "eq.fluids.reynolds_number_pipe"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1111,7 +1200,7 @@ window.CODEX_MATRIX = {
         "lumped-dynamics"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1123,7 +1212,7 @@ window.CODEX_MATRIX = {
         "thermodynamic-cycles"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1150,7 +1239,7 @@ window.CODEX_MATRIX = {
         "computational-workflow"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1162,7 +1251,7 @@ window.CODEX_MATRIX = {
         "systems-engineering"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1173,7 +1262,7 @@ window.CODEX_MATRIX = {
         "calculus-foundations"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1185,7 +1274,7 @@ window.CODEX_MATRIX = {
         "reliability-methods"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1197,7 +1286,7 @@ window.CODEX_MATRIX = {
         "conservation-laws"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1208,8 +1297,11 @@ window.CODEX_MATRIX = {
         "thermodynamic-cycles",
         "conservation-laws"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.aerospace.rocket_thrust",
+        "eq.thermo.ideal_gas"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1221,7 +1313,7 @@ window.CODEX_MATRIX = {
         "transport-phenomena"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1232,7 +1324,7 @@ window.CODEX_MATRIX = {
         "computational-workflow"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1244,7 +1336,7 @@ window.CODEX_MATRIX = {
         "computational-workflow"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1255,8 +1347,10 @@ window.CODEX_MATRIX = {
         "continuum-fields",
         "transport-phenomena"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.heat.radiation_exchange"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1264,12 +1358,13 @@ window.CODEX_MATRIX = {
       "title": "Radioactivity and decay",
       "domain": "Nuclear",
       "methodologies": [
-        "lumped-dynamics"
+        "lumped-dynamics",
+        "conservation-laws"
       ],
       "equations": [
         "eq.nuclear.exponential_decay"
       ],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1279,8 +1374,11 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "thermodynamic-cycles"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.thermo.steady_energy_balance",
+        "eq.thermo.entropy_balance"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1288,10 +1386,15 @@ window.CODEX_MATRIX = {
       "title": "RC and RL transients",
       "domain": "Electrical",
       "methodologies": [
-        "lumped-dynamics"
+        "lumped-dynamics",
+        "circuit-analysis"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.elec.capacitor_constitutive",
+        "eq.elec.inductor_constitutive",
+        "eq.elec.first_order_time_constants"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1299,10 +1402,13 @@ window.CODEX_MATRIX = {
       "title": "Reaction stoichiometry",
       "domain": "Chemical",
       "methodologies": [
-        "transport-phenomena"
+        "conservation-laws"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.chem.reaction_extent",
+        "eq.chem.percent_yield"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1314,7 +1420,7 @@ window.CODEX_MATRIX = {
         "risk-safety"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1326,7 +1432,7 @@ window.CODEX_MATRIX = {
         "property-models"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1337,7 +1443,7 @@ window.CODEX_MATRIX = {
         "systems-engineering"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1361,8 +1467,12 @@ window.CODEX_MATRIX = {
         "lumped-dynamics",
         "conservation-laws"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.robotics.manipulator_dynamics",
+        "eq.mech.newtons_second",
+        "eq.mech.kinetic_energy"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1372,8 +1482,10 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "linear-algebra-methods"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.robotics.homogeneous_transform"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1385,7 +1497,7 @@ window.CODEX_MATRIX = {
         "linear-algebra-methods"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1393,10 +1505,13 @@ window.CODEX_MATRIX = {
       "title": "Second law & entropy",
       "domain": "Mechanical",
       "methodologies": [
-        "conservation-laws"
+        "conservation-laws",
+        "thermodynamic-cycles"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.thermo.entropy_balance"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1408,7 +1523,7 @@ window.CODEX_MATRIX = {
         "circuit-analysis"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1416,10 +1531,14 @@ window.CODEX_MATRIX = {
       "title": "Series and parallel resistors",
       "domain": "Electrical",
       "methodologies": [
-        "network-analogy"
+        "network-analogy",
+        "circuit-analysis"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.elec.resistor_combinations",
+        "eq.elec.ohms_law"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1431,7 +1550,7 @@ window.CODEX_MATRIX = {
         "dimensional-analysis"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1458,7 +1577,7 @@ window.CODEX_MATRIX = {
         "conservation-laws"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1470,7 +1589,7 @@ window.CODEX_MATRIX = {
         "property-models"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1482,7 +1601,7 @@ window.CODEX_MATRIX = {
         "constitutive-relations"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1494,7 +1613,7 @@ window.CODEX_MATRIX = {
         "structural-mechanics"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1505,7 +1624,7 @@ window.CODEX_MATRIX = {
         "computational-workflow"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1516,7 +1635,7 @@ window.CODEX_MATRIX = {
         "systems-engineering"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1527,7 +1646,7 @@ window.CODEX_MATRIX = {
         "numerical-approximation"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1576,8 +1695,11 @@ window.CODEX_MATRIX = {
       "methodologies": [
         "nuclear-methods"
       ],
-      "equations": [],
-      "status": "stub",
+      "equations": [
+        "eq.chemical.mass_balance",
+        "eq.thermo.steady_energy_balance"
+      ],
+      "status": "outline",
       "path": null
     },
     {
@@ -1588,7 +1710,7 @@ window.CODEX_MATRIX = {
         "calculus-foundations"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1600,7 +1722,7 @@ window.CODEX_MATRIX = {
         "computational-workflow"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     },
     {
@@ -1612,11 +1734,109 @@ window.CODEX_MATRIX = {
         "conservation-laws"
       ],
       "equations": [],
-      "status": "stub",
+      "status": "outline",
       "path": null
     }
   ],
   "equations": [
+    {
+      "id": "eq.aerospace.lift_force",
+      "name": "Aerodynamic lift force",
+      "domain": "Aerospace",
+      "methodologies": [
+        "dimensional-analysis",
+        "conservation-laws"
+      ],
+      "latex": "L = \\frac{1}{2}\\rho V^2 S C_L",
+      "harness_tools": [],
+      "related_topics": [
+        "flight-mechanics-intro",
+        "aerospace-overview"
+      ]
+    },
+    {
+      "id": "eq.aerospace.rocket_thrust",
+      "name": "Rocket thrust with exit-pressure correction",
+      "domain": "Aerospace",
+      "methodologies": [
+        "conservation-laws"
+      ],
+      "latex": "F = \\dot{m} V_e + (p_e - p_a) A_e",
+      "harness_tools": [],
+      "related_topics": [
+        "propulsion-intro",
+        "aerospace-overview"
+      ]
+    },
+    {
+      "id": "eq.chem.percent_yield",
+      "name": "Percent reaction yield",
+      "domain": "Chemical",
+      "methodologies": [
+        "conservation-laws"
+      ],
+      "latex": "Y_{\\%} = 100 \\frac{n_{\\mathrm{actual}}}{n_{\\mathrm{theoretical}}}",
+      "harness_tools": [],
+      "related_topics": [
+        "reaction-stoichiometry"
+      ]
+    },
+    {
+      "id": "eq.chem.reaction_extent",
+      "name": "Species amount from reaction extent",
+      "domain": "Chemical",
+      "methodologies": [
+        "conservation-laws"
+      ],
+      "latex": "n_i = n_{i,0} + \\nu_i \\xi",
+      "harness_tools": [],
+      "related_topics": [
+        "reaction-stoichiometry",
+        "mass-balances"
+      ]
+    },
+    {
+      "id": "eq.chemical.fick_first_law",
+      "name": "Fick's first law",
+      "domain": "Chemical",
+      "methodologies": [
+        "transport-phenomena"
+      ],
+      "latex": "\\mathbf{j}_A=-\\rho D_{AB}\\nabla w_A",
+      "harness_tools": [],
+      "related_topics": [
+        "fick-diffusion",
+        "mass-balances"
+      ]
+    },
+    {
+      "id": "eq.chemical.fick_second_law",
+      "name": "Fick's second law",
+      "domain": "Chemical",
+      "methodologies": [
+        "transport-phenomena"
+      ],
+      "latex": "\\frac{\\partial w_A}{\\partial t}=D_{AB}\\nabla^2w_A",
+      "harness_tools": [],
+      "related_topics": [
+        "fick-diffusion",
+        "mass-balances"
+      ]
+    },
+    {
+      "id": "eq.chemical.mass_balance",
+      "name": "General mass balance",
+      "domain": "Chemical",
+      "methodologies": [
+        "conservation-laws"
+      ],
+      "latex": "\\frac{dM}{dt}=\\sum \\dot{m}_{in}-\\sum \\dot{m}_{out}+\\dot{m}_{gen}-\\dot{m}_{cons}",
+      "harness_tools": [],
+      "related_topics": [
+        "mass-balances",
+        "energy-balances-process"
+      ]
+    },
     {
       "id": "eq.controls.first_order_plant",
       "name": "First-order linear plant",
@@ -1695,6 +1915,126 @@ window.CODEX_MATRIX = {
       ]
     },
     {
+      "id": "eq.elec.capacitor_constitutive",
+      "name": "Ideal capacitor current-voltage relation",
+      "domain": "Electrical",
+      "methodologies": [
+        "constitutive-relations",
+        "circuit-analysis"
+      ],
+      "latex": "i_C = C\\frac{dv_C}{dt}",
+      "harness_tools": [],
+      "related_topics": [
+        "capacitors-inductors",
+        "rc-rl-transients",
+        "impedance"
+      ]
+    },
+    {
+      "id": "eq.elec.charge_current",
+      "name": "Current as charge flow rate",
+      "domain": "Electrical",
+      "methodologies": [
+        "conservation-laws",
+        "circuit-analysis"
+      ],
+      "latex": "i = \\frac{dq}{dt}",
+      "harness_tools": [],
+      "related_topics": [
+        "charge-current-voltage"
+      ]
+    },
+    {
+      "id": "eq.elec.electrical_power",
+      "name": "Instantaneous electrical power",
+      "domain": "Electrical",
+      "methodologies": [
+        "circuit-analysis",
+        "conservation-laws"
+      ],
+      "latex": "p = vi",
+      "harness_tools": [],
+      "related_topics": [
+        "electrical-power",
+        "charge-current-voltage"
+      ]
+    },
+    {
+      "id": "eq.elec.first_order_time_constants",
+      "name": "First-order RC and RL time constants",
+      "domain": "Electrical",
+      "methodologies": [
+        "lumped-dynamics",
+        "circuit-analysis"
+      ],
+      "latex": "\\tau_{RC}=R_{\\mathrm{th}}C,\\quad \\tau_{RL}=\\frac{L}{R_{\\mathrm{th}}}",
+      "harness_tools": [],
+      "related_topics": [
+        "rc-rl-transients",
+        "capacitors-inductors"
+      ]
+    },
+    {
+      "id": "eq.elec.impedance",
+      "name": "Phasor Ohm law",
+      "domain": "Electrical",
+      "methodologies": [
+        "circuit-analysis"
+      ],
+      "latex": "\\tilde{V}=Z\\tilde{I}",
+      "harness_tools": [],
+      "related_topics": [
+        "impedance",
+        "ac-phasors"
+      ]
+    },
+    {
+      "id": "eq.elec.inductor_constitutive",
+      "name": "Ideal inductor voltage-current relation",
+      "domain": "Electrical",
+      "methodologies": [
+        "constitutive-relations",
+        "circuit-analysis"
+      ],
+      "latex": "v_L = L\\frac{di_L}{dt}",
+      "harness_tools": [],
+      "related_topics": [
+        "capacitors-inductors",
+        "rc-rl-transients",
+        "impedance"
+      ]
+    },
+    {
+      "id": "eq.elec.kcl",
+      "name": "Kirchhoff current law",
+      "domain": "Electrical",
+      "methodologies": [
+        "conservation-laws",
+        "circuit-analysis"
+      ],
+      "latex": "\\sum_k i_k = 0",
+      "harness_tools": [],
+      "related_topics": [
+        "kirchhoff-laws",
+        "series-parallel-resistors"
+      ]
+    },
+    {
+      "id": "eq.elec.kvl",
+      "name": "Kirchhoff voltage law",
+      "domain": "Electrical",
+      "methodologies": [
+        "conservation-laws",
+        "circuit-analysis"
+      ],
+      "latex": "\\sum_k v_k = 0",
+      "harness_tools": [],
+      "related_topics": [
+        "kirchhoff-laws",
+        "series-parallel-resistors"
+      ]
+    },
+    {
       "id": "eq.elec.ohms_law",
       "name": "Ohm’s law",
       "domain": "Electrical",
@@ -1712,6 +2052,21 @@ window.CODEX_MATRIX = {
       ]
     },
     {
+      "id": "eq.elec.resistor_combinations",
+      "name": "Series and parallel equivalent resistance",
+      "domain": "Electrical",
+      "methodologies": [
+        "network-analogy",
+        "circuit-analysis"
+      ],
+      "latex": "R_{\\mathrm{series}}=\\sum_k R_k,\\quad \\frac{1}{R_{\\mathrm{parallel}}}=\\sum_k\\frac{1}{R_k}",
+      "harness_tools": [],
+      "related_topics": [
+        "series-parallel-resistors",
+        "kirchhoff-laws"
+      ]
+    },
+    {
       "id": "eq.fluids.bernoulli",
       "name": "Bernoulli equation (incompressible, steady)",
       "domain": "Mechanical",
@@ -1726,6 +2081,20 @@ window.CODEX_MATRIX = {
         "bernoulli",
         "continuity-equation",
         "hydrostatics"
+      ]
+    },
+    {
+      "id": "eq.fluids.continuity",
+      "name": "Steady-flow continuity",
+      "domain": "Mechanical",
+      "methodologies": [
+        "conservation-laws"
+      ],
+      "latex": "\\sum_{in}\\rho A V = \\sum_{out}\\rho A V",
+      "harness_tools": [],
+      "related_topics": [
+        "continuity-equation",
+        "compressible-flow-intro"
       ]
     },
     {
@@ -1748,6 +2117,64 @@ window.CODEX_MATRIX = {
       ]
     },
     {
+      "id": "eq.fluids.hydrostatic_pressure",
+      "name": "Hydrostatic pressure variation",
+      "domain": "Mechanical",
+      "methodologies": [
+        "conservation-laws"
+      ],
+      "latex": "p_2-p_1=\\rho g(z_1-z_2)",
+      "harness_tools": [],
+      "related_topics": [
+        "hydrostatics",
+        "continuum-and-properties"
+      ]
+    },
+    {
+      "id": "eq.fluids.laminar_friction",
+      "name": "Laminar circular-pipe Darcy friction factor",
+      "domain": "Mechanical",
+      "methodologies": [
+        "dimensionless-correlations"
+      ],
+      "latex": "f_D=\\frac{64}{\\mathrm{Re}_D}",
+      "harness_tools": [],
+      "related_topics": [
+        "friction-factor",
+        "darcy-weisbach"
+      ]
+    },
+    {
+      "id": "eq.fluids.mach_number",
+      "name": "Mach number",
+      "domain": "Mechanical",
+      "methodologies": [
+        "continuum-fields",
+        "transport-phenomena"
+      ],
+      "latex": "M=\\frac{V}{a}",
+      "harness_tools": [],
+      "related_topics": [
+        "compressible-flow-intro",
+        "ideal-gas"
+      ]
+    },
+    {
+      "id": "eq.fluids.minor_loss",
+      "name": "Fitting minor head loss",
+      "domain": "Mechanical",
+      "methodologies": [
+        "dimensionless-correlations"
+      ],
+      "latex": "h_L=K\\frac{V^2}{2g}",
+      "harness_tools": [],
+      "related_topics": [
+        "minor-losses",
+        "friction-factor",
+        "pump-curves"
+      ]
+    },
+    {
       "id": "eq.fluids.reynolds_number_pipe",
       "name": "Pipe Reynolds number",
       "domain": "Mechanical",
@@ -1763,6 +2190,48 @@ window.CODEX_MATRIX = {
         "reynolds-number",
         "darcy-weisbach",
         "dimensional-analysis"
+      ]
+    },
+    {
+      "id": "eq.heat.convection_newton",
+      "name": "Newton's law of cooling",
+      "domain": "Chemical",
+      "methodologies": [
+        "transport-phenomena"
+      ],
+      "latex": "\\dot{Q}=hA(T_s-T_b)",
+      "harness_tools": [],
+      "related_topics": [
+        "convection-intro",
+        "nusselt-correlations"
+      ]
+    },
+    {
+      "id": "eq.heat.effectiveness",
+      "name": "Heat-exchanger effectiveness",
+      "domain": "Chemical",
+      "methodologies": [
+        "transport-phenomena"
+      ],
+      "latex": "\\varepsilon=\\frac{\\dot{Q}}{C_{min}(T_{h,in}-T_{c,in})}",
+      "harness_tools": [],
+      "related_topics": [
+        "effectiveness-ntu",
+        "heat-exchangers-lmtd"
+      ]
+    },
+    {
+      "id": "eq.heat.exchanger_duty",
+      "name": "Heat-exchanger duty using LMTD",
+      "domain": "Chemical",
+      "methodologies": [
+        "transport-phenomena"
+      ],
+      "latex": "\\dot{Q}=UA\\Delta T_{lm}",
+      "harness_tools": [],
+      "related_topics": [
+        "heat-exchangers-lmtd",
+        "effectiveness-ntu"
       ]
     },
     {
@@ -1785,6 +2254,49 @@ window.CODEX_MATRIX = {
       ]
     },
     {
+      "id": "eq.heat.lmtd",
+      "name": "Log-mean temperature difference",
+      "domain": "Chemical",
+      "methodologies": [
+        "transport-phenomena"
+      ],
+      "latex": "\\Delta T_{lm}=\\frac{\\Delta T_1-\\Delta T_2}{\\ln(\\Delta T_1/\\Delta T_2)}",
+      "harness_tools": [],
+      "related_topics": [
+        "heat-exchangers-lmtd",
+        "effectiveness-ntu"
+      ]
+    },
+    {
+      "id": "eq.heat.ntu",
+      "name": "Heat-exchanger transfer units",
+      "domain": "Chemical",
+      "methodologies": [
+        "transport-phenomena"
+      ],
+      "latex": "\\mathrm{NTU}=\\frac{UA}{C_{min}},\\quad C=\\dot{m}c_p,\\quad C_r=\\frac{C_{min}}{C_{max}}",
+      "harness_tools": [],
+      "related_topics": [
+        "effectiveness-ntu",
+        "heat-exchangers-lmtd"
+      ]
+    },
+    {
+      "id": "eq.heat.nusselt_definition",
+      "name": "Nusselt number definition",
+      "domain": "Chemical",
+      "methodologies": [
+        "dimensional-analysis",
+        "dimensionless-correlations"
+      ],
+      "latex": "\\mathrm{Nu}_L=\\frac{hL}{k}",
+      "harness_tools": [],
+      "related_topics": [
+        "nusselt-correlations",
+        "convection-intro"
+      ]
+    },
+    {
       "id": "eq.heat.plane_wall_resistance",
       "name": "Plane-wall conduction resistance",
       "domain": "Chemical",
@@ -1802,6 +2314,32 @@ window.CODEX_MATRIX = {
         "thermal-resistance",
         "fourier-conduction",
         "ohms-law"
+      ]
+    },
+    {
+      "id": "eq.heat.radiation_exchange",
+      "name": "Gray-surface radiation exchange",
+      "domain": "Chemical",
+      "methodologies": [
+        "transport-phenomena"
+      ],
+      "latex": "\\dot{Q}=F_{eff}\\sigma A_1(T_1^4-T_2^4)",
+      "harness_tools": [],
+      "related_topics": [
+        "radiation-intro"
+      ]
+    },
+    {
+      "id": "eq.math.buckingham_pi",
+      "name": "Buckingham Pi theorem group count",
+      "domain": "Mathematics",
+      "methodologies": [
+        "dimensional-analysis"
+      ],
+      "latex": "k = n - r",
+      "harness_tools": [],
+      "related_topics": [
+        "dimensional-analysis"
       ]
     },
     {
@@ -1905,6 +2443,34 @@ window.CODEX_MATRIX = {
       ]
     },
     {
+      "id": "eq.mechanical.pump_affinity",
+      "name": "Pump affinity laws",
+      "domain": "Mechanical",
+      "methodologies": [
+        "dimensional-analysis",
+        "transport-phenomena"
+      ],
+      "latex": "\\frac{Q_2}{Q_1}=\\frac{N_2}{N_1},\\quad\\frac{H_2}{H_1}=\\left(\\frac{N_2}{N_1}\\right)^2,\\quad\\frac{P_2}{P_1}=\\left(\\frac{N_2}{N_1}\\right)^3",
+      "harness_tools": [],
+      "related_topics": [
+        "affinity-laws",
+        "pump-curves"
+      ]
+    },
+    {
+      "id": "eq.nuclear.effective_multiplication",
+      "name": "Effective neutron multiplication factor",
+      "domain": "Nuclear",
+      "methodologies": [
+        "nuclear-methods"
+      ],
+      "latex": "k_{\\mathrm{eff}} = \\frac{N_{g+1}}{N_g}",
+      "harness_tools": [],
+      "related_topics": [
+        "criticality-intro"
+      ]
+    },
+    {
       "id": "eq.nuclear.exponential_decay",
       "name": "Exponential decay law",
       "domain": "Nuclear",
@@ -1935,6 +2501,65 @@ window.CODEX_MATRIX = {
       ]
     },
     {
+      "id": "eq.robotics.homogeneous_transform",
+      "name": "Rigid-body homogeneous transform",
+      "domain": "Robotics",
+      "methodologies": [
+        "linear-algebra-methods"
+      ],
+      "latex": "T = \\begin{bmatrix} R & p \\\\ 0_{1\\times 3} & 1 \\end{bmatrix}",
+      "harness_tools": [],
+      "related_topics": [
+        "robot-kinematics",
+        "robotics-overview"
+      ]
+    },
+    {
+      "id": "eq.robotics.manipulator_dynamics",
+      "name": "Joint-space manipulator dynamics",
+      "domain": "Robotics",
+      "methodologies": [
+        "lumped-dynamics",
+        "conservation-laws"
+      ],
+      "latex": "M(q)\\ddot{q} + C(q,\\dot{q})\\dot{q} + g(q) = \\tau + J(q)^T F_{\\mathrm{ext}}",
+      "harness_tools": [],
+      "related_topics": [
+        "robot-dynamics",
+        "robot-kinematics"
+      ]
+    },
+    {
+      "id": "eq.thermo.closed_first_law",
+      "name": "Closed-system first law",
+      "domain": "Mechanical",
+      "methodologies": [
+        "conservation-laws"
+      ],
+      "latex": "\\Delta E=Q-W",
+      "harness_tools": [],
+      "related_topics": [
+        "first-law-thermo",
+        "energy-balances-process"
+      ]
+    },
+    {
+      "id": "eq.thermo.entropy_balance",
+      "name": "Entropy balance and generation",
+      "domain": "Mechanical",
+      "methodologies": [
+        "conservation-laws",
+        "thermodynamic-cycles"
+      ],
+      "latex": "\\frac{dS_{cv}}{dt}=\\sum_j\\frac{\\dot{Q}_j}{T_j}+\\sum_{in}\\dot{m}s-\\sum_{out}\\dot{m}s+\\dot{S}_{gen},\\quad \\dot{S}_{gen}\\geq0",
+      "harness_tools": [],
+      "related_topics": [
+        "second-law-thermo",
+        "first-law-thermo",
+        "rankine-cycle"
+      ]
+    },
+    {
       "id": "eq.thermo.ideal_gas",
       "name": "Ideal gas law",
       "domain": "Chemical",
@@ -1950,12 +2575,28 @@ window.CODEX_MATRIX = {
         "first-law-thermo",
         "steam-tables"
       ]
+    },
+    {
+      "id": "eq.thermo.steady_energy_balance",
+      "name": "Steady control-volume energy balance",
+      "domain": "Mechanical",
+      "methodologies": [
+        "conservation-laws"
+      ],
+      "latex": "0=\\dot{Q}-\\dot{W}_{s}+\\sum_{in}\\dot{m}(h+V^2/2+gz)-\\sum_{out}\\dot{m}(h+V^2/2+gz)",
+      "harness_tools": [],
+      "related_topics": [
+        "first-law-thermo",
+        "energy-balances-process",
+        "rankine-cycle"
+      ]
     }
   ],
   "topic_matrix": {
     "Electrical": {
-      "circuit-analysis": 6,
-      "constitutive-relations": 1,
+      "circuit-analysis": 8,
+      "constitutive-relations": 2,
+      "conservation-laws": 3,
       "lumped-dynamics": 1,
       "network-analogy": 1
     },
@@ -1979,8 +2620,8 @@ window.CODEX_MATRIX = {
       "transport-phenomena": 5,
       "dimensionless-correlations": 4,
       "constitutive-relations": 2,
-      "thermodynamic-cycles": 1,
-      "property-models": 1
+      "property-models": 2,
+      "thermodynamic-cycles": 2
     },
     "Environmental": {
       "transport-phenomena": 3,
@@ -1996,8 +2637,9 @@ window.CODEX_MATRIX = {
       "lumped-dynamics": 2
     },
     "Nuclear": {
-      "nuclear-methods": 6,
-      "lumped-dynamics": 2
+      "nuclear-methods": 7,
+      "lumped-dynamics": 2,
+      "conservation-laws": 1
     },
     "Coding": {
       "computational-workflow": 9,
@@ -2027,8 +2669,8 @@ window.CODEX_MATRIX = {
     },
     "Chemical": {
       "continuum-fields": 4,
-      "transport-phenomena": 7,
-      "conservation-laws": 2,
+      "transport-phenomena": 6,
+      "conservation-laws": 3,
       "constitutive-relations": 1,
       "dimensional-analysis": 1,
       "dimensionless-correlations": 1,
@@ -2083,41 +2725,58 @@ window.CODEX_MATRIX = {
     }
   },
   "equation_matrix": {
+    "Aerospace": {
+      "dimensional-analysis": 1,
+      "conservation-laws": 2
+    },
+    "Chemical": {
+      "conservation-laws": 3,
+      "transport-phenomena": 10,
+      "constitutive-relations": 3,
+      "continuum-fields": 1,
+      "dimensional-analysis": 1,
+      "dimensionless-correlations": 1,
+      "network-analogy": 1,
+      "property-models": 1,
+      "thermodynamic-cycles": 1
+    },
     "Controls": {
       "feedback-control": 5,
       "lumped-dynamics": 2
     },
     "Electrical": {
-      "constitutive-relations": 1,
-      "circuit-analysis": 1,
-      "network-analogy": 1
+      "constitutive-relations": 3,
+      "circuit-analysis": 10,
+      "conservation-laws": 4,
+      "lumped-dynamics": 1,
+      "network-analogy": 2
     },
     "Mechanical": {
-      "conservation-laws": 3,
-      "continuum-fields": 1,
-      "transport-phenomena": 3,
+      "conservation-laws": 8,
+      "continuum-fields": 2,
+      "transport-phenomena": 5,
       "constitutive-relations": 1,
-      "dimensionless-correlations": 1,
-      "dimensional-analysis": 1,
-      "lumped-dynamics": 2
-    },
-    "Chemical": {
-      "constitutive-relations": 3,
-      "continuum-fields": 1,
-      "transport-phenomena": 2,
-      "network-analogy": 1,
-      "property-models": 1,
+      "dimensionless-correlations": 3,
+      "dimensional-analysis": 2,
+      "lumped-dynamics": 2,
       "thermodynamic-cycles": 1
     },
     "Mathematics": {
+      "dimensional-analysis": 1,
       "calculus-foundations": 2,
       "linear-algebra-methods": 1,
       "lumped-dynamics": 3
     },
     "Nuclear": {
+      "nuclear-methods": 1,
       "lumped-dynamics": 1,
       "conservation-laws": 2,
       "constitutive-relations": 1
+    },
+    "Robotics": {
+      "linear-algebra-methods": 1,
+      "lumped-dynamics": 1,
+      "conservation-laws": 1
     }
   }
 };

@@ -1,0 +1,30 @@
+id: eq.thermo.closed_first_law
+name: Closed-system first law
+domain: Mechanical
+latex: \Delta E=Q-W
+blurb: Change in a closed system's total energy equals heat added minus work done by the system.
+symbols:
+- symbol: \Delta E
+  meaning: Change in total stored energy, including internal, kinetic, and potential energy
+  si_unit: J
+- symbol: Q
+  meaning: Net heat transferred into the system
+  si_unit: J
+- symbol: W
+  meaning: Net work done by the system
+  si_unit: J
+assumptions:
+- Closed system with no mass transfer across its boundary
+- Heat into and work done by the system are positive
+citations:
+- cite.mechchem-doe-energy
+related_topics:
+- first-law-thermo
+- energy-balances-process
+methodologies:
+- conservation-laws
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Standard closed-system first law with total energy change.
+canonical: true

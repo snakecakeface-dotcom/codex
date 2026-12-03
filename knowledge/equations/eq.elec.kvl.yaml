@@ -1,0 +1,25 @@
+id: eq.elec.kvl
+name: Kirchhoff voltage law
+latex: \sum_k v_k = 0
+domain: Electrical
+blurb: Signed voltage rises and drops around a lumped closed path sum to zero.
+symbols:
+  - symbol: v_k
+    meaning: Voltage across path element k, signed by the traversal direction
+    si_unit: V
+assumptions:
+  - The circuit is modeled as a lumped network and the loop does not enclose time-varying magnetic flux not represented by circuit elements.
+  - Each voltage polarity and traversal direction is applied consistently.
+methodologies:
+  - conservation-laws
+  - circuit-analysis
+citations:
+- cite.electrical-aac-kvl
+related_topics:
+  - kirchhoff-laws
+  - series-parallel-resistors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Kirchhoff voltage law in the lumped-circuit regime; induced emf must be modeled explicitly when relevant.

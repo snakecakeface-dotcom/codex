@@ -2,7 +2,7 @@
 id: materials-selection-intro
 title: Materials selection intro
 domain: Materials
-status: stub
+status: outline
 blurb: Ashby charts and multi-objective tradeoffs for design.
 tags:
 - selection
@@ -13,19 +13,18 @@ methodologies:
 requires:
 - materials-overview
 - stress-strain-curves
-sources:
-- title: Wikipedia — Material selection
-  url: https://en.wikipedia.org/wiki/Material_selection
-  note: Survey
-- title: Wikipedia — Ashby plot
-  url: https://en.wikipedia.org/wiki/Material_selection#Ashby_plots
-  note: Charts
+citations:
+- cite.civilmaterials.nist_materials_design
 ---
 
 # Materials selection intro
 
-Ashby charts and multi-objective tradeoffs for design.
+Materials selection is a constrained design decision, not a search for a universally “best” substance. Translate the function into requirements: loads, temperature, environment, geometry, safety factors, manufacturing route, cost, and service life. Eliminate candidates that cannot satisfy hard constraints before ranking the rest against competing objectives.
 
-Add `equations:` ids from `knowledge/equations/` as this topic deepens.
+Ashby-style property charts display two properties on axes, often with families of materials grouped into regions. A chart can reveal tradeoffs—for example, low density may coincide with lower stiffness—but does not encode every design requirement. The index or performance measure used to compare candidates must follow from the component function and assumptions.
 
-Narrative HTML under `web/articles/` remains the current rendered outline; this Markdown file is the structural source for the topic graph and AI index.
+**Example.** For a lightweight tie that must meet a stiffness requirement, first filter out materials whose elastic properties cannot provide the required stiffness at the available geometry. Then compare surviving candidates on density, cost, joining, corrosion, and supply. A chart narrows the search; prototype testing and process assessment resolve the final choice.
+
+## Limits and links
+
+Published property values vary by grade, direction, processing, temperature, and test method. Include uncertainty and realistic manufacturing tolerances; do not treat a chart as a specification. See [Materials engineering overview](topic.html?id=materials-overview) and [Stress–strain curves](topic.html?id=stress-strain-curves).

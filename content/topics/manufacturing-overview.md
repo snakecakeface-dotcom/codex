@@ -2,7 +2,7 @@
 id: manufacturing-overview
 title: Manufacturing overview
 domain: Manufacturing
-status: stub
+status: outline
 blurb: Process families, tolerance stacks, and production system views.
 tags:
 - manufacturing
@@ -13,19 +13,20 @@ methodologies:
 requires:
 - si-units
 - algebra-essentials
-sources:
-- title: Wikipedia — Manufacturing engineering
-  url: https://en.wikipedia.org/wiki/Manufacturing_engineering
-  note: Survey
-- title: NIST — Manufacturing
-  url: https://www.nist.gov/manufacturing
-  note: Agency hub
+citations:
+- cite.civilmaterials.nist_am
 ---
 
 # Manufacturing overview
 
-Process families, tolerance stacks, and production system views.
+Manufacturing transforms feedstock into products with specified geometry, properties, and quality. Process families include casting and molding, forming, machining, joining, additive fabrication, and surface treatment. Each has characteristic ranges of material compatibility, shape complexity, production rate, dimensional accuracy, tooling cost, and waste. The best route depends on both the product and its expected production system.
 
-Add `equations:` ids from `knowledge/equations/` as this topic deepens.
+## From part to production
 
-Narrative HTML under `web/articles/` remains the current rendered outline; this Markdown file is the structural source for the topic graph and AI index.
+Start with functional requirements and critical characteristics, then select a feasible material-process combination. Consider tooling and setup, cycle time, changeover, inspection, worker safety, energy, supply chain, and end-of-life. A tolerance must be achievable and measurable; tightening it can increase process cost and scrap without improving function.
+
+**Example.** A low-volume metal housing with an intricate internal passage might justify additive manufacture or a multipart casting, while a high-volume simple housing may favor a mold or die process. Compare total cost and inspection needs, not just machine time. A pilot run can expose variation and bottlenecks before volume commitment.
+
+## Limits and links
+
+Actual capability depends on equipment, material, operator, tooling, and controls. Process selection should be validated with representative production trials and a documented quality plan. See [Additive manufacturing intro](topic.html?id=additive-manufacturing-intro) and [Process capability](topic.html?id=process-capability).

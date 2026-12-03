@@ -1,0 +1,25 @@
+id: eq.elec.kcl
+name: Kirchhoff current law
+latex: \sum_k i_k = 0
+domain: Electrical
+blurb: Signed currents at a lumped circuit node sum to zero when charge does not accumulate there.
+symbols:
+  - symbol: i_k
+    meaning: Current in branch k, signed positive into the node by the selected convention
+    si_unit: A
+assumptions:
+  - The node is a lumped connection with no modeled charge storage.
+  - All branch-current reference directions are applied consistently.
+methodologies:
+  - conservation-laws
+  - circuit-analysis
+citations:
+- cite.electrical-aac-kcl
+related_topics:
+  - kirchhoff-laws
+  - series-parallel-resistors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Kirchhoff current law is charge conservation at an ideal lumped node.

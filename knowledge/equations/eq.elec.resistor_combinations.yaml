@@ -1,0 +1,31 @@
+id: eq.elec.resistor_combinations
+name: Series and parallel equivalent resistance
+latex: R_{\mathrm{series}}=\sum_k R_k,\quad \frac{1}{R_{\mathrm{parallel}}}=\sum_k\frac{1}{R_k}
+domain: Electrical
+blurb: Equivalent resistance of ideal resistors in series or parallel.
+symbols:
+  - symbol: R_k
+    meaning: Resistance of resistor k
+    si_unit: ohm
+  - symbol: R_series
+    meaning: Equivalent resistance of series-connected resistors
+    si_unit: ohm
+  - symbol: R_parallel
+    meaning: Equivalent resistance of parallel-connected resistors
+    si_unit: ohm
+assumptions:
+  - Resistors are ideal, linear, and connected in a true series or parallel topology.
+methodologies:
+  - network-analogy
+  - circuit-analysis
+citations:
+- cite.electrical-aac-series-resistors
+- cite.electrical-aac-parallel-resistors
+related_topics:
+  - series-parallel-resistors
+  - kirchhoff-laws
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Standard ideal-resistor reductions; mixed networks require stepwise topology reduction or circuit equations.

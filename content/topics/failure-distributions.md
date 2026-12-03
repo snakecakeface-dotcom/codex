@@ -2,7 +2,7 @@
 id: failure-distributions
 title: Failure distributions
 domain: Reliability
-status: stub
+status: outline
 blurb: Exponential/Weibull life models and hazard-rate intuition.
 tags:
 - weibull
@@ -12,19 +12,20 @@ methodologies:
 requires:
 - reliability-overview
 - probability-statistics
-sources:
-- title: Wikipedia — Weibull distribution
-  url: https://en.wikipedia.org/wiki/Weibull_distribution
-  note: Distribution
-- title: Wikipedia — Failure rate
-  url: https://en.wikipedia.org/wiki/Failure_rate
-  note: Hazard rate
+citations:
+- cite.civilmaterials.nist_weibull
 ---
 
 # Failure distributions
 
-Exponential/Weibull life models and hazard-rate intuition.
+Lifetime data describe time to a defined failure event. Reliability is the probability an item survives beyond a specified time under stated conditions; the failure-time distribution and its hazard rate provide complementary views. Model choice should reflect the failure mechanism and observed data rather than convenience.
 
-Add `equations:` ids from `knowledge/equations/` as this topic deepens.
+## Exponential and Weibull models
 
-Narrative HTML under `web/articles/` remains the current rendered outline; this Markdown file is the structural source for the topic graph and AI index.
+The exponential model represents a constant hazard, often a useful baseline for a random-failure period. The Weibull family is more flexible: its shape parameter permits decreasing, constant, or increasing hazard over time. A scale parameter sets the characteristic time scale. Thus Weibull modeling can represent early-life defects or wear-out, but parameters alone do not establish a physical mechanism.
+
+**Checkable reasoning.** If a fitted model’s shape indicates increasing hazard, a plausible interpretation is aging or accumulated damage; that interpretation should be checked against engineering evidence. Plot data and examine censoring: a unit removed from observation before failure contributes information and must not be treated as a failure at removal time.
+
+## Limits
+
+Small samples, mixed populations, changing operating conditions, and right-censoring complicate estimation. Compare model fit and uncertainty, and avoid extrapolating far beyond observed lifetimes without justification. See [Reliability engineering overview](topic.html?id=reliability-overview).

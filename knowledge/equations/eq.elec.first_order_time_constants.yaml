@@ -1,0 +1,38 @@
+id: eq.elec.first_order_time_constants
+name: First-order RC and RL time constants
+latex: \tau_{RC}=R_{\mathrm{th}}C,\quad \tau_{RL}=\frac{L}{R_{\mathrm{th}}}
+domain: Electrical
+blurb: Time constants for a single capacitor or inductor viewed through a linear resistive Thevenin equivalent.
+symbols:
+  - symbol: tau_RC
+    meaning: RC natural-response time constant
+    si_unit: s
+  - symbol: tau_RL
+    meaning: RL natural-response time constant
+    si_unit: s
+  - symbol: R_th
+    meaning: Resistance seen looking into the network from the storage element with independent sources deactivated
+    si_unit: ohm
+  - symbol: C
+    meaning: Capacitance
+    si_unit: F
+  - symbol: L
+    meaning: Inductance
+    si_unit: H
+assumptions:
+  - A linear first-order circuit contains one independent energy-storage state.
+  - The surrounding network has a finite positive Thevenin resistance at the element terminals.
+methodologies:
+  - lumped-dynamics
+  - circuit-analysis
+citations:
+- cite.electrical-aac-capacitor-transient
+- cite.electrical-aac-inductor-transient
+related_topics:
+  - rc-rl-transients
+  - capacitors-inductors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Natural-response constants; source and initial conditions determine the response amplitude and final value.

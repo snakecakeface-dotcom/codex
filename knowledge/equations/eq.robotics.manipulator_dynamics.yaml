@@ -1,0 +1,44 @@
+id: eq.robotics.manipulator_dynamics
+name: Joint-space manipulator dynamics
+domain: Robotics
+blurb: Standard rigid-manipulator equation separates inertial, velocity-dependent, gravity, and external-load terms.
+latex: M(q)\ddot{q} + C(q,\dot{q})\dot{q} + g(q) = \tau + J(q)^T F_{\mathrm{ext}}
+symbols:
+- symbol: q
+  meaning: Vector of joint coordinates
+  si_unit: rad or m
+- symbol: M(q)
+  meaning: Joint-space inertia matrix
+  si_unit: kg m^2 for rotational coordinates; coordinate-dependent otherwise
+- symbol: C(q,\dot{q})\dot{q}
+  meaning: Coriolis and centrifugal generalized forces
+  si_unit: N m or N
+- symbol: g(q)
+  meaning: Gravity generalized-force vector
+  si_unit: N m or N
+- symbol: \tau
+  meaning: Applied generalized joint forces or torques
+  si_unit: N m or N
+- symbol: J(q)
+  meaning: Geometric Jacobian mapping joint rates to end-effector twist
+  si_unit: coordinate-dependent
+- symbol: F_{\mathrm{ext}}
+  meaning: End-effector wrench applied by the environment
+  si_unit: N and N m
+assumptions:
+- Rigid links and ideal joints
+- Coordinates and generalized forces use compatible conventions
+- M, C, g, and J are derived for the selected robot geometry and frame definitions
+citations:
+- cite.robotics-modern-robotics-dynamics
+related_topics:
+- robot-dynamics
+- robot-kinematics
+canonical: true
+methodologies:
+- lumped-dynamics
+- conservation-laws
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Standard joint-space rigid-manipulator model checked against Modern Robotics.

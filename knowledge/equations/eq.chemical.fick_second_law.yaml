@@ -1,0 +1,31 @@
+id: eq.chemical.fick_second_law
+name: Fick's second law
+domain: Chemical
+latex: \frac{\partial w_A}{\partial t}=D_{AB}\nabla^2w_A
+blurb: Transient species diffusion equation for constant density and diffusivity without bulk motion or reaction.
+symbols:
+- symbol: w_A
+  meaning: Species A mass fraction
+  si_unit: '1'
+- symbol: t
+  meaning: Time
+  si_unit: s
+- symbol: D_{AB}
+  meaning: Binary mass diffusivity of A in B
+  si_unit: m^2/s
+assumptions:
+- Constant total density and diffusivity
+- No bulk advection or reaction within the modeled domain
+- Species flux follows Fick's first law relative to the mass-average velocity
+citations:
+- cite.mechchem-nptel-diffusion
+related_topics:
+- fick-diffusion
+- mass-balances
+methodologies:
+- transport-phenomena
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Derived from species conservation and Fick's first law under constant-property, motionless-medium assumptions.
+canonical: true

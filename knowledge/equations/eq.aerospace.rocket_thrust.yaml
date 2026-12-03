@@ -1,0 +1,40 @@
+id: eq.aerospace.rocket_thrust
+name: Rocket thrust with exit-pressure correction
+domain: Aerospace
+blurb: One-dimensional steady control-volume expression for thrust from exhaust momentum and exit-to-ambient pressure difference.
+latex: F = \dot{m} V_e + (p_e - p_a) A_e
+symbols:
+- symbol: F
+  meaning: Thrust along the nozzle axis
+  si_unit: N
+- symbol: \dot{m}
+  meaning: Exhaust mass flow rate
+  si_unit: kg/s
+- symbol: V_e
+  meaning: Exhaust speed relative to the rocket at the exit plane
+  si_unit: m/s
+- symbol: p_e
+  meaning: Static pressure at the nozzle exit plane
+  si_unit: Pa
+- symbol: p_a
+  meaning: Ambient static pressure
+  si_unit: Pa
+- symbol: A_e
+  meaning: Nozzle exit area
+  si_unit: m^2
+assumptions:
+- Steady one-dimensional flow at a defined nozzle exit plane
+- Exhaust properties are represented by area-averaged exit values
+- External forces other than the nozzle pressure contribution are excluded
+citations:
+- cite.aerospace-nasa-thrust
+related_topics:
+- propulsion-intro
+- aerospace-overview
+canonical: true
+methodologies:
+- conservation-laws
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Checked against NASA Glenn's rocket thrust control-volume treatment.

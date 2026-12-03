@@ -1,0 +1,36 @@
+id: eq.heat.convection_newton
+name: Newton's law of cooling
+domain: Chemical
+blurb: Lumped convective heat-transfer rate between a surface and bulk fluid.
+latex: \dot{Q}=hA(T_s-T_b)
+symbols:
+- symbol: \dot{Q}
+  meaning: Heat-transfer rate positive from surface to fluid
+  si_unit: W
+- symbol: h
+  meaning: Convective heat-transfer coefficient
+  si_unit: W/(m^2*K)
+- symbol: A
+  meaning: Heat-transfer area
+  si_unit: m^2
+- symbol: T_s
+  meaning: Surface temperature
+  si_unit: K
+- symbol: T_b
+  meaning: Bulk-fluid temperature
+  si_unit: K
+assumptions:
+- h and surface/bulk temperatures are representative averages
+- Single-phase or boiling/condensing bulk-temperature convention is chosen consistently
+citations:
+- cite.mechchem-doe-heat-transfer
+related_topics:
+- convection-intro
+- nusselt-correlations
+methodologies:
+- transport-phenomena
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Newton cooling relation from DOE heat-transfer handbook.
+canonical: true

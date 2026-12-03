@@ -1,0 +1,35 @@
+id: eq.elec.capacitor_constitutive
+name: Ideal capacitor current-voltage relation
+latex: i_C = C\frac{dv_C}{dt}
+domain: Electrical
+blurb: For a constant-capacitance ideal capacitor, current follows the rate of change of its voltage.
+symbols:
+  - symbol: i_C
+    meaning: Capacitor current entering its positive-voltage terminal
+    si_unit: A
+  - symbol: C
+    meaning: Capacitance
+    si_unit: F
+  - symbol: v_C
+    meaning: Voltage across the capacitor
+    si_unit: V
+  - symbol: t
+    meaning: Time
+    si_unit: s
+assumptions:
+  - Capacitance is constant and the passive sign convention is used.
+  - Ideal lumped capacitor; parasitic leakage and series resistance are neglected.
+methodologies:
+  - constitutive-relations
+  - circuit-analysis
+citations:
+- cite.electrical-aac-capacitor
+related_topics:
+  - capacitors-inductors
+  - rc-rl-transients
+  - impedance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Linear ideal capacitor constitutive law as presented in the consulted circuit textbook.

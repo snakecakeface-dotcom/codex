@@ -1,0 +1,5 @@
+id: cite.topic-python-tutorial
+title: Python Tutorial
+url: https://docs.python.org/3/tutorial/
+kind: docs
+note: Official Python language tutorial for expressions, data types, and control flow.

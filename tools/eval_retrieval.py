@@ -36,6 +36,7 @@ def _doc_blob(row: dict[str, Any]) -> str:
         str(row.get("name") or ""),
         str(row.get("title") or ""),
         str(row.get("blurb") or ""),
+        str(row.get("body") or ""),
         str(row.get("latex") or ""),
         str(row.get("domain") or ""),
         " ".join(row.get("related_topics") or []),

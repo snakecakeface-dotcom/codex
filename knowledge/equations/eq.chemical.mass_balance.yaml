@@ -1,0 +1,30 @@
+id: eq.chemical.mass_balance
+name: General mass balance
+domain: Chemical
+blurb: Accumulation equals inflow minus outflow plus generation minus consumption.
+latex: \frac{dM}{dt}=\sum \dot{m}_{in}-\sum \dot{m}_{out}+\dot{m}_{gen}-\dot{m}_{cons}
+symbols:
+- symbol: M
+  meaning: Mass inventory of the chosen component or species
+  si_unit: kg
+- symbol: \dot{m}
+  meaning: Mass flow rate
+  si_unit: kg/s
+- symbol: t
+  meaning: Time
+  si_unit: s
+assumptions:
+- The control volume and component basis are defined consistently
+- Generation and consumption terms represent reactions or sources within the boundary
+citations:
+- cite.mechchem-doe-continuity
+related_topics:
+- mass-balances
+- energy-balances-process
+methodologies:
+- conservation-laws
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Sign convention is accumulation = inlet - outlet + generation - consumption.
+canonical: true

@@ -1,0 +1,5 @@
+id: cite.topic-numpy-beginners
+title: NumPy — Absolute basics for beginners
+url: https://numpy.org/doc/stable/user/absolute_beginners.html
+kind: docs
+note: Official introduction to ndarray shape, dtype, indexing, and operations.

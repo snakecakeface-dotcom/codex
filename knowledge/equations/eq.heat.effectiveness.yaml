@@ -1,0 +1,37 @@
+id: eq.heat.effectiveness
+name: Heat-exchanger effectiveness
+domain: Chemical
+blurb: Actual exchanger heat-transfer rate normalized by the thermodynamic maximum for given inlet states.
+latex: \varepsilon=\frac{\dot{Q}}{C_{min}(T_{h,in}-T_{c,in})}
+symbols:
+- symbol: \varepsilon
+  meaning: Heat-exchanger effectiveness
+  si_unit: '1'
+- symbol: \dot{Q}
+  meaning: Actual heat-transfer rate
+  si_unit: W
+- symbol: C_{min}
+  meaning: Smaller heat-capacity rate of the two streams
+  si_unit: W/K
+- symbol: T_{h,in}
+  meaning: Hot-stream inlet temperature
+  si_unit: K
+- symbol: T_{c,in}
+  meaning: Cold-stream inlet temperature
+  si_unit: K
+assumptions:
+- Steady exchanger without external heat loss
+- Single-phase streams with well-defined heat-capacity rates for this form
+citations:
+- cite.mechchem-doe-exchangers
+- cite.mechchem-buet-ntu
+related_topics:
+- effectiveness-ntu
+- heat-exchangers-lmtd
+methodologies:
+- transport-phenomena
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Definition of effectiveness; arrangement-specific epsilon-NTU relation remains dependent on exchanger geometry.
+canonical: true

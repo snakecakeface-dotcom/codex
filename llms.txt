@@ -7,7 +7,7 @@
 - Pack index: knowledge/dist/index.json
 - Pack manifest: knowledge/dist/pack_manifest.json
 - Equations JSONL: knowledge/dist/equations.jsonl
-- Topics JSONL: knowledge/dist/topics.jsonl
+- Topics JSONL: knowledge/dist/topics.jsonl (topic graph + authored Markdown bodies)
 - Matrix: knowledge/dist/matrix.json / web/matrix.html
 - Agent workflows: AGENTS.md
 
@@ -20,17 +20,46 @@
 
 ## Equations in pack
 
+- `eq.aerospace.lift_force` — Aerodynamic lift force (domain=Aerospace; lifecycle=reviewed; wikidata=-)
+- `eq.aerospace.rocket_thrust` — Rocket thrust with exit-pressure correction (domain=Aerospace; lifecycle=reviewed; wikidata=-)
+- `eq.chem.percent_yield` — Percent reaction yield (domain=Chemical; lifecycle=reviewed; wikidata=-)
+- `eq.chem.reaction_extent` — Species amount from reaction extent (domain=Chemical; lifecycle=reviewed; wikidata=-)
+- `eq.chemical.fick_first_law` — Fick's first law (domain=Chemical; lifecycle=reviewed; wikidata=-)
+- `eq.chemical.fick_second_law` — Fick's second law (domain=Chemical; lifecycle=reviewed; wikidata=-)
+- `eq.chemical.mass_balance` — General mass balance (domain=Chemical; lifecycle=reviewed; wikidata=-)
 - `eq.controls.first_order_plant` — First-order linear plant (domain=Controls; lifecycle=reviewed; wikidata=-)
 - `eq.controls.gain_margin` — Gain margin (domain=Controls; lifecycle=reviewed; wikidata=-)
 - `eq.controls.open_loop_l` — Open-loop transfer function (domain=Controls; lifecycle=reviewed; wikidata=-)
 - `eq.controls.pid_controller` — Ideal PID controller (domain=Controls; lifecycle=reviewed; wikidata=-)
 - `eq.controls.unity_feedback_closed_loop` — Unity-feedback closed-loop map (domain=Controls; lifecycle=reviewed; wikidata=-)
+- `eq.elec.capacitor_constitutive` — Ideal capacitor current-voltage relation (domain=Electrical; lifecycle=reviewed; wikidata=-)
+- `eq.elec.charge_current` — Current as charge flow rate (domain=Electrical; lifecycle=reviewed; wikidata=-)
+- `eq.elec.electrical_power` — Instantaneous electrical power (domain=Electrical; lifecycle=reviewed; wikidata=-)
+- `eq.elec.first_order_time_constants` — First-order RC and RL time constants (domain=Electrical; lifecycle=reviewed; wikidata=-)
+- `eq.elec.impedance` — Phasor Ohm law (domain=Electrical; lifecycle=reviewed; wikidata=-)
+- `eq.elec.inductor_constitutive` — Ideal inductor voltage-current relation (domain=Electrical; lifecycle=reviewed; wikidata=-)
+- `eq.elec.kcl` — Kirchhoff current law (domain=Electrical; lifecycle=reviewed; wikidata=-)
+- `eq.elec.kvl` — Kirchhoff voltage law (domain=Electrical; lifecycle=reviewed; wikidata=-)
 - `eq.elec.ohms_law` — Ohm’s law (domain=Electrical; lifecycle=canonical; wikidata=Q41591)
+- `eq.elec.resistor_combinations` — Series and parallel equivalent resistance (domain=Electrical; lifecycle=reviewed; wikidata=-)
 - `eq.fluids.bernoulli` — Bernoulli equation (incompressible, steady) (domain=Mechanical; lifecycle=reviewed; wikidata=Q181328)
+- `eq.fluids.continuity` — Steady-flow continuity (domain=Mechanical; lifecycle=reviewed; wikidata=-)
 - `eq.fluids.darcy_weisbach_pressure` — Darcy–Weisbach pressure drop (domain=Mechanical; lifecycle=canonical; wikidata=Q1142285)
+- `eq.fluids.hydrostatic_pressure` — Hydrostatic pressure variation (domain=Mechanical; lifecycle=reviewed; wikidata=-)
+- `eq.fluids.laminar_friction` — Laminar circular-pipe Darcy friction factor (domain=Mechanical; lifecycle=reviewed; wikidata=-)
+- `eq.fluids.mach_number` — Mach number (domain=Mechanical; lifecycle=reviewed; wikidata=-)
+- `eq.fluids.minor_loss` — Fitting minor head loss (domain=Mechanical; lifecycle=reviewed; wikidata=-)
 - `eq.fluids.reynolds_number_pipe` — Pipe Reynolds number (domain=Mechanical; lifecycle=canonical; wikidata=Q178932)
+- `eq.heat.convection_newton` — Newton's law of cooling (domain=Chemical; lifecycle=reviewed; wikidata=-)
+- `eq.heat.effectiveness` — Heat-exchanger effectiveness (domain=Chemical; lifecycle=reviewed; wikidata=-)
+- `eq.heat.exchanger_duty` — Heat-exchanger duty using LMTD (domain=Chemical; lifecycle=reviewed; wikidata=-)
 - `eq.heat.fourier_law` — Fourier’s law of conduction (domain=Chemical; lifecycle=canonical; wikidata=Q12016821)
+- `eq.heat.lmtd` — Log-mean temperature difference (domain=Chemical; lifecycle=reviewed; wikidata=-)
+- `eq.heat.ntu` — Heat-exchanger transfer units (domain=Chemical; lifecycle=reviewed; wikidata=-)
+- `eq.heat.nusselt_definition` — Nusselt number definition (domain=Chemical; lifecycle=reviewed; wikidata=-)
 - `eq.heat.plane_wall_resistance` — Plane-wall conduction resistance (domain=Chemical; lifecycle=canonical; wikidata=-)
+- `eq.heat.radiation_exchange` — Gray-surface radiation exchange (domain=Chemical; lifecycle=reviewed; wikidata=-)
+- `eq.math.buckingham_pi` — Buckingham Pi theorem group count (domain=Mathematics; lifecycle=draft; wikidata=-)
 - `eq.math.derivative_limit` — Derivative as a limit (domain=Mathematics; lifecycle=canonical; wikidata=-)
 - `eq.math.eigen_equation` — Eigenvalue equation (domain=Mathematics; lifecycle=canonical; wikidata=-)
 - `eq.math.fundamental_theorem_calculus` — Fundamental theorem of calculus (domain=Mathematics; lifecycle=canonical; wikidata=-)
@@ -38,9 +67,16 @@
 - `eq.math.separable_ode` — Separable first-order ODE (domain=Mathematics; lifecycle=canonical; wikidata=-)
 - `eq.mech.kinetic_energy` — Translational kinetic energy (domain=Mechanical; lifecycle=reviewed; wikidata=Q46276)
 - `eq.mech.newtons_second` — Newton's second law (constant mass) (domain=Mechanical; lifecycle=reviewed; wikidata=Q2397319)
+- `eq.mechanical.pump_affinity` — Pump affinity laws (domain=Mechanical; lifecycle=reviewed; wikidata=-)
+- `eq.nuclear.effective_multiplication` — Effective neutron multiplication factor (domain=Nuclear; lifecycle=reviewed; wikidata=-)
 - `eq.nuclear.exponential_decay` — Exponential decay law (domain=Nuclear; lifecycle=reviewed; wikidata=Q574576)
 - `eq.nuclear.mass_energy` — Mass–energy equivalence (domain=Nuclear; lifecycle=reviewed; wikidata=Q35875)
+- `eq.robotics.homogeneous_transform` — Rigid-body homogeneous transform (domain=Robotics; lifecycle=reviewed; wikidata=-)
+- `eq.robotics.manipulator_dynamics` — Joint-space manipulator dynamics (domain=Robotics; lifecycle=reviewed; wikidata=-)
+- `eq.thermo.closed_first_law` — Closed-system first law (domain=Mechanical; lifecycle=reviewed; wikidata=-)
+- `eq.thermo.entropy_balance` — Entropy balance and generation (domain=Mechanical; lifecycle=reviewed; wikidata=-)
 - `eq.thermo.ideal_gas` — Ideal gas law (domain=Chemical; lifecycle=reviewed; wikidata=Q191785)
+- `eq.thermo.steady_energy_balance` — Steady control-volume energy balance (domain=Mechanical; lifecycle=reviewed; wikidata=-)
 
 ## Full dump
 

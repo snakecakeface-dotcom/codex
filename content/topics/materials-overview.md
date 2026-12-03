@@ -2,7 +2,7 @@
 id: materials-overview
 title: Materials engineering overview
 domain: Materials
-status: stub
+status: outline
 blurb: Processing–structure–properties–performance tetrahedron.
 tags:
 - materials
@@ -13,19 +13,20 @@ methodologies:
 requires:
 - si-units
 - continuum-and-properties
-sources:
-- title: Wikipedia — Materials science
-  url: https://en.wikipedia.org/wiki/Materials_science
-  note: Survey
-- title: NIST — Materials
-  url: https://www.nist.gov/materials
-  note: Agency hub
+citations:
+- cite.civilmaterials.nist_materials_design
 ---
 
 # Materials engineering overview
 
-Processing–structure–properties–performance tetrahedron.
+Materials engineering links processing, internal structure, properties, and performance. Processing—casting, heat treatment, forming, polymerization, deposition, or machining—creates microstructures and defects. Those features influence stiffness, strength, conductivity, corrosion resistance, and other properties; properties then shape how a component performs in service. Feedback is important: a target property may require a particular structure, which constrains both material composition and process route.
 
-Add `equations:` ids from `knowledge/equations/` as this topic deepens.
+## Example and workflow
 
-Narrative HTML under `web/articles/` remains the current rendered outline; this Markdown file is the structural source for the topic graph and AI index.
+For a heat-treated alloy component, composition alone does not determine strength. The thermal cycle changes phases and grain structure; testing verifies the resulting property distribution. A sensible workflow therefore defines service loads and environment, identifies candidate material families, selects feasible processes, then validates properties on representative product forms and conditions.
+
+Materials include metals, ceramics, polymers, composites, and electronic materials. Their behavior spans broad ranges, and properties may vary with direction, temperature, moisture, rate, and manufacturing history. Data sheets are starting evidence, not guarantees for a finished part.
+
+## Limits
+
+A property measured on a coupon may not transfer to a large or defect-sensitive component. Design must consider joining, inspection, recycling, supply, cost, and lifecycle impacts as well as nominal properties. For response under load, see [Stress–strain curves](topic.html?id=stress-strain-curves); for choosing among candidates, see [Materials selection intro](topic.html?id=materials-selection-intro).

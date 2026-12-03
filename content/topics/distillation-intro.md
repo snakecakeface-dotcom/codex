@@ -2,8 +2,8 @@
 id: distillation-intro
 title: Distillation intro
 domain: Petrochemical
-status: stub
-blurb: VLE intuition, stages, and energy for separation columns.
+status: outline
+blurb: Use vapor–liquid equilibrium and staged contact to separate volatile mixtures.
 tags:
 - distillation
 - vle
@@ -14,19 +14,22 @@ requires:
 - petrochemical-overview
 - ideal-gas
 - mass-balances
-sources:
-- title: Wikipedia — Distillation
-  url: https://en.wikipedia.org/wiki/Distillation
-  note: Survey
-- title: LibreTexts — Distillation
-  url: https://chem.libretexts.org/
-  note: Search distillation
+citations:
+- cite.petroleum-eia
 ---
 
-# Distillation intro
+# Distillation: volatility, contact, and energy
 
-VLE intuition, stages, and energy for separation columns.
+Distillation separates a liquid mixture by repeatedly contacting vapor and liquid so that the phases exchange components. At a given pressure, vapor–liquid equilibrium (VLE) describes the compositions that can coexist. For a binary mixture in which component A is more volatile than B, equilibrium vapor is generally richer in A than the contacting liquid. A column uses this difference across trays or packing: rising vapor meets descending liquid, while a reboiler supplies vapor and a condenser removes overhead heat and product.
 
-Add `equations:` ids from `knowledge/equations/` as this topic deepens.
+## A staged picture
 
-Narrative HTML under `web/articles/` remains the current rendered outline; this Markdown file is the structural source for the topic graph and AI index.
+Consider a binary feed with 40 mol% A and 60 mol% B. If equilibrium data at the operating pressure show the vapor above a feed stage is richer in A than the liquid, repeated vapor-liquid contacts can enrich the overhead in A and leave the bottom richer in B. This direction-of-change argument is a check, not a design calculation: purity depends on feed state, reflux, boil-up, pressure, number and efficiency of stages, and heat losses. Reflux returns part of condensed overhead liquid to the column, increasing internal contact and often improving separation at the cost of additional reboiler and condenser duties.
+
+The total and component material balances must close around the column and its products; see [mass balances](topic.html?id=mass-balances). Energy balances matter because vaporization and condensation require substantial heat transfer. For preliminary intuition, a relative-volatility picture is useful, but accurate work requires appropriate mixture thermodynamics and validated VLE data rather than assuming ideal behavior.
+
+## Design boundaries
+
+Azeotropes, close-boiling mixtures, nonideal liquid phases, pressure sensitivity, heat integration, flooding, weeping, foaming, and maldistribution can change achievable performance. A conventional column may be unsuitable for thermally sensitive materials or mixtures with difficult phase behavior. Distillation is also energy intensive; alternative separations or heat-pump and heat-integration schemes may be preferable. This introduction supplies the mental model, not stage sizing, relief design, or operating limits.
+
+**Related topics:** [Petrochemical overview](topic.html?id=petrochemical-overview), [Mass balances](topic.html?id=mass-balances).

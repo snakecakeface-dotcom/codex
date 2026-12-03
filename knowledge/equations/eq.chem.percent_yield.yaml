@@ -1,0 +1,29 @@
+id: eq.chem.percent_yield
+name: Percent reaction yield
+domain: Chemical
+blurb: Compares recovered product with the theoretical amount predicted from the limiting reactant.
+latex: 'Y_{\%} = 100 \frac{n_{\mathrm{actual}}}{n_{\mathrm{theoretical}}}'
+symbols:
+- symbol: Y_{\%}
+  meaning: Percent yield
+  si_unit: '%'
+- symbol: n_{\mathrm{actual}}
+  meaning: Recovered product amount
+  si_unit: mol
+- symbol: n_{\mathrm{theoretical}}
+  meaning: Product amount predicted from the balanced equation and limiting reactant
+  si_unit: mol
+assumptions:
+- Actual and theoretical product amounts use the same basis and units.
+- The theoretical amount is calculated from a balanced reaction and the available reactants.
+citations:
+- cite.chem-reaction-yields-openstax
+related_topics:
+- reaction-stoichiometry
+canonical: true
+methodologies:
+- conservation-laws
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Standard yield ratio; use consistent mass or molar basis for numerator and denominator.

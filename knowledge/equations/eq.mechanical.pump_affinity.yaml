@@ -1,0 +1,35 @@
+id: eq.mechanical.pump_affinity
+name: Pump affinity laws
+domain: Mechanical
+blurb: Similarity scaling of flow, head, and shaft power for geometrically similar pumps.
+latex: \frac{Q_2}{Q_1}=\frac{N_2}{N_1},\quad\frac{H_2}{H_1}=\left(\frac{N_2}{N_1}\right)^2,\quad\frac{P_2}{P_1}=\left(\frac{N_2}{N_1}\right)^3
+symbols:
+- symbol: Q
+  meaning: Volumetric flow rate
+  si_unit: m^3/s
+- symbol: H
+  meaning: Pump head
+  si_unit: m
+- symbol: P
+  meaning: Shaft power
+  si_unit: W
+- symbol: N
+  meaning: Rotational speed
+  si_unit: 1/s
+assumptions:
+- Same pump geometry and operating regime
+- Fluid and efficiency effects are sufficiently similar; efficiency changes are neglected
+- Ratios compare corresponding points on pump characteristic curves
+citations:
+- cite.mechchem-doe-pumps
+related_topics:
+- affinity-laws
+- pump-curves
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: DOE handbook gives speed laws; diameter scaling additionally requires geometric similarity.
+canonical: true

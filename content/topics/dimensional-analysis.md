@@ -2,8 +2,8 @@
 id: dimensional-analysis
 title: Dimensional analysis & Buckingham Π
 domain: Mathematics
-status: stub
-blurb: Build dimensionless groups; scale models and correlations.
+status: outline
+blurb: Build dimensionless groups to check models, correlations, and scale effects.
 tags:
 - Pi theorem
 - similarity
@@ -12,22 +12,25 @@ methodologies:
 requires:
 - si-units
 - algebra-essentials
-sources:
-- title: Wikipedia — Buckingham π theorem
-  url: https://en.wikipedia.org/wiki/Buckingham_%CF%80_theorem
-  note: Statement + refs
-- title: NASA — Dimensional analysis (technical reports hub)
-  url: https://ntrs.nasa.gov/search?q=dimensional%20analysis
-  note: Primary reports
-- title: LibreTexts — Dimensional analysis
-  url: https://eng.libretexts.org/
-  note: Search engineering LibreTexts
+equations:
+- eq.math.buckingham_pi
+citations:
+- cite.topic-dimensional-analysis-nasa
 ---
 
 # Dimensional analysis & Buckingham Π
 
-Build dimensionless groups; scale models and correlations.
+Dimensional analysis is a way to expose the structure of a physical problem before selecting a detailed model. A measured quantity has dimensions such as length, mass, time, or temperature; changing from metres to feet changes its numerical value, not its physical dimensions. A valid physical relation must be independent of the arbitrary unit system, so its terms must be dimensionally compatible.
 
-Add `equations:` ids from `knowledge/equations/` as this topic deepens.
+## Building useful groups
 
-Narrative HTML under `web/articles/` remains the current rendered outline; this Markdown file is the structural source for the topic graph and AI index.
+The Buckingham Π theorem says that a relation involving *n* dimensional variables and *r* independent base dimensions can be rewritten using the number of independent groups recorded by `eq.math.buckingham_pi`, subject to the theorem’s assumptions. In practice, first list every relevant variable and its dimensions, then form products of powers whose dimensions cancel. Choose repeating variables that span the base dimensions, solve for exponents, and check that each resulting group is dimensionless. The resulting groups are not automatically the correct physics; experiments or governing equations determine the relationship among them.
+
+## Checkable example
+
+For a body moving through a fluid, consider speed, characteristic length, density, and dynamic viscosity. Dimensional reasoning produces a dimensionless ratio comparing inertial and viscous effects. If a model and a geometrically similar test article share that ratio, they are similar with respect to those effects. Before trusting the comparison, check whether compressibility, gravity, or other mechanisms require additional groups. NASA’s tank-pressurization study illustrates the use of dimensional analysis to organize a predictive relation.
+## Limits and links
+
+Dimensional analysis detects impossible equations and guides scaling, but it cannot supply an empirical coefficient, prove that a neglected variable is irrelevant, or ensure that a small-scale test reproduces every physical mechanism. Dimensional consistency is necessary, never sufficient, for correctness. Start with [SI units](topic.html?id=si-units), then use [probability and statistics](topic.html?id=probability-statistics) when estimating fitted relationships from noisy measurements.
+
+When selecting variables, include geometry, material properties, operating conditions, and boundary conditions that can plausibly influence the response. Repeating variables should be dimensionally independent and should not include the dependent response. After forming groups, compare the proposed groups with known limiting behavior and measured trends. That final physical check catches errors that dimensional bookkeeping alone cannot identify.

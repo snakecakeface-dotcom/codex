@@ -1,0 +1,30 @@
+id: eq.fluids.mach_number
+name: Mach number
+domain: Mechanical
+latex: M=\frac{V}{a}
+blurb: Ratio of local flow speed to local speed of sound.
+symbols:
+- symbol: M
+  meaning: Local Mach number
+  si_unit: '1'
+- symbol: V
+  meaning: Local flow speed
+  si_unit: m/s
+- symbol: a
+  meaning: Local speed of sound
+  si_unit: m/s
+assumptions:
+- Local speed of sound corresponds to the local thermodynamic state and composition
+citations:
+- cite.mechchem-nasa-mass-flow
+related_topics:
+- compressible-flow-intro
+- ideal-gas
+methodologies:
+- continuum-fields
+- transport-phenomena
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Dimensionless speed ratio used to characterize compressibility effects.
+canonical: true

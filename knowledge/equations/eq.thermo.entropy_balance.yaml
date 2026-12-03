@@ -1,0 +1,41 @@
+id: eq.thermo.entropy_balance
+name: Entropy balance and generation
+domain: Mechanical
+blurb: Entropy accumulation equals entropy transfer with heat and mass plus nonnegative generation.
+latex: \frac{dS_{cv}}{dt}=\sum_j\frac{\dot{Q}_j}{T_j}+\sum_{in}\dot{m}s-\sum_{out}\dot{m}s+\dot{S}_{gen},\quad \dot{S}_{gen}\geq0
+symbols:
+- symbol: S_{cv}
+  meaning: Entropy stored in the control volume
+  si_unit: J/K
+- symbol: \dot{Q}_j
+  meaning: Heat-transfer rate into the system at boundary temperature T_j
+  si_unit: W
+- symbol: T_j
+  meaning: Absolute boundary temperature for heat transfer j
+  si_unit: K
+- symbol: \dot{m}
+  meaning: Mass flow rate
+  si_unit: kg/s
+- symbol: s
+  meaning: Specific entropy
+  si_unit: J/(kg*K)
+- symbol: \dot{S}_{gen}
+  meaning: Entropy generation rate
+  si_unit: W/K
+assumptions:
+- Boundary heat transfer occurs at the stated local boundary temperatures
+- All entering and leaving material streams are included
+citations:
+- cite.mechchem-nasa-entropy
+related_topics:
+- second-law-thermo
+- first-law-thermo
+- rankine-cycle
+methodologies:
+- conservation-laws
+- thermodynamic-cycles
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Entropy balance sign convention takes heat and mass entering as positive; entropy generation is nonnegative.
+canonical: true

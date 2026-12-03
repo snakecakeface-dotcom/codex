@@ -2,8 +2,8 @@
 id: process-safety-petro
 title: Process safety in plants
 domain: Petrochemical
-status: stub
-blurb: Overpressure, relief, and LOPA ideas for continuous processes.
+status: outline
+blurb: Prevent loss of containment and manage major-accident hazards in process facilities.
 tags:
 - process-safety
 methodologies:
@@ -12,19 +12,24 @@ methodologies:
 requires:
 - petrochemical-overview
 - engineering-safety-overview
-sources:
-- title: Wikipedia — Process safety
-  url: https://en.wikipedia.org/wiki/Process_safety
-  note: Survey
-- title: CSB — Investigations
-  url: https://www.csb.gov/
-  note: Lessons learned
+citations:
+- cite.process-safety-osha
 ---
 
-# Process safety in plants
+# Process safety in continuous plants
 
-Overpressure, relief, and LOPA ideas for continuous processes.
+Process safety addresses prevention and mitigation of fires, explosions, and toxic releases arising from loss of control over hazardous materials or energy. It differs from personal safety alone: a plant can have few routine injuries yet retain serious latent major-accident hazards. OSHA describes process safety management as an integrated program combining technology, procedures, and management practices to control hazards associated with highly hazardous chemicals.
 
-Add `equations:` ids from `knowledge/equations/` as this topic deepens.
+## Hazard scenarios and safeguards
 
-Narrative HTML under `web/articles/` remains the current rendered outline; this Markdown file is the structural source for the topic graph and AI index.
+Start with a defined process boundary, operating modes, hazardous inventories, and credible deviations. A blocked outlet can create an overpressure scenario; a failed seal can release flammable liquid; loss of cooling can drive a runaway reaction. For each scenario, identify initiating causes, consequences, prevention measures, mitigation measures, and dependencies. Process hazard analysis methods are introduced in [hazard analysis](topic.html?id=hazard-analysis-intro). Safeguards may include sound process design, alarms with operator action, trips, relief devices, containment, detection, and emergency response. A safeguard is meaningful only when its function, independence, availability, testability, and response time are understood.
+
+Relief and flare systems are engineered for specified scenarios and credible loads; a generic pressure calculation cannot replace code-based design, equipment data, or a qualified review. Layer-of-protection analysis can help test whether a scenario’s risk is tolerable and whether credited protection layers are sufficiently independent. Risk estimates remain sensitive to assumptions and failure data.
+
+## Lifecycle management
+
+Safe operation depends on accurate process-safety information, trained operators, management of change, mechanical integrity, permit-to-work, incident learning, and emergency planning. Changes to feed composition, control logic, equipment, or procedures can invalidate prior assumptions; assess them before implementation and update records and training. Startup and shutdown often deserve focused safeguards because the plant leaves its normal operating envelope.
+
+Process safety is not a checklist that guarantees zero risk. Use applicable regulations and recognized engineering practice, verify safeguards in service, and reassess after incidents or significant change. See [engineering safety](topic.html?id=engineering-safety-overview) for the general risk-management framework.
+
+**Related topics:** [Hazard analysis](topic.html?id=hazard-analysis-intro), [Petrochemical overview](topic.html?id=petrochemical-overview).

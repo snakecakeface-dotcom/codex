@@ -2,7 +2,7 @@
 id: statics-structures
 title: Statics for structures
 domain: Civil
-status: stub
+status: outline
 blurb: Equilibrium of forces and moments on beams, trusses, and frames.
 tags:
 - statics
@@ -14,19 +14,20 @@ requires:
 - algebra-essentials
 - trigonometry
 - civil-engineering-overview
-sources:
-- title: LibreTexts — Statics
-  url: https://eng.libretexts.org/
-  note: Search Engineering Statics
-- title: Wikipedia — Statics
-  url: https://en.wikipedia.org/wiki/Statics
-  note: Survey
+citations:
+- cite.civilmaterials.openstax_statics
 ---
 
 # Statics for structures
 
-Equilibrium of forces and moments on beams, trusses, and frames.
+Statics studies bodies in equilibrium: translational and rotational acceleration are zero, though loads and internal reactions may be large. Isolate a body with a free-body diagram, show every external force and couple, choose axes, and write independent force and moment balances. The diagram is the model; omitting a support reaction or misrepresenting a distributed load invalidates otherwise correct algebra.
 
-Add `equations:` ids from `knowledge/equations/` as this topic deepens.
+## Worked check
 
-Narrative HTML under `web/articles/` remains the current rendered outline; this Markdown file is the structural source for the topic graph and AI index.
+Consider a simply supported 6 m beam carrying a 12 kN point load at its midpoint. With vertical reactions at both ends and no horizontal loading, symmetry gives 6 kN at each support. Check: vertical reactions sum to 12 kN, and moments about the left support balance because the right reaction acts 6 m away while the load acts 3 m away. This result assumes ideal pin/roller supports, a rigid static beam, and no self-weight.
+
+For a truss, cut members and use joint equilibrium; members are idealized as pin-connected two-force elements. For a beam, support reactions are followed by shear-force and bending-moment diagrams. Frames may carry axial force, shear, and moment in a member, so treating every element as a two-force member is inappropriate.
+
+## Limits
+
+Equilibrium determines reactions but does not by itself determine deformation, stress, or whether a structure is safe. Those require material behavior, geometry, load combinations, stability checks, and applicable codes. See [Strength of materials](topic.html?id=strength-of-materials) and [Civil engineering overview](topic.html?id=civil-engineering-overview).

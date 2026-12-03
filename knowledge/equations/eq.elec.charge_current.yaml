@@ -1,0 +1,29 @@
+id: eq.elec.charge_current
+name: Current as charge flow rate
+latex: i = \frac{dq}{dt}
+domain: Electrical
+blurb: Conventional current is the signed rate at which charge crosses a chosen surface.
+symbols:
+  - symbol: i
+    meaning: Instantaneous conventional current
+    si_unit: A
+  - symbol: q
+    meaning: Charge that has crossed the reference surface
+    si_unit: C
+  - symbol: t
+    meaning: Time
+    si_unit: s
+assumptions:
+  - Current reference direction and charge sign convention are fixed.
+methodologies:
+  - conservation-laws
+  - circuit-analysis
+citations:
+  - cite.electrical-aac-basics
+related_topics:
+  - charge-current-voltage
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Definition of current as charge transfer rate; sign follows the chosen reference direction.

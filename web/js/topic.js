@@ -1,4 +1,120 @@
 (function () {
+
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"]/g, (char) => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+    })[char]);
+  }
+
+  function inlineMarkdown(value) {
+    const code = [];
+    let text = value.replace(/`([^`]+)`/g, (_, source) => {
+      const marker = `\u0000${code.length}\u0000`;
+      code.push(source);
+      return marker;
+    });
+    text = escapeHtml(text)
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|topic\.html\?id=[A-Za-z0-9._-]+)\)/g, (_, label, url) => {
+        const external = /^https?:\/\//.test(url);
+        return `<a href="${url}"${external ? ' target="_blank" rel="noopener noreferrer"' : ""}>${label}</a>`;
+      })
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*([^*]+)\*/g, "<em>$1</em>")
+      .replace(/\$([^$]+)\$/g, "\\($1\\)");
+    return text.replace(/\u0000(\d+)\u0000/g, (_, index) => `<code>${escapeHtml(code[index])}</code>`);
+  }
+
+  function renderMarkdown(markdown, title) {
+    const output = [];
+    const lines = String(markdown || "").split(/\r?\n/);
+    let paragraph = [];
+    let listType = "";
+    let listItems = [];
+    let codeLines = null;
+    let mathLines = null;
+
+    const flushParagraph = () => {
+      if (paragraph.length) {
+        output.push(`<p>${inlineMarkdown(paragraph.join(" "))}</p>`);
+        paragraph = [];
+      }
+    };
+    const flushList = () => {
+      if (listType) {
+        output.push(`<${listType}>${listItems.join("")}</${listType}>`);
+        listType = "";
+        listItems = [];
+      }
+    };
+
+    for (const line of lines) {
+      const trimmed = line.trim();
+      if (codeLines) {
+        if (trimmed.startsWith("```")) {
+          output.push(`<pre><code>${escapeHtml(codeLines.join("\n"))}</code></pre>`);
+          codeLines = null;
+        } else {
+          codeLines.push(line);
+        }
+        continue;
+      }
+      if (mathLines) {
+        if (trimmed === "$$") {
+          output.push(`<div class="math-display">$$${escapeHtml(mathLines.join("\n"))}$$</div>`);
+          mathLines = null;
+        } else {
+          mathLines.push(line);
+        }
+        continue;
+      }
+      if (trimmed.startsWith("```")) {
+        flushParagraph();
+        flushList();
+        codeLines = [];
+        continue;
+      }
+      if (trimmed === "$$") {
+        flushParagraph();
+        flushList();
+        mathLines = [];
+        continue;
+      }
+      const heading = /^(#{1,6})\s+(.+)$/.exec(trimmed);
+      if (heading) {
+        flushParagraph();
+        flushList();
+        if (heading[1].length === 1 && heading[2].trim() === title) continue;
+        const level = Math.min(6, heading[1].length + 1);
+        output.push(`<h${level}>${inlineMarkdown(heading[2])}</h${level}>`);
+        continue;
+      }
+      const item = /^[-*+]\s+(.+)$/.exec(trimmed);
+      const orderedItem = /^\d+[.)]\s+(.+)$/.exec(trimmed);
+      if (item || orderedItem) {
+        flushParagraph();
+        const type = orderedItem ? "ol" : "ul";
+        if (listType && listType !== type) flushList();
+        if (!listType) listType = type;
+        listItems.push(`<li>${inlineMarkdown((item || orderedItem)[1])}</li>`);
+        continue;
+      }
+      if (!trimmed) {
+        flushParagraph();
+        flushList();
+        continue;
+      }
+      paragraph.push(trimmed);
+    }
+    flushParagraph();
+    flushList();
+    if (codeLines) output.push(`<pre><code>${escapeHtml(codeLines.join("\n"))}</code></pre>`);
+    if (mathLines) output.push(`<div class="math-display">$$${escapeHtml(mathLines.join("\n"))}$$</div>`);
+    return output.join("\n");
+  }
+
   function render() {
     const id = new URLSearchParams(location.search).get("id");
     const root = document.querySelector("[data-topic-root]");
@@ -43,6 +159,10 @@
     const concepts = (topic.concepts || [])
       .map((id) => `<li><code>${id}</code></li>`)
       .join("");
+    const articleBody =
+      topic.status === "outline" && topic.body
+        ? renderMarkdown(topic.body, topic.title)
+        : "";
 
     const reqLinks = requires.length
       ? `<ul class="see-also">${requires
@@ -67,16 +187,17 @@
         ${(topic.tags || []).map((t) => `<span class="chip neutral">${t}</span>`).join("")}
       </div>
 
+      ${articleBody ? "" : `
       <div class="stub-banner">
         <strong>Stub article.</strong> Structure, prerequisites, and web sources are in place;
         equations, worked examples, and harness-backed plots will deepen this page next.
-      </div>
+      </div>`}
 
       <nav class="toc" aria-label="Contents">
         <strong>Contents</strong>
         <ol>
           <li><a href="#path">Learning path</a></li>
-          <li><a href="#scope">Intended scope</a></li>
+          ${articleBody ? `<li><a href="#article">Article</a></li>` : `<li><a href="#scope">Intended scope</a></li>`}
           <li><a href="#knowledge">Knowledge kernel</a></li>
           <li><a href="#sources">Web sources</a></li>
         </ol>
@@ -89,7 +210,9 @@
       ${nextLinks}
       <p><a href="graph.html?focus=${encodeURIComponent(topic.id)}">View in knowledge graph</a></p>
 
-      <h2 id="scope">Intended scope</h2>
+      ${articleBody
+        ? `<h2 id="article">Article</h2><div class="topic-body">${articleBody}</div>`
+        : `<h2 id="scope">Intended scope</h2>
       <p>
         When expanded, this topic will include governing ideas and notation, keyed equations,
         at least one worked example, links into the engineering harness where a tool exists,
@@ -100,7 +223,7 @@
         <li>Core equations / algorithms (KaTeX + optional SymPy check)</li>
         <li>Worked numeric example with unit-safe workflow</li>
         <li>See-also edges already encoded in the catalog graph</li>
-      </ul>
+      </ul>`}
 
       <h2 id="knowledge">Knowledge kernel links</h2>
       <p class="muted">Stable IDs from <code>knowledge/</code> — the AI-referenceable layer.</p>
@@ -119,6 +242,15 @@
       <h2 id="sources">Web sources</h2>
       <ol class="references">${sources || "<li>Sources pending — do not expand without citations.</li>"}</ol>
     `;
+    if (articleBody && window.renderMathInElement) {
+      window.renderMathInElement(root, {
+        delimiters: [
+          { left: "$$", right: "$$", display: true },
+          { left: "\\[", right: "\\]", display: true },
+          { left: "\\(", right: "\\)", display: false },
+        ],
+      });
+    }
   }
 
   document.addEventListener("DOMContentLoaded", render);

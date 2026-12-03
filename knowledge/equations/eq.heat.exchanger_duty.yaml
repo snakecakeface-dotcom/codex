@@ -1,0 +1,33 @@
+id: eq.heat.exchanger_duty
+name: Heat-exchanger duty using LMTD
+domain: Chemical
+latex: \dot{Q}=UA\Delta T_{lm}
+blurb: Heat-transfer rate from overall conductance and the log-mean temperature difference.
+symbols:
+- symbol: \dot{Q}
+  meaning: Heat-transfer rate
+  si_unit: W
+- symbol: U
+  meaning: Overall heat-transfer coefficient based on selected area
+  si_unit: W/(m^2*K)
+- symbol: A
+  meaning: Reference heat-transfer area used with U
+  si_unit: m^2
+- symbol: \Delta T_{lm}
+  meaning: Log-mean temperature difference
+  si_unit: K
+assumptions:
+- Steady exchanger with the selected configuration and area basis
+- U is an appropriate representative average and any required correction factor is applied
+citations:
+- cite.mechchem-doe-exchangers
+related_topics:
+- heat-exchangers-lmtd
+- effectiveness-ntu
+methodologies:
+- transport-phenomena
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Standard overall-coefficient exchanger relation.
+canonical: true

@@ -1,0 +1,29 @@
+id: eq.nuclear.effective_multiplication
+name: Effective neutron multiplication factor
+latex: k_{\mathrm{eff}} = \frac{N_{g+1}}{N_g}
+domain: Nuclear
+blurb: Compare successive generations of neutrons in a finite multiplying system, including neutron losses through absorption and leakage.
+symbols:
+  - symbol: k_{\mathrm{eff}}
+    meaning: Effective neutron multiplication factor
+    si_unit: '1'
+  - symbol: N_g
+    meaning: Neutron population in generation g
+    si_unit: '1'
+  - symbol: N_{g+1}
+    meaning: Neutron population in the following generation
+    si_unit: '1'
+assumptions:
+  - Neutron populations are interpreted as generation-averaged quantities for a fixed system configuration.
+  - The effective factor includes neutron loss by absorption and leakage; external source strength is not part of the multiplication ratio.
+methodologies:
+  - nuclear-methods
+citations:
+  - cite.nuclear-nrc-reactor-physics
+related_topics:
+  - criticality-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Introductory generation-ratio definition; detailed eigenvalue calculations require geometry, composition, energy-dependent data, and transport methods.

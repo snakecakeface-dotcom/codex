@@ -48,8 +48,9 @@
   ],
   "topics": {
     "Electrical": {
-      "circuit-analysis": 6,
-      "constitutive-relations": 1,
+      "circuit-analysis": 8,
+      "constitutive-relations": 2,
+      "conservation-laws": 3,
       "lumped-dynamics": 1,
       "network-analogy": 1
     },
@@ -73,8 +74,8 @@
       "transport-phenomena": 5,
       "dimensionless-correlations": 4,
       "constitutive-relations": 2,
-      "thermodynamic-cycles": 1,
-      "property-models": 1
+      "property-models": 2,
+      "thermodynamic-cycles": 2
     },
     "Environmental": {
       "transport-phenomena": 3,
@@ -90,8 +91,9 @@
       "lumped-dynamics": 2
     },
     "Nuclear": {
-      "nuclear-methods": 6,
-      "lumped-dynamics": 2
+      "nuclear-methods": 7,
+      "lumped-dynamics": 2,
+      "conservation-laws": 1
     },
     "Coding": {
       "computational-workflow": 9,
@@ -121,8 +123,8 @@
     },
     "Chemical": {
       "continuum-fields": 4,
-      "transport-phenomena": 7,
-      "conservation-laws": 2,
+      "transport-phenomena": 6,
+      "conservation-laws": 3,
       "constitutive-relations": 1,
       "dimensional-analysis": 1,
       "dimensionless-correlations": 1,
@@ -177,41 +179,58 @@
     }
   },
   "equations": {
+    "Aerospace": {
+      "dimensional-analysis": 1,
+      "conservation-laws": 2
+    },
+    "Chemical": {
+      "conservation-laws": 3,
+      "transport-phenomena": 10,
+      "constitutive-relations": 3,
+      "continuum-fields": 1,
+      "dimensional-analysis": 1,
+      "dimensionless-correlations": 1,
+      "network-analogy": 1,
+      "property-models": 1,
+      "thermodynamic-cycles": 1
+    },
     "Controls": {
       "feedback-control": 5,
       "lumped-dynamics": 2
     },
     "Electrical": {
-      "constitutive-relations": 1,
-      "circuit-analysis": 1,
-      "network-analogy": 1
+      "constitutive-relations": 3,
+      "circuit-analysis": 10,
+      "conservation-laws": 4,
+      "lumped-dynamics": 1,
+      "network-analogy": 2
     },
     "Mechanical": {
-      "conservation-laws": 3,
-      "continuum-fields": 1,
-      "transport-phenomena": 3,
+      "conservation-laws": 8,
+      "continuum-fields": 2,
+      "transport-phenomena": 5,
       "constitutive-relations": 1,
-      "dimensionless-correlations": 1,
-      "dimensional-analysis": 1,
-      "lumped-dynamics": 2
-    },
-    "Chemical": {
-      "constitutive-relations": 3,
-      "continuum-fields": 1,
-      "transport-phenomena": 2,
-      "network-analogy": 1,
-      "property-models": 1,
+      "dimensionless-correlations": 3,
+      "dimensional-analysis": 2,
+      "lumped-dynamics": 2,
       "thermodynamic-cycles": 1
     },
     "Mathematics": {
+      "dimensional-analysis": 1,
       "calculus-foundations": 2,
       "linear-algebra-methods": 1,
       "lumped-dynamics": 3
     },
     "Nuclear": {
+      "nuclear-methods": 1,
       "lumped-dynamics": 1,
       "conservation-laws": 2,
       "constitutive-relations": 1
+    },
+    "Robotics": {
+      "linear-algebra-methods": 1,
+      "lumped-dynamics": 1,
+      "conservation-laws": 1
     }
   }
 }

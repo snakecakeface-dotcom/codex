@@ -1,0 +1,37 @@
+id: eq.aerospace.lift_force
+name: Aerodynamic lift force
+domain: Aerospace
+blurb: Lift scales with dynamic pressure, reference area, and a condition-dependent lift coefficient.
+latex: L = \frac{1}{2}\rho V^2 S C_L
+symbols:
+- symbol: L
+  meaning: Lift force perpendicular to the freestream
+  si_unit: N
+- symbol: \rho
+  meaning: Freestream air density
+  si_unit: kg/m^3
+- symbol: V
+  meaning: Freestream speed relative to the aircraft
+  si_unit: m/s
+- symbol: S
+  meaning: Reference wing area
+  si_unit: m^2
+- symbol: C_L
+  meaning: Lift coefficient for the specified geometry and flow condition
+  si_unit: '1'
+assumptions:
+- Coefficient and reference area use one consistent aerodynamic convention
+- Flow condition and configuration are sufficiently specified for C_L to be meaningful
+citations:
+- cite.aerospace-nasa-four-forces
+related_topics:
+- flight-mechanics-intro
+- aerospace-overview
+canonical: true
+methodologies:
+- dimensional-analysis
+- conservation-laws
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Introductory lift relation checked against NASA Glenn's aircraft-force treatment.

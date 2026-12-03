@@ -1,0 +1,5 @@
+id: cite.topic-sympy-tutorial
+title: SymPy — Introductory Tutorial
+url: https://docs.sympy.org/latest/tutorials/intro-tutorial/index.html
+kind: docs
+note: Official tutorial introducing symbolic computation and common workflows.

@@ -89,6 +89,7 @@ def generate_catalog_js(
         if t.get("path"):
             lines.append(f"    path: {_js_string(t['path'])},")
         lines.append(f"    blurb: {_js_string(t['blurb'])},")
+        lines.append(f"    body: {_js_string(t.get('body') or '')},")
         tags = t.get("tags") or []
         lines.append(f"    tags: [{', '.join(_js_string(x) for x in tags)}],")
         methods = t.get("methodologies") or []
@@ -232,11 +233,15 @@ def generate_matrix_data_js(
     )
 
 
-def write_jsonl(path: Path, rows: list[dict]) -> None:
+def write_jsonl(path: Path, rows: list[dict], *, include_body: bool = False) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8") as f:
         for row in rows:
-            clean = {k: v for k, v in row.items() if not str(k).startswith("_") and k != "body"}
+            clean = {
+                k: v
+                for k, v in row.items()
+                if not str(k).startswith("_") and (include_body or k != "body")
+            }
             f.write(json.dumps(clean, ensure_ascii=False) + "\n")
 
 
@@ -266,7 +271,7 @@ def main() -> None:
     write_jsonl(DIST / "equations.jsonl", list(equations.values()))
     write_jsonl(DIST / "citations.jsonl", list(citations.values()))
     write_jsonl(DIST / "concepts.jsonl", list(concepts.values()))
-    write_jsonl(DIST / "topics.jsonl", list(topics.values()))
+    write_jsonl(DIST / "topics.jsonl", list(topics.values()), include_body=True)
     (DIST / "methodologies.json").write_text(
         json.dumps(methodologies, indent=2, ensure_ascii=False), encoding="utf-8"
     )
@@ -369,7 +374,7 @@ def main() -> None:
             "- Pack index: knowledge/dist/index.json",
             "- Pack manifest: knowledge/dist/pack_manifest.json",
             "- Equations JSONL: knowledge/dist/equations.jsonl",
-            "- Topics JSONL: knowledge/dist/topics.jsonl",
+            "- Topics JSONL: knowledge/dist/topics.jsonl (topic graph + authored Markdown bodies)",
             "- Matrix: knowledge/dist/matrix.json / web/matrix.html",
             "- Agent workflows: AGENTS.md",
             "",
@@ -402,7 +407,7 @@ def main() -> None:
     ]
     for e in sorted(equations.values(), key=lambda x: x["id"]):
         full_chunks.append(json.dumps(e, ensure_ascii=False))
-    full_chunks += ["", "## topics.jsonl (ids)", ""]
+    full_chunks += ["", "## topics.jsonl (topic records and authored Markdown bodies)", ""]
     for t in sorted(topics.values(), key=lambda x: x["id"]):
         slim = {
             "id": t["id"],
@@ -415,6 +420,7 @@ def main() -> None:
             "citations": t.get("citations") or [],
             "harness_tools": t.get("harness_tools") or [],
             "blurb": t.get("blurb"),
+            "body": t.get("body") or "",
         }
         full_chunks.append(json.dumps(slim, ensure_ascii=False))
     (ROOT / "llms-full.txt").write_text("\n".join(full_chunks) + "\n", encoding="utf-8")

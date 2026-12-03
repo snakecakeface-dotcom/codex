@@ -1,0 +1,31 @@
+id: eq.fluids.continuity
+name: Steady-flow continuity
+domain: Mechanical
+blurb: Conservation of mass at a steady-flow junction or in a duct.
+latex: \sum_{in}\rho A V = \sum_{out}\rho A V
+symbols:
+- symbol: \rho
+  meaning: Fluid density
+  si_unit: kg/m^3
+- symbol: A
+  meaning: Flow cross-sectional area
+  si_unit: m^2
+- symbol: V
+  meaning: Cross-section-average normal velocity
+  si_unit: m/s
+assumptions:
+- Steady state; no mass accumulation in the control volume
+- Each port uses the cross-section average normal velocity
+citations:
+- cite.mechchem-doe-continuity
+- cite.mechchem-nasa-mass-flow
+related_topics:
+- continuity-equation
+- compressible-flow-intro
+methodologies:
+- conservation-laws
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Standard control-volume mass conservation and mass-flow definition.
+canonical: true

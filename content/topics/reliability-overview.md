@@ -2,7 +2,7 @@
 id: reliability-overview
 title: Reliability engineering overview
 domain: Reliability
-status: stub
+status: outline
 blurb: RAM concepts — reliability, availability, maintainability.
 tags:
 - reliability
@@ -12,19 +12,20 @@ methodologies:
 - risk-safety
 requires:
 - probability-statistics
-sources:
-- title: Wikipedia — Reliability engineering
-  url: https://en.wikipedia.org/wiki/Reliability_engineering
-  note: Survey
-- title: NIST — Reliability
-  url: https://www.nist.gov/
-  note: Search reliability
+citations:
+- cite.civilmaterials.nasa_reliability
 ---
 
 # Reliability engineering overview
 
-RAM concepts — reliability, availability, maintainability.
+Reliability engineering asks whether a system performs its required function for a stated duration and environment. It combines design, testing, operational data, maintenance, and risk analysis to reduce failures and manage their consequences. Define the item, mission, operating conditions, and failure criteria before comparing reliability claims.
 
-Add `equations:` ids from `knowledge/equations/` as this topic deepens.
+Reliability, availability, and maintainability are related but distinct. Reliability concerns failure-free operation over time; availability concerns readiness when needed and depends on both failures and restoration; maintainability concerns how effectively the system can be restored. A system with frequent faults may still have high availability if repairs are rapid, but that does not make it reliable.
 
-Narrative HTML under `web/articles/` remains the current rendered outline; this Markdown file is the structural source for the topic graph and AI index.
+## Lifecycle example
+
+For a pump serving a critical process, engineers identify failure modes, estimate operating exposure, specify alarms and redundancy, and plan inspection and spare parts. Field records should distinguish operating hours, failures, repairs, and planned downtime. Those data can then inform redesign or maintenance intervals, with uncertainty and operating context preserved.
+
+## Limits and links
+
+Reliability estimates depend on definitions, data quality, changing conditions, and dependencies among components. A model cannot remove uncertainty or replace safety analysis. See [Failure distributions](topic.html?id=failure-distributions) and [Fault tree intro](topic.html?id=fault-tree-intro).

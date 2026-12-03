@@ -2,8 +2,8 @@
 id: testing-numerical-code
 title: Testing numerical code
 domain: Coding
-status: stub
-blurb: Assertions, tolerances, and regression against published values.
+status: outline
+blurb: Test scientific software against mathematical properties, tolerances, and independent evidence.
 tags:
 - testing
 - pytest
@@ -12,22 +12,26 @@ methodologies:
 requires:
 - python-functions-modules
 - numerical-methods
-sources:
-- title: pytest documentation
-  url: https://docs.pytest.org/
-  note: Official
-- title: Python docs — unittest
-  url: https://docs.python.org/3/library/unittest.html
-  note: Stdlib
-- title: NIST — Numerical accuracy concepts
-  url: https://www.nist.gov/
-  note: Search measurement uncertainty guides
+citations:
+- cite.topic-pytest-docs
 ---
 
 # Testing numerical code
 
-Assertions, tolerances, and regression against published values.
+Numerical software can produce plausible answers despite defects in formulas, indexing, units, boundary handling, or floating-point assumptions. Tests make expected behavior explicit and help detect regressions when code changes. A useful test suite combines small examples with general properties and independent reference values; no single test style establishes that a model is correct.
 
-Add `equations:` ids from `knowledge/equations/` as this topic deepens.
+## Exact checks and tolerances
 
-Narrative HTML under `web/articles/` remains the current rendered outline; this Markdown file is the structural source for the topic graph and AI index.
+Use exact equality for discrete results or exactly representable values when appropriate. For floating-point calculations, compare with a documented tolerance because rounding and algorithmic error make exact equality unreliable. Choose absolute tolerance for errors that matter near zero and relative tolerance when acceptable error should scale with the result magnitude. Set tolerances from the application’s accuracy requirement and expected numerical error, not merely wide enough to make a failing test pass.
+
+## Checkable test design
+
+For a function that converts a length from centimetres to metres, test a known conversion, zero, and an invalid or unsupported input if the interface defines one. For a numerical solver, test a case with a known solution, refine the grid and check the expected trend, and verify a conservation or symmetry property when the model implies it. Parameterize tests over several inputs so boundary cases are not forgotten. Keep fixtures and setup simple, and ensure tests are deterministic unless variation is itself under test.
+
+## What tests cannot prove
+
+A test checks selected behavior under selected conditions. A published reference may use different conventions, units, or approximations; document these before comparing. Avoid regression tests that merely freeze a questionable output. Separate software verification (did the code implement its intended method?) from validation (does the method represent reality well enough for its use?). pytest supports ordinary assertions, test discovery, parametrization, and fixtures. Link results to [Python functions and modules](topic.html?id=python-functions-modules), [probability and statistics](topic.html?id=probability-statistics), and [Git basics](topic.html?id=git-basics).
+
+Property-based checks can test invariants across many inputs, such as monotonicity or conservation, while metamorphic checks compare outputs after a transformation that should preserve or predictably change the result. These approaches are helpful when no exact answer is known for every input. Keep failures reproducible by reporting parameters and random seeds, and retain the smallest failing case so the defect can be investigated.
+
+Test failure messages should show expected and actual values, units, and relevant parameters. Separate unit tests for small functions from integration tests that exercise file, database, or tool boundaries. Run tests with warnings visible and include edge cases such as empty arrays, zero denominators, or extreme magnitudes when the documented domain permits them. This turns numerical reliability into a routine practice rather than a final check.

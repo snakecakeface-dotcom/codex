@@ -1,0 +1,5 @@
+id: cite.topic-pytest-docs
+title: pytest Documentation
+url: https://docs.pytest.org/en/stable/
+kind: docs
+note: Official test discovery, assertions, parametrization, and fixture documentation.

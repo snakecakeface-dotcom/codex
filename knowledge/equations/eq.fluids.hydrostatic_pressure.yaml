@@ -1,0 +1,33 @@
+id: eq.fluids.hydrostatic_pressure
+name: Hydrostatic pressure variation
+domain: Mechanical
+blurb: Pressure change through a static fluid of uniform density under gravity.
+latex: p_2-p_1=\rho g(z_1-z_2)
+symbols:
+- symbol: p
+  meaning: Static pressure
+  si_unit: Pa
+- symbol: \rho
+  meaning: Fluid density
+  si_unit: kg/m^3
+- symbol: g
+  meaning: Gravitational acceleration
+  si_unit: m/s^2
+- symbol: z
+  meaning: Elevation measured upward
+  si_unit: m
+assumptions:
+- Fluid is static and density is uniform over the elevation interval
+- Gravitational acceleration is constant
+citations:
+- cite.mechchem-doe-continuity
+related_topics:
+- hydrostatics
+- continuum-and-properties
+methodologies:
+- conservation-laws
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Sign convention uses elevation positive upward.
+canonical: true

@@ -1,0 +1,33 @@
+id: eq.heat.nusselt_definition
+name: Nusselt number definition
+domain: Chemical
+latex: \mathrm{Nu}_L=\frac{hL}{k}
+blurb: Dimensionless convective heat-transfer coefficient using characteristic length.
+symbols:
+- symbol: \mathrm{Nu}_L
+  meaning: Nusselt number based on characteristic length L
+  si_unit: '1'
+- symbol: h
+  meaning: Convective heat-transfer coefficient
+  si_unit: W/(m^2*K)
+- symbol: L
+  meaning: Characteristic length
+  si_unit: m
+- symbol: k
+  meaning: Fluid thermal conductivity
+  si_unit: W/(m*K)
+assumptions:
+- h, L, and k refer to the same geometry and representative fluid state
+citations:
+- cite.mechchem-doe-heat-transfer
+related_topics:
+- nusselt-correlations
+- convection-intro
+methodologies:
+- dimensional-analysis
+- dimensionless-correlations
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Definition only; predictive Nu correlations are configuration-specific.
+canonical: true

@@ -1,0 +1,38 @@
+id: eq.heat.radiation_exchange
+name: Gray-surface radiation exchange
+domain: Chemical
+blurb: Net exchange between gray surfaces represented by an effective emissivity and view factor.
+latex: \dot{Q}=F_{eff}\sigma A_1(T_1^4-T_2^4)
+symbols:
+- symbol: \dot{Q}
+  meaning: Net radiative heat-transfer rate from surface 1 toward 2
+  si_unit: W
+- symbol: F_{eff}
+  meaning: Effective radiation configuration factor including emissivity and geometry
+  si_unit: '1'
+- symbol: \sigma
+  meaning: Stefan-Boltzmann constant
+  si_unit: W/(m^2*K^4)
+- symbol: A_1
+  meaning: Area of emitting surface
+  si_unit: m^2
+- symbol: T_1
+  meaning: Absolute temperature of surface 1
+  si_unit: K
+- symbol: T_2
+  meaning: Absolute temperature of surface 2
+  si_unit: K
+assumptions:
+- Diffuse-gray surfaces with a specified effective emissivity/view-factor model
+- Temperatures are absolute
+citations:
+- cite.mechchem-doe-radiation
+related_topics:
+- radiation-intro
+methodologies:
+- transport-phenomena
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: General two-surface gray-body form; use geometry-specific radiation network when needed.
+canonical: true

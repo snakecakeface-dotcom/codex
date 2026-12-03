@@ -1,0 +1,45 @@
+id: eq.heat.ntu
+name: Heat-exchanger transfer units
+domain: Chemical
+latex: \mathrm{NTU}=\frac{UA}{C_{min}},\quad C=\dot{m}c_p,\quad C_r=\frac{C_{min}}{C_{max}}
+blurb: Dimensionless exchanger conductance and heat-capacity-rate ratio used with arrangement-specific effectiveness relations.
+symbols:
+- symbol: \mathrm{NTU}
+  meaning: Number of transfer units
+  si_unit: '1'
+- symbol: U
+  meaning: Overall heat-transfer coefficient
+  si_unit: W/(m^2*K)
+- symbol: A
+  meaning: Reference heat-transfer area corresponding to U
+  si_unit: m^2
+- symbol: C_{min}
+  meaning: Smaller stream heat-capacity rate
+  si_unit: W/K
+- symbol: C_{max}
+  meaning: Larger stream heat-capacity rate
+  si_unit: W/K
+- symbol: C
+  meaning: Stream heat-capacity rate
+  si_unit: W/K
+- symbol: \dot{m}
+  meaning: Stream mass-flow rate
+  si_unit: kg/s
+- symbol: c_p
+  meaning: Constant-pressure specific heat capacity
+  si_unit: J/(kg*K)
+assumptions:
+- Single-phase streams with approximately constant specific heat and an appropriate average U
+- Cmin and Cmax are calculated for the two streams on the same basis
+citations:
+- cite.mechchem-buet-ntu
+related_topics:
+- effectiveness-ntu
+- heat-exchangers-lmtd
+methodologies:
+- transport-phenomena
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Definitions for the standard epsilon-NTU method; flow-arrangement relation is model-specific.
+canonical: true

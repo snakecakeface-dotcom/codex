@@ -1,0 +1,30 @@
+id: eq.elec.impedance
+name: Phasor Ohm law
+latex: \tilde{V}=Z\tilde{I}
+domain: Electrical
+blurb: In sinusoidal steady state, the voltage phasor across a linear element or network equals its impedance times the current phasor.
+symbols:
+  - symbol: \tilde{V}
+    meaning: Voltage phasor using the selected peak or RMS convention
+    si_unit: V
+  - symbol: Z
+    meaning: Complex impedance at the sinusoid's angular frequency
+    si_unit: ohm
+  - symbol: \tilde{I}
+    meaning: Current phasor using the same magnitude convention as voltage
+    si_unit: A
+assumptions:
+  - The circuit is linear and in sinusoidal steady state at one frequency.
+  - Voltage and current phasors use the same reference convention and peak-or-RMS scaling.
+methodologies:
+  - circuit-analysis
+citations:
+- cite.electrical-aac-impedance
+related_topics:
+  - impedance
+  - ac-phasors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Phasor-domain Ohm law; element-specific impedance relations follow from the referenced constitutive laws.

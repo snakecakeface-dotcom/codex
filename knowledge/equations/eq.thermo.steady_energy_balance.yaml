@@ -1,0 +1,44 @@
+id: eq.thermo.steady_energy_balance
+name: Steady control-volume energy balance
+domain: Mechanical
+latex: 0=\dot{Q}-\dot{W}_{s}+\sum_{in}\dot{m}(h+V^2/2+gz)-\sum_{out}\dot{m}(h+V^2/2+gz)
+blurb: Steady-flow first-law balance with heat in, shaft work out, and stream energy transport.
+symbols:
+- symbol: \dot{Q}
+  meaning: Heat-transfer rate into control volume
+  si_unit: W
+- symbol: \dot{W}_{s}
+  meaning: Shaft-work rate out of control volume
+  si_unit: W
+- symbol: \dot{m}
+  meaning: Stream mass-flow rate
+  si_unit: kg/s
+- symbol: h
+  meaning: Specific enthalpy
+  si_unit: J/kg
+- symbol: V
+  meaning: Stream speed
+  si_unit: m/s
+- symbol: g
+  meaning: Gravitational acceleration
+  si_unit: m/s^2
+- symbol: z
+  meaning: Elevation
+  si_unit: m
+assumptions:
+- Steady operation with no energy accumulation
+- Heat into and shaft work out are positive
+- Each inlet and outlet stream is included
+citations:
+- cite.mechchem-doe-energy
+related_topics:
+- first-law-thermo
+- energy-balances-process
+- rankine-cycle
+methodologies:
+- conservation-laws
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: General steady-flow balance; terms may be neglected only when justified.
+canonical: true

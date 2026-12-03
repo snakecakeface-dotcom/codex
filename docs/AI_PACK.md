@@ -9,7 +9,7 @@ Codex exposes a **file-based knowledge pack** under `knowledge/dist/` for assist
 | `codex://pack/manifest` | `knowledge/dist/pack_manifest.json` | Version, counts, retrieval guidance |
 | `codex://pack/index` | `knowledge/dist/index.json` | Same generation metadata |
 | `codex://equations` | `knowledge/dist/equations.jsonl` | One JSON object per line |
-| `codex://topics` | `knowledge/dist/topics.jsonl` | Topic graph |
+| `codex://topics` | `knowledge/dist/topics.jsonl` | Topic graph and authored Markdown body |
 | `codex://citations` | `knowledge/dist/citations.jsonl` | Citations |
 | `codex://concepts` | `knowledge/dist/concepts.jsonl` | Concepts |
 | `codex://matrix` | `knowledge/dist/matrix.json` | Discipline × methodology |

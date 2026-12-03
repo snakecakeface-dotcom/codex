@@ -1,0 +1,30 @@
+id: eq.robotics.homogeneous_transform
+name: Rigid-body homogeneous transform
+domain: Robotics
+blurb: A pose transform combines a rotation and translation in homogeneous coordinates.
+latex: T = \begin{bmatrix} R & p \\ 0_{1\times 3} & 1 \end{bmatrix}
+symbols:
+- symbol: T
+  meaning: Homogeneous transform mapping coordinates from one rigid-body frame to another
+  si_unit: '1'
+- symbol: R
+  meaning: Proper 3D rotation matrix
+  si_unit: '1'
+- symbol: p
+  meaning: Translation vector between frame origins, expressed in the parent frame
+  si_unit: m
+assumptions:
+- R is orthonormal with determinant +1
+- Frames are right-handed and use consistent coordinate conventions
+citations:
+- cite.robotics-modern-robotics
+related_topics:
+- robot-kinematics
+- robotics-overview
+canonical: true
+methodologies:
+- linear-algebra-methods
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Standard rigid-pose representation cross-checked against Modern Robotics.
