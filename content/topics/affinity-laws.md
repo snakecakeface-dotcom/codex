@@ -153,6 +153,30 @@ Record the reference curve (speed, diameter, fluid, temperature), the ratio appl
 
 Parallel and series layouts do not inherit a multiplied affinity factor. Scale each machine's curve, build the combined curve (add flows at equal head for parallel, add heads at equal flow for series), then intersect once. Two pumps at 80% speed are not one pump at 160% speed.
 
+## Parallel machines and a numeric margin check
+
+Two identical pumps in parallel share head and add flow only while both run at the speed used to build the combined curve. If one is slowed to 80% speed and the other stays at 100%, the slow machine's shutoff head scales by \(0.8^2 = 0.64\). When the common header pressure exceeds the slow pump's shutoff, that machine contributes no flow and may spin against a closed check valve. Affinity explains the shutoff drop; the header pressure comes from the system plus the fast pump.
+
+Numeric sketch using the 1500 rpm curve whose shutoff is 24 m (assumption for this sketch: shutoff sits a third above the 18 m rated head, a typical shape for a radial single-stage machine, not a universal ratio). At 1200 rpm, shutoff maps to \(24 \times 0.64 = 15.4\,\mathrm{m}\). A partner pump holding 18 m at the header will dead-head the slowed machine. The cure is a combined-curve plot, not a hope that "80% speed means 80% of the station flow."
+
+Power margin for the earlier 1800 rpm corresponding point: 25.9 kW shaft versus a 22 kW motor is a deficit of about 18%. A 30 kW motor covers 25.9 kW with about 14% spare before service factor. Spare on the motor nameplate is not spare NPSH. Write both numbers down.
+
+## Field checklist before accepting a scaled duty
+
+| Check | Pass condition for a screening calc | If it fails |
+|---|---|---|
+| Same machine family | Diameter, stages, and impeller pattern match the reference curve | Use the curve for the hardware actually installed |
+| Corresponding point identified | You can point to the parent point on the reference curve | Do not scale a single nameplate duty as if it were the whole curve |
+| Speed ratio moderate | Often within about 0.7–1.1 of tested speed for a first estimate | Ask the vendor; re-test if the ratio is large |
+| Fluid | Same liquid, temperature, and gas-free condition as the test | Apply a viscous or slurry correction first |
+| Efficiency | Frozen efficiency stated, or replaced by a mapped contour | Recompute power from \(\rho g Q H / \eta\) |
+| System intersection | New pump curve crossed with the real system curve | The affinity image of the old duty is only a waypoint |
+| Driver | Shaft power below motor rating with the project margin | Change motor, speed, or impeller |
+| Suction | NPSHa above NPSHr at the new flow with project margin | Lower speed, lower temperature, or open the suction |
+| Units | One flow unit, head in metres of the pumped fluid, power in kW | Convert before multiplying ratios |
+
+Ratios are exact only inside the assumptions. A spreadsheet that shows 48.000 L/s has not measured the pump. Quote the result at the precision of the input curve, usually two or three significant figures for a catalogue duty.
+
 ## Failure modes
 
 - Applying the cube law to a positive-displacement pump. Those machines move a volume per revolution set by displacement; head is mostly the system, and power is closer to pressure times flow than to an \(N^3\) fan law.
@@ -162,6 +186,12 @@ Parallel and series layouts do not inherit a multiplied affinity factor. Scale e
 - Mixing gauge heads. Catalogue head is usually metres of fluid pumped. Plant gauges read pressure. Convert with the actual density before comparing.
 
 Cavitation, recirculation, and driver overload are the usual field consequences of a bad scale-up. The algebra can be perfect and the machine still fail the mechanical or NPSH check.
+
+## Fans, compressors, and the density term
+
+The same kinematic ratios are often quoted for fans. A fan's pressure rise is small compared with atmospheric pressure, so inlet density stays nearly constant and the power cube looks like the pump law. A blower or compressor that changes density along the machine does not obey an incompressible \(N^3\) power rule from inlet conditions alone. This page's equations are pump affinity statements for similar incompressible operation. If the machine is moving air at a pressure ratio near 1.0–1.1, the incompressible screen is often still used, with density evaluated at inlet. Above that, use a fan or compressor map.
+
+Keep speed in a consistent unit inside the ratio. 1800 rpm / 1500 rpm equals 30 s⁻¹ / 25 s⁻¹. Mixing rpm with hertz of a VFD without the motor pole count will invent a false ratio: 60 Hz on a 4-pole motor is about 1800 rpm synchronous before slip, not 60 rpm.
 
 ## Limits and links
 

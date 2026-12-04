@@ -106,6 +106,16 @@ Peak greenhouse heating in a temperate climate is often on the order of 100–25
 
 Aquaculture targets depend on species and on the production system. Water quality, dissolved oxygen, and circulation have to stay inside the farmer's limits while temperature is being held. Process heat for washing or drying fits only when the process schedule and the data-center schedule overlap.
 
+## Envelope load versus nameplate heat
+
+A greenhouse peak is an envelope calculation, not a fraction of \(P_{\mathrm{IT}}\). For a screening conduction load, multiply glazing area by a U-value and by indoor-minus-outdoor temperature. Double poly and single glass often sit on the order of 3–6 W/(m²·K); a thermal screen lowers the night value. Basis: ordinary glazing U-values used before a vendor envelope model, not a code compliance run.
+
+A 2,000 m² house with about 3,000 m² of exposed cover, \(U=4\ \mathrm{W/(m^2\cdot K)}\), and a 21 K night difference (16 °C inside, −5 °C outside) conducts about \(3{,}000\times 4\times 21=252\ \mathrm{kW}\) before infiltration. Divided by floor area that is about 126 W/m², inside the 100–250 W/m² band above. Solar gain, lights, and transpiration move the net heater duty; on a bright day the heater can be off while the data center is still rejecting heat. Infiltration and wind can push the night duty the other way. The reuse plant has to be sized on the net heater call, hour by hour.
+
+Aquaculture splits into a pull-up and a hold. Sensible energy to warm a volume is mass times specific heat times the temperature rise. A 100 m³ tank is about \(10^5\ \mathrm{kg}\) of water. Raising it 2 K takes about \(10^5\times 4{,}180\times 2=836\ \mathrm{MJ}\), or roughly 230 kW if you insist on doing it in one hour. Basis: liquid water near 4.18 kJ/(kg·K). After the tank is at setpoint, the continuous load collapses to makeup water, tank loss, and building loss, often far below the pull-up. A design that treats the pull-up as an 8,760-hour sink will claim a customer that exists for an afternoon.
+
+Storage changes the match only inside its own limits. A hot-water tank stores \(m c_p \Delta T\). The same 100 m³, used over a 15 K band, holds about 6.3 GJ, which is 1.7 MWh — a few hours of a 300 kW peak, not a season. Stratification, standby loss, and the temperature the tank can actually accept from a 29 °C supply all cut that number. A tank cannot store heat above the temperature the source can deliver.
+
 ## Distance, water, and the secondary loop
 
 Pipe length, insulation, pump head, and elevation sit between \(T_{\mathrm{reject}}\) and the plant canopy. A few hundred metres of buried pipe can be a reasonable transport for hundreds of kilowatts. Several kilometres at a small \(\Delta T\) burns the temperature advantage in pumping and in loss. Land access, easements, and a place for exchangers, buffers, and backup boilers are part of the thermal design.
@@ -114,6 +124,10 @@ Keep data-center coolant on its own side of an exchanger unless a reviewed desig
 
 Apply [Heat exchangers and LMTD](topic.html?id=heat-exchangers-lmtd) and [Effectiveness–NTU](topic.html?id=effectiveness-ntu) at the fence. The single-approach subtraction is only the screen that tells you whether that rating exercise is worth opening.
 
+Humidity is part of the greenhouse load and is easy to get wrong when the only goal is to dump heat. A warm coil that runs while vents are open can raise fuel-equivalent delivery on the meter and still fail the crop if relative humidity drives disease. Dehumidification by ventilation throws the recovered heat back outdoors. Root-zone heat usually interferes less with that ventilation strategy than a hot air coil does, which is one reason a lower \(T_{\mathrm{supply}}\) can still be the better match.
+
+Pumping power should be estimated before the pipe is romanticized. Water near 4.18 kJ/(kg·K) carries about 4.2 kW per (kg/s) per kelvin. A 200 kW delivery across a 6 K farm-side rise needs on the order of 8 kg/s. A long route at that flow is a pump selection, a trench, and a leak plan, not a footnote on the IT sum.
+
 ## The farm remains the operator of the crop
 
 Service temperature, flow, season, curtailment, outage notice, backup heat, and maintenance windows are operating requirements, agreed with the producer. A data-center maintenance window in January is a crop event if the greenhouse has no other heat. A greenhouse venting surplus heat on a sunny March afternoon is a cooling event if the data center had been counting on the farm as its only sink.
@@ -121,6 +135,14 @@ Service temperature, flow, season, curtailment, outage notice, backup heat, and 
 IT cooling stays independent. Bypass or heat rejection to ambient has to work when the farm is fallow, cleaning tanks, or simply not buying heat. Backup heat on the farm has to work when the data center is off or when the reuse skid is down. Food, animal-health, water, and discharge rules are local; this article does not list them.
 
 The sink is also an agricultural business: floor area, water rights, labor, market, and zoning can bind before the heat exchanger does. A partnership needs an owner for the pipe, a meter both sides trust, and an exit path. Measure delivered heat, backup fuel, and auxiliary electricity against the farm's previous bill. State the weather year and the crop mix used in that comparison.
+
+## What to meter before anyone claims a fraction
+
+Log the same interval on both sides of the fence: IT power by the boundary you named in the sum, condenser or dry-cooler heat, farm-side heat, supply and return temperatures, flow, and pump or heat-pump electricity. An hourly table for a winter month and a summer month is more informative than a single annual \(f_{\mathrm{rec}}\). Missing hours, estimated flows, and a boiler that ran unmetered all belong in the uncertainty statement.
+
+Reconcile the farm meter with fuel displaced, not with IT energy. If the greenhouse used to burn 400 MWh of fuel and now burns 150 MWh while the data-center meter says 300 MWh delivered, the difference is loss, control overlap, or a change in the crop — not a rounding error to ignore. Carbon and cost follow the displaced fuel and the electricity used to move or lift the heat, on a stated grid factor. They do not follow \(P_{\mathrm{IT}}\).
+
+Controls have to prefer IT cooling. A valve that closes the ambient rejection path whenever the farm valve is open will eventually overheat a rack because the canopy did not need heat. The safe default is ambient rejection, with reuse as a parallel customer that can be shed.
 
 ## Checkable example
 
@@ -168,6 +190,8 @@ The model fails in predictable ways:
 - Pump energy on a long, small-\(\Delta T\) line exceeds the fuel the farm used to burn.
 
 Direct exchange is the wrong tool when \(T_{\mathrm{supply}}\) cannot meet the process after real approach, pipe loss, and control band. A heat pump is the wrong tool when the electricity and the refrigerant plant cost more than the fuel displaced, or when the lift pushes the machine outside its envelope. Neither tool fixes a missing customer.
+
+The uniform-temperature Carnot factor also fails when the loop glides across a wide \(\Delta T\), because no single \(T_h\) describes the stream. Quote the factor at the temperature where heat actually leaves the recovery exchanger, and show the ambient you used. A summer afternoon with \(T_0\) near \(T_h\) drives \(\eta_{\mathrm{C}}\) toward zero and, more importantly, drives greenhouse demand toward zero at the same time.
 
 ## Limits and links
 
