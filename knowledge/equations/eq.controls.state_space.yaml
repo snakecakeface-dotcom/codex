@@ -1,0 +1,45 @@
+id: eq.controls.state_space
+name: Linear state-space model
+domain: Controls
+blurb: LTI state, input, and output equations.
+latex: \dot{x}=Ax+Bu,\quad y=Cx+Du
+symbols:
+- symbol: x
+  meaning: State
+  si_unit: '1'
+- symbol: u
+  meaning: Input
+  si_unit: '1'
+- symbol: y
+  meaning: Output
+  si_unit: '1'
+- symbol: A
+  meaning: Dynamics matrix
+  si_unit: '1'
+- symbol: B
+  meaning: Input matrix
+  si_unit: '1'
+- symbol: C
+  meaning: Output matrix
+  si_unit: '1'
+- symbol: D
+  meaning: Feedthrough
+  si_unit: '1'
+assumptions:
+- Linear time-invariant
+methodologies:
+- feedback-control
+- linear-algebra-methods
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-state-space
+related_topics:
+- control-systems-overview
+- transfer-functions
+- pid-control
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

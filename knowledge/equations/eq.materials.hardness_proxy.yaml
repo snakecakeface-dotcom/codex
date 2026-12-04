@@ -1,0 +1,28 @@
+id: eq.materials.hardness_proxy
+name: Simple strength–hardness proxy
+domain: Materials
+blurb: Order-of-magnitude link between hardness H and ultimate strength (material-class
+  dependent c).
+latex: \sigma_{u}\approx c\,H
+symbols:
+- symbol: H
+  meaning: Hardness measure
+  si_unit: '1'
+- symbol: c
+  meaning: Correlation constant
+  si_unit: '1'
+assumptions:
+- Empirical, alloy-class specific — not universal
+methodologies:
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-hardness
+related_topics:
+- materials-overview
+- materials-selection-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

@@ -1,0 +1,32 @@
+id: eq.coding.trapezoid_rule
+name: Trapezoidal rule
+domain: Coding
+blurb: Composite trapezoidal quadrature.
+latex: \int_a^b f\approx\frac{h}{2}\big(f(a)+2\sum f(x_i)+f(b)\big)
+symbols:
+- symbol: h
+  meaning: Panel width
+  si_unit: '1'
+- symbol: a
+  meaning: Lower limit
+  si_unit: '1'
+- symbol: b
+  meaning: Upper limit
+  si_unit: '1'
+assumptions:
+- Uniform panels
+methodologies:
+- numerical-approximation
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-trapezoidal
+related_topics:
+- numerical-methods
+- integrals
+- numpy-arrays
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

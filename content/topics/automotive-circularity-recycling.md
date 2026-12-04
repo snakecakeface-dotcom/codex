@@ -3,7 +3,8 @@ id: automotive-circularity-recycling
 title: Automotive recycling and circularity
 domain: Automotive
 status: outline
-blurb: Connect vehicle durability, repair, reuse, remanufacture, material recovery, and environmental accounting.
+blurb: Connect vehicle durability, repair, reuse, remanufacture, material recovery,
+  and environmental accounting.
 tags:
 - automotive-circularity
 - vehicle-recycling
@@ -21,6 +22,11 @@ requires:
 citations:
 - cite.automotive.lifecycle-epa-vehicles
 - cite.automotive.lifecycle-epa-batteries
+equations:
+- eq.automotive.recycle_rate
+- eq.automotive.recycle_mass_balance
+- eq.automotive.material_recovery
+- eq.automotive.ppm_def
 ---
 
 # Automotive recycling and circularity

@@ -1,0 +1,31 @@
+id: eq.chem.residence_time_pfr
+name: PFR space time
+domain: Chemical
+blurb: Reactor volume over inlet volumetric flow.
+latex: \tau=\frac{V}{v_0}
+symbols:
+- symbol: \tau
+  meaning: Space time
+  si_unit: s
+- symbol: V
+  meaning: Volume
+  si_unit: m^3
+- symbol: v_0
+  meaning: Inlet flow
+  si_unit: m^3/s
+assumptions:
+- Constant density inlet basis
+methodologies:
+- conservation-laws
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-pfr
+related_topics:
+- reactors-intro
+- chemical-kinetics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

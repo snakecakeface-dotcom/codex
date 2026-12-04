@@ -1,0 +1,11 @@
+id: concept.ideal_vle
+name: Ideal vapor–liquid equilibrium
+blurb: Raoult/Dalton idealizations linking composition to pressure for teaching separations.
+domain: Petrochemical
+equations:
+- eq.petro.raoult_law
+- eq.petro.relative_volatility
+topics:
+- distillation-intro
+- petrochemical-overview
+citations: []

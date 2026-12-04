@@ -1,0 +1,29 @@
+---
+id: computational-engineering-overview
+title: Computational engineering overview
+domain: Computational
+status: outline
+blurb: A disciplined model-to-decision workflow for numerical engineering simulations.
+tags:
+- cfd
+- fea
+- overview
+methodologies:
+- optimization-simulation
+- numerical-approximation
+requires:
+- numerical-methods
+- python-basics
+citations:
+- cite.computational-nasa-cfd-vv
+- cite.computational-mit-fea
+equations:
+- eq.comp.cfl
+- eq.comp.cfl_condition
+- eq.comp.residual_norm
+- eq.comp.element_stiffness
+- eq.comp.y_plus
+- eq.comp.upwind_idea
+- eq.comp.amr_refinement_ratio
+---
+

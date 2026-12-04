@@ -1,0 +1,37 @@
+id: eq.aerospace.stall_speed
+name: Stall speed
+domain: Aerospace
+blurb: Minimum steady level-flight speed at CLmax.
+latex: V_s=\sqrt{\frac{2W}{\rho S C_{L,\max}}}
+symbols:
+- symbol: V_s
+  meaning: Stall speed
+  si_unit: m/s
+- symbol: W
+  meaning: Weight
+  si_unit: N
+- symbol: \rho
+  meaning: Air density
+  si_unit: kg/m^3
+- symbol: S
+  meaning: Wing area
+  si_unit: m^2
+- symbol: C_{L,\max}
+  meaning: Max lift coeff
+  si_unit: '1'
+assumptions:
+- Level unaccelerated flight
+methodologies:
+- lumped-dynamics
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-stall
+related_topics:
+- flight-mechanics-intro
+- aircraft-stability-control
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

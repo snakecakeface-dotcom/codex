@@ -1,0 +1,9 @@
+id: concept.aerospace.longitudinal_static
+name: Longitudinal static stability
+domain: Aerospace
+blurb: Static margin links CG placement to restoring pitching behavior.
+related_equations:
+- eq.aerospace.static_margin
+- eq.aerospace.load_factor
+related_topics:
+- aircraft-stability-control

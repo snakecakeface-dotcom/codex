@@ -1,0 +1,33 @@
+id: eq.thermo.cp_cv
+name: Heat capacity ratio link
+domain: Mechanical
+blurb: Ideal-gas molar/specific heat relation (specific gas constant form).
+latex: c_p-c_v=R
+symbols:
+- symbol: c_p
+  meaning: Specific heat p
+  si_unit: J/(kg*K)
+- symbol: c_v
+  meaning: Specific heat v
+  si_unit: J/(kg*K)
+- symbol: R
+  meaning: Specific gas constant
+  si_unit: J/(kg*K)
+assumptions:
+- Ideal gas
+- Specific (per-mass) basis
+methodologies:
+- property-models
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-heat-capacity
+related_topics:
+- ideal-gas
+- first-law-thermo
+- compressible-flow-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

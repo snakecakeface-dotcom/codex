@@ -17,6 +17,21 @@ requires:
 equations:
 - eq.aerospace.lift_force
 - eq.fluids.reynolds_number_pipe
+- eq.aerospace.dynamic_pressure
+- eq.aerospace.lift_coefficient
+- eq.aerospace.drag_coefficient
+- eq.aerospace.load_factor
+- eq.aerospace.turn_rate
+- eq.aerospace.static_margin
+- eq.aerospace.stall_speed
+- eq.aerospace.range_breguet
+- eq.aerospace.glide_ratio
+- eq.aerospace.ceiling_roc
+- eq.mech.angular_momentum
+- eq.aerospace.lift_curve_slope
+- eq.aerospace.induced_drag
+- eq.aerospace.thrust_required
+- eq.aerospace.glide_speed_min_sink
 citations:
 - cite.aerospace-nasa-four-forces
 ---

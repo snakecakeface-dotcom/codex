@@ -1,0 +1,29 @@
+id: eq.math.poisson_pdf
+name: Poisson PMF
+domain: Mathematics
+blurb: Count distribution with mean λ.
+latex: P(K=k)=e^{-\lambda}\frac{\lambda^{k}}{k!}
+symbols:
+- symbol: \lambda
+  meaning: Rate mean
+  si_unit: '1'
+- symbol: k
+  meaning: Count
+  si_unit: '1'
+assumptions:
+- Poisson process idealization
+methodologies:
+- numerical-approximation
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-poisson
+related_topics:
+- probability-statistics
+- reliability-overview
+- fault-tree-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

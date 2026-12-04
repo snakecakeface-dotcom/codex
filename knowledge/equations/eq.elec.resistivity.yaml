@@ -1,0 +1,35 @@
+id: eq.elec.resistivity
+name: Resistance from resistivity
+domain: Electrical
+blurb: Ohmic resistance of a uniform conductor.
+latex: R=\rho\frac{L}{A}
+symbols:
+- symbol: R
+  meaning: Resistance
+  si_unit: ohm
+- symbol: \rho
+  meaning: Resistivity
+  si_unit: ohm*m
+- symbol: L
+  meaning: Length
+  si_unit: m
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+assumptions:
+- Uniform cross-section
+- Isotropic material
+methodologies:
+- constitutive-relations
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-resistivity
+related_topics:
+- ohms-law
+- charge-current-voltage
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

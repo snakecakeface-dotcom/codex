@@ -13,6 +13,10 @@ requires:
 - first-law-thermo
 equations:
 - eq.thermo.entropy_balance
+- eq.energy.carnot
+- eq.thermo.entropy_balance_idea
+- eq.energy.exergy_heat
+- eq.energy.carnot_cop_heat
 citations:
 - cite.mechchem-nasa-entropy
 ---

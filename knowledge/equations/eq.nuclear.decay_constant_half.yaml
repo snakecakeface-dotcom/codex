@@ -1,0 +1,28 @@
+id: eq.nuclear.decay_constant_half
+name: Decay constant from half-life
+domain: Nuclear
+blurb: Convert half-life to decay constant.
+latex: \lambda=\frac{\ln 2}{t_{1/2}}
+symbols:
+- symbol: \lambda
+  meaning: Decay constant
+  si_unit: 1/s
+- symbol: t_{1/2}
+  meaning: Half-life
+  si_unit: s
+assumptions:
+- Single exponential mode
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-half-life
+related_topics:
+- radioactivity-decay
+- atomic-nucleus
+- decay-heat-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

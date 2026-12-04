@@ -3,7 +3,8 @@ id: series-parallel-resistors
 title: Series and parallel resistors
 domain: Electrical
 status: outline
-blurb: Reduce ideal resistor networks by recognizing series and parallel connections, and use dividers as checkable applications.
+blurb: Reduce ideal resistor networks by recognizing series and parallel connections,
+  and use dividers as checkable applications.
 tags:
 - circuits
 methodologies:
@@ -14,6 +15,8 @@ requires:
 equations:
 - eq.elec.resistor_combinations
 - eq.elec.ohms_law
+- eq.elec.series_resistors
+- eq.elec.parallel_resistors
 citations:
 - cite.electrical-aac-series-resistors
 - cite.electrical-aac-parallel-resistors

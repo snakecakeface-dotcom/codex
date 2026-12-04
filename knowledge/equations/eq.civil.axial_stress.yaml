@@ -1,0 +1,31 @@
+id: eq.civil.axial_stress
+name: Axial stress
+domain: Civil
+blurb: Average normal stress under axial load.
+latex: \sigma=\frac{P}{A}
+symbols:
+- symbol: \sigma
+  meaning: Normal stress
+  si_unit: Pa
+- symbol: P
+  meaning: Axial force
+  si_unit: N
+- symbol: A
+  meaning: Cross-section area
+  si_unit: m^2
+assumptions:
+- Uniform stress approximation
+- Centroidal axial load
+methodologies:
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-hookes-law
+related_topics:
+- strength-of-materials
+- statics-structures
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

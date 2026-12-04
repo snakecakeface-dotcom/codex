@@ -1,0 +1,32 @@
+id: eq.biomed.ejection_fraction
+name: Ejection fraction
+domain: Biomedical
+blurb: Stroke volume over end-diastolic volume.
+latex: \mathrm{EF}=\frac{\mathrm{EDV}-\mathrm{ESV}}{\mathrm{EDV}}
+symbols:
+- symbol: EF
+  meaning: Ejection fraction
+  si_unit: '1'
+- symbol: EDV
+  meaning: End-diastolic volume
+  si_unit: m^3
+- symbol: ESV
+  meaning: End-systolic volume
+  si_unit: m^3
+assumptions:
+- Defined imaging/measurement method
+methodologies:
+- lumped-dynamics
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-ejection-fraction
+related_topics:
+- physiological-fluid-mechanics
+- biomedical-engineering-overview
+- biomechanics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

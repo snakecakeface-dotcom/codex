@@ -1,0 +1,36 @@
+id: eq.math.svd_idea
+name: SVD factorization
+domain: Mathematics
+blurb: Singular value decomposition of a real matrix.
+latex: A=U\Sigma V^{T}
+symbols:
+- symbol: A
+  meaning: Matrix
+  si_unit: '1'
+- symbol: U
+  meaning: Left singular vectors
+  si_unit: '1'
+- symbol: \Sigma
+  meaning: Singular values
+  si_unit: '1'
+- symbol: V
+  meaning: Right singular vectors
+  si_unit: '1'
+assumptions:
+- Real matrix; economy/full forms as chosen
+methodologies:
+- linear-algebra-methods
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-svd
+related_topics:
+- linear-algebra
+- eigenvalues-eigenvectors
+- fea-intro
+- numpy-arrays
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

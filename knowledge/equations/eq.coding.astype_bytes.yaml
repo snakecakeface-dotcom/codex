@@ -1,0 +1,31 @@
+id: eq.coding.astype_bytes
+name: Array byte size
+domain: Coding
+blurb: Bytes = elements times bytes per element.
+latex: B=N\cdot s
+symbols:
+- symbol: B
+  meaning: Bytes
+  si_unit: '1'
+- symbol: N
+  meaning: Elements
+  si_unit: '1'
+- symbol: s
+  meaning: Itemsize
+  si_unit: '1'
+assumptions:
+- Dense contiguous array
+methodologies:
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-array
+related_topics:
+- numpy-arrays
+- python-basics
+- pint-units
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

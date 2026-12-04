@@ -1,0 +1,34 @@
+id: eq.elec.three_phase_power
+name: Three-phase active power
+domain: Electrical
+blurb: Balanced three-phase real power from line quantities.
+latex: P=\sqrt{3}\,V_L I_L\cos\phi
+symbols:
+- symbol: P
+  meaning: Active power
+  si_unit: W
+- symbol: V_L
+  meaning: Line voltage
+  si_unit: V
+- symbol: I_L
+  meaning: Line current
+  si_unit: A
+- symbol: \phi
+  meaning: Phase angle
+  si_unit: rad
+assumptions:
+- Balanced sinusoidal steady state
+methodologies:
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-three-phase
+related_topics:
+- electrical-power
+- power-grid-basics
+- ac-phasors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

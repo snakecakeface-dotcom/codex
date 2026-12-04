@@ -1,0 +1,32 @@
+id: eq.petro.rachford_rice
+name: Rachford–Rice flash
+domain: Petrochemical
+blurb: Solve vapor fraction ψ in an isothermal flash.
+latex: \sum_i\frac{z_i(K_i-1)}{1+\psi(K_i-1)}=0
+symbols:
+- symbol: z_i
+  meaning: Feed mole fraction
+  si_unit: '1'
+- symbol: K_i
+  meaning: K-value
+  si_unit: '1'
+- symbol: \psi
+  meaning: Vapor fraction
+  si_unit: '1'
+assumptions:
+- Isothermal flash
+- Known K-values
+methodologies:
+- property-models
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-flash
+related_topics:
+- distillation-intro
+- petrochemical-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

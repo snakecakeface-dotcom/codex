@@ -1,0 +1,41 @@
+id: eq.chem.rate_law_power
+name: Power-law rate
+domain: Chemical
+blurb: Empirical power-law kinetics in concentrations.
+latex: r=k C_A^{\alpha}C_B^{\beta}
+symbols:
+- symbol: r
+  meaning: Rate
+  si_unit: mol/(m^3*s)
+- symbol: k
+  meaning: Rate constant
+  si_unit: '1'
+- symbol: C_A
+  meaning: Conc. A
+  si_unit: mol/m^3
+- symbol: C_B
+  meaning: Conc. B
+  si_unit: mol/m^3
+- symbol: \alpha
+  meaning: Order in A
+  si_unit: '1'
+- symbol: \beta
+  meaning: Order in B
+  si_unit: '1'
+assumptions:
+- Power-law regime
+- Defined concentration basis
+methodologies:
+- property-models
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-rate-equation
+related_topics:
+- chemical-kinetics-intro
+- reactors-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

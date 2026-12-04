@@ -1,0 +1,33 @@
+id: eq.elec.resonant_lc
+name: LC resonance frequency
+domain: Electrical
+blurb: Natural angular frequency of an ideal LC tank.
+latex: \omega_0=\frac{1}{\sqrt{L C}}
+symbols:
+- symbol: omega_0
+  meaning: Resonant frequency
+  si_unit: rad/s
+- symbol: L
+  meaning: Inductance
+  si_unit: H
+- symbol: C
+  meaning: Capacitance
+  si_unit: F
+assumptions:
+- Ideal L and C
+- Series or parallel idealization as stated
+methodologies:
+- circuit-analysis
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-resonance
+related_topics:
+- impedance
+- rc-rl-transients
+- ac-phasors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

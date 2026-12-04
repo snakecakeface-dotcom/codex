@@ -1,0 +1,31 @@
+id: eq.chem.mass_balance_open
+name: Species mole balance
+domain: Chemical
+blurb: Accumulation = in − out + generation for species i.
+latex: \frac{dn_i}{dt}=\dot{n}_{i,\mathrm{in}}-\dot{n}_{i,\mathrm{out}}+G_i
+symbols:
+- symbol: n_i
+  meaning: Moles in system
+  si_unit: mol
+- symbol: \dot{n}
+  meaning: Molar flow
+  si_unit: mol/s
+- symbol: G_i
+  meaning: Generation
+  si_unit: mol/s
+assumptions:
+- Well-defined control volume
+methodologies:
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-mass-balance
+related_topics:
+- mass-balances
+- reactors-intro
+- energy-balances-process
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

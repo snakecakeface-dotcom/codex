@@ -1,0 +1,28 @@
+id: eq.coding.broadcast_shape
+name: Array size product
+domain: Coding
+blurb: Total elements as product of dimension lengths.
+latex: N=\prod_i n_i
+symbols:
+- symbol: N
+  meaning: Element count
+  si_unit: '1'
+- symbol: n_i
+  meaning: Axis length
+  si_unit: '1'
+assumptions:
+- Dense rectangular array
+methodologies:
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-array
+related_topics:
+- numpy-arrays
+- python-basics
+- python-functions-modules
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

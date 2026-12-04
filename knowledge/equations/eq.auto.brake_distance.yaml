@@ -1,0 +1,32 @@
+id: eq.auto.brake_distance
+name: Braking distance (const decel)
+domain: Automotive
+blurb: Stopping distance from speed with constant deceleration.
+latex: s=\frac{v^{2}}{2a}
+symbols:
+- symbol: s
+  meaning: Distance
+  si_unit: m
+- symbol: v
+  meaning: Initial speed
+  si_unit: m/s
+- symbol: a
+  meaning: Deceleration
+  si_unit: m/s^2
+assumptions:
+- Constant deceleration
+- No reaction-time distance
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-braking
+related_topics:
+- vehicle-dynamics-chassis
+- vehicle-operation-maintenance
+- automotive-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

@@ -1,0 +1,31 @@
+id: eq.controls.root_locus_angle
+name: Root-locus angle condition
+domain: Controls
+blurb: Points on the locus satisfy odd multiples of 180° for positive K.
+latex: \angle L(s)=(2k+1)180^{\circ}
+symbols:
+- symbol: L
+  meaning: Loop gain
+  si_unit: '1'
+- symbol: s
+  meaning: Complex frequency
+  si_unit: 1/s
+- symbol: k
+  meaning: Integer
+  si_unit: '1'
+assumptions:
+- Open-loop L(s); positive gain convention
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-root-locus
+related_topics:
+- stability-margins
+- transfer-functions
+- pid-control
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

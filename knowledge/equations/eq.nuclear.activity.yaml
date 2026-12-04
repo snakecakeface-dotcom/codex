@@ -1,0 +1,26 @@
+id: eq.nuclear.activity
+name: Activity
+domain: Nuclear
+blurb: Decay rate (becquerels) for population N.
+latex: A=\lambda N
+symbols:
+- symbol: A
+  meaning: Activity
+  si_unit: Bq
+- symbol: N
+  meaning: Number of nuclei
+  si_unit: '1'
+assumptions:
+- Constant λ
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- radioactivity-decay
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

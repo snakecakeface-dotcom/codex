@@ -1,0 +1,33 @@
+id: eq.thermo.isentropic_relation
+name: Isentropic p–T relation
+domain: Mechanical
+blurb: Ideal-gas isentropic temperature–pressure relation.
+latex: \frac{T_2}{T_1}=\left(\frac{p_2}{p_1}\right)^{(\gamma-1)/\gamma}
+symbols:
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+- symbol: p
+  meaning: Pressure
+  si_unit: Pa
+- symbol: \gamma
+  meaning: Heat capacity ratio
+  si_unit: '1'
+assumptions:
+- Ideal gas
+- Isentropic
+methodologies:
+- thermodynamic-cycles
+- property-models
+harness_tools: []
+citations:
+- cite.wikipedia-isentropic
+related_topics:
+- compressible-flow-intro
+- ideal-gas
+- first-law-thermo
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

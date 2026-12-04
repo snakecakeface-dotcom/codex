@@ -1,0 +1,31 @@
+id: eq.systems.spi
+name: Schedule performance index
+domain: Systems
+blurb: Earned value over planned value.
+latex: \mathrm{SPI}=\frac{\mathrm{EV}}{\mathrm{PV}}
+symbols:
+- symbol: SPI
+  meaning: Schedule performance index
+  si_unit: '1'
+- symbol: EV
+  meaning: Earned value
+  si_unit: '1'
+- symbol: PV
+  meaning: Planned value
+  si_unit: '1'
+assumptions:
+- Consistent EVM baseline
+methodologies:
+- systems-engineering
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-earned-value
+related_topics:
+- systems-engineering-overview
+- data-center-investment-case
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

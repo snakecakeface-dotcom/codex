@@ -1,0 +1,11 @@
+id: concept.controls.time_domain_specs
+name: Time-domain response specs
+domain: Controls
+blurb: Settling time and overshoot translate damping and ωn into commissioning targets.
+related_equations:
+- eq.controls.settling_time_2pct
+- eq.controls.overshoot
+- eq.controls.pid_parallel
+related_topics:
+- pid-control
+- transfer-functions

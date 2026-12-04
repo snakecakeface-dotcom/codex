@@ -1,0 +1,32 @@
+id: eq.chem.equilibrium_const
+name: Concentration equilibrium constant
+domain: Chemical
+blurb: Equilibrium constant from stoichiometric powers of concentrations.
+latex: K_c=\prod_i C_i^{\nu_i}
+symbols:
+- symbol: K_c
+  meaning: Equilibrium constant
+  si_unit: '1'
+- symbol: C_i
+  meaning: Concentration
+  si_unit: mol/m^3
+- symbol: \nu_i
+  meaning: Stoich coeff
+  si_unit: '1'
+assumptions:
+- Ideal constant-density mixture form
+methodologies:
+- property-models
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-equilibrium-constant
+related_topics:
+- chemical-kinetics-intro
+- reaction-stoichiometry
+- reactors-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

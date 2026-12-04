@@ -1,0 +1,28 @@
+id: eq.robotics.path_length
+name: Path length (polyline)
+domain: Robotics
+blurb: Approximate geometric path length through waypoints.
+latex: L=\sum_{i}\|p_{i+1}-p_i\|
+symbols:
+- symbol: L
+  meaning: Path length
+  si_unit: m
+- symbol: p_i
+  meaning: Waypoint i
+  si_unit: m
+assumptions:
+- Euclidean workspace metric
+methodologies:
+- optimization-simulation
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-motion-planning
+related_topics:
+- motion-planning-intro
+- robotics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

@@ -1,0 +1,32 @@
+id: eq.aerospace.prop_efficiency
+name: Propulsive efficiency (jet)
+domain: Aerospace
+blurb: Ideal propulsive efficiency from flight and jet speeds.
+latex: \eta_p=\frac{2}{1+V_j/V}
+symbols:
+- symbol: \eta_p
+  meaning: Propulsive efficiency
+  si_unit: '1'
+- symbol: V_j
+  meaning: Jet speed
+  si_unit: m/s
+- symbol: V
+  meaning: Flight speed
+  si_unit: m/s
+assumptions:
+- Ideal momentum thrust model
+methodologies:
+- conservation-laws
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-propulsive
+related_topics:
+- propulsion-intro
+- aerospace-overview
+- aircraft-performance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

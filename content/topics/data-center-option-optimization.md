@@ -3,7 +3,8 @@ id: data-center-option-optimization
 title: Data-center option optimization
 domain: Data Centers
 status: outline
-blurb: Structure constrained, multiobjective comparisons of data-center infrastructure options under uncertainty.
+blurb: Structure constrained, multiobjective comparisons of data-center infrastructure
+  options under uncertainty.
 tags:
 - data-centers
 - optimization
@@ -25,6 +26,12 @@ requires:
 citations:
 - cite.datacenter.doe-design-guide
 - cite.datacenter.nist-lcc
+equations:
+- eq.datacenter.lcoe_simple
+- eq.systems.npv_sum
+- eq.energy.levelized_storage_cost
+- eq.datacenter.pue_category
+- eq.datacenter.capex_per_mw
 ---
 
 # Data-center option optimization

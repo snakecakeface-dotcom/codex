@@ -1,0 +1,27 @@
+id: eq.math.laplacian
+name: Laplacian (Cartesian)
+domain: Mathematics
+blurb: Divergence of the gradient; appears in diffusion/wave PDEs.
+latex: \nabla^{2}u=u_{xx}+u_{yy}+u_{zz}
+symbols:
+- symbol: u
+  meaning: Scalar field
+  si_unit: '1'
+assumptions:
+- Cartesian coordinates
+methodologies:
+- calculus-foundations
+- continuum-fields
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-laplacian
+related_topics:
+- pde-intro
+- vector-calculus
+- fourier-conduction
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

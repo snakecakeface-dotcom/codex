@@ -15,6 +15,18 @@ requires:
 - stress-strain-curves
 citations:
 - cite.civilmaterials.nist_materials_design
+equations:
+- eq.materials.safety_factor
+- eq.materials.young_modulus
+- eq.materials.shear_modulus
+- eq.materials.von_mises
+- eq.materials.fatigue_basquin
+- eq.materials.rule_of_mixtures_e
+- eq.materials.conductivity_wiedemann
+- eq.materials.diffusivity_arrhenius
+- eq.materials.creep_norton
+- eq.materials.rule_mixtures_density
+- eq.materials.paris_law
 ---
 
 # Materials selection intro

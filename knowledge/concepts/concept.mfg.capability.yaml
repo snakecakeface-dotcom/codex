@@ -1,0 +1,10 @@
+id: concept.mfg.capability
+name: Process capability
+domain: Manufacturing
+blurb: Cpk and PPM translate process spread into quality metrics.
+related_equations:
+- eq.mfg.cpk_def
+- eq.automotive.ppm_def
+related_topics:
+- process-capability
+- automotive-manufacturing-quality

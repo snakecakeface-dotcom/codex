@@ -1,0 +1,31 @@
+id: eq.datacenter.capex_per_mw
+name: CapEx intensity
+domain: Data Centers
+blurb: Capital cost per unit IT power.
+latex: i_{\mathrm{cap}}=\frac{\mathrm{CapEx}}{P_{\mathrm{IT}}}
+symbols:
+- symbol: i_{\mathrm{cap}}
+  meaning: CapEx intensity
+  si_unit: 1/W
+- symbol: CapEx
+  meaning: Capital cost
+  si_unit: '1'
+- symbol: P_{\mathrm{IT}}
+  meaning: IT power
+  si_unit: W
+assumptions:
+- Consistent capacity basis
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-capex
+related_topics:
+- data-center-investment-case
+- data-center-techno-economic-analysis
+- data-center-option-optimization
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

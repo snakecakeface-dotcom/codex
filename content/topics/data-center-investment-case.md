@@ -3,7 +3,8 @@ id: data-center-investment-case
 title: Data-center investment case
 domain: Data Centers
 status: outline
-blurb: Assemble a decision-ready, evidence-based case for phased data-center infrastructure investment.
+blurb: Assemble a decision-ready, evidence-based case for phased data-center infrastructure
+  investment.
 tags:
 - data-centers
 - investment-case
@@ -25,6 +26,17 @@ requires:
 citations:
 - cite.datacenter.nist-lcc
 - cite.datacenter.doe-design-guide
+equations:
+- eq.systems.npv_sum
+- eq.datacenter.pue
+- eq.energy.capacity_factor
+- eq.systems.spi
+- eq.systems.estimate_at_completion
+- eq.datacenter.cuf
+- eq.systems.roi
+- eq.datacenter.capex_per_mw
+- eq.datacenter.tier_availability_idea
+- eq.systems.earned_schedule_idea
 ---
 
 # Data-center investment case

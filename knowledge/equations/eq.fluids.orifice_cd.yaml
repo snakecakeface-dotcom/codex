@@ -1,0 +1,29 @@
+id: eq.fluids.orifice_cd
+name: Discharge coefficient definition
+domain: Mechanical
+blurb: Actual orifice flow over ideal inviscid prediction.
+latex: C_d=\frac{Q_{\mathrm{actual}}}{Q_{\mathrm{ideal}}}
+symbols:
+- symbol: C_d
+  meaning: Discharge coeff
+  si_unit: '1'
+- symbol: Q
+  meaning: Volume flow
+  si_unit: m^3/s
+assumptions:
+- Defined ideal reference
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-orifice
+related_topics:
+- bernoulli
+- minor-losses
+- pump-curves
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

@@ -1,0 +1,28 @@
+id: eq.energy.electrical_energy
+name: Electrical energy from power
+domain: Energy
+blurb: Energy as time-integral of power.
+latex: E=\int P\,dt
+symbols:
+- symbol: P
+  meaning: Power
+  si_unit: W
+- symbol: E
+  meaning: Energy
+  si_unit: J
+assumptions:
+- Consistent instantaneous power definition
+methodologies:
+- conservation-laws
+harness_tools: []
+citations:
+- cite.eia-electricity
+related_topics:
+- power-grid-basics
+- electrical-power
+- energy-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

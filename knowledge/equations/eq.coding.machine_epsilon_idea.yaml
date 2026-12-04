@@ -1,0 +1,26 @@
+id: eq.coding.machine_epsilon_idea
+name: Unit roundoff (machine epsilon idea)
+domain: Coding
+blurb: Smallest ε-scale where floating addition to 1 changes the value.
+latex: 1+\varepsilon\neq 1\quad(\varepsilon\approx\varepsilon_{\mathrm{mach}})
+symbols:
+- symbol: \varepsilon_{\mathrm{mach}}
+  meaning: Machine epsilon
+  si_unit: '1'
+assumptions:
+- Floating-point model teaching statement
+methodologies:
+- numerical-approximation
+- computational-workflow
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- testing-numerical-code
+- numpy-arrays
+- python-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

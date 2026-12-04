@@ -1,0 +1,29 @@
+id: eq.automotive.material_recovery
+name: Material recovery rate
+domain: Automotive
+blurb: Recovered material mass over end-of-life vehicle mass.
+latex: \eta_{\mathrm{MR}}=\frac{m_{\mathrm{recovered}}}{m_{\mathrm{EOL}}}
+symbols:
+- symbol: \eta_{\mathrm{MR}}
+  meaning: Material recovery
+  si_unit: '1'
+- symbol: m_{\mathrm{recovered}}
+  meaning: Recovered mass
+  si_unit: kg
+- symbol: m_{\mathrm{EOL}}
+  meaning: EOL mass
+  si_unit: kg
+assumptions:
+- Declared EOL boundary
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-recycling
+related_topics:
+- automotive-circularity-recycling
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

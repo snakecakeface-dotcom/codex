@@ -1,0 +1,28 @@
+id: eq.enviro.bod5_idea
+name: BOD5 definition idea
+domain: Environmental
+blurb: Oxygen consumed over five days in a BOD test.
+latex: \mathrm{BOD}_5=C(0)-C(5\,\mathrm{d})
+symbols:
+- symbol: \mathrm{BOD}_5
+  meaning: Five-day BOD
+  si_unit: kg/m^3
+- symbol: C
+  meaning: DO concentration
+  si_unit: kg/m^3
+assumptions:
+- Standard BOD incubation protocol
+methodologies:
+- transport-phenomena
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-bod
+related_topics:
+- water-treatment-intro
+- environmental-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

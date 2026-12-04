@@ -1,0 +1,42 @@
+id: eq.enviro.settling_velocity_stokes
+name: Stokes settling velocity
+domain: Environmental
+blurb: Terminal settling speed of a small sphere.
+latex: v_s=\frac{g(\rho_p-\rho)d^{2}}{18\mu}
+symbols:
+- symbol: v_s
+  meaning: Settling speed
+  si_unit: m/s
+- symbol: g
+  meaning: Gravity
+  si_unit: m/s^2
+- symbol: \rho_p
+  meaning: Particle density
+  si_unit: kg/m^3
+- symbol: \rho
+  meaning: Fluid density
+  si_unit: kg/m^3
+- symbol: d
+  meaning: Diameter
+  si_unit: m
+- symbol: \mu
+  meaning: Viscosity
+  si_unit: Pa*s
+assumptions:
+- Re≪1
+- Spherical particle
+methodologies:
+- transport-phenomena
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-stokes
+related_topics:
+- water-treatment-intro
+- environmental-engineering-overview
+- reynolds-number
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

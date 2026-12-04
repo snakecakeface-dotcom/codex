@@ -1,0 +1,32 @@
+id: eq.mech.power_force_velocity
+name: Mechanical power
+domain: Mechanical
+blurb: Instantaneous power of a force.
+latex: P=\mathbf{F}\cdot\mathbf{v}
+symbols:
+- symbol: P
+  meaning: Power
+  si_unit: W
+- symbol: \mathbf{F}
+  meaning: Force
+  si_unit: N
+- symbol: \mathbf{v}
+  meaning: Velocity
+  si_unit: m/s
+assumptions:
+- Point of application velocity
+methodologies:
+- conservation-laws
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-power
+related_topics:
+- vehicle-dynamics-chassis
+- sensors-actuators
+- mechatronics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

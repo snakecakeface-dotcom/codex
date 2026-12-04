@@ -1,0 +1,35 @@
+id: eq.energy.exergy_heat
+name: Heat exergy (Carnot factor)
+domain: Energy
+blurb: Work potential of heat Q at temperature T vs ambient T0.
+latex: Ex_Q=Q\left(1-\frac{T_0}{T}\right)
+symbols:
+- symbol: Ex_Q
+  meaning: Heat exergy
+  si_unit: J
+- symbol: Q
+  meaning: Heat
+  si_unit: J
+- symbol: T
+  meaning: Source temperature
+  si_unit: K
+- symbol: T_0
+  meaning: Ambient
+  si_unit: K
+assumptions:
+- Heat transfer at uniform T
+methodologies:
+- thermodynamic-cycles
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-exergy
+related_topics:
+- second-law-thermo
+- renewables-storage-intro
+- data-center-waste-heat-power-generation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

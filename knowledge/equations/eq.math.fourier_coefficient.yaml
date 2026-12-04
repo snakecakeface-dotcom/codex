@@ -1,0 +1,31 @@
+id: eq.math.fourier_coefficient
+name: Fourier cosine coefficient
+domain: Mathematics
+blurb: Cosine coefficient on [0,L] for even extension style expansions.
+latex: a_n=\frac{2}{L}\int_{0}^{L}f(x)\cos\frac{n\pi x}{L}\,dx
+symbols:
+- symbol: f
+  meaning: Periodic/extendable function
+  si_unit: '1'
+- symbol: L
+  meaning: Half-period or length
+  si_unit: m
+- symbol: n
+  meaning: Mode index
+  si_unit: '1'
+assumptions:
+- Integrable f on the interval
+methodologies:
+- calculus-foundations
+- continuum-fields
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- fourier-series
+- pde-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

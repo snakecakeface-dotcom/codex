@@ -3,7 +3,8 @@ id: radioactivity-decay
 title: Radioactivity and decay
 domain: Nuclear
 status: outline
-blurb: Relate unstable nuclides, decay constant, activity, and half-life in a simple radioactive-decay model.
+blurb: Relate unstable nuclides, decay constant, activity, and half-life in a simple
+  radioactive-decay model.
 tags:
 - nuclear
 - ODE
@@ -12,6 +13,10 @@ methodologies:
 - conservation-laws
 equations:
 - eq.nuclear.exponential_decay
+- eq.nuclear.half_life
+- eq.nuclear.activity
+- eq.nuclear.decay_chain_bateman_idea
+- eq.nuclear.decay_constant_half
 citations:
 - cite.nuclear-nrc-radioactive-decay
 requires:

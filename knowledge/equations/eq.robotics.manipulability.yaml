@@ -1,0 +1,29 @@
+id: eq.robotics.manipulability
+name: Yoshikawa manipulability
+domain: Robotics
+blurb: Scalar measure of instantaneous kinematic dexterity.
+latex: w=\sqrt{\det(JJ^{T})}
+symbols:
+- symbol: w
+  meaning: Manipulability
+  si_unit: '1'
+- symbol: J
+  meaning: Jacobian
+  si_unit: '1'
+assumptions:
+- Square or fat Jacobian as applicable
+methodologies:
+- linear-algebra-methods
+- optimization-simulation
+harness_tools: []
+citations:
+- cite.wikipedia-jacobian-robotics
+related_topics:
+- robot-kinematics
+- motion-planning-intro
+- robot-dynamics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

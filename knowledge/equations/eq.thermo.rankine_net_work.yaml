@@ -1,0 +1,30 @@
+id: eq.thermo.rankine_net_work
+name: Rankine net work
+domain: Mechanical
+blurb: Turbine work minus pump work.
+latex: w_{\mathrm{net}}=w_t-w_p
+symbols:
+- symbol: w_{\mathrm{net}}
+  meaning: Net work
+  si_unit: J/kg
+- symbol: w_t
+  meaning: Turbine work
+  si_unit: J/kg
+- symbol: w_p
+  meaning: Pump work
+  si_unit: J/kg
+assumptions:
+- Simple Rankine architecture
+methodologies:
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-rankine
+related_topics:
+- rankine-cycle
+- energy-balances-process
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

@@ -1,0 +1,12 @@
+id: concept.linear_elasticity
+name: Linear elasticity
+blurb: Small-strain constitutive regime where stress is proportional to strain via
+  elastic moduli.
+domain: Civil
+equations:
+- eq.civil.hookes_law_uniaxial
+- eq.civil.beam_bending
+topics:
+- strength-of-materials
+- stress-strain-curves
+citations: []

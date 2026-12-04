@@ -1,0 +1,28 @@
+id: eq.fluids.affinity_diameter
+name: Affinity law (diameter, Q)
+domain: Mechanical
+blurb: Flow scales with impeller diameter cubed (similar pumps).
+latex: \frac{Q_2}{Q_1}=\left(\frac{D_2}{D_1}\right)^{3}
+symbols:
+- symbol: Q
+  meaning: Flow
+  si_unit: m^3/s
+- symbol: D
+  meaning: Diameter
+  si_unit: m
+assumptions:
+- Geometric similarity
+- Same speed
+methodologies:
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-affinity
+related_topics:
+- affinity-laws
+- pump-curves
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

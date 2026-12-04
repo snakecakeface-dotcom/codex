@@ -1,0 +1,27 @@
+id: eq.aerospace.lift_curve_slope
+name: Thin-airfoil lift slope
+domain: Aerospace
+blurb: Ideal 2D thin-airfoil lift-curve slope per radian.
+latex: C_{L\alpha}=2\pi
+symbols:
+- symbol: C_{L\alpha}
+  meaning: Lift-curve slope
+  si_unit: 1/rad
+assumptions:
+- Inviscid thin airfoil theory
+- Small angle
+methodologies:
+- dimensional-analysis
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-thin-airfoil
+related_topics:
+- flight-mechanics-intro
+- aircraft-stability-control
+- aerospace-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

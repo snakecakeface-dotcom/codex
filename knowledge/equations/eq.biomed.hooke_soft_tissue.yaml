@@ -1,0 +1,33 @@
+id: eq.biomed.hooke_soft_tissue
+name: Linear elastic tissue approx
+domain: Biomedical
+blurb: Small-strain Hooke model used as a first tissue/implant approximation.
+latex: \sigma=E\,\varepsilon
+symbols:
+- symbol: \sigma
+  meaning: Stress
+  si_unit: Pa
+- symbol: E
+  meaning: Young modulus
+  si_unit: Pa
+- symbol: \varepsilon
+  meaning: Strain
+  si_unit: '1'
+assumptions:
+- Small strain
+- Isotropic linear elastic idealization
+methodologies:
+- constitutive-relations
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-young-modulus
+related_topics:
+- biomechanics
+- biomaterials-device-materials
+- biomedical-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

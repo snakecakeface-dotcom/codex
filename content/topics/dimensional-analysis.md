@@ -14,6 +14,15 @@ requires:
 - algebra-essentials
 equations:
 - eq.math.buckingham_pi
+- eq.fluids.froude_number
+- eq.fluids.weber_number
+- eq.heat.peclet_number
+- eq.chem.schmidt
+- eq.chem.damkohler
+- eq.chem.sherwood
+- eq.fluids.stokes_drag
+- eq.fluids.capillary_number
+- eq.fluids.weber_breakup_idea
 citations:
 - cite.topic-dimensional-analysis-nasa
 ---

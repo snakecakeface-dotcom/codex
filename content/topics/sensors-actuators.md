@@ -3,7 +3,8 @@ id: sensors-actuators
 title: Sensors and actuators
 domain: Mechatronics
 status: outline
-blurb: Matching transducers and actuators to physical ranges, interfaces, and control objectives.
+blurb: Matching transducers and actuators to physical ranges, interfaces, and control
+  objectives.
 tags:
 - sensors
 - actuators
@@ -15,6 +16,15 @@ requires:
 - ohms-law
 citations:
 - cite.mechatronics-microchip-sensor-acquisition
+equations:
+- eq.mechatronics.sensor_gain
+- eq.mechatronics.motor_torque
+- eq.mechatronics.sensor_sensitivity
+- eq.mechatronics.adc_resolution
+- eq.mechatronics.back_emf
+- eq.mechatronics.encoder_resolution
+- eq.mechatronics.gear_ratio
+- eq.mechatronics.stepper_angle
 ---
 
 # Sensors and actuators

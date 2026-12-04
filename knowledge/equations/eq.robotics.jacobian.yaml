@@ -1,0 +1,31 @@
+id: eq.robotics.jacobian
+name: Geometric Jacobian
+domain: Robotics
+blurb: Maps joint rates to end-effector twist.
+latex: \dot{x}=J(q)\,\dot{q}
+symbols:
+- symbol: J
+  meaning: Jacobian
+  si_unit: '1'
+- symbol: \dot{q}
+  meaning: Joint velocity
+  si_unit: 1/s
+- symbol: \dot{x}
+  meaning: Task velocity
+  si_unit: 1/s
+assumptions:
+- Differentiable kinematics
+methodologies:
+- linear-algebra-methods
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-jacobian-robotics
+related_topics:
+- robot-kinematics
+- robot-dynamics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

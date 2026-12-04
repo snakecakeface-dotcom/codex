@@ -1,0 +1,35 @@
+id: eq.fluids.dynamic_viscosity_def
+name: Newtonian viscosity
+domain: Mechanical
+blurb: Shear stress proportional to velocity gradient.
+latex: \tau=\mu \frac{du}{dy}
+symbols:
+- symbol: \tau
+  meaning: Shear stress
+  si_unit: Pa
+- symbol: \mu
+  meaning: Viscosity
+  si_unit: Pa*s
+- symbol: u
+  meaning: Velocity
+  si_unit: m/s
+- symbol: y
+  meaning: Wall-normal
+  si_unit: m
+assumptions:
+- Newtonian fluid
+- Simple shear
+methodologies:
+- constitutive-relations
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-viscosity
+related_topics:
+- continuum-and-properties
+- reynolds-number
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

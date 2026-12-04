@@ -1,0 +1,33 @@
+id: eq.petro.tray_efficiency
+name: Murphree tray efficiency
+domain: Petrochemical
+blurb: Actual vapor composition change over equilibrium change.
+latex: E_{mv}=\frac{y_n-y_{n+1}}{y_n^{*}-y_{n+1}}
+symbols:
+- symbol: E_{mv}
+  meaning: Murphree efficiency
+  si_unit: '1'
+- symbol: y_n
+  meaning: Vapor leaving tray
+  si_unit: '1'
+- symbol: y_{n+1}
+  meaning: Vapor entering
+  si_unit: '1'
+- symbol: y_n^{*}
+  meaning: Equilibrium vapor
+  si_unit: '1'
+assumptions:
+- Defined tray model
+methodologies:
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-distillation
+related_topics:
+- distillation-intro
+- petrochemical-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

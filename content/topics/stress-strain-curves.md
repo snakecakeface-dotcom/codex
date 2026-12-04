@@ -15,6 +15,14 @@ requires:
 - strength-of-materials
 citations:
 - cite.civilmaterials.nist_materials_design
+equations:
+- eq.materials.young_modulus
+- eq.civil.hookes_law_uniaxial
+- eq.materials.true_stress
+- eq.materials.true_strain
+- eq.materials.poisson_ratio
+- eq.materials.von_mises
+- eq.materials.hardness_vickers
 ---
 
 # Stress–strain curves

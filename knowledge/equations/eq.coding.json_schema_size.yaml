@@ -1,0 +1,26 @@
+id: eq.coding.json_schema_size
+name: Schema field count proxy
+domain: Coding
+blurb: Count of top-level schema keys as a complexity proxy.
+latex: N_{\mathrm{fields}}=|\{k:k\in\mathrm{schema}\}|
+symbols:
+- symbol: N_{\mathrm{fields}}
+  meaning: Field count
+  si_unit: '1'
+assumptions:
+- Flat schema inventory
+methodologies:
+- computational-workflow
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-json
+related_topics:
+- json-tool-schemas
+- calling-engineering-harness
+- pint-units
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

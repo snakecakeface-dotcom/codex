@@ -1,0 +1,34 @@
+id: eq.enviro.plumes_rise_idea
+name: Briggs plume rise idea
+domain: Environmental
+blurb: Buoyant plume rise depends on buoyancy flux, wind, and distance.
+latex: \Delta h=f(F_b,u,x)
+symbols:
+- symbol: \Delta h
+  meaning: Plume rise
+  si_unit: m
+- symbol: F_b
+  meaning: Buoyancy flux
+  si_unit: m^4/s^3
+- symbol: u
+  meaning: Wind
+  si_unit: m/s
+- symbol: x
+  meaning: Downwind
+  si_unit: m
+assumptions:
+- Briggs-style parametric forms
+methodologies:
+- transport-phenomena
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-plume-rise
+related_topics:
+- air-dispersion-intro
+- environmental-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

@@ -12,6 +12,11 @@ requires:
 - numpy-arrays
 citations:
 - cite.topic-matplotlib-quickstart
+equations:
+- eq.math.rms
+- eq.coding.rmse
+- eq.math.mean_variance
+- eq.coding.plot_dpi
 ---
 
 # Matplotlib plotting

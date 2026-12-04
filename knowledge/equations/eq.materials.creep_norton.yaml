@@ -1,0 +1,35 @@
+id: eq.materials.creep_norton
+name: Norton creep power law
+domain: Materials
+blurb: Steady-state creep rate vs stress.
+latex: \dot{\varepsilon}=A\sigma^{n}
+symbols:
+- symbol: \dot{\varepsilon}
+  meaning: Creep rate
+  si_unit: 1/s
+- symbol: A
+  meaning: Prefactor
+  si_unit: '1'
+- symbol: \sigma
+  meaning: Stress
+  si_unit: Pa
+- symbol: n
+  meaning: Exponent
+  si_unit: '1'
+assumptions:
+- Secondary creep regime
+methodologies:
+- constitutive-relations
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-creep
+related_topics:
+- materials-selection-intro
+- materials-overview
+- strength-of-materials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

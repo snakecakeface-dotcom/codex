@@ -15,6 +15,13 @@ requires:
 - hazard-analysis-intro
 citations:
 - cite.civilmaterials.nasa_fault_tree
+equations:
+- eq.reliability.availability
+- eq.reliability.series_reliability
+- eq.reliability.parallel_reliability
+- eq.reliability.mtbf
+- eq.safety.event_probability_indep
+- eq.reliability.k_out_of_n
 ---
 # Fault tree intro
 

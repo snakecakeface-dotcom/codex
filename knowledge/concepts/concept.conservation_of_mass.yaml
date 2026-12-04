@@ -1,0 +1,13 @@
+id: concept.conservation_of_mass
+name: Conservation of mass
+blurb: Mass is accounted by accumulation = in − out + generation for a defined control
+  volume.
+domain: General
+equations:
+- eq.chemical.mass_balance
+- eq.fluids.continuity
+- eq.fluids.mass_flow
+topics:
+- mass-balances
+- continuity-equation
+citations: []

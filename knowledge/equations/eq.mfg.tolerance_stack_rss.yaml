@@ -1,0 +1,26 @@
+id: eq.mfg.tolerance_stack_rss
+name: RSS tolerance stack
+domain: Manufacturing
+blurb: Root-sum-square assembly tolerance estimate.
+latex: t_{\mathrm{asm}}=\sqrt{\sum_i t_i^{2}}
+symbols:
+- symbol: t_i
+  meaning: Component tolerance
+  si_unit: m
+assumptions:
+- Independent random contributions
+- Small-variation teaching form
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-tolerance
+related_topics:
+- process-capability
+- manufacturing-overview
+- automotive-manufacturing-quality
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

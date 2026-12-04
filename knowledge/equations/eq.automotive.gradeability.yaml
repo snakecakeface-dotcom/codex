@@ -1,0 +1,34 @@
+id: eq.automotive.gradeability
+name: Gradeability force balance
+domain: Automotive
+blurb: Tractive force must overcome rolling, grade, and aero loads.
+latex: F_t\ge F_r+F_g+F_a
+symbols:
+- symbol: F_t
+  meaning: Tractive
+  si_unit: N
+- symbol: F_r
+  meaning: Rolling
+  si_unit: N
+- symbol: F_g
+  meaning: Grade
+  si_unit: N
+- symbol: F_a
+  meaning: Aero
+  si_unit: N
+assumptions:
+- Quasi-steady climb/acceleration neglect
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-gradeability
+related_topics:
+- vehicle-dynamics-chassis
+- automotive-powertrain-systems
+- vehicle-operation-maintenance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

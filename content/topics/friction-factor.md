@@ -16,6 +16,7 @@ equations:
 - eq.fluids.laminar_friction
 - eq.fluids.reynolds_number_pipe
 - eq.fluids.darcy_weisbach_pressure
+- eq.fluids.colebrook_idea
 citations:
 - cite.mechchem-doe-head-loss
 - cite.mechchem-doe-flow-regimes

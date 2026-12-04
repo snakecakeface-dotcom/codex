@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -12,10 +11,7 @@ from typing import Any
 import yaml
 
 from codex_knowledge import DIST, ROOT
-
-
-def _tokens(s: str) -> set[str]:
-    return {t for t in re.findall(r"[a-z0-9]+", (s or "").lower()) if len(t) > 1}
+from pack_service import rank_corpus as rank
 
 
 def _load_jsonl(path: Path) -> list[dict[str, Any]]:
@@ -28,55 +24,6 @@ def _load_jsonl(path: Path) -> list[dict[str, Any]]:
             continue
         rows.append(json.loads(line))
     return rows
-
-
-def _doc_blob(row: dict[str, Any]) -> str:
-    parts = [
-        str(row.get("id") or ""),
-        str(row.get("name") or ""),
-        str(row.get("title") or ""),
-        str(row.get("blurb") or ""),
-        str(row.get("body") or ""),
-        str(row.get("latex") or ""),
-        str(row.get("domain") or ""),
-        " ".join(row.get("related_topics") or []),
-        " ".join(row.get("methodologies") or []),
-        " ".join(row.get("harness_tools") or []),
-        " ".join(row.get("tags") or []),
-        str(row.get("wikidata_qid") or ""),
-    ]
-    for sym in row.get("symbols") or []:
-        if isinstance(sym, dict):
-            parts.append(str(sym.get("meaning") or ""))
-            parts.append(str(sym.get("symbol") or ""))
-    return " ".join(parts)
-
-
-def _score(query: str, row: dict[str, Any]) -> float:
-    q = _tokens(query)
-    if not q:
-        return 0.0
-    oid = str(row.get("id") or "")
-    qnorm = query.lower().replace(" ", "")
-    # Exact id mention
-    if oid and oid.lower().replace(".", "") in qnorm.replace(".", ""):
-        return 1000.0
-    blob_tokens = _tokens(_doc_blob(row))
-    overlap = float(len(q & blob_tokens))
-    # Light boost for id token fragments (controls, pid, margin, …)
-    id_tokens = _tokens(oid.replace(".", " ").replace("_", " "))
-    overlap += 1.5 * len(q & id_tokens)
-    # Prefer denser overlap relative to query size
-    overlap += overlap / max(len(q), 1)
-    name_tokens = _tokens(str(row.get("name") or row.get("title") or ""))
-    overlap += 2.0 * len(q & name_tokens)
-    return float(overlap)
-
-
-def rank(corpus: list[dict[str, Any]], query: str, k: int = 5) -> list[tuple[float, dict[str, Any]]]:
-    scored = [(_score(query, row), row) for row in corpus]
-    scored.sort(key=lambda x: (-x[0], str(x[1].get("id") or "")))
-    return [(s, r) for s, r in scored[:k] if s > 0]
 
 
 def main() -> int:

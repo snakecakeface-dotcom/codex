@@ -1,0 +1,35 @@
+id: eq.mfg.oee
+name: Overall equipment effectiveness
+domain: Manufacturing
+blurb: Availability × performance × quality.
+latex: \mathrm{OEE}=A\times P\times Q
+symbols:
+- symbol: OEE
+  meaning: Overall equipment effectiveness
+  si_unit: '1'
+- symbol: A
+  meaning: Availability
+  si_unit: '1'
+- symbol: P
+  meaning: Performance
+  si_unit: '1'
+- symbol: Q
+  meaning: Quality yield
+  si_unit: '1'
+assumptions:
+- Plant-standard definitions of A,P,Q
+methodologies:
+- manufacturing-process
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-oee
+related_topics:
+- manufacturing-overview
+- process-capability
+- automotive-manufacturing-quality
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

@@ -1,0 +1,33 @@
+id: eq.thermo.first_law_closed
+name: Closed-system first law
+domain: Mechanical
+blurb: Internal energy change equals heat minus work (sign convention as stated).
+latex: \Delta U=Q-W
+symbols:
+- symbol: \Delta U
+  meaning: Internal energy change
+  si_unit: J
+- symbol: Q
+  meaning: Heat
+  si_unit: J
+- symbol: W
+  meaning: Work
+  si_unit: J
+assumptions:
+- Closed system
+- Chosen work/heat sign convention
+methodologies:
+- conservation-laws
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-first-law
+related_topics:
+- first-law-thermo
+- energy-balances-process
+- second-law-thermo
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

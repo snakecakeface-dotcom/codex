@@ -1,0 +1,27 @@
+id: eq.controls.bandwidth_crossover
+name: Gain-crossover bandwidth proxy
+domain: Controls
+blurb: Gain-crossover frequency where |L|=1.
+latex: \omega_c:\ |L(j\omega_c)|=1
+symbols:
+- symbol: \omega_c
+  meaning: Crossover frequency
+  si_unit: rad/s
+- symbol: L
+  meaning: Loop gain
+  si_unit: '1'
+assumptions:
+- SISO loop transfer L
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-phase-margin
+related_topics:
+- stability-margins
+- transfer-functions
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

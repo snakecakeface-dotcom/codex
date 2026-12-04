@@ -1,0 +1,38 @@
+id: eq.mfg.cpk_def
+name: Process capability Cpk
+domain: Manufacturing
+blurb: Capability index relative to nearest specification limit.
+latex: C_{pk}=\min\!\left(\frac{USL-\mu}{3\sigma},\frac{\mu-LSL}{3\sigma}\right)
+symbols:
+- symbol: C_{pk}
+  meaning: Capability index
+  si_unit: '1'
+- symbol: USL
+  meaning: Upper spec
+  si_unit: '1'
+- symbol: LSL
+  meaning: Lower spec
+  si_unit: '1'
+- symbol: \mu
+  meaning: Mean
+  si_unit: '1'
+- symbol: \sigma
+  meaning: Std-dev
+  si_unit: '1'
+assumptions:
+- Approximately normal, stable process
+methodologies:
+- manufacturing-process
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-process-capability
+related_topics:
+- process-capability
+- automotive-manufacturing-quality
+- manufacturing-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

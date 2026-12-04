@@ -1,0 +1,32 @@
+id: eq.mechatronics.pwm_average
+name: PWM average voltage
+domain: Mechatronics
+blurb: Average voltage from duty cycle and bus voltage.
+latex: V_{\mathrm{avg}}=D\,V_{\mathrm{bus}}
+symbols:
+- symbol: V_{\mathrm{avg}}
+  meaning: Average voltage
+  si_unit: V
+- symbol: D
+  meaning: Duty cycle
+  si_unit: '1'
+- symbol: V_{\mathrm{bus}}
+  meaning: Bus voltage
+  si_unit: V
+assumptions:
+- High-frequency averaging
+methodologies:
+- circuit-analysis
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-pwm
+related_topics:
+- embedded-control-loops
+- sensors-actuators
+- mechatronics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

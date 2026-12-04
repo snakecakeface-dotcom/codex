@@ -1,0 +1,28 @@
+id: eq.safety.sil_pfd
+name: PFDavg order-of-magnitude (SIL)
+domain: Safety
+blurb: Rough order linking SIL target to average probability of failure on demand.
+latex: \mathrm{PFD}_{\mathrm{avg}} \sim 10^{-\mathrm{SIL}}
+symbols:
+- symbol: SIL
+  meaning: Safety integrity level
+  si_unit: '1'
+- symbol: \mathrm{PFD}_{\mathrm{avg}}
+  meaning: Avg PFD
+  si_unit: '1'
+assumptions:
+- Demand mode framing
+- Order-of-magnitude teaching aid, not a design calc
+methodologies:
+- risk-safety
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-mtbf
+related_topics:
+- functional-safety-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

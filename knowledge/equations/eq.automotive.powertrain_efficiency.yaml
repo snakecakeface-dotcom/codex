@@ -1,0 +1,32 @@
+id: eq.automotive.powertrain_efficiency
+name: Powertrain efficiency
+domain: Automotive
+blurb: Wheel power over engine/output power.
+latex: \eta_{pt}=\frac{P_{\mathrm{wheel}}}{P_{\mathrm{engine}}}
+symbols:
+- symbol: \eta_{pt}
+  meaning: Powertrain efficiency
+  si_unit: '1'
+- symbol: P_{\mathrm{wheel}}
+  meaning: Wheel power
+  si_unit: W
+- symbol: P_{\mathrm{engine}}
+  meaning: Engine power
+  si_unit: W
+assumptions:
+- Defined metering points
+methodologies:
+- lumped-dynamics
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-powertrain
+related_topics:
+- automotive-powertrain-systems
+- automotive-engineering-overview
+- vehicle-operation-maintenance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

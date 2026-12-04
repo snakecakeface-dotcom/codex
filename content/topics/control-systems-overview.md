@@ -17,6 +17,11 @@ requires:
 equations:
 - eq.controls.unity_feedback_closed_loop
 - eq.controls.open_loop_l
+- eq.controls.pid_parallel
+- eq.controls.settling_time_2pct
+- eq.controls.state_space
+- eq.controls.lyapunov_idea
+- eq.controls.nyquist_encirclements
 concepts:
 - concept.feedback_loop
 citations:

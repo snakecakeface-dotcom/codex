@@ -3,7 +3,8 @@ id: automotive-engineering-overview
 title: Automotive lifecycle engineering
 domain: Automotive
 status: outline
-blurb: Connect vehicle requirements, architecture, engineering, production, validation, operation, and circular end-of-life decisions.
+blurb: Connect vehicle requirements, architecture, engineering, production, validation,
+  operation, and circular end-of-life decisions.
 tags:
 - automotive
 - vehicles
@@ -21,6 +22,12 @@ requires:
 - requirements-interfaces
 citations:
 - cite.automotive.nhtsa-fmvss
+equations:
+- eq.automotive.brake_power
+- eq.automotive.tractive_force
+- eq.automotive.grade_resistance
+- eq.auto.brake_distance
+- eq.automotive.powertrain_efficiency
 ---
 
 # Automotive lifecycle engineering

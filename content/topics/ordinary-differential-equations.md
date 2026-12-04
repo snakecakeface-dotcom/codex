@@ -16,6 +16,8 @@ requires:
 equations:
 - eq.math.separable_ode
 - eq.math.linear_first_order_ode
+- eq.math.laplace_definition
+- eq.comp.explicit_euler
 concepts:
 - concept.lumped_ode_balance
 notebooks:

@@ -1,0 +1,27 @@
+id: eq.math.eigen_trace
+name: Trace–eigenvalue sum
+domain: Mathematics
+blurb: Trace equals sum of eigenvalues.
+latex: \mathrm{tr}(A)=\sum_i\lambda_i
+symbols:
+- symbol: A
+  meaning: Matrix
+  si_unit: '1'
+- symbol: \lambda_i
+  meaning: Eigenvalue
+  si_unit: '1'
+assumptions:
+- Algebraically closed field / counting multiplicity
+methodologies:
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-eigenvalue
+related_topics:
+- eigenvalues-eigenvectors
+- linear-algebra
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

@@ -1,0 +1,30 @@
+id: eq.thermo.quality
+name: Vapor quality
+domain: Mechanical
+blurb: Mass fraction of vapor in a saturated mixture.
+latex: x=\frac{m_g}{m_f+m_g}
+symbols:
+- symbol: x
+  meaning: Quality
+  si_unit: '1'
+- symbol: m_g
+  meaning: Vapor mass
+  si_unit: kg
+- symbol: m_f
+  meaning: Liquid mass
+  si_unit: kg
+assumptions:
+- Saturated two-phase mixture
+methodologies:
+- property-models
+harness_tools: []
+citations:
+- cite.wikipedia-vapor-quality
+related_topics:
+- steam-tables
+- two-phase-boiling-channel
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

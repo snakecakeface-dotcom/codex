@@ -1,0 +1,35 @@
+id: eq.heat.peclet_number
+name: Péclet number
+domain: Chemical
+blurb: Advection vs diffusion of heat.
+latex: \mathrm{Pe}=\mathrm{Re}\,\mathrm{Pr}=\frac{V L}{\alpha}
+symbols:
+- symbol: Pe
+  meaning: Peclet number
+  si_unit: '1'
+- symbol: V
+  meaning: Velocity
+  si_unit: m/s
+- symbol: L
+  meaning: Length
+  si_unit: m
+- symbol: alpha
+  meaning: Thermal diffusivity
+  si_unit: m^2/s
+assumptions:
+- Thermal Pe form shown
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools:
+- peclet_number
+citations:
+- cite.wikipedia-peclet
+related_topics:
+- convection-intro
+- fick-diffusion
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

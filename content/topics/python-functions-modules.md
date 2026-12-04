@@ -13,6 +13,12 @@ requires:
 - python-basics
 citations:
 - cite.topic-python-modules
+equations:
+- eq.coding.complexity_matmul
+- eq.coding.big_o_sort
+- eq.math.matrix_multiply
+- eq.coding.complexity_loop
+- eq.coding.cache_hit_rate
 ---
 
 # Functions and modules

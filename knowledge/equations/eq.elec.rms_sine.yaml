@@ -1,0 +1,28 @@
+id: eq.elec.rms_sine
+name: RMS of sinusoid
+domain: Electrical
+blurb: RMS of a pure sine with peak Vp.
+latex: V_{\mathrm{rms}}=\frac{V_p}{\sqrt{2}}
+symbols:
+- symbol: V_{\mathrm{rms}}
+  meaning: RMS voltage
+  si_unit: V
+- symbol: V_p
+  meaning: Peak voltage
+  si_unit: V
+assumptions:
+- Pure sinusoid, no DC offset
+methodologies:
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-rms
+related_topics:
+- ac-phasors
+- electrical-power
+- ohms-law
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

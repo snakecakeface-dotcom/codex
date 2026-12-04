@@ -1,0 +1,29 @@
+id: eq.elec.faraday_emf
+name: Faraday induced EMF
+domain: Electrical
+blurb: Induced EMF equals negative rate of change of magnetic flux.
+latex: \mathcal{E}=-\frac{d\Phi_B}{dt}
+symbols:
+- symbol: \mathcal{E}
+  meaning: Induced EMF
+  si_unit: V
+- symbol: \Phi_B
+  meaning: Magnetic flux
+  si_unit: Wb
+assumptions:
+- Single-turn loop form shown
+methodologies:
+- continuum-fields
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-faraday
+related_topics:
+- electromagnetics-intro
+- transformers-intro
+- ac-phasors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

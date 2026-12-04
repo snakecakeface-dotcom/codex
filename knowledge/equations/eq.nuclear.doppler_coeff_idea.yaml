@@ -1,0 +1,31 @@
+id: eq.nuclear.doppler_coeff_idea
+name: Fuel temperature reactivity idea
+domain: Nuclear
+blurb: Reactivity derivative w.r.t. fuel temperature (Doppler).
+latex: \alpha_T=\frac{\partial\rho}{\partial T_{\mathrm{fuel}}}
+symbols:
+- symbol: \alpha_T
+  meaning: Temp coefficient
+  si_unit: 1/K
+- symbol: \rho
+  meaning: Reactivity
+  si_unit: '1'
+- symbol: T_{\mathrm{fuel}}
+  meaning: Fuel temperature
+  si_unit: K
+assumptions:
+- Defined operating point
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-doppler
+related_topics:
+- criticality-intro
+- fuel-rod-conduction
+- fission-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

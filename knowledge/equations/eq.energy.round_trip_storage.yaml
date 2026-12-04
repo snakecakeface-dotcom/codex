@@ -1,0 +1,31 @@
+id: eq.energy.round_trip_storage
+name: Storage round-trip (energies)
+domain: Energy
+blurb: Discharged energy over charged energy.
+latex: \eta_{RT}=\frac{E_{\mathrm{discharge}}}{E_{\mathrm{charge}}}
+symbols:
+- symbol: \eta_{RT}
+  meaning: Round-trip efficiency
+  si_unit: '1'
+- symbol: E_{\mathrm{discharge}}
+  meaning: Energy out
+  si_unit: J
+- symbol: E_{\mathrm{charge}}
+  meaning: Energy in
+  si_unit: J
+assumptions:
+- Same metering boundary for charge/discharge
+methodologies:
+- techno-economic-analysis
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-battery
+related_topics:
+- renewables-storage-intro
+- energy-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

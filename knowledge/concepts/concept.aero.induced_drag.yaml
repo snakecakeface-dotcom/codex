@@ -1,0 +1,10 @@
+id: concept.aero.induced_drag
+name: Induced drag and AR
+domain: Aerospace
+blurb: Aspect ratio and Oswald efficiency set the lift-dependent drag penalty.
+related_equations:
+- eq.aerospace.induced_drag
+- eq.aerospace.aspect_ratio
+related_topics:
+- aerodynamics-fundamentals
+- aircraft-performance

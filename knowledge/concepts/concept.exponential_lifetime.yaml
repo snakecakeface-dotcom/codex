@@ -1,0 +1,11 @@
+id: concept.exponential_lifetime
+name: Memoryless lifetimes
+blurb: Constant hazard implies exponential reliability and MTBF = 1/λ.
+domain: Reliability
+equations:
+- eq.reliability.exponential_reliability
+- eq.reliability.mtbf
+topics:
+- failure-distributions
+- reliability-overview
+citations: []

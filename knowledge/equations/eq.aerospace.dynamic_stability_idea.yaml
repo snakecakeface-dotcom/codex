@@ -1,0 +1,43 @@
+id: eq.aerospace.dynamic_stability_idea
+name: Short-period natural frequency idea
+domain: Aerospace
+blurb: Short-period frequency scales with speed and pitching stiffness.
+latex: \omega_{sp}\propto V\sqrt{\frac{\rho S \bar{c} C_{m\alpha}}{2 I_y}}
+symbols:
+- symbol: \omega_{sp}
+  meaning: Short-period frequency
+  si_unit: rad/s
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+- symbol: S
+  meaning: Area
+  si_unit: m^2
+- symbol: \bar{c}
+  meaning: MAC
+  si_unit: m
+- symbol: C_{m\alpha}
+  meaning: Pitching stiffness
+  si_unit: 1/rad
+- symbol: I_y
+  meaning: Pitch inertia
+  si_unit: kg*m^2
+assumptions:
+- Linearized longitudinal dynamics scaling
+methodologies:
+- feedback-control
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-static-margin
+related_topics:
+- aircraft-stability-control
+- flight-mechanics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

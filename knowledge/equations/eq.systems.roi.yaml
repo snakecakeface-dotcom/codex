@@ -1,0 +1,31 @@
+id: eq.systems.roi
+name: Return on investment
+domain: Systems
+blurb: Net gain relative to cost.
+latex: \mathrm{ROI}=\frac{\mathrm{Gain}-\mathrm{Cost}}{\mathrm{Cost}}
+symbols:
+- symbol: ROI
+  meaning: Return on investment
+  si_unit: '1'
+- symbol: Gain
+  meaning: Return
+  si_unit: '1'
+- symbol: Cost
+  meaning: Investment
+  si_unit: '1'
+assumptions:
+- Consistent cash basis
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-roi
+related_topics:
+- data-center-investment-case
+- data-center-techno-economic-analysis
+- systems-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

@@ -13,6 +13,11 @@ methodologies:
 equations:
 - eq.fluids.bernoulli
 - eq.mech.kinetic_energy
+- eq.fluids.pitot
+- eq.fluids.torricelli
+- eq.fluids.orifice_flow
+- eq.fluids.venturi
+- eq.fluids.orifice_cd
 citations:
 - cite.wikidata-bernoulli
 requires:

@@ -1,0 +1,32 @@
+id: eq.datacenter.heat_recovery_fraction
+name: Heat recovery fraction
+domain: Data Centers
+blurb: Share of rejected heat captured for reuse.
+latex: f_{\mathrm{rec}}=\frac{Q_{\mathrm{recovered}}}{Q_{\mathrm{rejected}}}
+symbols:
+- symbol: eta
+  meaning: Heat recovery fraction
+  si_unit: '1'
+- symbol: Q_r
+  meaning: Recovered heat
+  si_unit: J
+- symbol: Q_t
+  meaning: Total reject heat
+  si_unit: J
+assumptions:
+- Consistent metering boundary
+methodologies:
+- techno-economic-analysis
+- conservation-laws
+harness_tools: []
+citations:
+- cite.datacenter.doe-design-guide
+related_topics:
+- data-center-waste-heat-characterization
+- data-center-district-heating
+- data-center-agricultural-heat-use
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

@@ -1,0 +1,27 @@
+id: eq.math.limit_definition
+name: Limit definition (ε–δ idea)
+domain: Mathematics
+blurb: Value approached by f as x approaches a.
+latex: \lim_{x\to a}f(x)=L
+symbols:
+- symbol: a
+  meaning: Approach point
+  si_unit: '1'
+- symbol: L
+  meaning: Limit value
+  si_unit: '1'
+assumptions:
+- Standard real analysis setting
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-limit
+related_topics:
+- limits-continuity
+- functions-graphs
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

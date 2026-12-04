@@ -1,0 +1,12 @@
+id: concept.math.vector_integrals
+name: Vector integral theorems
+domain: Mathematics
+blurb: Line integrals and iterated double integrals connect field theory to work and
+  flux.
+related_equations:
+- eq.math.line_integral
+- eq.math.fubini_idea
+- eq.math.green_identity_idea
+related_topics:
+- vector-calculus
+- multivariable-calculus

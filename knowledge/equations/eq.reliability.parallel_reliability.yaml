@@ -1,0 +1,29 @@
+id: eq.reliability.parallel_reliability
+name: Parallel reliability (1-of-n)
+domain: Reliability
+blurb: Reliability of an active parallel redundant set.
+latex: R_{\mathrm{sys}}=1-\prod_i(1-R_i)
+symbols:
+- symbol: R_{\mathrm{sys}}
+  meaning: System reliability
+  si_unit: '1'
+- symbol: R_i
+  meaning: Component reliability
+  si_unit: '1'
+assumptions:
+- Independent failures
+- 1-of-n success
+methodologies:
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-fault-tree
+related_topics:
+- fault-tree-intro
+- reliability-overview
+- functional-safety-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

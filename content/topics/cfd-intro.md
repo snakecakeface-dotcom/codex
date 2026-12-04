@@ -15,6 +15,14 @@ requires:
 - reynolds-number
 equations:
 - eq.fluids.reynolds_number_pipe
+- eq.comp.cfl
+- eq.comp.cfl_condition
+- eq.comp.residual_norm
+- eq.comp.upwind_idea
+- eq.comp.y_plus
+- eq.comp.courant_acoustic
+- eq.comp.gauss_seidel
+- eq.comp.amr_refinement_ratio
 citations:
 - cite.computational-nasa-cfd-vv
 ---

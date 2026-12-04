@@ -1,0 +1,41 @@
+id: eq.aerospace.endurance_prop
+name: Prop endurance idea
+domain: Aerospace
+blurb: Propeller airplane endurance scales with aerodynamic efficiency and weight.
+latex: E\propto\frac{\eta_p}{c}\frac{C_L^{3/2}}{C_D}\sqrt{\rho S}\,\frac{1}{W^{1/2}}
+symbols:
+- symbol: E
+  meaning: Endurance
+  si_unit: s
+- symbol: \eta_p
+  meaning: Prop efficiency
+  si_unit: '1'
+- symbol: c
+  meaning: SFC
+  si_unit: 1/s
+- symbol: C_L
+  meaning: Lift coeff
+  si_unit: '1'
+- symbol: C_D
+  meaning: Drag coeff
+  si_unit: '1'
+- symbol: W
+  meaning: Weight
+  si_unit: N
+assumptions:
+- Breguet-style constant-altitude model
+methodologies:
+- lumped-dynamics
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-breguet
+related_topics:
+- aircraft-performance
+- propulsion-intro
+- flight-mechanics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

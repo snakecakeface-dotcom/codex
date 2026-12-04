@@ -1,0 +1,10 @@
+id: concept.biomechanics_flow
+name: Physiological tube flow
+blurb: Laminar pipe-flow idealizations (e.g. Poiseuille) approximate some vessel segments.
+domain: Biomedical
+equations:
+- eq.biomed.poiseuille_flow
+- eq.biomed.compliance
+topics:
+- biomedical-engineering-overview
+citations: []

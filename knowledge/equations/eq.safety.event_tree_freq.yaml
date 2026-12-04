@@ -1,0 +1,31 @@
+id: eq.safety.event_tree_freq
+name: Event-tree outcome frequency
+domain: Safety
+blurb: Initiating frequency times path probabilities.
+latex: f_{\mathrm{out}}=f_{\mathrm{init}}\prod_i p_i
+symbols:
+- symbol: f_{\mathrm{out}}
+  meaning: Outcome frequency
+  si_unit: 1/s
+- symbol: f_{\mathrm{init}}
+  meaning: Initiating frequency
+  si_unit: 1/s
+- symbol: p_i
+  meaning: Branch probability
+  si_unit: '1'
+assumptions:
+- Independent successive branches
+methodologies:
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-event-tree
+related_topics:
+- hazard-analysis-intro
+- process-safety-petro
+- fault-tree-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

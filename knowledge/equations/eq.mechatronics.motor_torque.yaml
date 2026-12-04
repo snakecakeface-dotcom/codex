@@ -1,0 +1,31 @@
+id: eq.mechatronics.motor_torque
+name: DC motor torque constant
+domain: Mechatronics
+blurb: Electromagnetic torque proportional to armature current.
+latex: \tau = K_{t} I
+symbols:
+- symbol: \tau
+  meaning: Torque
+  si_unit: N*m
+- symbol: K_{t}
+  meaning: Torque constant
+  si_unit: N*m/A
+- symbol: I
+  meaning: Current
+  si_unit: A
+assumptions:
+- Linear DC motor model
+methodologies:
+- constitutive-relations
+- feedback-control
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- sensors-actuators
+- embedded-control-loops
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

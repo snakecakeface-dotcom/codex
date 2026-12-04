@@ -1,0 +1,31 @@
+id: eq.automotive.defect_ppm
+name: Defects per million
+domain: Automotive
+blurb: Defect intensity metric.
+latex: \mathrm{PPM}=\frac{N_{\mathrm{defects}}}{N_{\mathrm{units}}}\times 10^{6}
+symbols:
+- symbol: PPM
+  meaning: Defects per million
+  si_unit: '1'
+- symbol: D
+  meaning: Defect count
+  si_unit: '1'
+- symbol: N
+  meaning: Units produced
+  si_unit: '1'
+assumptions:
+- Consistent defect definition
+methodologies:
+- manufacturing-process
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-process-capability
+related_topics:
+- automotive-manufacturing-quality
+- process-capability
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

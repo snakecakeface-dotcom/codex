@@ -17,6 +17,14 @@ requires:
 citations:
 - cite.computational-nasa-cfd-vv
 - cite.computational-mit-fea
+equations:
+- eq.comp.cfl
+- eq.comp.cfl_condition
+- eq.comp.residual_norm
+- eq.comp.element_stiffness
+- eq.comp.y_plus
+- eq.comp.upwind_idea
+- eq.comp.amr_refinement_ratio
 ---
 
 # Computational engineering

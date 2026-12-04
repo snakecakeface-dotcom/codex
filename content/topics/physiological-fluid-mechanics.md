@@ -3,7 +3,8 @@ id: physiological-fluid-mechanics
 title: Physiological fluid mechanics
 domain: Biomedical
 status: outline
-blurb: Use flow and transport models to reason about blood and other physiological fluids without overextending idealizations.
+blurb: Use flow and transport models to reason about blood and other physiological
+  fluids without overextending idealizations.
 tags:
 - physiology
 - fluid-mechanics
@@ -20,6 +21,16 @@ equations:
 - eq.fluids.continuity
 - eq.fluids.laminar_friction
 - eq.fluids.reynolds_number_pipe
+- eq.biomed.poiseuille_flow
+- eq.biomed.wall_shear
+- eq.biomed.compliance
+- eq.biomed.ohm_hemodynamic
+- eq.fluids.stokes_drag
+- eq.biomed.poiseuille_resistance
+- eq.biomed.young_laplace
+- eq.biomed.reynolds_vascular
+- eq.biomed.fick_principle
+- eq.biomed.ejection_fraction
 citations:
 - cite.biomedical.physiological-flow
 ---

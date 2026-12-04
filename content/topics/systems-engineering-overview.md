@@ -13,6 +13,15 @@ requires:
 - si-units
 citations:
 - cite.requirements-nasa
+equations:
+- eq.systems.npv_sum
+- eq.systems.earned_value_cpi
+- eq.systems.requirement_trace
+- eq.systems.vv_pass_rate
+- eq.systems.interface_count
+- eq.systems.spi
+- eq.systems.estimate_at_completion
+- eq.systems.earned_schedule_idea
 ---
 
 # Systems engineering across a lifecycle

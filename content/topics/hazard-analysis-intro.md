@@ -3,7 +3,8 @@ id: hazard-analysis-intro
 title: Hazard analysis intro
 domain: Safety
 status: outline
-blurb: Structured methods help teams identify hazardous scenarios, causes, consequences, and safeguards.
+blurb: Structured methods help teams identify hazardous scenarios, causes, consequences,
+  and safeguards.
 tags:
 - hazop
 - fmea
@@ -13,6 +14,15 @@ requires:
 - engineering-safety-overview
 citations:
 - cite.hazard-analysis-osha
+equations:
+- eq.safety.risk
+- eq.safety.risk_matrix
+- eq.safety.lopa_risk_reduction
+- eq.safety.event_tree_freq
+- eq.safety.risk_priority_number
+- eq.safety.far_field_overpressure_idea
+- eq.safety.hazop_risk_score
+- eq.safety.bowtie_barrier_fail
 ---
 
 # Hazard analysis: make failure scenarios discussable

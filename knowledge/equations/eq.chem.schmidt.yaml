@@ -1,0 +1,31 @@
+id: eq.chem.schmidt
+name: Schmidt number
+domain: Chemical
+blurb: Momentum vs mass diffusivity.
+latex: \mathrm{Sc}=\frac{\nu}{D_{AB}}
+symbols:
+- symbol: Sc
+  meaning: Schmidt number
+  si_unit: '1'
+- symbol: \nu
+  meaning: Kinematic viscosity
+  si_unit: m^2/s
+- symbol: D_{AB}
+  meaning: Diffusivity
+  si_unit: m^2/s
+assumptions:
+- Constant property reference state
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-schmidt
+related_topics:
+- fick-diffusion
+- dimensional-analysis
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

@@ -3,7 +3,8 @@ id: sympy-symbolic
 title: Symbolic math with SymPy
 domain: Coding
 status: outline
-blurb: Manipulate exact mathematical expressions and verify derivations before numerical evaluation.
+blurb: Manipulate exact mathematical expressions and verify derivations before numerical
+  evaluation.
 tags:
 - sympy
 methodologies:
@@ -13,6 +14,12 @@ requires:
 - derivatives
 citations:
 - cite.topic-sympy-tutorial
+equations:
+- eq.math.derivative_limit
+- eq.math.chain_rule
+- eq.coding.newton_raphson
+- eq.math.quadratic_mean_root
+- eq.coding.sympy_subs_count
 ---
 
 # Symbolic math with SymPy

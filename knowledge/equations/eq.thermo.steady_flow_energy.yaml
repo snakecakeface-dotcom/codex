@@ -1,0 +1,35 @@
+id: eq.thermo.steady_flow_energy
+name: Steady-flow energy (simplified)
+domain: Chemical
+blurb: Open-system energy balance for a single stream (SFEE).
+latex: \dot{Q}-\dot{W}=\dot{m}\big(\Delta h+\tfrac{1}{2}\Delta V^{2}+g\Delta z\big)
+symbols:
+- symbol: \dot{Q}
+  meaning: Heat rate
+  si_unit: W
+- symbol: \dot{W}
+  meaning: Power
+  si_unit: W
+- symbol: \dot{m}
+  meaning: Mass flow
+  si_unit: kg/s
+- symbol: h
+  meaning: Specific enthalpy
+  si_unit: J/kg
+assumptions:
+- Steady single inlet/outlet
+- Neglected shaft KE as noted
+methodologies:
+- conservation-laws
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-first-law
+related_topics:
+- energy-balances-process
+- steam-tables
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

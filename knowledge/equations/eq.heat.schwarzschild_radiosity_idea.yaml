@@ -1,0 +1,32 @@
+id: eq.heat.schwarzschild_radiosity_idea
+name: Radiosity definition
+domain: Chemical
+blurb: Radiosity as emitted plus reflected irradiation.
+latex: J=E+\rho H
+symbols:
+- symbol: J
+  meaning: Radiosity
+  si_unit: W/m^2
+- symbol: E
+  meaning: Emissive power
+  si_unit: W/m^2
+- symbol: \rho
+  meaning: Reflectivity
+  si_unit: '1'
+- symbol: H
+  meaning: Irradiation
+  si_unit: W/m^2
+assumptions:
+- Diffuse-gray surface model
+methodologies:
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-radiosity
+related_topics:
+- radiation-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

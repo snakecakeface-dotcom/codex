@@ -1,0 +1,29 @@
+id: eq.datacenter.ite_load
+name: IT equipment load
+domain: Data Centers
+blurb: Sum of rack/IT power draws in the metered boundary.
+latex: P_{\mathrm{IT}}=\sum_i P_i
+symbols:
+- symbol: P_{\mathrm{IT}}
+  meaning: IT power
+  si_unit: W
+- symbol: P_i
+  meaning: Device i power
+  si_unit: W
+assumptions:
+- Consistent IT metering boundary
+methodologies:
+- systems-engineering
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-pue
+related_topics:
+- data-center-thermal-loads-and-metrics
+- data-center-waste-heat-characterization
+- data-center-agricultural-heat-use
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

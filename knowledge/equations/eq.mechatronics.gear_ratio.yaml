@@ -1,0 +1,33 @@
+id: eq.mechatronics.gear_ratio
+name: Gear ratio
+domain: Mechatronics
+blurb: Speed ratio equals inverse torque ratio (ideal gears).
+latex: i=\frac{\omega_{\mathrm{in}}}{\omega_{\mathrm{out}}}=\frac{T_{\mathrm{out}}}{T_{\mathrm{in}}}
+symbols:
+- symbol: i
+  meaning: Gear ratio
+  si_unit: '1'
+- symbol: \omega
+  meaning: Angular speed
+  si_unit: rad/s
+- symbol: T
+  meaning: Torque
+  si_unit: N*m
+assumptions:
+- Ideal meshing
+- No losses
+methodologies:
+- lumped-dynamics
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-gear
+related_topics:
+- mechatronics-overview
+- sensors-actuators
+- embedded-control-loops
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

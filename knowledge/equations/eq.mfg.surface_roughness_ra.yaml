@@ -1,0 +1,31 @@
+id: eq.mfg.surface_roughness_ra
+name: Arithmetic roughness Ra
+domain: Manufacturing
+blurb: Mean absolute deviation of the profile over sample length L.
+latex: R_a=\frac{1}{L}\int_0^{L}|z(x)|\,dx
+symbols:
+- symbol: R_a
+  meaning: Arithmetic roughness
+  si_unit: m
+- symbol: L
+  meaning: Sample length
+  si_unit: m
+- symbol: z
+  meaning: Profile height
+  si_unit: m
+assumptions:
+- Filtered profile as defined by the standard
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-surface-roughness
+related_topics:
+- manufacturing-overview
+- process-capability
+- additive-manufacturing-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

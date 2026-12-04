@@ -1,0 +1,36 @@
+id: eq.elec.transformer_current
+name: Ideal transformer current ratio
+domain: Electrical
+blurb: Ideal ampere-turn balance (inverse turns ratio).
+latex: \frac{I_p}{I_s}=\frac{N_s}{N_p}
+symbols:
+- symbol: I_p
+  meaning: Primary current
+  si_unit: A
+- symbol: I_s
+  meaning: Secondary current
+  si_unit: A
+- symbol: N_p
+  meaning: Primary turns
+  si_unit: '1'
+- symbol: N_s
+  meaning: Secondary turns
+  si_unit: '1'
+assumptions:
+- Ideal transformer
+- Negligible magnetizing current
+methodologies:
+- circuit-analysis
+- network-analogy
+harness_tools: []
+citations:
+- cite.wikipedia-transformer
+related_topics:
+- transformers-intro
+- power-grid-basics
+- electrical-power
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

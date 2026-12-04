@@ -1,0 +1,9 @@
+id: concept.comp.near_wall
+name: Near-wall CFD scaling
+domain: Computational
+blurb: y+ and upwinding choices dominate practical mesh/numerics quality.
+related_equations:
+- eq.comp.y_plus
+- eq.comp.upwind_idea
+related_topics:
+- cfd-intro

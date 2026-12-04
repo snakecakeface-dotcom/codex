@@ -1,0 +1,32 @@
+id: eq.comp.explicit_euler
+name: Explicit Euler step
+domain: Computational
+blurb: Forward Euler ODE integrator.
+latex: y_{n+1}=y_n+h f(t_n,y_n)
+symbols:
+- symbol: h
+  meaning: Step size
+  si_unit: s
+- symbol: y
+  meaning: State
+  si_unit: '1'
+- symbol: f
+  meaning: Derivative function
+  si_unit: '1'
+assumptions:
+- Lipschitz f; stability limits on h
+methodologies:
+- numerical-approximation
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-euler-method
+related_topics:
+- numerical-methods
+- ordinary-differential-equations
+- cfd-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

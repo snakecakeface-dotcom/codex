@@ -1,0 +1,30 @@
+id: eq.nuclear.decay_chain_bateman_idea
+name: Parent–daughter activity idea
+domain: Nuclear
+blurb: Daughter activity from its inventory in a decay chain.
+latex: A_2(t)=\lambda_2 N_2(t)
+symbols:
+- symbol: A_2
+  meaning: Daughter activity
+  si_unit: Bq
+- symbol: \lambda_2
+  meaning: Daughter decay constant
+  si_unit: 1/s
+- symbol: N_2
+  meaning: Daughter nuclei
+  si_unit: '1'
+assumptions:
+- Defined chain inventories
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-activity
+related_topics:
+- radioactivity-decay
+- decay-heat-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

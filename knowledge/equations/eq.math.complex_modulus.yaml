@@ -1,0 +1,31 @@
+id: eq.math.complex_modulus
+name: Complex modulus
+domain: Mathematics
+blurb: Magnitude of z=x+iy.
+latex: '|z|=\sqrt{x^{2}+y^{2}}'
+symbols:
+- symbol: z
+  meaning: Complex number
+  si_unit: '1'
+- symbol: x
+  meaning: Real part
+  si_unit: '1'
+- symbol: y
+  meaning: Imag part
+  si_unit: '1'
+assumptions:
+- Cartesian form
+methodologies:
+- calculus-foundations
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-complex
+related_topics:
+- complex-numbers
+- ac-phasors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

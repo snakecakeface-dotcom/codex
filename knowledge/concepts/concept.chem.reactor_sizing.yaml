@@ -1,0 +1,10 @@
+id: concept.chem.reactor_sizing
+name: Ideal reactor sizing
+domain: Chemical
+blurb: CSTR/PFR design equations convert rate laws into volume for a target conversion.
+related_equations:
+- eq.chem.cstr_design
+- eq.chem.pfr_design
+- eq.chem.arrhenius
+related_topics:
+- reactors-intro

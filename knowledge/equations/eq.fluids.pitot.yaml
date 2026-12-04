@@ -1,0 +1,29 @@
+id: eq.fluids.pitot
+name: Pitot velocity (incompressible)
+domain: Mechanical
+blurb: Speed from stagnation–static pressure difference.
+latex: V=\sqrt{\frac{2(p_0-p)}{\rho}}
+symbols:
+- symbol: p_0
+  meaning: Stagnation pressure
+  si_unit: Pa
+- symbol: p
+  meaning: Static pressure
+  si_unit: Pa
+assumptions:
+- Incompressible Bernoulli along streamline
+- Negligible losses
+methodologies:
+- conservation-laws
+harness_tools:
+- pitot_velocity
+citations:
+- cite.wikipedia-pitot
+related_topics:
+- bernoulli
+- compressible-flow-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

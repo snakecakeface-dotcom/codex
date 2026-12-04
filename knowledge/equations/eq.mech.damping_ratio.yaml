@@ -1,0 +1,35 @@
+id: eq.mech.damping_ratio
+name: Viscous damping ratio
+domain: Mechanical
+blurb: Damping relative to critical damping.
+latex: \zeta=\frac{c}{2\sqrt{km}}
+symbols:
+- symbol: \zeta
+  meaning: Damping ratio
+  si_unit: '1'
+- symbol: c
+  meaning: Damping coeff
+  si_unit: N*s/m
+- symbol: k
+  meaning: Stiffness
+  si_unit: N/m
+- symbol: m
+  meaning: Mass
+  si_unit: kg
+assumptions:
+- Linear viscous damper
+methodologies:
+- lumped-dynamics
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-damping-ratio
+related_topics:
+- vibrations-intro
+- pid-control
+- transfer-functions
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

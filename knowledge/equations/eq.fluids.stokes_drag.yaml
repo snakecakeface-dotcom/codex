@@ -1,0 +1,37 @@
+id: eq.fluids.stokes_drag
+name: Stokes drag
+domain: Mechanical
+blurb: Low-Re drag on a sphere.
+latex: F_d=6\pi\mu R V
+symbols:
+- symbol: F_d
+  meaning: Drag
+  si_unit: N
+- symbol: \mu
+  meaning: Viscosity
+  si_unit: Pa*s
+- symbol: R
+  meaning: Radius
+  si_unit: m
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+assumptions:
+- Re≪1
+- Rigid sphere
+- Infinite fluid
+methodologies:
+- transport-phenomena
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-stokes
+related_topics:
+- reynolds-number
+- dimensional-analysis
+- physiological-fluid-mechanics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

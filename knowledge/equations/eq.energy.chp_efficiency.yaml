@@ -1,0 +1,35 @@
+id: eq.energy.chp_efficiency
+name: CHP overall efficiency
+domain: Energy
+blurb: Useful work plus heat over fuel energy.
+latex: \eta_{\mathrm{CHP}}=\frac{W+Q_{\mathrm{use}}}{Q_{\mathrm{fuel}}}
+symbols:
+- symbol: \eta_{\mathrm{CHP}}
+  meaning: CHP efficiency
+  si_unit: '1'
+- symbol: W
+  meaning: Work
+  si_unit: J
+- symbol: Q_{\mathrm{use}}
+  meaning: Useful heat
+  si_unit: J
+- symbol: Q_{\mathrm{fuel}}
+  meaning: Fuel energy
+  si_unit: J
+assumptions:
+- Declared useful-heat boundary
+methodologies:
+- thermodynamic-cycles
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-chp
+related_topics:
+- energy-systems-overview
+- data-center-waste-heat-power-generation
+- power-grid-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

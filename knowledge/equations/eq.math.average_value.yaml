@@ -1,0 +1,27 @@
+id: eq.math.average_value
+name: Average value of a function
+domain: Mathematics
+blurb: Mean value of f over [a,b].
+latex: f_{\mathrm{avg}}=\frac{1}{b-a}\int_{a}^{b}f(x)\,dx
+symbols:
+- symbol: a
+  meaning: Lower limit
+  si_unit: '1'
+- symbol: b
+  meaning: Upper limit
+  si_unit: '1'
+assumptions:
+- Integrable f
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-integral
+related_topics:
+- integrals
+- probability-statistics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

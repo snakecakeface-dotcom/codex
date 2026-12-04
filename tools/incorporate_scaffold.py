@@ -127,6 +127,9 @@ def _domain_token(domain: str) -> str:
         "Aerospace": "aero",
         "Materials": "materials",
         "Systems": "systems",
+        "Biomedical": "biomed",
+        "Automotive": "auto",
+        "Data Centers": "datacenter",
         "General": "gen",
     }
     return mapping.get(domain, "gen")

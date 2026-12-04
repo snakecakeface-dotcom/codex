@@ -20,6 +20,8 @@ Repo root also emits:
 
 Browser catalog (`web/js/catalog.js`) embeds `CODEX_EQUATIONS` / `CODEX_CONCEPTS` so knowledge cards render SSOT latex by id.
 
+Live read-only API: `python tools/pack_server.py` (see [`docs/AI_PACK.md`](../../docs/AI_PACK.md)).
+
 ## Usage contract (harness assistants)
 
 1. **Id-first** — resolve `eq.*` / `concept.*` / topic slug / `cite.*` from this pack before inventing formulas.

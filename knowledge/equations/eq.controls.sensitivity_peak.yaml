@@ -1,0 +1,27 @@
+id: eq.controls.sensitivity_peak
+name: Ms peak sensitivity
+domain: Controls
+blurb: Peak magnitude of the sensitivity function.
+latex: M_s=\|S\|_{\infty}
+symbols:
+- symbol: M_s
+  meaning: Peak sensitivity
+  si_unit: '1'
+- symbol: S
+  meaning: Sensitivity
+  si_unit: '1'
+assumptions:
+- SISO frequency-domain H∞ peak
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-sensitivity-control
+related_topics:
+- stability-margins
+- transfer-functions
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

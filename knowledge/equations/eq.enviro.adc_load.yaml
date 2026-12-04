@@ -1,0 +1,31 @@
+id: eq.enviro.adc_load
+name: Oxygen demand mass rate
+domain: Environmental
+blurb: Mass rate of oxygen demand from flow and concentration load.
+latex: \dot{m}_{\mathrm{O_2}}=Q\,L
+symbols:
+- symbol: \dot{m}_{\mathrm{O_2}}
+  meaning: O2 mass rate
+  si_unit: kg/s
+- symbol: Q
+  meaning: Flow
+  si_unit: m^3/s
+- symbol: L
+  meaning: Demand concentration
+  si_unit: kg/m^3
+assumptions:
+- Defined BOD/COD test basis for L
+methodologies:
+- conservation-laws
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-bod
+related_topics:
+- water-treatment-intro
+- environmental-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

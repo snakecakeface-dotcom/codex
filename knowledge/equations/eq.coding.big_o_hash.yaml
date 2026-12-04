@@ -1,0 +1,25 @@
+id: eq.coding.big_o_hash
+name: Average hash lookup
+domain: Coding
+blurb: Average lookup cost grows with load factor α.
+latex: T_{\mathrm{lookup}}=O(1+\alpha)
+symbols:
+- symbol: \alpha
+  meaning: Load factor
+  si_unit: '1'
+assumptions:
+- Simple uniform hashing
+methodologies:
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-hash-table
+related_topics:
+- python-basics
+- python-functions-modules
+- json-tool-schemas
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

@@ -1,0 +1,36 @@
+id: eq.datacenter.cooling_degree
+name: Simple cooling load from ΔT
+domain: Data Centers
+blurb: Sensible heat removal from coolant mass flow and temperature rise.
+latex: \dot{Q}=\dot{m}c_p\Delta T
+symbols:
+- symbol: \dot{Q}
+  meaning: Heat rate
+  si_unit: W
+- symbol: \dot{m}
+  meaning: Mass flow
+  si_unit: kg/s
+- symbol: c_p
+  meaning: Specific heat
+  si_unit: J/(kg*K)
+- symbol: \Delta T
+  meaning: Temperature rise
+  si_unit: K
+assumptions:
+- Sensible-only coolant
+- Steady flow
+methodologies:
+- transport-phenomena
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-sensible-heat
+related_topics:
+- data-center-cooling-design
+- data-center-cooling-heat-reuse
+- data-center-waste-heat-characterization
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

@@ -3,7 +3,8 @@ id: motion-planning-intro
 title: Motion planning intro
 domain: Robotics
 status: outline
-blurb: Finding feasible, collision-free robot paths in configuration space under task constraints.
+blurb: Finding feasible, collision-free robot paths in configuration space under task
+  constraints.
 tags:
 - planning
 - cspace
@@ -16,6 +17,14 @@ requires:
 citations:
 - cite.robotics-modern-robotics
 - cite.robotics-motion-planning
+equations:
+- eq.robotics.jacobian_velocity
+- eq.robotics.path_length
+- eq.robotics.forward_kinematics
+- eq.robotics.inverse_kin_idea
+- eq.robotics.trajectory_lerp
+- eq.robotics.joint_limit
+- eq.robotics.rrt_sample
 ---
 
 # Motion planning

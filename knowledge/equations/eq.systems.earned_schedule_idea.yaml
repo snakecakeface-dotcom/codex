@@ -1,0 +1,31 @@
+id: eq.systems.earned_schedule_idea
+name: Schedule variance
+domain: Systems
+blurb: Earned value minus planned value.
+latex: \mathrm{SV}=\mathrm{EV}-\mathrm{PV}
+symbols:
+- symbol: SV
+  meaning: Schedule variance
+  si_unit: '1'
+- symbol: EV
+  meaning: Earned value
+  si_unit: '1'
+- symbol: PV
+  meaning: Planned value
+  si_unit: '1'
+assumptions:
+- Consistent EVM baseline
+methodologies:
+- systems-engineering
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-earned-value
+related_topics:
+- systems-engineering-overview
+- data-center-investment-case
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

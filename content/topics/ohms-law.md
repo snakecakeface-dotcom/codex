@@ -14,6 +14,12 @@ requires:
 - charge-current-voltage
 equations:
 - eq.elec.ohms_law
+- eq.elec.conductance
+- eq.elec.resistivity
+- eq.elec.thevenin_voltage
+- eq.elec.norton_current
+- eq.elec.wheatstone
+- eq.elec.joule_heating
 concepts:
 - concept.thermal_electrical_analogy
 sources:

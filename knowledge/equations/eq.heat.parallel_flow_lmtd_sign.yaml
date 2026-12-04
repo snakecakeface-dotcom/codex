@@ -1,0 +1,30 @@
+id: eq.heat.parallel_flow_lmtd_sign
+name: Counter vs parallel ΔT ends
+domain: Chemical
+blurb: One end temperature difference used in LMTD bookkeeping.
+latex: \Delta T_a=T_{h,\mathrm{in}}-T_{c,\mathrm{out}}
+symbols:
+- symbol: \Delta T_a
+  meaning: End ΔT
+  si_unit: K
+- symbol: T_{h,\mathrm{in}}
+  meaning: Hot inlet
+  si_unit: K
+- symbol: T_{c,\mathrm{out}}
+  meaning: Cold outlet
+  si_unit: K
+assumptions:
+- Steady two-stream exchanger
+methodologies:
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-lmtd
+related_topics:
+- heat-exchangers-lmtd
+- effectiveness-ntu
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

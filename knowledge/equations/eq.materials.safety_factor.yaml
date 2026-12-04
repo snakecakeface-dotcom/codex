@@ -1,0 +1,25 @@
+id: eq.materials.safety_factor
+name: Deterministic safety factor
+domain: Materials
+blurb: Ratio of allowable to working stress.
+latex: n=\frac{\sigma_{\mathrm{allow}}}{\sigma_{\mathrm{working}}}
+symbols:
+- symbol: n
+  meaning: Factor of safety
+  si_unit: '1'
+assumptions:
+- Defined allowables from code/material data
+methodologies:
+- structural-mechanics
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-hookes-law
+related_topics:
+- materials-selection-intro
+- strength-of-materials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

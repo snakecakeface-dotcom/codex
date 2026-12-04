@@ -1,0 +1,38 @@
+id: eq.energy.isothermal_compress_work
+name: Isothermal ideal-gas work
+domain: Energy
+blurb: Reversible isothermal compression/expansion work.
+latex: W=nRT\ln\frac{V_2}{V_1}
+symbols:
+- symbol: W
+  meaning: Work
+  si_unit: J
+- symbol: n
+  meaning: Moles
+  si_unit: mol
+- symbol: R
+  meaning: Gas constant
+  si_unit: J/(mol*K)
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+- symbol: V
+  meaning: Volume
+  si_unit: m^3
+assumptions:
+- Ideal gas
+- Reversible isothermal
+methodologies:
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-isothermal
+related_topics:
+- first-law-thermo
+- ideal-gas
+- renewables-storage-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

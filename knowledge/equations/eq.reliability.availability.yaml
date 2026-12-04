@@ -1,0 +1,27 @@
+id: eq.reliability.availability
+name: Inherent availability
+domain: Reliability
+blurb: Steady availability from MTBF and MTTR.
+latex: A=\frac{\mathrm{MTBF}}{\mathrm{MTBF}+\mathrm{MTTR}}
+symbols:
+- symbol: A
+  meaning: Availability
+  si_unit: '1'
+- symbol: MTTR
+  meaning: Mean time to repair
+  si_unit: s
+assumptions:
+- Alternating up/down cycles
+- Steady-state
+methodologies:
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-mtbf
+related_topics:
+- reliability-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

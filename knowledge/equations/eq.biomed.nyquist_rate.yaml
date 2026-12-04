@@ -1,0 +1,28 @@
+id: eq.biomed.nyquist_rate
+name: Nyquist sampling rate
+domain: Biomedical
+blurb: Minimum sampling rate to avoid aliasing of band-limited signals.
+latex: f_s>2f_{\max}
+symbols:
+- symbol: f_s
+  meaning: Sampling frequency
+  si_unit: Hz
+- symbol: f_{\max}
+  meaning: Highest signal frequency
+  si_unit: Hz
+assumptions:
+- Band-limited idealization
+methodologies:
+- numerical-approximation
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-nyquist
+related_topics:
+- biomedical-instrumentation
+- sensors-actuators
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

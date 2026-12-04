@@ -1,0 +1,29 @@
+id: eq.robotics.forward_kinematics
+name: Forward kinematics map
+domain: Robotics
+blurb: End-effector pose as a function of joint configuration.
+latex: x=f(q)
+symbols:
+- symbol: x
+  meaning: Task-space pose
+  si_unit: '1'
+- symbol: q
+  meaning: Joint configuration
+  si_unit: '1'
+assumptions:
+- Known kinematic model
+methodologies:
+- systems-engineering
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-forward-kinematics
+related_topics:
+- robot-kinematics
+- robotics-overview
+- motion-planning-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

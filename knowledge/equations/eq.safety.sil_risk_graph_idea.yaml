@@ -1,0 +1,34 @@
+id: eq.safety.sil_risk_graph_idea
+name: Risk graph reduction idea
+domain: Safety
+blurb: SIL selection from consequence/frequency/possibility/demand parameters.
+latex: \mathrm{SIL}=g(C,F,P,W)
+symbols:
+- symbol: C
+  meaning: Consequence class
+  si_unit: '1'
+- symbol: F
+  meaning: Frequency class
+  si_unit: '1'
+- symbol: P
+  meaning: Possibility class
+  si_unit: '1'
+- symbol: W
+  meaning: Demand rate class
+  si_unit: '1'
+assumptions:
+- Standard risk-graph calibration as adopted by the project
+methodologies:
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-sil
+related_topics:
+- functional-safety-intro
+- hazard-analysis-intro
+- engineering-safety-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

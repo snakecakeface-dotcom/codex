@@ -1,0 +1,32 @@
+id: eq.thermo.polytropic
+name: Polytropic process
+domain: Mechanical
+blurb: Polytropic path relating pressure and volume.
+latex: pV^{n}=\mathrm{const}
+symbols:
+- symbol: p
+  meaning: Pressure
+  si_unit: Pa
+- symbol: V
+  meaning: Volume
+  si_unit: m^3
+- symbol: n
+  meaning: Polytropic index
+  si_unit: '1'
+assumptions:
+- Quasi-equilibrium polytropic idealization
+methodologies:
+- thermodynamic-cycles
+- property-models
+harness_tools: []
+citations:
+- cite.wikipedia-polytropic
+related_topics:
+- first-law-thermo
+- ideal-gas
+- compressible-flow-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

@@ -1,0 +1,31 @@
+id: eq.automotive.engine_bmep
+name: Brake mean effective pressure
+domain: Automotive
+blurb: Brake work per cycle over displaced volume.
+latex: \mathrm{BMEP}=\frac{W_b}{V_d}
+symbols:
+- symbol: BMEP
+  meaning: Brake MEP
+  si_unit: Pa
+- symbol: W_b
+  meaning: Brake work/cycle
+  si_unit: J
+- symbol: V_d
+  meaning: Displacement
+  si_unit: m^3
+assumptions:
+- Defined engine cycle
+methodologies:
+- thermodynamic-cycles
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-bmep
+related_topics:
+- automotive-powertrain-systems
+- automotive-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

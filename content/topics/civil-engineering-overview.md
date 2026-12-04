@@ -15,6 +15,17 @@ requires:
 - algebra-essentials
 citations:
 - cite.civilmaterials.asce_civil_engineering
+equations:
+- eq.civil.axial_stress
+- eq.civil.manning
+- eq.civil.equilibrium_force
+- eq.civil.beam_bending
+- eq.civil.beam_deflection_simple
+- eq.civil.hydrostatic_force_plane
+- eq.civil.rankine_active
+- eq.civil.chezy
+- eq.civil.mohr_coulomb
+- eq.civil.buckling_euler
 ---
 
 # Civil engineering overview

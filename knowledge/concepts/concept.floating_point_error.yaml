@@ -1,0 +1,12 @@
+id: concept.floating_point_error
+name: Floating-point error
+blurb: Finite precision implies roundoff; relative error and ε_mach bound many numerical
+  tests.
+domain: Coding
+equations:
+- eq.coding.relative_error
+- eq.coding.machine_epsilon_idea
+topics:
+- testing-numerical-code
+- numerical-methods
+- numpy-arrays

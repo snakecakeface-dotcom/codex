@@ -1,0 +1,31 @@
+id: eq.math.eigenvalue_problem
+name: Matrix eigenvalue problem
+domain: Mathematics
+blurb: Eigenvector v with eigenvalue λ for matrix A.
+latex: A v=\lambda v
+symbols:
+- symbol: A
+  meaning: Matrix
+  si_unit: '1'
+- symbol: v
+  meaning: Eigenvector
+  si_unit: '1'
+- symbol: \lambda
+  meaning: Eigenvalue
+  si_unit: '1'
+assumptions:
+- Square matrix over the chosen field
+methodologies:
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-eigenvalue
+related_topics:
+- eigenvalues-eigenvectors
+- robot-dynamics
+- fea-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

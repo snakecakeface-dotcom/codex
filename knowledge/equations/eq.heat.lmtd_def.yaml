@@ -1,0 +1,28 @@
+id: eq.heat.lmtd_def
+name: Log-mean temperature difference
+domain: Chemical
+blurb: Driving ΔT for many exchanger ratings.
+latex: \Delta T_{\mathrm{lm}}=\frac{\Delta T_a-\Delta T_b}{\ln(\Delta T_a/\Delta T_b)}
+symbols:
+- symbol: \Delta T_a
+  meaning: End difference A
+  si_unit: K
+- symbol: \Delta T_b
+  meaning: End difference B
+  si_unit: K
+assumptions:
+- Steady single-pass idealizations as stated in texts
+methodologies:
+- transport-phenomena
+harness_tools:
+- log_mean_temperature_difference
+citations:
+- cite.wikipedia-lmtd
+related_topics:
+- heat-exchangers-lmtd
+- effectiveness-ntu
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

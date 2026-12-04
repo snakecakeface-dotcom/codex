@@ -16,6 +16,16 @@ equations:
 - eq.controls.pid_controller
 - eq.controls.unity_feedback_closed_loop
 - eq.controls.open_loop_l
+- eq.controls.pid_parallel
+- eq.controls.settling_time_2pct
+- eq.controls.overshoot
+- eq.mech.damping_ratio
+- eq.controls.bandwidth_approx
+- eq.controls.ziegler_nichols_ku
+- eq.controls.pid_isa
+- eq.controls.rise_time_approx
+- eq.controls.smith_predictor_idea
+- eq.controls.delay_pade_1
 concepts:
 - concept.feedback_loop
 citations:

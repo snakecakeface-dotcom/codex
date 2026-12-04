@@ -3,7 +3,8 @@ id: biomedical-instrumentation
 title: Biomedical instrumentation
 domain: Biomedical
 status: outline
-blurb: Describe transducers and measurement chains that convert physiological phenomena into interpretable signals.
+blurb: Describe transducers and measurement chains that convert physiological phenomena
+  into interpretable signals.
 tags:
 - instrumentation
 - sensors
@@ -20,6 +21,13 @@ equations:
 - eq.elec.ohms_law
 - eq.elec.impedance
 - eq.elec.charge_current
+- eq.biomed.snr
+- eq.biomed.nyquist_rate
+- eq.mechatronics.adc_resolution
+- eq.biomed.ekg_period
+- eq.biomed.strain_gauge
+- eq.elec.wheatstone
+- eq.biomed.ohm_law_biopac
 citations:
 - cite.biomedical.nibib-engineering
 - cite.biomedical.nibib-device-technologies

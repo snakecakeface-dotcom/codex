@@ -1,0 +1,32 @@
+id: eq.datacenter.wue
+name: Water usage effectiveness
+domain: Data Centers
+blurb: Site water use per IT energy.
+latex: \mathrm{WUE}=\frac{V_{\mathrm{water}}}{E_{\mathrm{IT}}}
+symbols:
+- symbol: WUE
+  meaning: Water usage effectiveness
+  si_unit: m^3/J
+- symbol: V_{\mathrm{water}}
+  meaning: Water volume
+  si_unit: m^3
+- symbol: E_{\mathrm{IT}}
+  meaning: IT energy
+  si_unit: J
+assumptions:
+- Declared metering boundary
+methodologies:
+- techno-economic-analysis
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-pue
+related_topics:
+- data-center-cooling-design
+- data-center-thermal-loads-and-metrics
+- data-center-cooling-heat-reuse
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

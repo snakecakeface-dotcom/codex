@@ -1,0 +1,29 @@
+id: eq.robotics.inverse_kin_idea
+name: Inverse kinematics idea
+domain: Robotics
+blurb: Joint configuration solving for a desired task pose.
+latex: q=f^{-1}(x)
+symbols:
+- symbol: q
+  meaning: Joints
+  si_unit: '1'
+- symbol: x
+  meaning: Task pose
+  si_unit: '1'
+assumptions:
+- Solution existence; possibly multiple IK solutions
+methodologies:
+- systems-engineering
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-inverse-kinematics
+related_topics:
+- robot-kinematics
+- motion-planning-intro
+- robotics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

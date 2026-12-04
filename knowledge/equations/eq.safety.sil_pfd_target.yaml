@@ -1,0 +1,27 @@
+id: eq.safety.sil_pfd_target
+name: SIL PFD band idea
+domain: Safety
+blurb: Order-of-magnitude PFD bands used in SIL tables.
+latex: 10^{-(n+1)}<\mathrm{PFD}_{\mathrm{avg}}\le 10^{-n}
+symbols:
+- symbol: \mathrm{PFD}_{\mathrm{avg}}
+  meaning: Average PFD
+  si_unit: '1'
+- symbol: n
+  meaning: SIL index
+  si_unit: '1'
+assumptions:
+- Low-demand mode table mapping
+methodologies:
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-sil
+related_topics:
+- functional-safety-intro
+- engineering-safety-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

@@ -1,0 +1,34 @@
+id: eq.energy.wind_power
+name: Wind power through area
+domain: Energy
+blurb: Kinetic power in a wind stream of area A.
+latex: P=\tfrac{1}{2}\rho A V^{3}
+symbols:
+- symbol: P
+  meaning: Power
+  si_unit: W
+- symbol: \rho
+  meaning: Air density
+  si_unit: kg/m^3
+- symbol: A
+  meaning: Swept area
+  si_unit: m^2
+- symbol: V
+  meaning: Wind speed
+  si_unit: m/s
+assumptions:
+- Uniform freestream
+methodologies:
+- conservation-laws
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-wind-power
+related_topics:
+- renewables-storage-intro
+- energy-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

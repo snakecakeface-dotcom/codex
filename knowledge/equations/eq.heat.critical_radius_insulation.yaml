@@ -1,0 +1,32 @@
+id: eq.heat.critical_radius_insulation
+name: Critical insulation radius
+domain: Chemical
+blurb: Cylinder radius minimizing heat loss for given k,h.
+latex: r_{\mathrm{cr}}=k/h
+symbols:
+- symbol: r_{\mathrm{cr}}
+  meaning: Critical radius
+  si_unit: m
+- symbol: k
+  meaning: Insulation k
+  si_unit: W/(m*K)
+- symbol: h
+  meaning: HTC
+  si_unit: W/(m^2*K)
+assumptions:
+- Long cylinder
+- Constant properties
+methodologies:
+- transport-phenomena
+- network-analogy
+harness_tools: []
+citations:
+- cite.wikipedia-critical-radius
+related_topics:
+- thermal-resistance
+- convection-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

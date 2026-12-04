@@ -1,0 +1,35 @@
+id: eq.materials.hardness_brinell
+name: Brinell hardness number
+domain: Materials
+blurb: Brinell hardness from load and indentation diameters.
+latex: \mathrm{HB}=\frac{2F}{\pi D(D-\sqrt{D^{2}-d^{2}})}
+symbols:
+- symbol: HB
+  meaning: Brinell hardness
+  si_unit: '1'
+- symbol: F
+  meaning: Load
+  si_unit: N
+- symbol: D
+  meaning: Indenter diameter
+  si_unit: m
+- symbol: d
+  meaning: Indentation diameter
+  si_unit: m
+assumptions:
+- Standard Brinell test geometry
+methodologies:
+- constitutive-relations
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-brinell
+related_topics:
+- materials-overview
+- materials-selection-intro
+- stress-strain-curves
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

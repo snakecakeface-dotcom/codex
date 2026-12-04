@@ -1,0 +1,39 @@
+id: eq.elec.rc_step_voltage
+name: RC charging voltage
+domain: Electrical
+blurb: Series RC capacitor voltage toward step V.
+latex: v(t)=V(1-e^{-t/(RC)})
+symbols:
+- symbol: v
+  meaning: Voltage
+  si_unit: V
+- symbol: V
+  meaning: Step amplitude
+  si_unit: V
+- symbol: R
+  meaning: Resistance
+  si_unit: ohm
+- symbol: C
+  meaning: Capacitance
+  si_unit: F
+- symbol: t
+  meaning: Time
+  si_unit: s
+assumptions:
+- Zero initial capacitor voltage
+- Ideal step
+methodologies:
+- circuit-analysis
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-rc
+related_topics:
+- rc-rl-transients
+- capacitors-inductors
+- charge-current-voltage
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

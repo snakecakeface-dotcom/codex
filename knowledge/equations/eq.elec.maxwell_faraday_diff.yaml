@@ -1,0 +1,27 @@
+id: eq.elec.maxwell_faraday_diff
+name: Faraday–Maxwell (differential)
+domain: Electrical
+blurb: Differential form of Faraday's law.
+latex: \nabla\times\mathbf{E}=-\frac{\partial\mathbf{B}}{\partial t}
+symbols:
+- symbol: \mathbf{E}
+  meaning: Electric field
+  si_unit: V/m
+- symbol: \mathbf{B}
+  meaning: Magnetic field
+  si_unit: T
+assumptions:
+- SI Maxwell equations
+methodologies:
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-maxwell
+related_topics:
+- electromagnetics-intro
+- transformers-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

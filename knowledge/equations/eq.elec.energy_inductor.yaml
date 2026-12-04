@@ -1,0 +1,26 @@
+id: eq.elec.energy_inductor
+name: Inductor stored energy
+domain: Electrical
+blurb: Magnetic energy in a linear inductor.
+latex: E=\frac{1}{2} L I^{2}
+symbols:
+- symbol: L
+  meaning: Inductance
+  si_unit: H
+- symbol: I
+  meaning: Current
+  si_unit: A
+assumptions:
+- Linear inductor
+methodologies:
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-inductor
+related_topics:
+- capacitors-inductors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

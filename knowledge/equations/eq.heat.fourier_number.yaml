@@ -1,0 +1,32 @@
+id: eq.heat.fourier_number
+name: Fourier number
+domain: Chemical
+blurb: Dimensionless time for conduction.
+latex: \mathrm{Fo}=\frac{\alpha t}{L^{2}}
+symbols:
+- symbol: \alpha
+  meaning: Thermal diffusivity
+  si_unit: m^2/s
+- symbol: t
+  meaning: Time
+  si_unit: s
+- symbol: L
+  meaning: Length
+  si_unit: m
+assumptions:
+- Constant properties
+methodologies:
+- dimensional-analysis
+- continuum-fields
+harness_tools:
+- fourier_number
+citations:
+- cite.wikipedia-fourier-number
+related_topics:
+- fourier-conduction
+- thermal-resistance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

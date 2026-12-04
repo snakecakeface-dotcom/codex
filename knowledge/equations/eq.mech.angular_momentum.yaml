@@ -1,0 +1,35 @@
+id: eq.mech.angular_momentum
+name: Angular momentum (particle)
+domain: Mechanical
+blurb: Moment of linear momentum about a point.
+latex: \mathbf{H}=\mathbf{r}\times m\mathbf{v}
+symbols:
+- symbol: \mathbf{H}
+  meaning: Angular momentum
+  si_unit: kg*m^2/s
+- symbol: \mathbf{r}
+  meaning: Position
+  si_unit: m
+- symbol: m
+  meaning: Mass
+  si_unit: kg
+- symbol: \mathbf{v}
+  meaning: Velocity
+  si_unit: m/s
+assumptions:
+- Particle model
+methodologies:
+- conservation-laws
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-angular-momentum
+related_topics:
+- robot-dynamics
+- flight-mechanics-intro
+- statics-structures
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

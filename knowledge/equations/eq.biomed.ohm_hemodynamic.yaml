@@ -1,0 +1,31 @@
+id: eq.biomed.ohm_hemodynamic
+name: Hemodynamic resistance
+domain: Biomedical
+blurb: Vascular resistance as pressure drop over flow.
+latex: R=\frac{\Delta P}{Q}
+symbols:
+- symbol: R
+  meaning: Resistance
+  si_unit: Pa*s/m^3
+- symbol: \Delta P
+  meaning: Pressure drop
+  si_unit: Pa
+- symbol: Q
+  meaning: Flow
+  si_unit: m^3/s
+assumptions:
+- Linear resistance idealization
+methodologies:
+- network-analogy
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-poiseuille
+related_topics:
+- physiological-fluid-mechanics
+- biomedical-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

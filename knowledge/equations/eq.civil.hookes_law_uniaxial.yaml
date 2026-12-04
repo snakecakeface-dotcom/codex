@@ -1,0 +1,30 @@
+id: eq.civil.hookes_law_uniaxial
+name: Hooke's law (uniaxial)
+domain: Civil
+blurb: Linear elastic uniaxial constitutive law.
+latex: \sigma=E\varepsilon
+symbols:
+- symbol: E
+  meaning: Young's modulus
+  si_unit: Pa
+- symbol: \varepsilon
+  meaning: Axial strain
+  si_unit: '1'
+assumptions:
+- Linear elastic isotropic material
+- Small strain
+methodologies:
+- constitutive-relations
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-hookes-law
+related_topics:
+- strength-of-materials
+- stress-strain-curves
+- materials-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

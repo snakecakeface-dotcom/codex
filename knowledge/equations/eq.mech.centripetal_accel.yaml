@@ -1,0 +1,31 @@
+id: eq.mech.centripetal_accel
+name: Centripetal acceleration
+domain: Mechanical
+blurb: Normal acceleration for path curvature radius ρ.
+latex: a_n=\frac{v^{2}}{\rho}
+symbols:
+- symbol: a_n
+  meaning: Normal acceleration
+  si_unit: m/s^2
+- symbol: v
+  meaning: Speed
+  si_unit: m/s
+- symbol: \rho
+  meaning: Radius of curvature
+  si_unit: m
+assumptions:
+- Planar path kinematics
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-centripetal
+related_topics:
+- vehicle-dynamics-chassis
+- flight-mechanics-intro
+- robot-kinematics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

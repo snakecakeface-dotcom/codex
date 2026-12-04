@@ -3,13 +3,17 @@ id: fission-basics
 title: Nuclear fission basics
 domain: Nuclear
 status: outline
-blurb: Describe neutron-induced fission, energy release, fission products, and the neutron chain reaction.
+blurb: Describe neutron-induced fission, energy release, fission products, and the
+  neutron chain reaction.
 tags:
 - fission
 methodologies:
 - nuclear-methods
 equations:
 - eq.nuclear.mass_energy
+- eq.nuclear.linear_heat_rate
+- eq.nuclear.six_factor
+- eq.nuclear.reactivity
 citations:
 - cite.nuclear-doe-fission-reactor
 requires:

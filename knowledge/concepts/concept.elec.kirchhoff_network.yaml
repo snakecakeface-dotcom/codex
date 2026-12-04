@@ -1,0 +1,12 @@
+id: concept.elec.kirchhoff_network
+name: Kirchhoff network laws
+domain: Electrical
+blurb: KCL/KVL plus series–parallel reduction underpin lumped circuit analysis.
+related_equations:
+- eq.elec.kcl_node
+- eq.elec.kvl_loop
+- eq.elec.series_resistors
+- eq.elec.parallel_resistors
+related_topics:
+- kirchhoff-laws
+- series-parallel-resistors

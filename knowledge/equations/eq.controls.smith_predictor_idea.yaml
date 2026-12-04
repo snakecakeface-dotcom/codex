@@ -1,0 +1,31 @@
+id: eq.controls.smith_predictor_idea
+name: Delay compensation idea
+domain: Controls
+blurb: Plant factored into delay-free dynamics and pure delay.
+latex: G_p(s)=G_0(s)e^{-Ts}
+symbols:
+- symbol: G_p
+  meaning: Plant
+  si_unit: '1'
+- symbol: G_0
+  meaning: Delay-free model
+  si_unit: '1'
+- symbol: T
+  meaning: Delay
+  si_unit: s
+assumptions:
+- Output delay factorization
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-smith
+related_topics:
+- pid-control
+- transfer-functions
+- embedded-control-loops
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

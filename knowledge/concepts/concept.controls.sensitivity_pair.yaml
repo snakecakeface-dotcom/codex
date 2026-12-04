@@ -1,0 +1,11 @@
+id: concept.controls.sensitivity_pair
+name: S and T sensitivity pair
+domain: Controls
+blurb: Sensitivity S and complementary sensitivity T partition disturbance vs noise
+  tradeoffs.
+related_equations:
+- eq.controls.sensitivity_fn
+- eq.controls.complementary_sensitivity
+related_topics:
+- stability-margins
+- transfer-functions

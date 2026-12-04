@@ -1,0 +1,30 @@
+id: eq.nuclear.migration_area
+name: Migration area
+domain: Nuclear
+blurb: Diffusion area plus Fermi age (migration area).
+latex: M^{2}=L^{2}+\tau
+symbols:
+- symbol: M
+  meaning: Migration length
+  si_unit: m
+- symbol: L
+  meaning: Diffusion length
+  si_unit: m
+- symbol: \tau
+  meaning: Fermi age
+  si_unit: m^2
+assumptions:
+- Age-diffusion theory grouping
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-neutron-diffusion
+related_topics:
+- neutron-moderation
+- criticality-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

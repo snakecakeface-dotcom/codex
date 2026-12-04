@@ -22,6 +22,11 @@ sources:
 - title: Khan Academy — Limits
   url: https://www.khanacademy.org/math/calculus-1/cs1-limits-and-continuity
   note: Practice
+equations:
+- eq.math.limit_definition
+- eq.math.continuity_point
+- eq.math.squeeze_idea
+- eq.math.lhopital
 ---
 
 # Limits and continuity

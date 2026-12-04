@@ -3,7 +3,8 @@ id: water-treatment-intro
 title: Water treatment intro
 domain: Environmental
 status: outline
-blurb: Treatment trains turn variable source water or wastewater into water fit for a defined use or discharge.
+blurb: Treatment trains turn variable source water or wastewater into water fit for
+  a defined use or discharge.
 tags:
 - water
 - treatment
@@ -15,6 +16,21 @@ requires:
 - mass-balances
 citations:
 - cite.water-treatment-epa
+equations:
+- eq.env.reactor_hrt
+- eq.chemical.mass_balance
+- eq.env.removal_efficiency
+- eq.env.bod_removal
+- eq.env.hrt_cstr
+- eq.env.weir_discharge
+- eq.enviro.thod_removal
+- eq.enviro.adc_load
+- eq.chem.henry_law
+- eq.enviro.dilution_ratio
+- eq.enviro.streeter_phelps_idea
+- eq.enviro.settling_velocity_stokes
+- eq.enviro.bod5_idea
+- eq.enviro.removal_first_order_reactor
 ---
 
 # Water treatment: design a train around its endpoint

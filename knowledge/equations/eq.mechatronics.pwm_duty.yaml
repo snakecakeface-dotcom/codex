@@ -1,0 +1,28 @@
+id: eq.mechatronics.pwm_duty
+name: PWM duty cycle
+domain: Mechatronics
+blurb: Fraction of period the switch is on.
+latex: D=\frac{t_{\mathrm{on}}}{T}
+symbols:
+- symbol: D
+  meaning: Duty cycle
+  si_unit: '1'
+- symbol: T
+  meaning: PWM period
+  si_unit: s
+assumptions:
+- Constant period
+methodologies:
+- circuit-analysis
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-pwm
+related_topics:
+- sensors-actuators
+- embedded-control-loops
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

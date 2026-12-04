@@ -1,0 +1,27 @@
+id: eq.elec.energy_capacitor
+name: Capacitor stored energy
+domain: Electrical
+blurb: Electrostatic energy on a capacitor.
+latex: E=\frac{1}{2} C V^{2}
+symbols:
+- symbol: C
+  meaning: Capacitance
+  si_unit: F
+- symbol: V
+  meaning: Voltage
+  si_unit: V
+assumptions:
+- Linear capacitor
+methodologies:
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-capacitor
+related_topics:
+- capacitors-inductors
+- electrical-power
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

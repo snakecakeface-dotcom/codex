@@ -3,7 +3,8 @@ id: automotive-powertrain-systems
 title: Automotive powertrain systems
 domain: Automotive
 status: outline
-blurb: Compare combustion, hybrid, and battery-electric powertrains by energy path, power capability, packaging, and operating tradeoffs.
+blurb: Compare combustion, hybrid, and battery-electric powertrains by energy path,
+  power capability, packaging, and operating tradeoffs.
 tags:
 - automotive-powertrain
 - hybrid-electric
@@ -22,6 +23,13 @@ equations:
 - eq.thermo.steady_energy_balance
 - eq.elec.electrical_power
 - eq.mech.newtons_second
+- eq.automotive.tractive_force
+- eq.automotive.rolling_resistance
+- eq.auto.engine_torque
+- eq.automotive.powertrain_efficiency
+- eq.automotive.gradeability
+- eq.automotive.regen_fraction
+- eq.automotive.engine_bmep
 citations:
 - cite.automotive.design-afdc-hybrid
 - cite.automotive.design-nhtsa-ev

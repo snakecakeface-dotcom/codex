@@ -1,0 +1,30 @@
+id: eq.aerospace.glide_ratio
+name: Glide ratio
+domain: Aerospace
+blurb: Steady glide L/D from flight-path angle γ.
+latex: \frac{L}{D}=\frac{1}{\tan\gamma}
+symbols:
+- symbol: L
+  meaning: Lift
+  si_unit: N
+- symbol: D
+  meaning: Drag
+  si_unit: N
+- symbol: \gamma
+  meaning: Glide angle
+  si_unit: rad
+assumptions:
+- Unpowered steady glide
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-glide-ratio
+related_topics:
+- flight-mechanics-intro
+- aerospace-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

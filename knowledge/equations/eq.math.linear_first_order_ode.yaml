@@ -16,8 +16,20 @@ related_equations:
 canonical: true
 methodologies:
 - lumped-dynamics
-
 lifecycle:
   status: canonical
   reviewed_at: '2026-12-03'
   review_notes: Seed equation.
+symbols:
+- symbol: y
+  meaning: Dependent variable
+  si_unit: '1'
+- symbol: x
+  meaning: Independent variable
+  si_unit: '1'
+- symbol: P
+  meaning: Coefficient P
+  si_unit: '1'
+- symbol: Q
+  meaning: Coefficient Q
+  si_unit: '1'

@@ -1,0 +1,11 @@
+id: concept.elec.ac_power_quality
+name: AC power and power factor
+domain: Electrical
+blurb: Three-phase power and pf connect phasor circuits to grid metrics.
+related_equations:
+- eq.elec.three_phase_power
+- eq.elec.power_factor
+- eq.elec.transformer_ratio
+related_topics:
+- electrical-power
+- power-grid-basics

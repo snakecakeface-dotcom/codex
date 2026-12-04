@@ -1,0 +1,32 @@
+---
+id: fea-intro
+title: Finite element analysis intro
+domain: Computational
+status: outline
+blurb: How finite-element models turn field equations into solvable discrete systems.
+tags:
+- fea
+- mesh
+methodologies:
+- optimization-simulation
+- continuum-fields
+requires:
+- computational-engineering-overview
+- linear-algebra
+- strength-of-materials
+citations:
+- cite.computational-mit-fea
+- cite.computational-nasa-cfd-vv
+equations:
+- eq.comp.residual_norm
+- eq.civil.beam_bending
+- eq.comp.mesh_dof
+- eq.math.eigenvalue_problem
+- eq.comp.condition_number
+- eq.comp.element_stiffness
+- eq.comp.jacobi_iteration
+- eq.comp.gauss_seidel
+- eq.math.svd_rank
+- eq.math.green_identity_2
+---
+

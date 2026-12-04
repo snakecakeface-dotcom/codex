@@ -14,6 +14,16 @@ requires:
 - algebra-essentials
 citations:
 - cite.topic-probability-nist
+equations:
+- eq.math.gaussian_pdf
+- eq.math.mean_variance
+- eq.math.sample_variance
+- eq.math.bayes
+- eq.math.binomial_pmf
+- eq.math.poisson_pdf
+- eq.reliability.bayesian_update_beta
+- eq.math.clt_idea
+- eq.math.harmonic_mean
 ---
 
 # Probability and statistics

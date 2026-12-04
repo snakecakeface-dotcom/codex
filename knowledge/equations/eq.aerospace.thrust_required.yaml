@@ -1,0 +1,40 @@
+id: eq.aerospace.thrust_required
+name: Thrust required (level)
+domain: Aerospace
+blurb: Level-flight thrust equals drag.
+latex: T_R=D=\frac{1}{2}\rho V^{2}S C_D
+symbols:
+- symbol: T_R
+  meaning: Thrust required
+  si_unit: N
+- symbol: D
+  meaning: Drag
+  si_unit: N
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+- symbol: S
+  meaning: Area
+  si_unit: m^2
+- symbol: C_D
+  meaning: Drag coeff
+  si_unit: '1'
+assumptions:
+- Steady level flight
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-drag-coefficient
+related_topics:
+- aircraft-performance
+- flight-mechanics-intro
+- propulsion-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

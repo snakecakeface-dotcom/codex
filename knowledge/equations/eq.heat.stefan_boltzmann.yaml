@@ -1,0 +1,31 @@
+id: eq.heat.stefan_boltzmann
+name: Stefan–Boltzmann law
+domain: Chemical
+blurb: Blackbody emissive power.
+latex: E_b=\sigma T^{4}
+symbols:
+- symbol: E_b
+  meaning: Emissive power
+  si_unit: W/m^2
+- symbol: \sigma
+  meaning: Stefan–Boltzmann constant
+  si_unit: W/(m^2*K^4)
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+assumptions:
+- Blackbody
+methodologies:
+- transport-phenomena
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-stefan-boltzmann
+related_topics:
+- radiation-intro
+- thermal-resistance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

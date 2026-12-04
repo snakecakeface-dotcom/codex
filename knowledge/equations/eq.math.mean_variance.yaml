@@ -1,0 +1,30 @@
+id: eq.math.mean_variance
+name: Sample mean
+domain: Mathematics
+blurb: Arithmetic mean of n samples.
+latex: \bar{x}=\frac{1}{n}\sum_{i=1}^{n}x_i
+symbols:
+- symbol: \bar{x}
+  meaning: Sample mean
+  si_unit: '1'
+- symbol: n
+  meaning: Sample size
+  si_unit: '1'
+- symbol: x_i
+  meaning: Observation
+  si_unit: '1'
+assumptions:
+- Finite sample
+methodologies:
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-mean
+related_topics:
+- probability-statistics
+- process-capability
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

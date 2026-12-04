@@ -1,0 +1,29 @@
+id: eq.elec.parallel_resistors
+name: Parallel resistances
+domain: Electrical
+blurb: Equivalent resistance of parallel resistors.
+latex: \frac{1}{R_{\mathrm{eq}}}=\sum_i\frac{1}{R_i}
+symbols:
+- symbol: R_{\mathrm{eq}}
+  meaning: Equivalent resistance
+  si_unit: ohm
+- symbol: R_i
+  meaning: Resistance i
+  si_unit: ohm
+assumptions:
+- Parallel connection
+- Ohmic resistors
+methodologies:
+- circuit-analysis
+- network-analogy
+harness_tools: []
+citations:
+- cite.wikipedia-series-parallel
+related_topics:
+- series-parallel-resistors
+- ohms-law
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

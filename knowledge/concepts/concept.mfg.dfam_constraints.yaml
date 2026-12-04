@@ -1,0 +1,12 @@
+id: concept.mfg.dfam_constraints
+name: Design for additive manufacturing constraints
+domain: Manufacturing
+blurb: Orientation, minimum walls/features, self-supporting angles, and powder-escape paths that dominate metal PBF feasibility.
+related_equations:
+- eq.mfg.am_min_wall_guideline
+- eq.mfg.am_powder_escape_diameter
+- eq.mfg.am_self_support_angle
+- eq.mfg.build_rate_am
+related_topics:
+- additive-manufacturing-intro
+- manufacturing-overview

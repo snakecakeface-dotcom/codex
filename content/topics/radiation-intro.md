@@ -3,7 +3,8 @@ id: radiation-intro
 title: Thermal radiation basics
 domain: Chemical
 status: outline
-blurb: Estimate thermal radiation exchange using absolute temperatures, emissivity, and geometry.
+blurb: Estimate thermal radiation exchange using absolute temperatures, emissivity,
+  and geometry.
 tags:
 - heat
 - radiation
@@ -15,6 +16,10 @@ requires:
 - algebra-essentials
 equations:
 - eq.heat.radiation_exchange
+- eq.heat.stefan_boltzmann
+- eq.heat.gray_body
+- eq.heat.view_factor_reciprocity
+- eq.heat.schwarzschild_radiosity_idea
 citations:
 - cite.mechchem-doe-radiation
 ---

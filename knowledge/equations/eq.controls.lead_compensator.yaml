@@ -1,0 +1,34 @@
+id: eq.controls.lead_compensator
+name: Lead compensator
+domain: Controls
+blurb: Phase-lead network form.
+latex: C(s)=K\frac{\tau s+1}{\alpha\tau s+1},\quad 0<\alpha<1
+symbols:
+- symbol: C
+  meaning: Compensator
+  si_unit: '1'
+- symbol: K
+  meaning: Gain
+  si_unit: '1'
+- symbol: \tau
+  meaning: Zero time const
+  si_unit: s
+- symbol: \alpha
+  meaning: Lead ratio
+  si_unit: '1'
+assumptions:
+- SISO linear compensator
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-lead-lag
+related_topics:
+- stability-margins
+- transfer-functions
+- pid-control
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

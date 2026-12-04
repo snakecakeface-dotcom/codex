@@ -1,0 +1,31 @@
+id: eq.fluids.froude_number
+name: Froude number
+domain: Mechanical
+blurb: Inertia vs gravity for free-surface flows.
+latex: \mathrm{Fr}=\frac{V}{\sqrt{gL}}
+symbols:
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+- symbol: g
+  meaning: Gravity
+  si_unit: m/s^2
+- symbol: L
+  meaning: Length
+  si_unit: m
+assumptions:
+- Consistent characteristic length
+methodologies:
+- dimensional-analysis
+harness_tools:
+- froude_number
+citations:
+- cite.wikipedia-froude
+related_topics:
+- open-channel-flow
+- dimensional-analysis
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

@@ -1,0 +1,32 @@
+id: eq.mech.friction_coulomb
+name: Coulomb friction
+domain: Mechanical
+blurb: Friction force limited by coefficient times normal force.
+latex: F_f\le\mu N
+symbols:
+- symbol: F_f
+  meaning: Friction
+  si_unit: N
+- symbol: \mu
+  meaning: Friction coeff
+  si_unit: '1'
+- symbol: N
+  meaning: Normal force
+  si_unit: N
+assumptions:
+- Dry Coulomb model
+methodologies:
+- lumped-dynamics
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-friction
+related_topics:
+- statics-structures
+- vehicle-dynamics-chassis
+- robot-dynamics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

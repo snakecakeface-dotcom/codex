@@ -1,0 +1,32 @@
+id: eq.math.binomial_pmf
+name: Binomial PMF
+domain: Mathematics
+blurb: Probability of k successes in n Bernoulli trials.
+latex: P(K=k)=\binom{n}{k}p^{k}(1-p)^{n-k}
+symbols:
+- symbol: n
+  meaning: Trials
+  si_unit: '1'
+- symbol: k
+  meaning: Successes
+  si_unit: '1'
+- symbol: p
+  meaning: Success probability
+  si_unit: '1'
+assumptions:
+- Independent identical trials
+methodologies:
+- numerical-approximation
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-binomial
+related_topics:
+- probability-statistics
+- process-capability
+- automotive-manufacturing-quality
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

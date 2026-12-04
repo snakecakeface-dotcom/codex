@@ -1,0 +1,31 @@
+id: eq.chem.limiting_reagent
+name: Limiting reagent fraction
+domain: Chemical
+blurb: Extent ceiling set by the scarcest reactant (per stoich).
+latex: X_{\mathrm{lim}}=\min_i\frac{n_{i0}}{\nu_i}
+symbols:
+- symbol: X_{\mathrm{lim}}
+  meaning: Limiting extent proxy
+  si_unit: mol
+- symbol: n_{i0}
+  meaning: Initial moles
+  si_unit: mol
+- symbol: \nu_i
+  meaning: Stoich coeff
+  si_unit: '1'
+assumptions:
+- Single reaction
+- Positive reactant coeffs convention as stated
+methodologies:
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-limiting-reagent
+related_topics:
+- reaction-stoichiometry
+- chemical-kinetics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

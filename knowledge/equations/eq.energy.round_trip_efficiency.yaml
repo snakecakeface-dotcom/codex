@@ -1,0 +1,29 @@
+id: eq.energy.round_trip_efficiency
+name: Storage round-trip efficiency
+domain: Energy
+blurb: AC–AC or defined-boundary storage efficiency.
+latex: \eta_{\mathrm{RT}}=\frac{E_{\mathrm{out}}}{E_{\mathrm{in}}}
+symbols:
+- symbol: eta_RT
+  meaning: Round-trip efficiency
+  si_unit: '1'
+- symbol: E_out
+  meaning: Energy out
+  si_unit: J
+- symbol: E_in
+  meaning: Energy in
+  si_unit: J
+assumptions:
+- Same energy accounting boundary
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.eia-electricity
+related_topics:
+- renewables-storage-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

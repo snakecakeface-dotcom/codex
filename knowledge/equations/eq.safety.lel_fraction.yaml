@@ -1,0 +1,28 @@
+id: eq.safety.lel_fraction
+name: LEL fraction
+domain: Safety
+blurb: Concentration as percent of lower explosive limit.
+latex: \%\mathrm{LEL}=100\frac{C}{C_{\mathrm{LEL}}}
+symbols:
+- symbol: C
+  meaning: Concentration
+  si_unit: kg/m^3
+- symbol: C_{\mathrm{LEL}}
+  meaning: LEL concentration
+  si_unit: kg/m^3
+assumptions:
+- Defined LEL basis
+methodologies:
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-lel
+related_topics:
+- process-safety-petro
+- hazard-analysis-intro
+- engineering-safety-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

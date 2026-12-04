@@ -19,6 +19,13 @@ sources:
 - title: MIT OCW — 18.02
   url: https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/
   note: OCW course
+equations:
+- eq.math.gradient
+- eq.math.partial_derivative
+- eq.math.divergence
+- eq.math.chain_rule_multi
+- eq.math.fubini_idea
+- eq.math.line_integral
 ---
 
 # Multivariable calculus

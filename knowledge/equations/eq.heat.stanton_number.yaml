@@ -1,0 +1,25 @@
+id: eq.heat.stanton_number
+name: Stanton number
+domain: Chemical
+blurb: Heat transfer vs thermal capacity flux.
+latex: \mathrm{St}=\frac{h}{\rho V c_p}=\frac{\mathrm{Nu}}{\mathrm{Re}\,\mathrm{Pr}}
+symbols:
+- symbol: h
+  meaning: HTC
+  si_unit: W/(m^2*K)
+assumptions:
+- Consistent reference properties
+methodologies:
+- dimensional-analysis
+harness_tools:
+- stanton_number
+citations:
+- cite.wikipedia-stanton
+related_topics:
+- nusselt-correlations
+- convection-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

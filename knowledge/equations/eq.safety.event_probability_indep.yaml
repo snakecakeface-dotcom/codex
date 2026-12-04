@@ -1,0 +1,26 @@
+id: eq.safety.event_probability_indep
+name: Independent AND probability
+domain: Safety
+blurb: Joint probability for independent events.
+latex: P(A\cap B)=P(A)P(B)
+symbols:
+- symbol: P
+  meaning: Probability
+  si_unit: '1'
+assumptions:
+- Statistical independence
+methodologies:
+- risk-safety
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-fault-tree
+related_topics:
+- fault-tree-intro
+- hazard-analysis-intro
+- probability-statistics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

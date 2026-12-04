@@ -1,0 +1,31 @@
+id: eq.automotive.recycle_mass_balance
+name: Recycled mass fraction
+domain: Automotive
+blurb: Recycled mass over total end-of-life mass.
+latex: r=\frac{m_{\mathrm{recycled}}}{m_{\mathrm{total}}}
+symbols:
+- symbol: r
+  meaning: Recycle fraction
+  si_unit: '1'
+- symbol: m_{\mathrm{recycled}}
+  meaning: Recycled mass
+  si_unit: kg
+- symbol: m_{\mathrm{total}}
+  meaning: Total mass
+  si_unit: kg
+assumptions:
+- Defined system boundary for EOL accounting
+methodologies:
+- techno-economic-analysis
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-recycling
+related_topics:
+- automotive-circularity-recycling
+- automotive-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

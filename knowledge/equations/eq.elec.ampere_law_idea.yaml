@@ -1,0 +1,30 @@
+id: eq.elec.ampere_law_idea
+name: Ampère circuital idea
+domain: Electrical
+blurb: Magnetomotive relation of B around a current (magnetostatics).
+latex: \oint\mathbf{B}\cdot d\mathbf{l}=\mu_0 I_{\mathrm{enc}}
+symbols:
+- symbol: \mathbf{B}
+  meaning: Magnetic field
+  si_unit: T
+- symbol: I_{\mathrm{enc}}
+  meaning: Enclosed current
+  si_unit: A
+- symbol: \mu_0
+  meaning: Vacuum permeability
+  si_unit: H/m
+assumptions:
+- Magnetostatic Maxwell–Ampère without displacement current
+methodologies:
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-ampere
+related_topics:
+- electromagnetics-intro
+- transformers-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

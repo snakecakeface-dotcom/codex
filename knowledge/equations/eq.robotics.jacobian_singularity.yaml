@@ -1,0 +1,25 @@
+id: eq.robotics.jacobian_singularity
+name: Singularity det condition
+domain: Robotics
+blurb: Singular configurations where the Jacobian loses rank.
+latex: \det(J)=0
+symbols:
+- symbol: J
+  meaning: Jacobian
+  si_unit: '1'
+assumptions:
+- Square Jacobian
+methodologies:
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-jacobian-robotics
+related_topics:
+- robot-kinematics
+- motion-planning-intro
+- robot-dynamics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

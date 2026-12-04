@@ -1,0 +1,29 @@
+id: eq.civil.truss_method_joints
+name: Joint equilibrium (2D)
+domain: Civil
+blurb: Planar joint force equilibrium used in method of joints.
+latex: \sum F_x=0,\quad\sum F_y=0
+symbols:
+- symbol: F_x
+  meaning: Force x
+  si_unit: N
+- symbol: F_y
+  meaning: Force y
+  si_unit: N
+assumptions:
+- Pin joints
+- Static truss
+methodologies:
+- structural-mechanics
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-statics
+related_topics:
+- statics-structures
+- civil-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

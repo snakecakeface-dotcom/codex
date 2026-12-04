@@ -1,0 +1,11 @@
+id: concept.heat_reuse_fraction
+name: Recoverable heat fraction
+blurb: Only a metered share of rejected facility heat is typically recoverable for
+  reuse.
+domain: Data Centers
+equations:
+- eq.datacenter.heat_recovery_fraction
+- eq.datacenter.cooling_load
+topics:
+- data-center-waste-heat-characterization
+- data-center-district-heating

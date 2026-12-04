@@ -1,0 +1,32 @@
+id: eq.math.divergence
+name: Divergence theorem (statement form)
+domain: Mathematics
+blurb: Flux through a closed surface equals volume integral of divergence.
+latex: \iiint_{V}(\nabla\cdot\mathbf{F})\,dV=\iint_{S}\mathbf{F}\cdot\mathbf{n}\,dS
+symbols:
+- symbol: \mathbf{F}
+  meaning: Vector field
+  si_unit: '1'
+- symbol: V
+  meaning: Volume
+  si_unit: m^3
+- symbol: S
+  meaning: Closed surface
+  si_unit: m^2
+assumptions:
+- Sufficient smoothness
+- Outward normal
+methodologies:
+- calculus-foundations
+- conservation-laws
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- vector-calculus
+- pde-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

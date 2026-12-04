@@ -1,0 +1,31 @@
+id: eq.auto.engine_torque
+name: Engine brake torque
+domain: Automotive
+blurb: Torque from brake power and angular speed.
+latex: T=\frac{P}{\omega}
+symbols:
+- symbol: T
+  meaning: Torque
+  si_unit: N*m
+- symbol: P
+  meaning: Power
+  si_unit: W
+- symbol: \omega
+  meaning: Angular speed
+  si_unit: rad/s
+assumptions:
+- Steady operating point
+methodologies:
+- lumped-dynamics
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-torque
+related_topics:
+- automotive-powertrain-systems
+- automotive-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

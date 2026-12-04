@@ -1,0 +1,26 @@
+id: eq.heat.heisler_lumped_check
+name: Lumped criterion
+domain: Chemical
+blurb: Common rule of thumb for spatially lumped transient conduction.
+latex: \mathrm{Bi}<0.1
+symbols:
+- symbol: Bi
+  meaning: Biot number
+  si_unit: '1'
+assumptions:
+- Rule-of-thumb threshold
+methodologies:
+- transport-phenomena
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-biot
+related_topics:
+- thermal-resistance
+- fourier-conduction
+- convection-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

@@ -1,0 +1,32 @@
+id: eq.materials.hardness_vickers
+name: Vickers hardness
+domain: Materials
+blurb: Vickers number from load and diagonal (conventional units form).
+latex: \mathrm{HV}=1.854\frac{F}{d^{2}}
+symbols:
+- symbol: HV
+  meaning: Vickers hardness
+  si_unit: '1'
+- symbol: F
+  meaning: Load
+  si_unit: N
+- symbol: d
+  meaning: Diagonal
+  si_unit: m
+assumptions:
+- Standard Vickers geometry / unit convention
+methodologies:
+- constitutive-relations
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-vickers
+related_topics:
+- materials-overview
+- stress-strain-curves
+- manufacturing-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

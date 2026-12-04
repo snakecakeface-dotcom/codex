@@ -3,7 +3,8 @@ id: criticality-intro
 title: Criticality (intro)
 domain: Nuclear
 status: outline
-blurb: Distinguish subcritical, critical, and supercritical multiplication in a fissile chain reaction.
+blurb: Distinguish subcritical, critical, and supercritical multiplication in a fissile
+  chain reaction.
 tags:
 - neutronics
 methodologies:
@@ -13,6 +14,15 @@ requires:
 - fission-basics
 equations:
 - eq.nuclear.effective_multiplication
+- eq.nuclear.reactivity
+- eq.nuclear.six_factor
+- eq.nuclear.buckling_bare
+- eq.nuclear.diffusion_length
+- eq.nuclear.one_group_critical
+- eq.nuclear.prompt_neutron_lifetime
+- eq.nuclear.buckling_cylinder
+- eq.nuclear.doppler_coeff_idea
+- eq.nuclear.macroscopic_xs
 citations:
 - cite.nuclear-doe-fission-reactor
 - cite.nuclear-nrc-reactor-physics

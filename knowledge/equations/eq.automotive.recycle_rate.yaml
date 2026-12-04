@@ -1,0 +1,30 @@
+id: eq.automotive.recycle_rate
+name: Recycling rate
+domain: Automotive
+blurb: Mass recycled over mass available at end of life.
+latex: r=\frac{m_{\mathrm{recycled}}}{m_{\mathrm{available}}}
+symbols:
+- symbol: r
+  meaning: Recycle rate
+  si_unit: '1'
+- symbol: m_r
+  meaning: Recycled mass
+  si_unit: kg
+- symbol: m_t
+  meaning: Total mass
+  si_unit: kg
+assumptions:
+- Defined mass basis and system boundary
+methodologies:
+- systems-engineering
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-recycling
+related_topics:
+- automotive-circularity-recycling
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

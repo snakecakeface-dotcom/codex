@@ -1,0 +1,31 @@
+id: eq.comp.upwind_idea
+name: First-order upwind flux
+domain: Computational
+blurb: Upwind face flux using flow-direction switching.
+latex: F_{i+1/2}=u^{+}phi_i+u^{-}phi_{i+1}
+symbols:
+- symbol: F
+  meaning: Face flux
+  si_unit: '1'
+- symbol: u
+  meaning: Velocity
+  si_unit: m/s
+- symbol: \phi
+  meaning: Transported scalar
+  si_unit: '1'
+assumptions:
+- 1D advection schematic
+methodologies:
+- numerical-approximation
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-upwind
+related_topics:
+- cfd-intro
+- computational-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

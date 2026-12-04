@@ -1,0 +1,25 @@
+id: eq.coding.sympy_subs_count
+name: Expression node count proxy
+domain: Coding
+blurb: Operation-count complexity of a symbolic expression.
+latex: C=\mathrm{count\_ops}(expr)
+symbols:
+- symbol: C
+  meaning: Op count
+  si_unit: '1'
+assumptions:
+- Defined count_ops metric
+methodologies:
+- computational-workflow
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-computer-algebra
+related_topics:
+- sympy-symbolic
+- testing-numerical-code
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

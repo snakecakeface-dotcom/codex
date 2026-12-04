@@ -1,0 +1,31 @@
+id: eq.math.partial_fractions_idea
+name: Partial fractions split
+domain: Mathematics
+blurb: Rational function decomposed over simple poles.
+latex: \frac{P(x)}{Q(x)}=\sum_i\frac{A_i}{x-r_i}
+symbols:
+- symbol: P
+  meaning: Numerator poly
+  si_unit: '1'
+- symbol: Q
+  meaning: Denominator poly
+  si_unit: '1'
+- symbol: r_i
+  meaning: Root
+  si_unit: '1'
+assumptions:
+- Proper rational function with distinct linear factors
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-partial-fractions
+related_topics:
+- integrals
+- ordinary-differential-equations
+- algebra-essentials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

@@ -1,0 +1,11 @@
+id: concept.feedback_stability
+name: Feedback stability margins
+blurb: Gain and phase margins quantify robustness of a feedback loop near the −1 point.
+domain: Controls
+equations:
+- eq.controls.gain_margin
+- eq.controls.open_loop_l
+topics:
+- stability-margins
+- pid-control
+citations: []

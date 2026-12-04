@@ -3,7 +3,8 @@ id: robot-dynamics
 title: Robot dynamics
 domain: Robotics
 status: outline
-blurb: Modeling how robot mass, geometry, gravity, joint motion, and external loads determine required effort.
+blurb: Modeling how robot mass, geometry, gravity, joint motion, and external loads
+  determine required effort.
 tags:
 - dynamics
 methodologies:
@@ -16,6 +17,15 @@ equations:
 - eq.robotics.manipulator_dynamics
 - eq.mech.newtons_second
 - eq.mech.kinetic_energy
+- eq.robotics.jacobian
+- eq.mech.natural_frequency_mass_spring
+- eq.mech.impulse_momentum
+- eq.mech.angular_momentum
+- eq.mech.rigid_euler
+- eq.mech.coriolis
+- eq.mech.virtual_work
+- eq.mech.kinetic_energy_rotation
+- eq.mech.friction_coulomb
 citations:
 - cite.robotics-modern-robotics
 - cite.robotics-modern-robotics-dynamics

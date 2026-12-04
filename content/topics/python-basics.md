@@ -3,7 +3,8 @@ id: python-basics
 title: Python basics
 domain: Coding
 status: outline
-blurb: Use Python values, expressions, data structures, and control flow to express calculations.
+blurb: Use Python values, expressions, data structures, and control flow to express
+  calculations.
 tags:
 - python
 methodologies:
@@ -12,6 +13,14 @@ requires:
 - algebra-essentials
 citations:
 - cite.topic-python-tutorial
+equations:
+- eq.coding.relative_error
+- eq.coding.rmse
+- eq.coding.big_o_sort
+- eq.coding.hash_load_factor
+- eq.coding.big_o_hash
+- eq.coding.broadcast_shape
+- eq.coding.regex_backtrack_idea
 ---
 
 # Python basics

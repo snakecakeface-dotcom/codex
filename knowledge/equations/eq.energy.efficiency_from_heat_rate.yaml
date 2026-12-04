@@ -1,0 +1,28 @@
+id: eq.energy.efficiency_from_heat_rate
+name: Efficiency from heat rate
+domain: Energy
+blurb: Thermal efficiency as reciprocal of heat rate (consistent units).
+latex: \eta=\frac{1}{\mathrm{HR}}
+symbols:
+- symbol: \eta
+  meaning: Efficiency
+  si_unit: '1'
+- symbol: HR
+  meaning: Heat rate
+  si_unit: '1'
+assumptions:
+- Same energy units in HR
+methodologies:
+- thermodynamic-cycles
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-heat-rate
+related_topics:
+- energy-systems-overview
+- power-grid-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

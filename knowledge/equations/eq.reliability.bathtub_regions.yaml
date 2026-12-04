@@ -1,0 +1,27 @@
+id: eq.reliability.bathtub_regions
+name: Piecewise hazard idea
+domain: Reliability
+blurb: Bathtub curve as early-life, useful-life, and wear-out hazards.
+latex: h(t)=\begin{cases}h_1&t<t_a\\h_2&t_a\le t<t_b\\h_3&t\ge t_b\end{cases}
+symbols:
+- symbol: h
+  meaning: Hazard rate
+  si_unit: 1/s
+- symbol: t
+  meaning: Age
+  si_unit: s
+assumptions:
+- Piecewise-constant schematic
+methodologies:
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-bathtub
+related_topics:
+- failure-distributions
+- reliability-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

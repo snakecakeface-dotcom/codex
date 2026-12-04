@@ -27,6 +27,26 @@
     return text.replace(/\u0000(\d+)\u0000/g, (_, index) => `<code>${escapeHtml(code[index])}</code>`);
   }
 
+  function splitTableRow(row) {
+    return row.replace(/^\|/, "").replace(/\|$/, "").split("|").map((cell) => cell.trim());
+  }
+
+  function isTableSeparator(row) {
+    return /^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?$/.test(row.trim());
+  }
+
+  function renderTable(rows) {
+    const parsed = rows.filter((row) => !isTableSeparator(row)).map(splitTableRow);
+    if (!parsed.length) return "";
+    const header = parsed[0];
+    const body = parsed.slice(1);
+    const head = `<thead><tr>${header.map((cell) => `<th>${inlineMarkdown(cell)}</th>`).join("")}</tr></thead>`;
+    const bodyHtml = body
+      .map((cells) => `<tr>${cells.map((cell) => `<td>${inlineMarkdown(cell)}</td>`).join("")}</tr>`)
+      .join("");
+    return `<table>${head}<tbody>${bodyHtml}</tbody></table>`;
+  }
+
   function renderMarkdown(markdown, title) {
     const output = [];
     const lines = String(markdown || "").split(/\r?\n/);
@@ -50,7 +70,8 @@
       }
     };
 
-    for (const line of lines) {
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
       const trimmed = line.trim();
       if (codeLines) {
         if (trimmed.startsWith("```")) {
@@ -80,6 +101,18 @@
         flushParagraph();
         flushList();
         mathLines = [];
+        continue;
+      }
+      if (trimmed.startsWith("|") && trimmed.slice(1).includes("|")) {
+        flushParagraph();
+        flushList();
+        const tableRows = [];
+        while (i < lines.length && lines[i].trim().startsWith("|")) {
+          tableRows.push(lines[i].trim());
+          i += 1;
+        }
+        i -= 1;
+        output.push(renderTable(tableRows));
         continue;
       }
       const heading = /^(#{1,6})\s+(.+)$/.exec(trimmed);

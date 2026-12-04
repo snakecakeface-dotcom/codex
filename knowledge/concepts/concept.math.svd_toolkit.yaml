@@ -1,0 +1,10 @@
+id: concept.math.svd_toolkit
+name: SVD toolkit
+domain: Mathematics
+blurb: SVD underpins conditioning, PCA-style reductions, and stable solves.
+related_equations:
+- eq.math.svd_idea
+- eq.comp.condition_number
+related_topics:
+- linear-algebra
+- fea-intro

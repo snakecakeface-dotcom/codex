@@ -1,0 +1,30 @@
+id: eq.thermo.speed_of_sound_ideal
+name: Ideal-gas speed of sound
+domain: Mechanical
+blurb: Isentropic sound speed for an ideal gas.
+latex: c=\sqrt{\gamma R_{\mathrm{specific}} T}
+symbols:
+- symbol: \gamma
+  meaning: Heat capacity ratio
+  si_unit: '1'
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+assumptions:
+- Ideal gas
+- Calorically perfect locally
+methodologies:
+- property-models
+- continuum-fields
+harness_tools:
+- ideal_gas_speed_of_sound
+citations:
+- cite.wikipedia-speed-of-sound
+related_topics:
+- ideal-gas
+- compressible-flow-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

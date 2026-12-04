@@ -16,6 +16,26 @@ requires:
 - civil-engineering-overview
 citations:
 - cite.civilmaterials.openstax_statics
+equations:
+- eq.civil.axial_stress
+- eq.mech.newtons_second
+- eq.civil.beam_deflection_simple
+- eq.civil.equilibrium_force
+- eq.civil.equilibrium_moment
+- eq.civil.beam_bending
+- eq.civil.truss_method_joints
+- eq.mech.parallel_axis
+- eq.civil.section_modulus
+- eq.civil.rankine_active
+- eq.math.dot_product
+- eq.math.cross_product_mag
+- eq.mech.virtual_work
+- eq.civil.buckling_euler
+- eq.civil.mohr_coulomb
+- eq.mech.friction_coulomb
+- eq.civil.deflection_cantilever
+- eq.mech.potential_energy_grav
+- eq.civil.center_of_pressure
 ---
 
 # Statics for structures

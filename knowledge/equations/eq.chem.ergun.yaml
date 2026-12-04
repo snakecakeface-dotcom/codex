@@ -1,0 +1,44 @@
+id: eq.chem.ergun
+name: Ergun packed-bed pressure drop
+domain: Chemical
+blurb: Viscous+inertial pressure drop through a packed bed.
+latex: \frac{\Delta p}{L}=150\frac{\mu(1-\varepsilon)^{2}}{\varepsilon^{3}d_p^{2}}V+1.75\frac{\rho(1-\varepsilon)}{\varepsilon^{3}d_p}V^{2}
+symbols:
+- symbol: \Delta p
+  meaning: Pressure drop
+  si_unit: Pa
+- symbol: L
+  meaning: Bed length
+  si_unit: m
+- symbol: \mu
+  meaning: Viscosity
+  si_unit: Pa*s
+- symbol: \varepsilon
+  meaning: Void fraction
+  si_unit: '1'
+- symbol: d_p
+  meaning: Particle diameter
+  si_unit: m
+- symbol: V
+  meaning: Superficial velocity
+  si_unit: m/s
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+assumptions:
+- Packed spherical-particle correlation regime
+methodologies:
+- transport-phenomena
+- dimensionless-correlations
+harness_tools: []
+citations:
+- cite.wikipedia-ergun
+related_topics:
+- reactors-intro
+- darcy-weisbach
+- petrochemical-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

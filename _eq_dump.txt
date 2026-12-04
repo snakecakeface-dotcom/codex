@@ -1,0 +1,623 @@
+=== eq.aerospace.lift_force ===
+NAME: Aerodynamic lift force
+LATEX: L = \frac{1}{2}\rho V^2 S C_L
+ASSUMPTIONS: - Coefficient and reference area use one consistent aerodynamic convention
+SYMBOLS: L: Lift force perpendicular to the freestream [N] ; \rho: Freestream air density [kg/m^3] ; V: Freestream speed relative to the aircraft [m/s] ; S: Reference wing area [m^2] ; C_L: Lift coefficient for the specified geometry and flow condition ['1']
+
+=== eq.aerospace.drag_force ===
+NAME: Aerodynamic drag force
+LATEX: D = \frac{1}{2}\rho V^2 S C_D
+ASSUMPTIONS: - The coefficient and reference area use the same documented convention
+SYMBOLS: D: Aerodynamic drag force opposite the freestream [N] ; \rho: Freestream air density [kg/m^3] ; V: Freestream speed relative to the body [m/s] ; S: Declared aerodynamic reference area [m^2] ; C_D: Drag coefficient for the specified geometry and flow condition, based on S ['1']
+
+=== eq.fluids.reynolds_number_pipe ===
+NAME: Pipe Reynolds number
+LATEX: \mathrm{Re}_{D} = \frac{\rho V D}{\mu} = \frac{V D}{\nu}
+ASSUMPTIONS: - Continuum Newtonian fluid
+SYMBOLS: \mathrm{Re}_{D}: Reynolds number ['1'] ; \mu: Dynamic viscosity [Pa*s] ; \nu: Kinematic viscosity [m^2/s]
+
+=== eq.fluids.mach_number ===
+NAME: Mach number
+LATEX: M=\frac{V}{a}
+ASSUMPTIONS: - Local speed of sound corresponds to the local thermodynamic state and composition
+SYMBOLS: M: Local Mach number ['1'] ; V: Local flow speed [m/s] ; a: Local speed of sound [m/s]
+
+=== eq.aerospace.induced_drag ===
+NAME: Induced drag coefficient
+LATEX: C_{D_i}=\frac{C_L^{2}}{\pi\,e\,\mathrm{AR}}
+ASSUMPTIONS: - Linear lifting-line / Oswald model
+SYMBOLS: C_{D_i}: Induced drag coeff ['1'] ; C_L: Lift coeff ['1'] ; e: Oswald factor ['1'] ; AR: Aspect ratio ['1']
+
+=== eq.aerospace.aspect_ratio ===
+NAME: Wing aspect ratio
+LATEX: \mathrm{AR}=\frac{b^{2}}{S}
+ASSUMPTIONS: - Projected planform definitions
+SYMBOLS: AR: Aspect ratio ['1'] ; b: Span [m] ; S: Area [m^2]
+
+=== eq.aerospace.thrust_required ===
+NAME: Thrust required (level)
+LATEX: T_R=D=\frac{1}{2}\rho V^{2}S C_D
+ASSUMPTIONS: - Steady level flight
+SYMBOLS: T_R: Thrust required [N] ; D: Drag [N] ; \rho: Density [kg/m^3] ; V: Speed [m/s] ; S: Area [m^2] ; C_D: Drag coeff ['1']
+
+=== eq.aerospace.reynolds_aero ===
+NAME: Chord Reynolds number
+LATEX: \mathrm{Re}_c=\frac{\rho V c}{\mu}
+ASSUMPTIONS: - Freestream properties
+SYMBOLS: \mathrm{Re}_c: Chord Reynolds ['1'] ; c: Chord [m] ; V: Speed [m/s]
+
+=== eq.aerospace.oswald_efficiency ===
+NAME: Oswald efficiency factor
+LATEX: e=\frac{1}{1+\delta}
+ASSUMPTIONS: - Lifting-line correction model
+SYMBOLS: e: Oswald factor ['1'] ; \delta: Induced-drag factor ['1']
+
+=== eq.fluids.blasius_cf ===
+NAME: Blasius flat-plate cf
+LATEX: c_f=\frac{0.664}{\sqrt{\mathrm{Re}_x}}
+ASSUMPTIONS: - Laminar zero-pressure-gradient boundary layer
+SYMBOLS: c_f: Skin friction coeff ['1'] ; \mathrm{Re}_x: Local Reynolds ['1']
+
+=== eq.fluids.mach_angle ===
+NAME: Mach angle
+LATEX: \mu=\arcsin(1/M)
+ASSUMPTIONS: - Steady freestream M>1
+SYMBOLS: \mu: Mach angle [rad] ; M: Mach number ['1']
+
+=== eq.aerospace.rocket_thrust ===
+NAME: Rocket thrust with exit-pressure correction
+LATEX: F = \dot{m} V_e + (p_e - p_a) A_e
+ASSUMPTIONS: - Steady one-dimensional flow at a defined nozzle exit plane
+SYMBOLS: F: Thrust along the nozzle axis [N] ; \dot{m}: Exhaust mass flow rate [kg/s] ; V_e: Exhaust speed relative to the rocket at the exit plane [m/s] ; p_e: Static pressure at the nozzle exit plane [Pa] ; p_a: Ambient static pressure [Pa] ; A_e: Nozzle exit area [m^2]
+
+=== eq.aerospace.dynamic_pressure ===
+NAME: Dynamic pressure
+LATEX: q=\frac{1}{2}\rho V^{2}
+ASSUMPTIONS: - Incompressible definition shown
+SYMBOLS: q: Dynamic pressure [Pa]
+
+=== eq.aerospace.isp ===
+NAME: Specific impulse
+LATEX: I_{\mathrm{sp}}=\frac{F}{\dot{m}g_0}
+ASSUMPTIONS: - Defined with standard g0
+SYMBOLS: I_{\mathrm{sp}}: Specific impulse [s] ; F: Thrust [N] ; \dot{m}: Mass flow [kg/s] ; g_0: Standard gravity [m/s^2]
+
+=== eq.aerospace.stall_speed ===
+NAME: Stall speed
+LATEX: V_s=\sqrt{\frac{2W}{\rho S C_{L,\max}}}
+ASSUMPTIONS: - Level unaccelerated flight
+SYMBOLS: V_s: Stall speed [m/s] ; W: Weight [N] ; \rho: Air density [kg/m^3] ; S: Wing area [m^2] ; C_{L,\max}: Max lift coeff ['1']
+
+=== eq.mech.newtons_second ===
+NAME: Newton's second law (constant mass)
+LATEX: \vec{F} = m\,\vec{a}
+ASSUMPTIONS: - Constant mass (no open-system mass flux)
+SYMBOLS: \vec{F}: Net force [N] ; m: Mass [kg] ; \vec{a}: Acceleration of the mass center [m/s^2]
+
+=== eq.aerospace.endurance_prop ===
+NAME: Prop endurance idea
+LATEX: E\propto\frac{\eta_p}{c}\frac{C_L^{3/2}}{C_D}\sqrt{\rho S}\,\frac{1}{W^{1/2}}
+ASSUMPTIONS: - Breguet-style constant-altitude model
+SYMBOLS: E: Endurance [s] ; \eta_p: Prop efficiency ['1'] ; c: SFC [1/s] ; C_L: Lift coeff ['1'] ; C_D: Drag coeff ['1'] ; W: Weight [N]
+
+=== eq.aerospace.ceiling_service ===
+NAME: Service ceiling ROC criterion
+LATEX: \mathrm{ROC}_{\mathrm{min}}\approx 100\,\mathrm{ft/min}
+ASSUMPTIONS: - Regulatory/conventional definition
+SYMBOLS: \mathrm{ROC}_{\mathrm{min}}: Min climb rate [m/s]
+
+=== eq.aerospace.prop_efficiency ===
+NAME: Propulsive efficiency (jet)
+LATEX: \eta_p=\frac{2}{1+V_j/V}
+ASSUMPTIONS: - Ideal momentum thrust model
+SYMBOLS: \eta_p: Propulsive efficiency ['1'] ; V_j: Jet speed [m/s] ; V: Flight speed [m/s]
+
+=== eq.aerospace.glide_speed_min_sink ===
+NAME: Min-sink speed idea
+LATEX: V_{\mathrm{ms}}\propto\sqrt{W/(\rho S)}
+ASSUMPTIONS: - Steady glide polar scaling
+SYMBOLS: V_{\mathrm{ms}}: Min-sink speed [m/s] ; W: Weight [N] ; \rho: Density [kg/m^3] ; S: Area [m^2]
+
+=== eq.aerospace.static_margin ===
+NAME: Static margin
+LATEX: K_n=\frac{x_{\mathrm{np}}-x_{\mathrm{cg}}}{\bar{c}}
+ASSUMPTIONS: - Linear aerodynamic derivatives
+SYMBOLS: K_n: Static margin ['1'] ; x_{\mathrm{np}}: Neutral point [m] ; x_{\mathrm{cg}}: CG location [m] ; \bar{c}: MAC [m]
+
+=== eq.aerospace.load_factor ===
+NAME: Load factor
+LATEX: n=\frac{L}{W}
+ASSUMPTIONS: - Quasi-steady flight
+SYMBOLS: n: Load factor ['1'] ; L: Lift [N] ; W: Weight [N]
+
+=== eq.aerospace.turn_rate ===
+NAME: Coordinated turn rate
+LATEX: \dot{\psi}=\frac{g}{V}\tan\phi
+ASSUMPTIONS: - Level coordinated turn
+SYMBOLS: \dot{\psi}: Turn rate [rad/s] ; g: Gravity [m/s^2] ; V: Speed [m/s] ; \phi: Bank angle [rad]
+
+=== eq.mech.rigid_euler ===
+NAME: Euler rotational equation (principal)
+LATEX: M_1=I_1\dot{\omega}_1-(I_2-I_3)\omega_2\omega_3
+ASSUMPTIONS: - Principal body axes
+SYMBOLS: M_1: Moment component [N*m] ; I_1: Principal inertia [kg*m^2] ; \omega: Angular velocity [rad/s]
+
+=== eq.aerospace.lift_curve_slope ===
+NAME: Thin-airfoil lift slope
+LATEX: C_{L\alpha}=2\pi
+ASSUMPTIONS: - Inviscid thin airfoil theory
+SYMBOLS: C_{L\alpha}: Lift-curve slope [1/rad]
+
+=== eq.aerospace.dynamic_stability_idea ===
+NAME: Short-period natural frequency idea
+LATEX: \omega_{sp}\propto V\sqrt{\frac{\rho S \bar{c} C_{m\alpha}}{2 I_y}}
+ASSUMPTIONS: - Linearized longitudinal dynamics scaling
+SYMBOLS: \omega_{sp}: Short-period frequency [rad/s] ; V: Speed [m/s] ; \rho: Density [kg/m^3] ; S: Area [m^2] ; \bar{c}: MAC [m] ; C_{m\alpha}: Pitching stiffness [1/rad] ; I_y: Pitch inertia [kg*m^2]
+
+=== eq.aerospace.lift_coefficient ===
+NAME: Lift coefficient
+LATEX: C_L=\frac{L}{q S}
+ASSUMPTIONS: - Defined reference area and dynamic pressure
+SYMBOLS: L: Lift [N] ; S: Reference area [m^2]
+
+=== eq.aerospace.drag_coefficient ===
+NAME: Drag coefficient
+LATEX: C_D=\frac{D}{q S}
+ASSUMPTIONS: - Same q,S basis as force definition
+SYMBOLS: D: Drag [N]
+
+=== eq.aerospace.range_breguet ===
+NAME: Breguet range (jet form)
+LATEX: R=\frac{V}{c}\frac{L}{D}\ln\frac{W_i}{W_f}
+ASSUMPTIONS: - Constant altitude/speed cruise idealization
+SYMBOLS: R: Range [m] ; V: Speed [m/s] ; c: Thrust-specific fuel consumption [1/s] ; L: Lift [N] ; D: Drag [N] ; W_i: Initial weight [N] ; W_f: Final weight [N]
+
+=== eq.aerospace.glide_ratio ===
+NAME: Glide ratio
+LATEX: \frac{L}{D}=\frac{1}{\tan\gamma}
+ASSUMPTIONS: - Unpowered steady glide
+SYMBOLS: L: Lift [N] ; D: Drag [N] ; \gamma: Glide angle [rad]
+
+=== eq.aerospace.ceiling_roc ===
+NAME: Rate of climb
+LATEX: \mathrm{ROC}=\frac{P_{\mathrm{avail}}-P_{\mathrm{req}}}{W}
+ASSUMPTIONS: - Quasi-steady climb performance model
+SYMBOLS: ROC: Rate of climb [m/s] ; P_{\mathrm{avail}}: Available power [W] ; P_{\mathrm{req}}: Required power [W] ; W: Weight [N]
+
+=== eq.mech.angular_momentum ===
+NAME: Angular momentum (particle)
+LATEX: \mathbf{H}=\mathbf{r}\times m\mathbf{v}
+ASSUMPTIONS: - Particle model
+SYMBOLS: \mathbf{H}: Angular momentum [kg*m^2/s] ; \mathbf{r}: Position [m] ; m: Mass [kg] ; \mathbf{v}: Velocity [m/s]
+
+=== eq.thermo.ideal_gas ===
+NAME: Ideal gas law
+LATEX: p V = n R T
+ASSUMPTIONS: - Ideal-gas equation of state (negligible intermolecular forces and volume)
+SYMBOLS: p: Absolute pressure [Pa] ; V: Volume [m^3] ; n: Amount of substance [mol] ; R: Molar gas constant [J/(mol*K)] ; T: Absolute temperature [K]
+
+=== eq.aerospace.rocket_equation ===
+NAME: Tsiolkovsky rocket equation
+LATEX: \Delta v=v_e\ln\frac{m_0}{m_f}
+ASSUMPTIONS: - No drag/gravity losses in the ideal form
+SYMBOLS: v_e: Effective exhaust speed [m/s] ; m_0: Initial mass [kg] ; m_f: Final mass [kg]
+
+=== eq.aerospace.turbofan_bypass_ratio ===
+NAME: Turbofan bypass ratio
+LATEX: '\alpha = \frac{\dot{m}_{b}}{\dot{m}_{c}}'
+ASSUMPTIONS: - Both mass flow rates refer to the same steady operating point
+SYMBOLS: \alpha: Turbofan bypass ratio ['1'] ; \dot{m}_{b}: Bypass air mass flow rate [kg/s] ; \dot{m}_{c}: Core air mass flow rate upstream of fuel addition [kg/s]
+
+=== eq.aerospace.turbofan_pressure_ratios ===
+NAME: Turbofan fan and overall pressure ratios
+LATEX: '\pi_f = \frac{p_{t,13}}{p_{t,2}}, \qquad \pi_{c,\mathrm{overall}} = \frac{p_{t,3}}{p_{t,2}}'
+ASSUMPTIONS: - Station 2 denotes fan face, 13 fan exit, and 3 core compressor exit in this topic's convention
+SYMBOLS: \pi_f: Fan total-pressure ratio from fan face to fan exit ['1'] ; \pi_{c,\mathrm{overall}}: Overall core-path total-pressure ratio from fan face to core compressor exit ['1'] ; p_{t,2}: Total pressure at the fan face after inlet recovery [Pa] ; p_{t,13}: Total pressure at the fan exit [Pa] ; p_{t,3}: Total pressure at the core compressor exit before the combustor [Pa]
+
+=== eq.aerospace.turbofan_net_thrust ===
+NAME: Separate-flow turbofan net thrust
+LATEX: 'F_N = \dot{m}_{9} V_{9} + \dot{m}_{19} V_{19} - (\dot{m}_{c} + \dot{m}_{b}) V_0 + (p_9-p_0)A_9 + (p_{19}-p_0)A_{19}'
+ASSUMPTIONS: - Steady one-dimensional flow with area-averaged exit properties
+SYMBOLS: F_N: Uninstalled net engine thrust along the engine axis [N] ; \dot{m}_{9}: Core exhaust mass flow at the core nozzle exit, including fuel added to the core [kg/s] ; V_{9}: Core exhaust speed relative to the engine at its nozzle exit [m/s] ; \dot{m}_{19}: Bypass exhaust mass flow at the bypass nozzle exit [kg/s] ; V_{19}: Bypass exhaust speed relative to the engine at its nozzle exit [m/s] ; \dot{m}_{c}: Core air mass flow at the engine inlet [kg/s] ; \dot{m}_{b}: Bypass air mass flow at the engine inlet [kg/s] ; V_0: Freestream speed relative to the engine [m/s] ; p_9: Static pressure at core nozzle exit [Pa] ; p_{19}: Static pressure at bypass nozzle exit [Pa] ; p_0: Ambient static pressure [Pa] ; A_9: Core nozzle exit area [m^2] ; A_{19}: Bypass nozzle exit area [m^2]
+
+=== eq.aerospace.turbofan_specific_thrust ===
+NAME: Turbofan specific thrust
+LATEX: 'F_s = \frac{F_N}{\dot{m}_0}'
+ASSUMPTIONS: - Thrust and inlet airflow refer to the same flight condition and engine rating
+SYMBOLS: F_s: Net specific thrust based on total inlet-air flow [m/s] ; F_N: Uninstalled net engine thrust [N] ; \dot{m}_0: Total inlet-air mass flow rate, core plus bypass [kg/s]
+
+=== eq.aerospace.turbofan_tsfc ===
+NAME: Turbofan thrust-specific fuel consumption
+LATEX: '\mathrm{TSFC} = \frac{\dot{m}_{f}}{F_N}'
+ASSUMPTIONS: - Fuel flow and net thrust refer to the same steady operating condition
+SYMBOLS: \mathrm{TSFC}: Thrust-specific fuel consumption [kg/(N*s)] ; \dot{m}_{f}: Fuel mass flow rate [kg/s] ; F_N: Uninstalled net engine thrust [N]
+
+=== eq.thermo.steady_energy_balance ===
+NAME: Steady control-volume energy balance
+LATEX: 0=\dot{Q}-\dot{W}_{s}+\sum_{in}\dot{m}(h+V^2/2+gz)-\sum_{out}\dot{m}(h+V^2/2+gz)
+ASSUMPTIONS: - Steady operation with no energy accumulation
+SYMBOLS: \dot{Q}: Heat-transfer rate into control volume [W] ; \dot{W}_{s}: Shaft-work rate out of control volume [W] ; \dot{m}: Stream mass-flow rate [kg/s] ; h: Specific enthalpy [J/kg] ; V: Stream speed [m/s] ; g: Gravitational acceleration [m/s^2] ; z: Elevation [m]
+
+=== eq.biomed.compliance ===
+NAME: Linear compliance
+LATEX: C=\frac{\Delta V}{\Delta p}
+ASSUMPTIONS: - Locally linear
+SYMBOLS: C: Compliance [m^3/Pa] ; \Delta V: Volume change [m^3] ; \Delta p: Pressure change [Pa]
+
+=== eq.materials.young_modulus ===
+NAME: Young's modulus definition
+LATEX: E=\frac{\sigma}{\varepsilon}\big|_{\text{elastic}}
+ASSUMPTIONS: - Uniaxial test
+SYMBOLS: E: Young's modulus [Pa]
+
+=== eq.biomed.hooke_soft_tissue ===
+NAME: Linear elastic tissue approx
+LATEX: \sigma=E\,\varepsilon
+ASSUMPTIONS: - Small strain
+SYMBOLS: \sigma: Stress [Pa] ; E: Young modulus [Pa] ; \varepsilon: Strain ['1']
+
+=== eq.materials.rule_of_mixtures_e ===
+NAME: Rule of mixtures (modulus)
+LATEX: E_c=E_f V_f+E_m(1-V_f)
+ASSUMPTIONS: - Isostrain Voigt bound idealization
+SYMBOLS: E_c: Composite modulus [Pa] ; E_f: Fiber modulus [Pa] ; E_m: Matrix modulus [Pa] ; V_f: Fiber volume fraction ['1']
+
+=== eq.materials.rule_mixtures_density ===
+NAME: Composite density ROM
+LATEX: \rho_c=\rho_f V_f+\rho_m(1-V_f)
+ASSUMPTIONS: - Void-free two-phase composite
+SYMBOLS: \rho_c: Composite density [kg/m^3] ; \rho_f: Fiber density [kg/m^3] ; \rho_m: Matrix density [kg/m^3] ; V_f: Fiber fraction ['1']
+
+=== eq.biomed.wall_shear ===
+NAME: Pipe wall shear (Poiseuille)
+LATEX: \tau_w=\frac{4\mu Q}{\pi r^{3}}
+ASSUMPTIONS: - Same Poiseuille idealizations
+SYMBOLS: \tau_w: Wall shear stress [Pa] ; \mu: Viscosity [Pa*s] ; Q: Flow rate [m^3/s] ; r: Radius [m]
+
+=== eq.biomed.young_laplace ===
+NAME: Young–Laplace pressure
+LATEX: \Delta P=\sigma\left(\frac{1}{R_1}+\frac{1}{R_2}\right)
+ASSUMPTIONS: - Static interface
+SYMBOLS: \Delta P: Pressure jump [Pa] ; \sigma: Surface tension [N/m] ; R_1: Radius 1 [m] ; R_2: Radius 2 [m]
+
+=== eq.biomed.strain_gauge ===
+NAME: Strain-gauge factor
+LATEX: GF=\frac{\Delta R/R}{\varepsilon}
+ASSUMPTIONS: - Linear gauge response
+SYMBOLS: GF: Gauge factor ['1'] ; R: Resistance [ohm] ; \varepsilon: Strain ['1']
+
+=== eq.biomed.allometric_idea ===
+NAME: Allometric scaling
+LATEX: Y=a M^{b}
+ASSUMPTIONS: - Empirical species/cohort fit
+SYMBOLS: Y: Quantity ['1'] ; a: Prefactor ['1'] ; M: Body mass [kg] ; b: Exponent ['1']
+
+=== eq.biomed.poiseuille_flow ===
+NAME: Hagen–Poiseuille flow
+LATEX: Q=\frac{\pi r^{4}\Delta p}{8\mu L}
+ASSUMPTIONS: - Fully developed laminar Newtonian flow
+SYMBOLS: Q: Volumetric flow [m^3/s] ; r: Radius [m] ; \Delta p: Pressure drop [Pa] ; \mu: Viscosity [Pa*s] ; L: Length [m]
+
+=== eq.elec.ohms_law ===
+NAME: Ohm’s law
+LATEX: V = I R
+ASSUMPTIONS: - Lumped linear resistor at the operating condition of interest
+SYMBOLS: V: Voltage [V] ; I: Current [A] ; R: Resistance [ohm]
+
+=== eq.elec.impedance ===
+NAME: Phasor Ohm law
+LATEX: \tilde{V}=Z\tilde{I}
+ASSUMPTIONS: The circuit is linear and in sinusoidal steady state at one frequency. | Voltage and current phasors use the same reference convention and peak-or-RMS scaling.
+SYMBOLS: 
+
+=== eq.elec.charge_current ===
+NAME: Current as charge flow rate
+LATEX: i = \frac{dq}{dt}
+ASSUMPTIONS: Current reference direction and charge sign convention are fixed.
+SYMBOLS: 
+
+=== eq.biomed.snr ===
+NAME: Signal-to-noise ratio
+LATEX: \mathrm{SNR}=\frac{P_{\mathrm{signal}}}{P_{\mathrm{noise}}}
+ASSUMPTIONS: - Powers measured in same bandwidth
+SYMBOLS: P_{\mathrm{signal}}: Signal power [W] ; P_{\mathrm{noise}}: Noise power [W]
+
+=== eq.biomed.nyquist_rate ===
+NAME: Nyquist sampling rate
+LATEX: f_s>2f_{\max}
+ASSUMPTIONS: - Band-limited idealization
+SYMBOLS: f_s: Sampling frequency [Hz] ; f_{\max}: Highest signal frequency [Hz]
+
+=== eq.mechatronics.adc_resolution ===
+NAME: ADC LSB size
+LATEX: \Delta V=\frac{V_{\mathrm{FS}}}{2^{n}}
+ASSUMPTIONS: - Ideal binary converter
+SYMBOLS: \Delta V: LSB voltage [V] ; V_{\mathrm{FS}}: Full-scale range [V] ; n: Bit depth ['1']
+
+=== eq.biomed.ekg_period ===
+NAME: Heart period from rate
+LATEX: T=\frac{60}{\mathrm{BPM}}
+ASSUMPTIONS: - Steady mean rate
+SYMBOLS: T: Period [s] ; BPM: Beats per minute [1/min]
+
+=== eq.elec.wheatstone ===
+NAME: Wheatstone bridge balance
+LATEX: \frac{R_1}{R_2}=\frac{R_3}{R_4}
+ASSUMPTIONS: - Ideal null detector
+SYMBOLS: R_1: Resistance [ohm] ; R_2: Resistance [ohm] ; R_3: Resistance [ohm] ; R_4: Resistance [ohm]
+
+=== eq.biomed.ohm_law_biopac ===
+NAME: Tissue impedance magnitude
+LATEX: '|Z|=\frac{V}{I}'
+ASSUMPTIONS: - Linear sinusoidal measurement
+SYMBOLS: Z: Impedance [ohm] ; V: Voltage amp [V] ; I: Current amp [A]
+
+=== eq.fluids.continuity ===
+NAME: Steady-flow continuity
+LATEX: \sum_{in}\rho A V = \sum_{out}\rho A V
+ASSUMPTIONS: - Steady state; no mass accumulation in the control volume
+SYMBOLS: \rho: Fluid density [kg/m^3] ; A: Flow cross-sectional area [m^2] ; V: Cross-section-average normal velocity [m/s]
+
+=== eq.fluids.laminar_friction ===
+NAME: Laminar circular-pipe Darcy friction factor
+LATEX: f_D=\frac{64}{\mathrm{Re}_D}
+ASSUMPTIONS: - Steady, fully developed laminar flow in a circular pipe
+SYMBOLS: f_D: Darcy friction factor ['1'] ; \mathrm{Re}_D: Reynolds number based on pipe diameter ['1']
+
+=== eq.biomed.ohm_hemodynamic ===
+NAME: Hemodynamic resistance
+LATEX: R=\frac{\Delta P}{Q}
+ASSUMPTIONS: - Linear resistance idealization
+SYMBOLS: R: Resistance [Pa*s/m^3] ; \Delta P: Pressure drop [Pa] ; Q: Flow [m^3/s]
+
+=== eq.fluids.stokes_drag ===
+NAME: Stokes drag
+LATEX: F_d=6\pi\mu R V
+ASSUMPTIONS: - Re≪1
+SYMBOLS: F_d: Drag [N] ; \mu: Viscosity [Pa*s] ; R: Radius [m] ; V: Speed [m/s]
+
+=== eq.biomed.poiseuille_resistance ===
+NAME: Poiseuille resistance
+LATEX: R=\frac{8\mu L}{\pi r^{4}}
+ASSUMPTIONS: - Laminar Newtonian Poiseuille flow
+SYMBOLS: R: Resistance [Pa*s/m^3] ; \mu: Viscosity [Pa*s] ; L: Length [m] ; r: Radius [m]
+
+=== eq.biomed.reynolds_vascular ===
+NAME: Vascular Reynolds number
+LATEX: \mathrm{Re}=\frac{\rho V D}{\mu}
+ASSUMPTIONS: - Newtonian blood idealization for Re estimate
+SYMBOLS: \mathrm{Re}: Reynolds number ['1'] ; \rho: Density [kg/m^3] ; V: Speed [m/s] ; D: Diameter [m] ; \mu: Viscosity [Pa*s]
+
+=== eq.biomed.fick_principle ===
+NAME: Fick cardiac output
+LATEX: \mathrm{CO}=\frac{\dot{V}O_2}{C_a-C_v}
+ASSUMPTIONS: - Steady Fick principle conditions
+SYMBOLS: CO: Cardiac output [m^3/s] ; \dot{V}O_2: O2 uptake [m^3/s] ; C_a: Arterial O2 conc ['1'] ; C_v: Venous O2 conc ['1']
+
+=== eq.biomed.ejection_fraction ===
+NAME: Ejection fraction
+LATEX: \mathrm{EF}=\frac{\mathrm{EDV}-\mathrm{ESV}}{\mathrm{EDV}}
+ASSUMPTIONS: - Defined imaging/measurement method
+SYMBOLS: EF: Ejection fraction ['1'] ; EDV: End-diastolic volume [m^3] ; ESV: End-systolic volume [m^3]
+
+=== eq.civil.axial_stress ===
+NAME: Axial stress
+LATEX: \sigma=\frac{P}{A}
+ASSUMPTIONS: - Uniform stress approximation
+SYMBOLS: \sigma: Normal stress [Pa] ; P: Axial force [N] ; A: Cross-section area [m^2]
+
+=== eq.civil.manning ===
+NAME: Manning uniform-flow formula
+LATEX: V=\frac{1}{n}R_{h}^{2/3}S_{0}^{1/2}
+ASSUMPTIONS: - Uniform flow
+SYMBOLS: V: Mean velocity [m/s] ; n: Manning roughness [s/m^{1/3}] ; R_{h}: Hydraulic radius [m] ; S_{0}: Bed slope ['1']
+
+=== eq.civil.equilibrium_force ===
+NAME: Static force equilibrium
+LATEX: \sum\mathbf{F}=0
+ASSUMPTIONS: - Static (or quasi-static) equilibrium
+SYMBOLS: \mathbf{F}: Force [N]
+
+=== eq.civil.beam_bending ===
+NAME: Elastic flexure formula
+LATEX: \sigma=\frac{M y}{I}
+ASSUMPTIONS: - Euler–Bernoulli beam
+SYMBOLS: M: Bending moment [N*m] ; y: Distance from neutral axis [m] ; I: Second moment of area [m^4]
+
+=== eq.civil.beam_deflection_simple ===
+NAME: Simple beam midspan deflection
+LATEX: \delta=\frac{PL^{3}}{48EI}
+ASSUMPTIONS: - Linear elastic prismatic beam
+SYMBOLS: \delta: Deflection [m] ; P: Load [N] ; L: Span [m] ; E: Modulus [Pa] ; I: Second moment [m^4]
+
+=== eq.civil.hydrostatic_force_plane ===
+NAME: Hydrostatic force on plane area
+LATEX: F=p_c A=\rho g h_c A
+ASSUMPTIONS: - Incompressible free-surface hydrostatic
+SYMBOLS: F: Force [N] ; p_c: Pressure at centroid [Pa] ; A: Area [m^2] ; h_c: Centroid depth [m]
+
+=== eq.civil.rankine_active ===
+NAME: Rankine active earth pressure
+LATEX: K_a=\frac{1-\sin\phi}{1+\sin\phi}
+ASSUMPTIONS: - Rankine cohesionless soil
+SYMBOLS: K_a: Active coefficient ['1'] ; \phi: Friction angle [rad]
+
+=== eq.civil.chezy ===
+NAME: Chézy discharge
+LATEX: V=C\sqrt{R_h S}
+ASSUMPTIONS: - Uniform open-channel flow
+SYMBOLS: V: Velocity [m/s] ; C: Chézy C [m^{1/2}/s] ; R_h: Hydraulic radius [m] ; S: Slope ['1']
+
+=== eq.civil.mohr_coulomb ===
+NAME: Mohr–Coulomb failure
+LATEX: \tau=c+\sigma\tan\phi
+ASSUMPTIONS: - Mohr–Coulomb material model
+SYMBOLS: \tau: Shear strength [Pa] ; c: Cohesion [Pa] ; \sigma: Normal stress [Pa] ; \phi: Friction angle [rad]
+
+=== eq.civil.buckling_euler ===
+NAME: Euler buckling load
+LATEX: P_{cr}=\frac{\pi^{2}EI}{(KL)^{2}}
+ASSUMPTIONS: - Pinned/ideal Euler column
+SYMBOLS: P_{cr}: Critical load [N] ; E: Modulus [Pa] ; I: Second moment [m^4] ; K: Effective length factor ['1'] ; L: Length [m]
+
+=== eq.fluids.bernoulli ===
+NAME: Bernoulli equation (incompressible, steady)
+LATEX: \frac{v^{2}}{2} + \Psi + \frac{p}{\rho} = C
+ASSUMPTIONS: - Steady flow
+SYMBOLS: v: Flow speed [m/s] ; \Psi: Force potential per unit mass (often g z) [J/kg] ; p: Static pressure [Pa] ; \rho: Fluid density [kg/m^3] ; C: Bernoulli constant along a streamline [J/kg]
+
+=== eq.fluids.froude_number ===
+NAME: Froude number
+LATEX: \mathrm{Fr}=\frac{V}{\sqrt{gL}}
+ASSUMPTIONS: - Consistent characteristic length
+SYMBOLS: V: Speed [m/s] ; g: Gravity [m/s^2] ; L: Length [m]
+
+=== eq.env.weir_discharge ===
+NAME: Rectangular weir discharge (idea)
+LATEX: Q=C_d\frac{2}{3}b\sqrt{2g}\,H^{3/2}
+ASSUMPTIONS: - Free discharge weir correlation regime
+SYMBOLS: Q: Discharge [m^3/s] ; C_d: Discharge coeff ['1'] ; b: Crest width [m] ; g: Gravity [m/s^2] ; H: Head [m]
+
+=== eq.fluids.hydraulic_diameter ===
+NAME: Hydraulic diameter
+LATEX: D_h=\frac{4A}{P}
+ASSUMPTIONS: - Defined for the flow cross-section
+SYMBOLS: D_h: Hydraulic diameter [m] ; A: Flow area [m^2] ; P: Wetted perimeter [m]
+
+=== eq.civil.manning_n_range_idea ===
+NAME: Manning n order
+LATEX: n\sim 0.01\text{–}0.05
+ASSUMPTIONS: - Common engineered/natural channels
+SYMBOLS: n: Manning n [s/m^{1/3}]
+
+=== eq.civil.equilibrium_moment ===
+NAME: Static moment equilibrium
+LATEX: \sum\mathbf{M}=0
+ASSUMPTIONS: - Static equilibrium about a chosen point/axis
+SYMBOLS: \mathbf{M}: Moment [N*m]
+
+=== eq.civil.truss_method_joints ===
+NAME: Joint equilibrium (2D)
+LATEX: \sum F_x=0,\quad\sum F_y=0
+ASSUMPTIONS: - Pin joints
+SYMBOLS: F_x: Force x [N] ; F_y: Force y [N]
+
+=== eq.mech.parallel_axis ===
+NAME: Parallel-axis theorem
+LATEX: I=I_{\mathrm{cm}}+md^{2}
+ASSUMPTIONS: - Parallel axes
+SYMBOLS: I: Inertia about axis [kg*m^2] ; I_{\mathrm{cm}}: CM inertia [kg*m^2] ; m: Mass [kg] ; d: Offset [m]
+
+=== eq.civil.section_modulus ===
+NAME: Elastic section modulus
+LATEX: S=\frac{I}{c}
+ASSUMPTIONS: - Elastic bending theory
+SYMBOLS: S: Section modulus [m^3] ; I: Second moment [m^4] ; c: Extreme fiber distance [m]
+
+=== eq.math.dot_product ===
+NAME: Dot product
+LATEX: \mathbf{a}\cdot\mathbf{b}=|\mathbf{a}||\mathbf{b}|\cos\theta
+ASSUMPTIONS: - Euclidean space
+SYMBOLS: \mathbf{a}: Vector a ['1'] ; \mathbf{b}: Vector b ['1'] ; \theta: Angle [rad]
+
+=== eq.math.cross_product_mag ===
+NAME: Cross product magnitude
+LATEX: '|\mathbf{a}\times\mathbf{b}|=|\mathbf{a}||\mathbf{b}|\sin\theta'
+ASSUMPTIONS: - 3D Euclidean vectors
+SYMBOLS: \mathbf{a}: Vector a ['1'] ; \mathbf{b}: Vector b ['1'] ; \theta: Angle [rad]
+
+=== eq.mech.virtual_work ===
+NAME: Principle of virtual work (static)
+LATEX: \delta W=\sum\mathbf{F}\cdot\delta\mathbf{r}=0
+ASSUMPTIONS: - Ideal constraints
+SYMBOLS: \delta W: Virtual work [J] ; \mathbf{F}: Force [N] ; \delta\mathbf{r}: Virtual displacement [m]
+
+=== eq.mech.friction_coulomb ===
+NAME: Coulomb friction
+LATEX: F_f\le\mu N
+ASSUMPTIONS: - Dry Coulomb model
+SYMBOLS: F_f: Friction [N] ; \mu: Friction coeff ['1'] ; N: Normal force [N]
+
+=== eq.civil.deflection_cantilever ===
+NAME: Cantilever tip deflection
+LATEX: \delta=\frac{PL^{3}}{3EI}
+ASSUMPTIONS: - Euler–Bernoulli
+SYMBOLS: \delta: Deflection [m] ; P: Load [N] ; L: Length [m] ; E: Modulus [Pa] ; I: Second moment [m^4]
+
+=== eq.mech.potential_energy_grav ===
+NAME: Gravitational potential energy
+LATEX: U=m g h
+ASSUMPTIONS: - Constant g
+SYMBOLS: U: Potential energy [J] ; m: Mass [kg] ; g: Gravity [m/s^2] ; h: Height [m]
+
+=== eq.civil.center_of_pressure ===
+NAME: Center of pressure depth
+LATEX: y_{\mathrm{cp}}=y_c+\frac{I_c}{y_c A}
+ASSUMPTIONS: - Plane submerged surface
+SYMBOLS: y_{\mathrm{cp}}: CP depth [m] ; y_c: Centroid depth [m] ; I_c: 2nd moment [m^4] ; A: Area [m^2]
+
+=== eq.civil.hookes_law_uniaxial ===
+NAME: Hooke's law (uniaxial)
+LATEX: \sigma=E\varepsilon
+ASSUMPTIONS: - Linear elastic isotropic material
+SYMBOLS: E: Young's modulus [Pa] ; \varepsilon: Axial strain ['1']
+
+=== eq.civil.shear_stress_avg ===
+NAME: Average shear stress
+LATEX: \tau=\frac{V}{A}
+ASSUMPTIONS: - Average, not local peak
+SYMBOLS: V: Shear force [N] ; A: Area [m^2]
+
+=== eq.civil.torsion_round ===
+NAME: Round-shaft torsion stress
+LATEX: \tau=\frac{T r}{J}
+ASSUMPTIONS: - Circular cross-section
+SYMBOLS: T: Torque [N*m] ; r: Radius [m] ; J: Polar moment [m^4]
+
+=== eq.materials.von_mises ===
+NAME: von Mises yield criterion
+LATEX: \sigma_v=\sqrt{\frac{(\sigma_1-\sigma_2)^{2}+(\sigma_2-\sigma_3)^{2}+(\sigma_3-\sigma_1)^{2}}{2}}
+ASSUMPTIONS: - Isotropic ductile metal idealization
+SYMBOLS: \sigma_v: von Mises stress [Pa] ; \sigma_1: Principal stress 1 [Pa] ; \sigma_2: Principal stress 2 [Pa] ; \sigma_3: Principal stress 3 [Pa]
+
+=== eq.materials.safety_factor ===
+NAME: Deterministic safety factor
+LATEX: n=\frac{\sigma_{\mathrm{allow}}}{\sigma_{\mathrm{working}}}
+ASSUMPTIONS: - Defined allowables from code/material data
+SYMBOLS: n: Factor of safety ['1']
+
+=== eq.civil.hooke_axial ===
+NAME: Axial deformation
+LATEX: \delta=\frac{PL}{AE}
+ASSUMPTIONS: - Linear elastic
+SYMBOLS: \delta: Elongation [m] ; P: Axial load [N] ; L: Length [m] ; A: Area [m^2] ; E: Modulus [Pa]
+
+=== eq.civil.mohr_circle_tau ===
+NAME: Max shear (plane stress)
+LATEX: \tau_{\max}=\sqrt{\left(\frac{\sigma_x-\sigma_y}{2}\right)^{2}+\tau_{xy}^{2}}
+ASSUMPTIONS: - Plane stress element
+SYMBOLS: \tau_{\max}: Max shear [Pa] ; \sigma_x: Normal x [Pa] ; \sigma_y: Normal y [Pa] ; \tau_{xy}: Shear [Pa]
+
+=== eq.materials.thermal_expansion ===
+NAME: Linear thermal expansion
+LATEX: \frac{\Delta L}{L}=\alpha\Delta T
+ASSUMPTIONS: - Linear isotropic expansion
+SYMBOLS: \Delta L: Length change [m] ; L: Original length [m] ; \alpha: Expansion coeff [1/K] ; \Delta T: Temperature change [K]
+
+=== eq.materials.creep_norton ===
+NAME: Norton creep power law
+LATEX: \dot{\varepsilon}=A\sigma^{n}
+ASSUMPTIONS: - Secondary creep regime
+SYMBOLS: \dot{\varepsilon}: Creep rate [1/s] ; A: Prefactor ['1'] ; \sigma: Stress [Pa] ; n: Exponent ['1']
+
+=== eq.materials.thermal_stress ===
+NAME: Constrained thermal stress
+LATEX: \sigma=E\alpha\Delta T
+ASSUMPTIONS: - Fully constrained uniaxial bar
+SYMBOLS: \sigma: Stress [Pa] ; E: Modulus [Pa] ; \alpha: Expansion coeff [1/K] ; \Delta T: Temperature change [K]
+
+=== eq.materials.paris_law ===
+NAME: Paris fatigue crack law
+LATEX: \frac{da}{dN}=C(\Delta K)^{m}
+ASSUMPTIONS: - Paris regime
+SYMBOLS: a: Crack length [m] ; N: Cycles ['1'] ; \Delta K: SIF range [Pa*m^{1/2}] ; C: Coeff ['1'] ; m: Exponent ['1']

@@ -3,7 +3,8 @@ id: verification-validation
 title: Verification and validation
 domain: Systems
 status: outline
-blurb: Verification checks conformance to requirements; validation checks fitness for intended use.
+blurb: Verification checks conformance to requirements; validation checks fitness
+  for intended use.
 tags:
 - vv
 - testing
@@ -15,6 +16,14 @@ requires:
 - testing-numerical-code
 citations:
 - cite.requirements-nasa
+equations:
+- eq.comp.residual_norm
+- eq.systems.vv_pass_rate
+- eq.systems.requirement_trace
+- eq.systems.test_escape_rate
+- eq.systems.mttr_def
+- eq.systems.coverage_matrix
+- eq.systems.defect_density
 ---
 
 # Verification and validation: two different questions

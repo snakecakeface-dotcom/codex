@@ -1,0 +1,9 @@
+id: concept.heat.fins
+name: Extended-surface fins
+domain: Chemical
+blurb: Fin efficiency compares real conduction–convection fins to an isothermal ideal.
+related_equations:
+- eq.heat.fin_efficiency_idea
+related_topics:
+- thermal-resistance
+- convection-intro

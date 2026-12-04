@@ -20,6 +20,13 @@ sources:
 - title: OpenStax — Elementary Algebra
   url: https://openstax.org/details/books/elementary-algebra-2e
   note: CC textbook
+equations:
+- eq.math.pythagorean
+- eq.math.quadratic_formula
+- eq.math.mean_variance
+- eq.math.quadratic_mean_root
+- eq.math.binomial_theorem
+- eq.math.geometric_series
 ---
 
 # Algebra essentials

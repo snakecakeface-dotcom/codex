@@ -1,0 +1,34 @@
+id: eq.materials.rule_mixtures_density
+name: Composite density ROM
+domain: Materials
+blurb: Volume-weighted composite density.
+latex: \rho_c=\rho_f V_f+\rho_m(1-V_f)
+symbols:
+- symbol: \rho_c
+  meaning: Composite density
+  si_unit: kg/m^3
+- symbol: \rho_f
+  meaning: Fiber density
+  si_unit: kg/m^3
+- symbol: \rho_m
+  meaning: Matrix density
+  si_unit: kg/m^3
+- symbol: V_f
+  meaning: Fiber fraction
+  si_unit: '1'
+assumptions:
+- Void-free two-phase composite
+methodologies:
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-rule-mixtures
+related_topics:
+- materials-selection-intro
+- biomaterials-device-materials
+- materials-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

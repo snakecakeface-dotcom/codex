@@ -1,0 +1,35 @@
+id: eq.chem.cstr_design
+name: CSTR design equation
+domain: Chemical
+blurb: Isothermal CSTR volume for conversion X.
+latex: V=\frac{F_{A0}X}{-r_A}
+symbols:
+- symbol: V
+  meaning: Reactor volume
+  si_unit: m^3
+- symbol: F_{A0}
+  meaning: Inlet molar flow A
+  si_unit: mol/s
+- symbol: X
+  meaning: Conversion
+  si_unit: '1'
+- symbol: r_A
+  meaning: Rate of A
+  si_unit: mol/(m^3*s)
+assumptions:
+- Steady single reaction
+- Perfect mixing
+methodologies:
+- conservation-laws
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-cstr
+related_topics:
+- reactors-intro
+- energy-balances-process
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

@@ -1,0 +1,32 @@
+id: eq.elec.current_density
+name: Current density
+domain: Electrical
+blurb: Current per unit cross-sectional area.
+latex: J=\frac{I}{A}
+symbols:
+- symbol: J
+  meaning: Current density
+  si_unit: A/m^2
+- symbol: I
+  meaning: Current
+  si_unit: A
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+assumptions:
+- Uniform current over A
+methodologies:
+- continuum-fields
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-current-density
+related_topics:
+- charge-current-voltage
+- electromagnetics-intro
+- ohms-law
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

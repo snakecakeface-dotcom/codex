@@ -1,0 +1,32 @@
+id: eq.automotive.tractive_force
+name: Tractive force at wheels
+domain: Automotive
+blurb: Wheel torque divided by effective rolling radius.
+latex: F_t=\frac{T_w}{r_w}
+symbols:
+- symbol: F_t
+  meaning: Tractive force
+  si_unit: N
+- symbol: T_w
+  meaning: Wheel torque
+  si_unit: N*m
+- symbol: r_w
+  meaning: Rolling radius
+  si_unit: m
+assumptions:
+- No slip idealization for this definition
+methodologies:
+- lumped-dynamics
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-tractive-force
+related_topics:
+- vehicle-dynamics-chassis
+- automotive-powertrain-systems
+- automotive-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

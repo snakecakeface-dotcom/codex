@@ -1,0 +1,29 @@
+id: eq.math.svd_rank
+name: Numerical rank via SVD
+domain: Mathematics
+blurb: Count singular values above a tolerance.
+latex: \mathrm{rank}(A)=\#\{\sigma_i>\varepsilon\}
+symbols:
+- symbol: \sigma_i
+  meaning: Singular value
+  si_unit: '1'
+- symbol: \varepsilon
+  meaning: Tolerance
+  si_unit: '1'
+assumptions:
+- Chosen numerical tolerance
+methodologies:
+- linear-algebra-methods
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-svd
+related_topics:
+- linear-algebra
+- eigenvalues-eigenvectors
+- fea-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

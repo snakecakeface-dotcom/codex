@@ -3,7 +3,8 @@ id: data-center-district-heating
 title: Data-center heat for district heating
 domain: Data Centers
 status: outline
-blurb: Assess direct exchange or heat-pump delivery of data-center heat to a district network, including network fit, seasonality, contracts, and reliability.
+blurb: Assess direct exchange or heat-pump delivery of data-center heat to a district
+  network, including network fit, seasonality, contracts, and reliability.
 tags:
 - data-centers
 - district-heating
@@ -26,6 +27,11 @@ citations:
 - cite.datacenter.doe-design-guide
 - cite.datacenter.doe-heatpump-guide
 - cite.datacenter.heatreuse-doe-district-energy
+equations:
+- eq.datacenter.heat_recovery_fraction
+- eq.datacenter.exergy_heat
+- eq.datacenter.cop_heat_pump
+- eq.datacenter.whue
 ---
 
 # Data-center heat for district heating
@@ -34,7 +40,7 @@ District heating can aggregate buildings with space-heating or hot-water loads t
 
 ## Direct exchange or heat-pump upgrade
 
-Compare source outlet temperatures and flows with network supply and return temperatures across the year. Direct heat exchange is feasible only when the source can deliver the required network-side temperature after exchanger approach and distribution losses; in some networks it may preheat return water while another plant supplies the final temperature rise. A heat pump can raise source heat to a higher network supply level, but its electrical input, operating envelope, refrigerant and equipment constraints, and part-load behavior affect delivered heat and net system value. See [heat exchangers and LMTD](topic.html?id=heat-exchangers-lmtd), [effectiveness–NTU](topic.html?id=effectiveness-ntu), and [industrial heat pumps](topic.html?id=industrial-heat-pumps-steam-fuel-savings). Neither path should be selected from a single nominal temperature or nameplate duty.
+Compare source outlet temperatures and flows with network supply and return temperatures across the year. Direct heat exchange is feasible only when the source can deliver the required network-side temperature after exchanger approach and distribution losses; in some networks it may preheat return water while another plant supplies the final temperature rise. A heat pump can raise source heat to a higher network supply level, but its electrical input, operating envelope, refrigerant and equipment constraints, and part-load behavior affect delivered heat and net system value. See [heat exchangers and LMTD](topic.html?id=heat-exchangers-lmtd), [effectiveness–NTU](topic.html?id=effectiveness-ntu), and [direct heat versus heat pumps](topic.html?id=data-center-waste-heat-power-generation). Neither path should be selected from a single nominal temperature or nameplate duty.
 
 ## Network fit and temporal match
 

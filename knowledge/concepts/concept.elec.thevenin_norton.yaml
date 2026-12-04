@@ -1,0 +1,10 @@
+id: concept.elec.thevenin_norton
+name: Thévenin–Norton equivalents
+domain: Electrical
+blurb: Linear port reduction to VTh/RTh or IN/RN.
+related_equations:
+- eq.elec.thevenin_voltage
+- eq.elec.norton_current
+related_topics:
+- ohms-law
+- kirchhoff-laws

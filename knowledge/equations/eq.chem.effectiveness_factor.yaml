@@ -1,0 +1,30 @@
+id: eq.chem.effectiveness_factor
+name: Catalyst effectiveness factor
+domain: Chemical
+blurb: Observed rate over intrinsic surface rate.
+latex: \eta=\frac{r_{\mathrm{obs}}}{r_{\mathrm{surface}}}
+symbols:
+- symbol: \eta
+  meaning: Effectiveness
+  si_unit: '1'
+- symbol: r_{\mathrm{obs}}
+  meaning: Observed rate
+  si_unit: mol/(m^3*s)
+- symbol: r_{\mathrm{surface}}
+  meaning: Surface rate
+  si_unit: mol/(m^3*s)
+assumptions:
+- Defined particle averaging
+methodologies:
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-thiele
+related_topics:
+- reactors-intro
+- chemical-kinetics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

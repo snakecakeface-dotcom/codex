@@ -18,6 +18,12 @@ equations:
 - eq.fluids.continuity
 - eq.thermo.ideal_gas
 - eq.fluids.mach_number
+- eq.fluids.mach_number_def
+- eq.thermo.speed_of_sound_ideal
+- eq.fluids.isothermal_compressibility_factor
+- eq.fluids.euler_eq_along
+- eq.fluids.mach_angle
+- eq.thermo.isentropic_relation
 citations:
 - cite.mechchem-nasa-mass-flow
 ---

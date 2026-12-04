@@ -1,0 +1,31 @@
+id: eq.reliability.exponential_reliability
+name: Constant-hazard reliability
+domain: Reliability
+blurb: Reliability under constant failure rate λ.
+latex: R(t)=e^{-\lambda t}
+symbols:
+- symbol: R
+  meaning: Reliability
+  si_unit: '1'
+- symbol: \lambda
+  meaning: Failure rate
+  si_unit: 1/s
+- symbol: t
+  meaning: Time
+  si_unit: s
+assumptions:
+- Constant hazard
+- Non-repairable item for R(t)
+methodologies:
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-mtbf
+related_topics:
+- failure-distributions
+- reliability-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

@@ -1,0 +1,35 @@
+id: eq.thermo.enthalpy_def
+name: Enthalpy definition
+domain: Mechanical
+blurb: Internal energy plus pressure–volume product.
+latex: H=U+pV
+symbols:
+- symbol: H
+  meaning: Enthalpy
+  si_unit: J
+- symbol: U
+  meaning: Internal energy
+  si_unit: J
+- symbol: p
+  meaning: Pressure
+  si_unit: Pa
+- symbol: V
+  meaning: Volume
+  si_unit: m^3
+assumptions:
+- Equilibrium state property
+methodologies:
+- property-models
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-enthalpy
+related_topics:
+- steam-tables
+- energy-balances-process
+- ideal-gas
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

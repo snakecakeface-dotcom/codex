@@ -1,0 +1,34 @@
+id: eq.robotics.dh_a_alpha
+name: DH link length/twist
+domain: Robotics
+blurb: Classic DH parameter roles for link and joint variables.
+latex: a_i,\ \alpha_i\ \text{fixed};\ d_i,\ \theta_i\ \text{joint}
+symbols:
+- symbol: a_i
+  meaning: Link length
+  si_unit: m
+- symbol: \alpha_i
+  meaning: Link twist
+  si_unit: rad
+- symbol: d_i
+  meaning: Link offset
+  si_unit: m
+- symbol: \theta_i
+  meaning: Joint angle
+  si_unit: rad
+assumptions:
+- Standard DH assignment
+methodologies:
+- systems-engineering
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-dh
+related_topics:
+- robot-kinematics
+- robotics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

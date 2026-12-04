@@ -1,0 +1,10 @@
+id: concept.datacenter.pue_boundary
+name: PUE metering boundary
+domain: Data Centers
+blurb: PUE is only meaningful with a declared facility vs IT power boundary.
+related_equations:
+- eq.datacenter.pue
+- eq.datacenter.cooling_degree
+related_topics:
+- data-center-thermal-loads-and-metrics
+- data-center-cooling-design

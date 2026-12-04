@@ -1,0 +1,31 @@
+id: eq.coding.floating_ulp
+name: Unit in the last place idea
+domain: Coding
+blurb: Spacing of floating values around x with exponent e and precision p.
+latex: \mathrm{ulp}(x)=2^{e-p+1}
+symbols:
+- symbol: e
+  meaning: Exponent
+  si_unit: '1'
+- symbol: p
+  meaning: Precision bits
+  si_unit: '1'
+- symbol: x
+  meaning: Floating value
+  si_unit: '1'
+assumptions:
+- Binary floating format
+methodologies:
+- numerical-approximation
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-ulp
+related_topics:
+- testing-numerical-code
+- numpy-arrays
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

@@ -1,0 +1,28 @@
+id: eq.controls.complementary_sensitivity
+name: Complementary sensitivity
+domain: Controls
+blurb: Complementary sensitivity; T+S=1 for unity feedback.
+latex: T=\frac{L}{1+L}
+symbols:
+- symbol: T
+  meaning: Complementary sensitivity
+  si_unit: '1'
+- symbol: L
+  meaning: Loop gain
+  si_unit: '1'
+assumptions:
+- Unity-feedback SISO
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-sensitivity-control
+related_topics:
+- stability-margins
+- transfer-functions
+- control-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

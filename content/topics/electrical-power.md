@@ -3,7 +3,8 @@ id: electrical-power
 title: Electrical power and energy
 domain: Electrical
 status: outline
-blurb: Interpret instantaneous and average electrical power, sign, and energy transfer in circuits.
+blurb: Interpret instantaneous and average electrical power, sign, and energy transfer
+  in circuits.
 tags:
 - power
 methodologies:
@@ -14,6 +15,15 @@ requires:
 equations:
 - eq.elec.electrical_power
 - eq.elec.ohms_law
+- eq.math.rms
+- eq.energy.electrical_energy
+- eq.elec.three_phase_power
+- eq.elec.power_factor
+- eq.elec.transformer_ratio
+- eq.elec.rms_sine
+- eq.elec.power_triangle
+- eq.elec.joule_heating
+- eq.elec.power_factor_correction
 citations:
 - cite.electrical-aac-power
 - cite.electrical-aac-ohms-law

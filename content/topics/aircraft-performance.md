@@ -3,7 +3,8 @@ id: aircraft-performance
 title: Aircraft performance
 domain: Aerospace
 status: outline
-blurb: Estimating aircraft climb, range, endurance, and takeoff or landing capability from forces and energy.
+blurb: Estimating aircraft climb, range, endurance, and takeoff or landing capability
+  from forces and energy.
 tags:
 - aircraft
 - performance
@@ -21,6 +22,15 @@ equations:
 - eq.aerospace.drag_force
 - eq.aerospace.rocket_thrust
 - eq.mech.newtons_second
+- eq.aerospace.thrust_required
+- eq.aerospace.endurance_prop
+- eq.aerospace.aspect_ratio
+- eq.aerospace.induced_drag
+- eq.aerospace.ceiling_service
+- eq.aerospace.reynolds_aero
+- eq.aerospace.oswald_efficiency
+- eq.aerospace.prop_efficiency
+- eq.aerospace.glide_speed_min_sink
 citations:
 - cite.aerospace-faa-pilot-handbook
 - cite.aerospace-nasa-four-forces

@@ -1,0 +1,37 @@
+id: eq.automotive.rolling_resistance
+name: Rolling resistance
+domain: Automotive
+blurb: Approximate rolling resistance on a grade.
+latex: F_r=C_r mg\cos\theta
+symbols:
+- symbol: F_r
+  meaning: Rolling resistance
+  si_unit: N
+- symbol: C_r
+  meaning: Rolling coeff
+  si_unit: '1'
+- symbol: m
+  meaning: Mass
+  si_unit: kg
+- symbol: g
+  meaning: Gravity
+  si_unit: m/s^2
+- symbol: \theta
+  meaning: Grade angle
+  si_unit: rad
+assumptions:
+- Constant C_r
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-rolling-resistance
+related_topics:
+- vehicle-dynamics-chassis
+- vehicle-operation-maintenance
+- automotive-powertrain-systems
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

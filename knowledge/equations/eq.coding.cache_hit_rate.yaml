@@ -1,0 +1,25 @@
+id: eq.coding.cache_hit_rate
+name: Cache hit rate
+domain: Coding
+blurb: Hits over total lookups.
+latex: h=\frac{N_{\mathrm{hit}}}{N_{\mathrm{hit}}+N_{\mathrm{miss}}}
+symbols:
+- symbol: h
+  meaning: Hit rate
+  si_unit: '1'
+assumptions:
+- Defined cache policy window
+methodologies:
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-cache
+related_topics:
+- python-functions-modules
+- numpy-arrays
+- calling-engineering-harness
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

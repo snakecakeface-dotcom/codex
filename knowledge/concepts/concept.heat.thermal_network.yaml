@@ -1,0 +1,10 @@
+id: concept.heat.thermal_network
+name: Thermal resistance network
+domain: Chemical
+blurb: Conduction and convection resistances combine like electrical networks.
+related_equations:
+- eq.heat.conduction_resistance
+- eq.heat.convection_resistance
+related_topics:
+- thermal-resistance
+- fourier-conduction

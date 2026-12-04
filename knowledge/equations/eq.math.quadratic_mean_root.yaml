@@ -1,0 +1,33 @@
+id: eq.math.quadratic_mean_root
+name: Discriminant
+domain: Mathematics
+blurb: Discriminant of ax²+bx+c.
+latex: \Delta=b^{2}-4ac
+symbols:
+- symbol: \Delta
+  meaning: Discriminant
+  si_unit: '1'
+- symbol: a
+  meaning: Quad coeff
+  si_unit: '1'
+- symbol: b
+  meaning: Linear
+  si_unit: '1'
+- symbol: c
+  meaning: Const
+  si_unit: '1'
+assumptions:
+- Real coefficients
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-quadratic
+related_topics:
+- algebra-essentials
+- complex-numbers
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

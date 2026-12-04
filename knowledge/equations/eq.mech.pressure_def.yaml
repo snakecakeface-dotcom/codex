@@ -1,0 +1,31 @@
+id: eq.mech.pressure_def
+name: Pressure
+domain: Mechanical
+blurb: Normal force per unit area.
+latex: p=\frac{F}{A}
+symbols:
+- symbol: p
+  meaning: Pressure
+  si_unit: Pa
+- symbol: F
+  meaning: Normal force
+  si_unit: N
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+assumptions:
+- Uniform pressure over A
+methodologies:
+- conservation-laws
+- continuum-fields
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- continuum-and-properties
+- hydrostatics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

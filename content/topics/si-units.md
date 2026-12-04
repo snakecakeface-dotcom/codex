@@ -3,7 +3,8 @@ id: si-units
 title: SI units and dimensions
 domain: Mathematics
 status: outline
-blurb: Use the International System of Units consistently and reason about physical dimensions.
+blurb: Use the International System of Units consistently and reason about physical
+  dimensions.
 tags:
 - units
 - dimensions
@@ -13,6 +14,12 @@ methodologies:
 requires: []
 citations:
 - cite.topic-si-units-nist
+equations:
+- eq.math.buckingham_pi
+- eq.math.si_coherent
+- eq.mech.density_def
+- eq.mech.pressure_def
+- eq.coding.pint_dimensionality
 ---
 
 # SI units and dimensions

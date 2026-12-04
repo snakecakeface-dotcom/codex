@@ -1,0 +1,31 @@
+id: eq.energy.heat_rate
+name: Heat rate
+domain: Energy
+blurb: Thermal input per unit net electrical output.
+latex: \mathrm{HR}=\frac{\dot{Q}_{\mathrm{in}}}{P_{\mathrm{net}}}
+symbols:
+- symbol: HR
+  meaning: Heat rate
+  si_unit: J/J
+- symbol: \dot{Q}_{\mathrm{in}}
+  meaning: Heat input rate
+  si_unit: W
+- symbol: P_{\mathrm{net}}
+  meaning: Net power
+  si_unit: W
+assumptions:
+- Steady reporting period
+methodologies:
+- thermodynamic-cycles
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-heat-rate
+related_topics:
+- energy-systems-overview
+- power-grid-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

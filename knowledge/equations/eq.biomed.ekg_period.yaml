@@ -1,0 +1,28 @@
+id: eq.biomed.ekg_period
+name: Heart period from rate
+domain: Biomedical
+blurb: Mean cardiac period from beats per minute.
+latex: T=\frac{60}{\mathrm{BPM}}
+symbols:
+- symbol: T
+  meaning: Period
+  si_unit: s
+- symbol: BPM
+  meaning: Beats per minute
+  si_unit: 1/min
+assumptions:
+- Steady mean rate
+methodologies:
+- lumped-dynamics
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-heart-rate
+related_topics:
+- biomedical-instrumentation
+- physiological-fluid-mechanics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

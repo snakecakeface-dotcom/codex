@@ -1,0 +1,35 @@
+id: eq.aerospace.static_margin
+name: Static margin
+domain: Aerospace
+blurb: Nondimensional distance between neutral point and CG.
+latex: K_n=\frac{x_{\mathrm{np}}-x_{\mathrm{cg}}}{\bar{c}}
+symbols:
+- symbol: K_n
+  meaning: Static margin
+  si_unit: '1'
+- symbol: x_{\mathrm{np}}
+  meaning: Neutral point
+  si_unit: m
+- symbol: x_{\mathrm{cg}}
+  meaning: CG location
+  si_unit: m
+- symbol: \bar{c}
+  meaning: MAC
+  si_unit: m
+assumptions:
+- Linear aerodynamic derivatives
+methodologies:
+- feedback-control
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-static-margin
+related_topics:
+- aircraft-stability-control
+- flight-mechanics-intro
+- aerospace-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

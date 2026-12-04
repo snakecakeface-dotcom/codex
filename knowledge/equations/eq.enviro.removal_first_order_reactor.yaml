@@ -1,0 +1,36 @@
+id: eq.enviro.removal_first_order_reactor
+name: CSTR first-order outlet
+domain: Environmental
+blurb: Steady CSTR outlet for first-order decay.
+latex: C=\frac{C_0}{1+k\tau}
+symbols:
+- symbol: C
+  meaning: Outlet conc
+  si_unit: kg/m^3
+- symbol: C_0
+  meaning: Inlet conc
+  si_unit: kg/m^3
+- symbol: k
+  meaning: Rate
+  si_unit: 1/s
+- symbol: \tau
+  meaning: HRT
+  si_unit: s
+assumptions:
+- Perfect mixing
+- First-order kinetics
+methodologies:
+- conservation-laws
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-cstr
+related_topics:
+- water-treatment-intro
+- reactors-intro
+- environmental-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

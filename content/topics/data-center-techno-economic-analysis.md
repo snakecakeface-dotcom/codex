@@ -3,7 +3,8 @@ id: data-center-techno-economic-analysis
 title: Data-center techno-economic analysis
 domain: Data Centers
 status: outline
-blurb: Compare data-center infrastructure pathways on a consistent lifecycle, service, and uncertainty basis.
+blurb: Compare data-center infrastructure pathways on a consistent lifecycle, service,
+  and uncertainty basis.
 tags:
 - data-centers
 - techno-economic-analysis
@@ -24,6 +25,11 @@ requires:
 citations:
 - cite.datacenter.nist-lcc
 - cite.datacenter.doe-design-guide
+equations:
+- eq.systems.npv_sum
+- eq.datacenter.pue
+- eq.energy.levelized_storage_cost
+- eq.systems.estimate_at_completion
 ---
 
 # Data-center techno-economic analysis

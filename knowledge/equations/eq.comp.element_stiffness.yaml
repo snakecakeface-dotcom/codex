@@ -1,0 +1,32 @@
+id: eq.comp.element_stiffness
+name: Linear spring FEA analogy
+domain: Computational
+blurb: Element force–displacement relation in discrete structural FEA.
+latex: \{f\}=[k]\{u\}
+symbols:
+- symbol: f
+  meaning: Nodal forces
+  si_unit: N
+- symbol: k
+  meaning: Stiffness matrix
+  si_unit: N/m
+- symbol: u
+  meaning: Nodal displacements
+  si_unit: m
+assumptions:
+- Linear elastic element
+methodologies:
+- numerical-approximation
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-fea
+related_topics:
+- fea-intro
+- computational-engineering-overview
+- strength-of-materials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

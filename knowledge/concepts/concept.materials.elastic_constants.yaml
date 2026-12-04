@@ -1,0 +1,11 @@
+id: concept.materials.elastic_constants
+name: Elastic constants
+domain: Materials
+blurb: E, ν, G relate stress and strain for isotropic linear solids.
+related_equations:
+- eq.materials.young_modulus
+- eq.materials.poisson_ratio
+- eq.materials.shear_modulus
+related_topics:
+- stress-strain-curves
+- materials-selection-intro

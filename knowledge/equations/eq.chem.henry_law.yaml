@@ -1,0 +1,32 @@
+id: eq.chem.henry_law
+name: Henry's law
+domain: Chemical
+blurb: Partial pressure proportional to liquid mole fraction (dilute).
+latex: p_i=H x_i
+symbols:
+- symbol: p_i
+  meaning: Partial pressure
+  si_unit: Pa
+- symbol: H
+  meaning: Henry constant
+  si_unit: Pa
+- symbol: x_i
+  meaning: Liquid mole fraction
+  si_unit: '1'
+assumptions:
+- Dilute ideal solution form
+methodologies:
+- property-models
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-henry
+related_topics:
+- distillation-intro
+- water-treatment-intro
+- petrochemical-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

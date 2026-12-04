@@ -1,0 +1,25 @@
+id: eq.energy.betz_limit
+name: Betz wind limit
+domain: Energy
+blurb: Ideal maximum power coefficient for a wind actuator disk.
+latex: C_{P,\max}=\frac{16}{27}
+symbols:
+- symbol: C_{P,\max}
+  meaning: Max power coefficient
+  si_unit: '1'
+assumptions:
+- Inviscid actuator-disk idealization
+methodologies:
+- thermodynamic-cycles
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-betz
+related_topics:
+- renewables-storage-intro
+- energy-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

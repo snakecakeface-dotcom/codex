@@ -1,0 +1,32 @@
+id: eq.elec.norton_current
+name: Norton equivalent current
+domain: Electrical
+blurb: Norton current from Thévenin pair.
+latex: I_N=\frac{V_{Th}}{R_{Th}}
+symbols:
+- symbol: I_N
+  meaning: Norton current
+  si_unit: A
+- symbol: V_{Th}
+  meaning: Thévenin voltage
+  si_unit: V
+- symbol: R_{Th}
+  meaning: Thévenin resistance
+  si_unit: ohm
+assumptions:
+- Linear network at the port
+methodologies:
+- circuit-analysis
+- network-analogy
+harness_tools: []
+citations:
+- cite.wikipedia-norton
+related_topics:
+- ohms-law
+- kirchhoff-laws
+- series-parallel-resistors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

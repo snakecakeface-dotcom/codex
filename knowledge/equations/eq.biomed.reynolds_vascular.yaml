@@ -1,0 +1,38 @@
+id: eq.biomed.reynolds_vascular
+name: Vascular Reynolds number
+domain: Biomedical
+blurb: Inertia/viscous ratio in a vessel of diameter D.
+latex: \mathrm{Re}=\frac{\rho V D}{\mu}
+symbols:
+- symbol: \mathrm{Re}
+  meaning: Reynolds number
+  si_unit: '1'
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+- symbol: D
+  meaning: Diameter
+  si_unit: m
+- symbol: \mu
+  meaning: Viscosity
+  si_unit: Pa*s
+assumptions:
+- Newtonian blood idealization for Re estimate
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-reynolds
+related_topics:
+- physiological-fluid-mechanics
+- biomechanics
+- reynolds-number
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

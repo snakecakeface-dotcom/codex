@@ -1,0 +1,30 @@
+id: eq.math.gaussian_pdf
+name: Normal (Gaussian) PDF
+domain: Mathematics
+blurb: Continuous normal density.
+latex: f(x)=\frac{1}{\sigma\sqrt{2\pi}}\exp\!\left(-\frac{(x-\mu)^{2}}{2\sigma^{2}}\right)
+symbols:
+- symbol: \mu
+  meaning: Mean
+  si_unit: '1'
+- symbol: \sigma
+  meaning: Standard deviation
+  si_unit: '1'
+- symbol: x
+  meaning: Variate
+  si_unit: '1'
+assumptions:
+- \sigma>0
+methodologies:
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- probability-statistics
+- failure-distributions
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

@@ -1,0 +1,31 @@
+id: eq.comp.residual_norm
+name: Iterative residual norm
+domain: Computational
+blurb: Linear residual used to monitor iterative solvers.
+latex: r_{k}=\lVert \mathbf{b}-A\mathbf{x}_{k}\rVert
+symbols:
+- symbol: A
+  meaning: System matrix
+  si_unit: '1'
+- symbol: \mathbf{x}_{k}
+  meaning: Iterate
+  si_unit: '1'
+- symbol: \mathbf{b}
+  meaning: RHS
+  si_unit: '1'
+assumptions:
+- Linear system Ax=b
+methodologies:
+- numerical-approximation
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-cfl
+related_topics:
+- fea-intro
+- numerical-methods
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

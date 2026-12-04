@@ -1,0 +1,10 @@
+id: concept.materials.yield_safety
+name: Yield and safety factors
+domain: Materials
+blurb: von Mises equivalent stress compared against allowable stress via n.
+related_equations:
+- eq.materials.von_mises
+- eq.materials.safety_factor
+related_topics:
+- materials-selection-intro
+- strength-of-materials

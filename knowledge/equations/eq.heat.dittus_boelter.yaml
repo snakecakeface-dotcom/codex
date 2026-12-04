@@ -1,0 +1,26 @@
+id: eq.heat.dittus_boelter
+name: Dittus–Boelter Nusselt correlation
+domain: Chemical
+blurb: Turbulent pipe Nu correlation (n=0.4 heating / 0.3 cooling typical).
+latex: \mathrm{Nu}_D=0.023\,\mathrm{Re}_D^{4/5}\,\mathrm{Pr}^{n}
+symbols:
+- symbol: n
+  meaning: Pr exponent
+  si_unit: '1'
+assumptions:
+- Fully developed turbulent pipe flow
+- Property limits of the correlation
+methodologies:
+- dimensionless-correlations
+harness_tools:
+- dittus_boelter_nusselt
+citations:
+- cite.wikipedia-dittus
+related_topics:
+- nusselt-correlations
+- darcy-weisbach
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

@@ -1,0 +1,25 @@
+id: eq.math.trig_identity_pythag
+name: Pythagorean trig identity
+domain: Mathematics
+blurb: Fundamental circle identity.
+latex: \sin^{2}\theta+\cos^{2}\theta=1
+symbols:
+- symbol: \theta
+  meaning: Angle
+  si_unit: rad
+assumptions:
+- Real θ
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-trig-identity
+related_topics:
+- trigonometry
+- complex-numbers
+- ac-phasors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

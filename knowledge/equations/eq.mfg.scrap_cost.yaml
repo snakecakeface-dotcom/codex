@@ -1,0 +1,32 @@
+id: eq.mfg.scrap_cost
+name: Scrap cost
+domain: Manufacturing
+blurb: Scrap cost from unit cost and scrapped count.
+latex: C_s=c_u N_s
+symbols:
+- symbol: C_s
+  meaning: Scrap cost
+  si_unit: '1'
+- symbol: c_u
+  meaning: Unit cost
+  si_unit: '1'
+- symbol: N_s
+  meaning: Scrapped units
+  si_unit: '1'
+assumptions:
+- Constant unit cost
+methodologies:
+- manufacturing-process
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-oee
+related_topics:
+- manufacturing-overview
+- process-capability
+- automotive-manufacturing-quality
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

@@ -1,0 +1,10 @@
+id: concept.controls.state_space_lyapunov
+name: State-space stability tools
+domain: Controls
+blurb: Linear state-space models and Lyapunov candidates support MIMO stability arguments.
+related_equations:
+- eq.controls.state_space
+- eq.controls.lyapunov_idea
+related_topics:
+- control-systems-overview
+- stability-margins

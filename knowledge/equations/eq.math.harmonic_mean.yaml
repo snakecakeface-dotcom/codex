@@ -1,0 +1,30 @@
+id: eq.math.harmonic_mean
+name: Harmonic mean
+domain: Mathematics
+blurb: Harmonic mean of positive numbers.
+latex: H=\frac{n}{\sum_i 1/x_i}
+symbols:
+- symbol: H
+  meaning: Harmonic mean
+  si_unit: '1'
+- symbol: n
+  meaning: Count
+  si_unit: '1'
+- symbol: x_i
+  meaning: Value
+  si_unit: '1'
+assumptions:
+- Positive x_i
+methodologies:
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-harmonic-mean
+related_topics:
+- probability-statistics
+- algebra-essentials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

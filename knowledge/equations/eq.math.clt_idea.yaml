@@ -1,0 +1,30 @@
+id: eq.math.clt_idea
+name: CLT mean std-error
+domain: Mathematics
+blurb: Standard error of the sample mean.
+latex: \sigma_{\bar{x}}=\frac{\sigma}{\sqrt{n}}
+symbols:
+- symbol: \sigma_{\bar{x}}
+  meaning: Std error
+  si_unit: '1'
+- symbol: \sigma
+  meaning: Population std-dev
+  si_unit: '1'
+- symbol: n
+  meaning: Sample size
+  si_unit: '1'
+assumptions:
+- IID samples with finite variance
+methodologies:
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-clt
+related_topics:
+- probability-statistics
+- process-capability
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

@@ -1,0 +1,28 @@
+id: eq.coding.test_suite_duration
+name: Test suite duration
+domain: Coding
+blurb: Suite wall time as sum of test durations (serial).
+latex: T=\sum_i t_i
+symbols:
+- symbol: T
+  meaning: Total time
+  si_unit: s
+- symbol: t_i
+  meaning: Test i time
+  si_unit: s
+assumptions:
+- Serial execution
+methodologies:
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-unit-test
+related_topics:
+- testing-numerical-code
+- git-basics
+- jupyter-notebooks
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

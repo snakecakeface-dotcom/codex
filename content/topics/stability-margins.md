@@ -17,6 +17,21 @@ requires:
 equations:
 - eq.controls.gain_margin
 - eq.controls.open_loop_l
+- eq.controls.phase_margin
+- eq.controls.settling_time_2pct
+- eq.controls.sensitivity_fn
+- eq.controls.bandwidth_approx
+- eq.controls.complementary_sensitivity
+- eq.elec.decibel_power
+- eq.controls.lyapunov_idea
+- eq.controls.root_locus_angle
+- eq.controls.gain_margin_db
+- eq.controls.nyquist_encirclements
+- eq.controls.rise_time_approx
+- eq.controls.sensitivity_peak
+- eq.controls.lead_compensator
+- eq.controls.lag_compensator
+- eq.controls.bandwidth_crossover
 concepts:
 - concept.feedback_loop
 citations:

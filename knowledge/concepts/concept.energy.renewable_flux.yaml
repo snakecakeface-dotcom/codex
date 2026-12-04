@@ -1,0 +1,10 @@
+id: concept.energy.renewable_flux
+name: Renewable power flux models
+domain: Energy
+blurb: PV and wind convert irradiance or kinetic flux into electrical power estimates.
+related_equations:
+- eq.energy.pv_power
+- eq.energy.wind_power
+- eq.energy.betz_limit
+related_topics:
+- renewables-storage-intro

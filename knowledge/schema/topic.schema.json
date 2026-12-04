@@ -30,7 +30,10 @@
         "Computational",
         "Aerospace",
         "Materials",
-        "Systems"
+        "Systems",
+        "Biomedical",
+        "Automotive",
+        "Data Centers"
       ]
     },
     "status": { "type": "string", "enum": ["stub", "outline", "draft", "stable"] },

@@ -1,0 +1,31 @@
+id: eq.auto.cornering_stiffness
+name: Cornering force linear tire
+domain: Automotive
+blurb: Lateral force proportional to slip angle in the linear tire regime.
+latex: F_y=-C_{\alpha}\alpha
+symbols:
+- symbol: F_y
+  meaning: Lateral force
+  si_unit: N
+- symbol: C_{\alpha}
+  meaning: Cornering stiffness
+  si_unit: N/rad
+- symbol: \alpha
+  meaning: Slip angle
+  si_unit: rad
+assumptions:
+- Small slip angle
+- Linear tire
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-cornering
+related_topics:
+- vehicle-dynamics-chassis
+- automotive-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

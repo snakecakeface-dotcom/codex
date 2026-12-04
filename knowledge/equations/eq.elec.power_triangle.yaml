@@ -1,0 +1,31 @@
+id: eq.elec.power_triangle
+name: Apparent power
+domain: Electrical
+blurb: Apparent power from real and reactive power.
+latex: S=\sqrt{P^{2}+Q^{2}}
+symbols:
+- symbol: S
+  meaning: Apparent power
+  si_unit: V*A
+- symbol: P
+  meaning: Real power
+  si_unit: W
+- symbol: Q
+  meaning: Reactive power
+  si_unit: var
+assumptions:
+- Sinusoidal steady state
+methodologies:
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-ac-power
+related_topics:
+- electrical-power
+- power-grid-basics
+- ac-phasors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

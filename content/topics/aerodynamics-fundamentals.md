@@ -3,7 +3,8 @@ id: aerodynamics-fundamentals
 title: Aerodynamics fundamentals
 domain: Aerospace
 status: outline
-blurb: How flow conditions and configuration determine aircraft lift, drag, and aerodynamic limits.
+blurb: How flow conditions and configuration determine aircraft lift, drag, and aerodynamic
+  limits.
 tags:
 - aerodynamics
 - flight
@@ -21,6 +22,13 @@ equations:
 - eq.aerospace.drag_force
 - eq.fluids.reynolds_number_pipe
 - eq.fluids.mach_number
+- eq.aerospace.induced_drag
+- eq.aerospace.aspect_ratio
+- eq.aerospace.thrust_required
+- eq.aerospace.reynolds_aero
+- eq.aerospace.oswald_efficiency
+- eq.fluids.blasius_cf
+- eq.fluids.mach_angle
 citations:
 - cite.aerospace-nasa-four-forces
 - cite.aerospace-nasa-drag-equation

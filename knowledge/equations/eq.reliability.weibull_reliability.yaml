@@ -1,0 +1,29 @@
+id: eq.reliability.weibull_reliability
+name: Weibull reliability
+domain: Reliability
+blurb: Two-parameter Weibull reliability function.
+latex: R(t)=\exp\!\left(-\left(\frac{t}{\eta}\right)^{\beta}\right)
+symbols:
+- symbol: \eta
+  meaning: Scale
+  si_unit: s
+- symbol: \beta
+  meaning: Shape
+  si_unit: '1'
+assumptions:
+- t≥0
+- η>0
+- β>0
+methodologies:
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-weibull
+related_topics:
+- failure-distributions
+- reliability-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

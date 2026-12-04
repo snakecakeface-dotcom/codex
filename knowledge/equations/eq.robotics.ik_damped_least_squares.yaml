@@ -1,0 +1,34 @@
+id: eq.robotics.ik_damped_least_squares
+name: Damped least-squares IK
+domain: Robotics
+blurb: Damped Jacobian inverse for stable IK near singularities.
+latex: \dot{q}=J^{T}(JJ^{T}+\lambda^{2}I)^{-1}\dot{x}
+symbols:
+- symbol: J
+  meaning: Jacobian
+  si_unit: '1'
+- symbol: \lambda
+  meaning: Damping
+  si_unit: '1'
+- symbol: q
+  meaning: Joints
+  si_unit: '1'
+- symbol: x
+  meaning: Task
+  si_unit: '1'
+assumptions:
+- Local linearization
+methodologies:
+- linear-algebra-methods
+- optimization-simulation
+harness_tools: []
+citations:
+- cite.wikipedia-inverse-kinematics
+related_topics:
+- robot-kinematics
+- motion-planning-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

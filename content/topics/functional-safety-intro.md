@@ -3,7 +3,8 @@ id: functional-safety-intro
 title: Functional safety intro
 domain: Safety
 status: outline
-blurb: Safety-related control functions detect dangerous conditions and act to achieve or maintain a safe state.
+blurb: Safety-related control functions detect dangerous conditions and act to achieve
+  or maintain a safe state.
 tags:
 - sil
 - sis
@@ -15,6 +16,14 @@ requires:
 - control-systems-overview
 citations:
 - cite.functional-safety-iec
+equations:
+- eq.safety.sil_pfd
+- eq.safety.lopa_risk_reduction
+- eq.safety.hazard_rate_event
+- eq.reliability.parallel_reliability
+- eq.safety.sil_risk_graph_idea
+- eq.safety.sil_pfd_target
+- eq.safety.sil_risk_reduction_order
 ---
 
 # Functional safety and safety instrumented functions

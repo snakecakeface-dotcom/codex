@@ -1,0 +1,34 @@
+id: eq.chem.pfr_design
+name: PFR design equation
+domain: Chemical
+blurb: Plug-flow volume integral for conversion X.
+latex: V=F_{A0}\int_{0}^{X}\frac{dX}{-r_A}
+symbols:
+- symbol: V
+  meaning: Reactor volume
+  si_unit: m^3
+- symbol: F_{A0}
+  meaning: Inlet molar flow A
+  si_unit: mol/s
+- symbol: X
+  meaning: Conversion
+  si_unit: '1'
+- symbol: r_A
+  meaning: Rate of A
+  si_unit: mol/(m^3*s)
+assumptions:
+- Steady PFR
+- No axial dispersion
+methodologies:
+- conservation-laws
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-pfr
+related_topics:
+- reactors-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

@@ -1,0 +1,30 @@
+id: eq.materials.true_stress
+name: True stress
+domain: Materials
+blurb: Load divided by instantaneous cross-section area.
+latex: \sigma_t=\frac{F}{A}
+symbols:
+- symbol: \sigma_t
+  meaning: True stress
+  si_unit: Pa
+- symbol: F
+  meaning: Axial force
+  si_unit: N
+- symbol: A
+  meaning: Instantaneous area
+  si_unit: m^2
+assumptions:
+- Uniform stress over the section
+methodologies:
+- constitutive-relations
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-true-stress
+related_topics:
+- stress-strain-curves
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

@@ -1,0 +1,28 @@
+id: eq.nuclear.half_life
+name: Half-life from decay constant
+domain: Nuclear
+blurb: Time for population to fall by half under exponential decay.
+latex: t_{1/2}=\frac{\ln 2}{\lambda}
+symbols:
+- symbol: t_{1/2}
+  meaning: Half-life
+  si_unit: s
+- symbol: \lambda
+  meaning: Decay constant
+  si_unit: 1/s
+assumptions:
+- Single exponential mode
+methodologies:
+- nuclear-methods
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- radioactivity-decay
+- atomic-nucleus
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

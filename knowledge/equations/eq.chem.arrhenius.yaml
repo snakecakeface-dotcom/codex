@@ -1,0 +1,37 @@
+id: eq.chem.arrhenius
+name: Arrhenius rate constant
+domain: Chemical
+blurb: Temperature dependence of a kinetic rate constant.
+latex: k=A e^{-E_a/(RT)}
+symbols:
+- symbol: k
+  meaning: Rate constant
+  si_unit: '1'
+- symbol: A
+  meaning: Pre-exponential
+  si_unit: '1'
+- symbol: E_a
+  meaning: Activation energy
+  si_unit: J/mol
+- symbol: R
+  meaning: Gas constant
+  si_unit: J/(mol*K)
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+assumptions:
+- Elementary single-barrier model
+methodologies:
+- property-models
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-arrhenius
+related_topics:
+- reactors-intro
+- chemical-kinetics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

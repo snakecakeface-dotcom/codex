@@ -1,0 +1,31 @@
+id: eq.datacenter.cooling_tower_approach
+name: Cooling tower approach
+domain: Data Centers
+blurb: Cold-water supply minus ambient wet bulb.
+latex: \Delta T_{\mathrm{app}}=T_{\mathrm{cws}}-T_{\mathrm{wb}}
+symbols:
+- symbol: \Delta T_{\mathrm{app}}
+  meaning: Approach
+  si_unit: K
+- symbol: T_{\mathrm{cws}}
+  meaning: Cold water supply
+  si_unit: K
+- symbol: T_{\mathrm{wb}}
+  meaning: Wet bulb
+  si_unit: K
+assumptions:
+- Defined tower operating point
+methodologies:
+- transport-phenomena
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-cooling-tower
+related_topics:
+- data-center-cooling-design
+- data-center-cooling-heat-reuse
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

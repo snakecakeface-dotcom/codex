@@ -3,7 +3,8 @@ id: data-center-waste-heat-power-generation
 title: Power generation from data-center waste heat
 domain: Data Centers
 status: outline
-blurb: Evaluate whether low-temperature data-center heat can justify a Rankine-family power cycle after thermodynamic limits, parasitics, and competing heat uses.
+blurb: Evaluate whether low-temperature data-center heat can justify a Rankine-family
+  power cycle after thermodynamic limits, parasitics, and competing heat uses.
 tags:
 - data-centers
 - waste-heat
@@ -23,6 +24,11 @@ requires:
 - reliability-overview
 citations:
 - cite.datacenter.doe-design-guide
+equations:
+- eq.datacenter.orc_efficiency
+- eq.energy.carnot
+- eq.datacenter.exergy_heat
+- eq.energy.exergy_heat
 ---
 
 # Power generation from data-center waste heat

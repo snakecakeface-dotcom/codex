@@ -1,0 +1,38 @@
+id: eq.mfg.am_multilaser_productivity
+name: Multi-laser build-rate upper bound
+domain: Manufacturing
+blurb: Idealized effective volumetric rate if N independent lasers each achieve the single-beam hatch rate without interference.
+latex: \dot{V}_{\mathrm{eff}}\lesssim N_{\mathrm{laser}}\,v\,w\,h
+symbols:
+- symbol: \dot{V}_{\mathrm{eff}}
+  meaning: Effective build rate
+  si_unit: m^3/s
+- symbol: N_{\mathrm{laser}}
+  meaning: Number of lasers
+  si_unit: '1'
+- symbol: v
+  meaning: Scan speed
+  si_unit: m/s
+- symbol: w
+  meaning: Hatch width
+  si_unit: m
+- symbol: h
+  meaning: Layer height
+  si_unit: m
+assumptions:
+- Perfect work partitioning with no thermal or optical interference
+- Real multi-laser gains are lower due to calibration, plume, and stitching
+methodologies:
+- manufacturing-process
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.civilmaterials.nist_additive_metals
+- cite.wikipedia-additive
+related_topics:
+- additive-manufacturing-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-04'
+  review_notes: Teaching upper bound for multi-laser productivity discussion.

@@ -1,0 +1,38 @@
+id: eq.civil.beam_deflection_simple
+name: Simple beam midspan deflection
+domain: Civil
+blurb: Center deflection of a simply supported beam with midspan point load.
+latex: \delta=\frac{PL^{3}}{48EI}
+symbols:
+- symbol: \delta
+  meaning: Deflection
+  si_unit: m
+- symbol: P
+  meaning: Load
+  si_unit: N
+- symbol: L
+  meaning: Span
+  si_unit: m
+- symbol: E
+  meaning: Modulus
+  si_unit: Pa
+- symbol: I
+  meaning: Second moment
+  si_unit: m^4
+assumptions:
+- Linear elastic prismatic beam
+- Small deflection
+methodologies:
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-beam-theory
+related_topics:
+- statics-structures
+- strength-of-materials
+- civil-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

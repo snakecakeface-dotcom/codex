@@ -1,0 +1,34 @@
+id: eq.mechatronics.sensor_gain
+name: Linear sensor model
+domain: Mechatronics
+blurb: Static linear map from sensed quantity to voltage.
+latex: v = G\,s + v_{0}
+symbols:
+- symbol: v
+  meaning: Output voltage
+  si_unit: V
+- symbol: G
+  meaning: Sensitivity
+  si_unit: V / unit
+- symbol: s
+  meaning: Measurand
+  si_unit: '1'
+- symbol: v_{0}
+  meaning: Offset
+  si_unit: V
+assumptions:
+- Linear operating region
+methodologies:
+- constitutive-relations
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- sensors-actuators
+- mechatronics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

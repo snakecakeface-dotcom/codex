@@ -1,0 +1,25 @@
+id: eq.math.central_difference
+name: Central difference derivative
+domain: Mathematics
+blurb: Second-order finite-difference estimate of a derivative.
+latex: f'(x)\approx\frac{f(x+h)-f(x-h)}{2h}
+symbols:
+- symbol: h
+  meaning: Step size
+  si_unit: '1'
+assumptions:
+- Smooth f
+- Truncation O(h^2)
+methodologies:
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- numerical-methods
+- derivatives
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

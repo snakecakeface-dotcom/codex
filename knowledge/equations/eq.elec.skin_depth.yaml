@@ -1,0 +1,34 @@
+id: eq.elec.skin_depth
+name: Electromagnetic skin depth
+domain: Electrical
+blurb: 1/e field penetration depth in a good conductor.
+latex: \delta=\sqrt{\frac{2\rho}{\omega\mu}}
+symbols:
+- symbol: \delta
+  meaning: Skin depth
+  si_unit: m
+- symbol: \rho
+  meaning: Resistivity
+  si_unit: ohm*m
+- symbol: \omega
+  meaning: Angular frequency
+  si_unit: rad/s
+- symbol: \mu
+  meaning: Permeability
+  si_unit: H/m
+assumptions:
+- Good-conductor approximation
+methodologies:
+- continuum-fields
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-skin-effect
+related_topics:
+- ac-phasors
+- electromagnetics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

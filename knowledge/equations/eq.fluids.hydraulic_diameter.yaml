@@ -1,0 +1,32 @@
+id: eq.fluids.hydraulic_diameter
+name: Hydraulic diameter
+domain: Mechanical
+blurb: Four times area over wetted perimeter.
+latex: D_h=\frac{4A}{P}
+symbols:
+- symbol: D_h
+  meaning: Hydraulic diameter
+  si_unit: m
+- symbol: A
+  meaning: Flow area
+  si_unit: m^2
+- symbol: P
+  meaning: Wetted perimeter
+  si_unit: m
+assumptions:
+- Defined for the flow cross-section
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-hydraulic-diameter
+related_topics:
+- darcy-weisbach
+- reynolds-number
+- open-channel-flow
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

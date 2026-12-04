@@ -1,0 +1,32 @@
+id: eq.reliability.binomial_reliability_demo
+name: Success-run reliability bound idea
+domain: Reliability
+blurb: Demonstration reliability lower bound after n successes (approx form).
+latex: R\ge (1-C)^{1/n}
+symbols:
+- symbol: R
+  meaning: Reliability
+  si_unit: '1'
+- symbol: C
+  meaning: Confidence
+  si_unit: '1'
+- symbol: n
+  meaning: Successes
+  si_unit: '1'
+assumptions:
+- IID Bernoulli trials
+- Zero failures
+methodologies:
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-binomial
+related_topics:
+- reliability-overview
+- vehicle-validation-testing
+- probability-statistics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

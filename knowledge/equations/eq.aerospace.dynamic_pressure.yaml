@@ -1,0 +1,25 @@
+id: eq.aerospace.dynamic_pressure
+name: Dynamic pressure
+domain: Aerospace
+blurb: Incompressible dynamic pressure used in aero coefficients.
+latex: q=\frac{1}{2}\rho V^{2}
+symbols:
+- symbol: q
+  meaning: Dynamic pressure
+  si_unit: Pa
+assumptions:
+- Incompressible definition shown
+methodologies:
+- dimensional-analysis
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-dynamic-pressure
+related_topics:
+- flight-mechanics-intro
+- aerospace-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

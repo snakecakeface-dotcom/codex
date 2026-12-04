@@ -1,0 +1,32 @@
+id: eq.enviro.raoult_henry_partition
+name: Air–water partition idea
+domain: Environmental
+blurb: Air/water concentration ratio at equilibrium.
+latex: K_{aw}=\frac{C_a}{C_w}
+symbols:
+- symbol: K_{aw}
+  meaning: Partition coeff
+  si_unit: '1'
+- symbol: C_a
+  meaning: Air conc
+  si_unit: kg/m^3
+- symbol: C_w
+  meaning: Water conc
+  si_unit: kg/m^3
+assumptions:
+- Equilibrium partitioning
+methodologies:
+- property-models
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-henry
+related_topics:
+- air-dispersion-intro
+- water-treatment-intro
+- environmental-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

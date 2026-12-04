@@ -1,0 +1,29 @@
+id: eq.robotics.jacobian_velocity
+name: Manipulator Jacobian map
+domain: Robotics
+blurb: Task-space velocity from joint rates via Jacobian.
+latex: \dot{\mathbf{x}} = J(\mathbf{q})\,\dot{\mathbf{q}}
+symbols:
+- symbol: \mathbf{q}
+  meaning: Joint coordinates
+  si_unit: '1'
+- symbol: J
+  meaning: Geometric Jacobian
+  si_unit: '1'
+assumptions:
+- Serial chain kinematics differentiable
+methodologies:
+- linear-algebra-methods
+- feedback-control
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- robot-kinematics
+- robotics-overview
+- motion-planning-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

@@ -1,0 +1,35 @@
+id: eq.comp.cfl_condition
+name: CFL stability condition
+domain: Computational
+blurb: Courant number must stay below a scheme-dependent limit.
+latex: C=\frac{u\Delta t}{\Delta x}\le C_{\max}
+symbols:
+- symbol: C
+  meaning: Courant number
+  si_unit: '1'
+- symbol: u
+  meaning: Characteristic speed
+  si_unit: m/s
+- symbol: \Delta t
+  meaning: Time step
+  si_unit: s
+- symbol: \Delta x
+  meaning: Mesh spacing
+  si_unit: m
+assumptions:
+- Explicit hyperbolic/parabolic schemes as applicable
+methodologies:
+- numerical-approximation
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-cfl
+related_topics:
+- cfd-intro
+- computational-engineering-overview
+- fea-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

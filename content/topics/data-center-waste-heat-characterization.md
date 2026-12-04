@@ -3,7 +3,8 @@ id: data-center-waste-heat-characterization
 title: Characterizing data-center waste heat
 domain: Data Centers
 status: outline
-blurb: Bound the recoverable heat resource by temperature, duty, flow, quality, timing, distance, and the needs of a real sink.
+blurb: Bound the recoverable heat resource by temperature, duty, flow, quality, timing,
+  distance, and the needs of a real sink.
 tags:
 - data-centers
 - waste-heat
@@ -24,6 +25,12 @@ requires:
 - reliability-overview
 citations:
 - cite.datacenter.doe-design-guide
+equations:
+- eq.datacenter.heat_recovery_fraction
+- eq.datacenter.cooling_load
+- eq.datacenter.ite_load
+- eq.datacenter.cooling_degree
+- eq.datacenter.whue
 ---
 
 # Characterizing data-center waste heat

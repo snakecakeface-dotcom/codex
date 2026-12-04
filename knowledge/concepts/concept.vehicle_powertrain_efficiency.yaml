@@ -1,0 +1,11 @@
+id: concept.vehicle_powertrain_efficiency
+name: Powertrain energy chain
+blurb: Fuel/electric energy converts through efficiencies to wheel or accessory power.
+domain: Automotive
+equations:
+- eq.automotive.brake_power
+- eq.automotive.fuel_economy
+topics:
+- automotive-engineering-overview
+- vehicle-operation-maintenance
+citations: []

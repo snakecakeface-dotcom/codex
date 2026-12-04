@@ -1,0 +1,30 @@
+id: eq.energy.capacity_factor
+name: Capacity factor
+domain: Energy
+blurb: Actual energy over rated full-power energy in period t.
+latex: \mathrm{CF}=\frac{E_{\mathrm{actual}}}{P_{\mathrm{rated}}\,t}
+symbols:
+- symbol: E_{\mathrm{actual}}
+  meaning: Energy produced
+  si_unit: J
+- symbol: P_{\mathrm{rated}}
+  meaning: Rated power
+  si_unit: W
+- symbol: t
+  meaning: Period
+  si_unit: s
+assumptions:
+- Consistent energy/power units
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.eia-electricity
+related_topics:
+- renewables-storage-intro
+- power-grid-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

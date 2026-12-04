@@ -1,0 +1,35 @@
+id: eq.math.chain_rule_multi
+name: Multivariable chain rule
+domain: Mathematics
+blurb: Total derivative via intermediate variables.
+latex: \frac{dz}{dt}=\frac{\partial z}{\partial x}\frac{dx}{dt}+\frac{\partial z}{\partial
+  y}\frac{dy}{dt}
+symbols:
+- symbol: z
+  meaning: Dependent
+  si_unit: '1'
+- symbol: x
+  meaning: Intermediate
+  si_unit: '1'
+- symbol: y
+  meaning: Intermediate
+  si_unit: '1'
+- symbol: t
+  meaning: Parameter
+  si_unit: '1'
+assumptions:
+- Differentiable composition
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-partial
+related_topics:
+- multivariable-calculus
+- derivatives
+- pde-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

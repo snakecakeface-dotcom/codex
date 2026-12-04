@@ -14,6 +14,14 @@ requires:
 - engineering-safety-overview
 citations:
 - cite.process-safety-osha
+equations:
+- eq.safety.risk
+- eq.safety.lopa_risk_reduction
+- eq.safety.sil_pfd
+- eq.safety.event_tree_freq
+- eq.safety.hazop_risk_score
+- eq.safety.far_field_overpressure_idea
+- eq.safety.lel_fraction
 ---
 
 # Process safety in continuous plants

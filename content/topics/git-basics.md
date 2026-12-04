@@ -11,6 +11,13 @@ methodologies:
 requires: []
 citations:
 - cite.topic-git-progit
+equations:
+- eq.automotive.requirement_coverage
+- eq.systems.requirement_trace
+- eq.coding.git_churn
+- eq.coding.unit_test_pass_rate
+- eq.coding.git_diff_stat
+- eq.systems.defect_density
 ---
 
 # Git basics

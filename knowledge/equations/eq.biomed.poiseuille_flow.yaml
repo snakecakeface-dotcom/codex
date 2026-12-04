@@ -1,0 +1,36 @@
+id: eq.biomed.poiseuille_flow
+name: Hagen–Poiseuille flow
+domain: Biomedical
+blurb: Laminar flow rate in a straight circular tube.
+latex: Q=\frac{\pi r^{4}\Delta p}{8\mu L}
+symbols:
+- symbol: Q
+  meaning: Volumetric flow
+  si_unit: m^3/s
+- symbol: r
+  meaning: Radius
+  si_unit: m
+- symbol: \Delta p
+  meaning: Pressure drop
+  si_unit: Pa
+- symbol: \mu
+  meaning: Viscosity
+  si_unit: Pa*s
+- symbol: L
+  meaning: Length
+  si_unit: m
+assumptions:
+- Fully developed laminar Newtonian flow
+methodologies:
+- transport-phenomena
+harness_tools:
+- hagen_poiseuille_flow
+citations:
+- cite.wikipedia-poiseuille
+related_topics:
+- biomedical-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

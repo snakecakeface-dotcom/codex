@@ -1,0 +1,35 @@
+id: eq.nuclear.void_fraction
+name: Homogeneous void fraction
+domain: Nuclear
+blurb: Void fraction from quality in a homogeneous-density model.
+latex: \alpha=\frac{1}{1+\frac{1-x}{x}\frac{\rho_g}{\rho_f}}
+symbols:
+- symbol: \alpha
+  meaning: Void fraction
+  si_unit: '1'
+- symbol: x
+  meaning: Quality
+  si_unit: '1'
+- symbol: \rho_g
+  meaning: Vapor density
+  si_unit: kg/m^3
+- symbol: \rho_f
+  meaning: Liquid density
+  si_unit: kg/m^3
+assumptions:
+- Homogeneous flow
+- No slip
+methodologies:
+- transport-phenomena
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-void-fraction
+related_topics:
+- two-phase-boiling-channel
+- steam-tables
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

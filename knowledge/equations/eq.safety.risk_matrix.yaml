@@ -1,0 +1,31 @@
+id: eq.safety.risk_matrix
+name: Risk as likelihood × severity
+domain: Safety
+blurb: Simple risk index from likelihood and severity scores.
+latex: R=L\times S
+symbols:
+- symbol: R
+  meaning: Risk index
+  si_unit: '1'
+- symbol: L
+  meaning: Likelihood score
+  si_unit: '1'
+- symbol: S
+  meaning: Severity score
+  si_unit: '1'
+assumptions:
+- Ordinal scores treated as multiplicative index
+methodologies:
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-risk
+related_topics:
+- engineering-safety-overview
+- hazard-analysis-intro
+- functional-safety-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

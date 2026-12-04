@@ -1,0 +1,10 @@
+id: concept.orifice_efflux
+name: Ideal orifice efflux
+blurb: Torricelli links head to ideal jet speed as a Bernoulli special case.
+domain: Mechanical
+equations:
+- eq.fluids.torricelli
+- eq.fluids.bernoulli
+topics:
+- hydrostatics
+- bernoulli

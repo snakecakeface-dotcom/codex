@@ -1,0 +1,32 @@
+id: eq.elec.capacitance_def
+name: Capacitance definition
+domain: Electrical
+blurb: Charge stored per volt.
+latex: C=\frac{Q}{V}
+symbols:
+- symbol: C
+  meaning: Capacitance
+  si_unit: F
+- symbol: Q
+  meaning: Charge
+  si_unit: C
+- symbol: V
+  meaning: Voltage
+  si_unit: V
+assumptions:
+- Linear capacitor
+methodologies:
+- constitutive-relations
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-capacitance
+related_topics:
+- capacitors-inductors
+- rc-rl-transients
+- ohms-law
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

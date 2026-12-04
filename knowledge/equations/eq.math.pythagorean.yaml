@@ -1,0 +1,31 @@
+id: eq.math.pythagorean
+name: Pythagorean theorem
+domain: Mathematics
+blurb: Right-triangle side relation.
+latex: a^{2}+b^{2}=c^{2}
+symbols:
+- symbol: a
+  meaning: Leg
+  si_unit: m
+- symbol: b
+  meaning: Leg
+  si_unit: m
+- symbol: c
+  meaning: Hypotenuse
+  si_unit: m
+assumptions:
+- Euclidean plane geometry
+- Right angle between a and b
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- trigonometry
+- algebra-essentials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

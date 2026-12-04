@@ -15,6 +15,13 @@ requires:
 - dimensional-analysis
 equations:
 - eq.fluids.reynolds_number_pipe
+- eq.fluids.friction_factor_darcy
+- eq.fluids.laminar_friction
+- eq.fluids.minor_loss_k
+- eq.fluids.stokes_drag
+- eq.fluids.hydraulic_diameter
+- eq.fluids.blasius_cf
+- eq.fluids.dynamic_viscosity_def
 harness_tools:
 - reynolds_number
 sources:

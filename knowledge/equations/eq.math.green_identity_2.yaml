@@ -1,0 +1,30 @@
+id: eq.math.green_identity_2
+name: Green's first identity
+domain: Mathematics
+blurb: Integration-by-parts identity for the Laplacian.
+latex: \int_V(u\nabla^{2}v+\nabla u\cdot\nabla v)=\oint_S u\frac{\partial v}{\partial
+  n}
+symbols:
+- symbol: u
+  meaning: Scalar
+  si_unit: '1'
+- symbol: v
+  meaning: Scalar
+  si_unit: '1'
+assumptions:
+- Sufficient smoothness
+methodologies:
+- calculus-foundations
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-green-identities
+related_topics:
+- vector-calculus
+- pde-intro
+- fea-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

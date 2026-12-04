@@ -1,0 +1,12 @@
+id: concept.safety.layers_of_protection
+name: Layers of protection
+domain: Safety
+blurb: Independent safeguards that reduce initiating-event frequency toward a tolerable
+  risk.
+related_equations:
+- eq.safety.lopa_risk_reduction
+- eq.safety.sil_pfd
+- eq.safety.risk_matrix
+related_topics:
+- hazard-analysis-intro
+- functional-safety-intro

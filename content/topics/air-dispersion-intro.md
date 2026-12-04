@@ -3,7 +3,8 @@ id: air-dispersion-intro
 title: Air dispersion intro
 domain: Environmental
 status: outline
-blurb: Source emissions, atmospheric transport, and interpreting dispersion-model results.
+blurb: Source emissions, atmospheric transport, and interpreting dispersion-model
+  results.
 tags:
 - air
 - dispersion
@@ -15,6 +16,13 @@ requires:
 - fick-diffusion
 citations:
 - cite.air-dispersion-epa
+equations:
+- eq.env.gaussian_plume
+- eq.env.gaussian_plume_centerline
+- eq.env.pasquill_sigma_idea
+- eq.env.gaussian_ground_max
+- eq.enviro.raoult_henry_partition
+- eq.enviro.plumes_rise_idea
 ---
 
 # Air dispersion: from source to receptor

@@ -1,0 +1,11 @@
+id: concept.numerical_stability_cfl
+name: CFL stability restriction
+blurb: Explicit hyperbolic schemes typically require CFL below a scheme-dependent
+  limit.
+domain: Computational
+equations:
+- eq.comp.cfl
+topics:
+- cfd-intro
+- numerical-methods
+citations: []

@@ -1,0 +1,31 @@
+id: eq.mechatronics.servo_error
+name: Servo tracking error
+domain: Mechatronics
+blurb: Command minus measured output.
+latex: e=r-y
+symbols:
+- symbol: e
+  meaning: Error
+  si_unit: '1'
+- symbol: r
+  meaning: Reference
+  si_unit: '1'
+- symbol: y
+  meaning: Output
+  si_unit: '1'
+assumptions:
+- Unity feedback measurement
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-pid
+related_topics:
+- embedded-control-loops
+- mechatronics-overview
+- pid-control
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

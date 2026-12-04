@@ -1,0 +1,36 @@
+id: eq.mech.parallel_axis
+name: Parallel-axis theorem
+domain: Mechanical
+blurb: Moment of inertia about a parallel axis offset by d.
+latex: I=I_{\mathrm{cm}}+md^{2}
+symbols:
+- symbol: I
+  meaning: Inertia about axis
+  si_unit: kg*m^2
+- symbol: I_{\mathrm{cm}}
+  meaning: CM inertia
+  si_unit: kg*m^2
+- symbol: m
+  meaning: Mass
+  si_unit: kg
+- symbol: d
+  meaning: Offset
+  si_unit: m
+assumptions:
+- Parallel axes
+- Rigid body
+methodologies:
+- lumped-dynamics
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-parallel-axis
+related_topics:
+- statics-structures
+- robot-dynamics
+- vibrations-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

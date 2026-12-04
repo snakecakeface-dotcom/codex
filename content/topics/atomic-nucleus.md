@@ -3,7 +3,8 @@ id: atomic-nucleus
 title: The atomic nucleus
 domain: Nuclear
 status: outline
-blurb: Understand proton number, neutron number, nuclides, and isotopes as the vocabulary for nuclear reactions.
+blurb: Understand proton number, neutron number, nuclides, and isotopes as the vocabulary
+  for nuclear reactions.
 tags:
 - nuclear
 methodologies:
@@ -13,6 +14,11 @@ requires:
 - algebra-essentials
 citations:
 - cite.nuclear-nrc-atomic-number
+equations:
+- eq.nuclear.mass_energy
+- eq.nuclear.half_life
+- eq.nuclear.binding_energy_per_nucleon
+- eq.nuclear.mass_defect
 ---
 
 # The atomic nucleus

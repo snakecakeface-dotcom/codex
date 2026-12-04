@@ -1,0 +1,33 @@
+id: eq.systems.npv_sum
+name: NPV of cash flows
+domain: Systems
+blurb: Discounted sum of cash flows.
+latex: \mathrm{NPV}=\sum_{t=0}^{N}\frac{C_t}{(1+r)^{t}}
+symbols:
+- symbol: C_t
+  meaning: Cash flow at t
+  si_unit: '1'
+- symbol: r
+  meaning: Discount rate
+  si_unit: '1'
+- symbol: N
+  meaning: Horizon
+  si_unit: '1'
+assumptions:
+- Discrete periods
+- Constant discount rate
+methodologies:
+- techno-economic-analysis
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-npv
+related_topics:
+- systems-engineering-overview
+- data-center-investment-case
+- data-center-techno-economic-analysis
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

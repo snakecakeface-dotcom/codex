@@ -1,0 +1,35 @@
+id: eq.automotive.grade_resistance
+name: Grade resistance
+domain: Automotive
+blurb: Longitudinal gravity component on a grade.
+latex: F_g=mg\sin\theta
+symbols:
+- symbol: F_g
+  meaning: Grade force
+  si_unit: N
+- symbol: m
+  meaning: Vehicle mass
+  si_unit: kg
+- symbol: g
+  meaning: Gravity
+  si_unit: m/s^2
+- symbol: \theta
+  meaning: Grade angle
+  si_unit: rad
+assumptions:
+- Point-mass longitudinal model
+methodologies:
+- lumped-dynamics
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-rolling-resistance
+related_topics:
+- vehicle-dynamics-chassis
+- vehicle-operation-maintenance
+- automotive-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

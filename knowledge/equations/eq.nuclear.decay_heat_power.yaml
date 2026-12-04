@@ -1,0 +1,32 @@
+id: eq.nuclear.decay_heat_power
+name: Decay heat power proxy
+domain: Nuclear
+blurb: Shutdown thermal power as a fraction of prior operating power.
+latex: P_{\mathrm{decay}}(t)=P_0\,f(t)
+symbols:
+- symbol: P_{\mathrm{decay}}
+  meaning: Decay heat
+  si_unit: W
+- symbol: P_0
+  meaning: Prior power
+  si_unit: W
+- symbol: f
+  meaning: Decay fraction
+  si_unit: '1'
+assumptions:
+- Known irradiation history encoded in f(t)
+methodologies:
+- nuclear-methods
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-decay-heat
+related_topics:
+- decay-heat-intro
+- radioactivity-decay
+- fuel-rod-conduction
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

@@ -1,0 +1,32 @@
+id: eq.heat.rayleigh_number
+name: Rayleigh number
+domain: Chemical
+blurb: Natural-convection strength parameter.
+latex: \mathrm{Ra}=\mathrm{Gr}\,\mathrm{Pr}
+symbols:
+- symbol: Ra
+  meaning: Rayleigh number
+  si_unit: '1'
+- symbol: Gr
+  meaning: Grashof number
+  si_unit: '1'
+- symbol: Pr
+  meaning: Prandtl number
+  si_unit: '1'
+assumptions:
+- Defined via Gr and Pr at reference state
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools:
+- rayleigh_number
+citations:
+- cite.wikipedia-rayleigh
+related_topics:
+- convection-intro
+- nusselt-correlations
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

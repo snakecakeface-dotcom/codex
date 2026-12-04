@@ -47,6 +47,17 @@ Every equation/topic should be findable on **both** axes.
 
 When deepening a domain, follow the **Controls spine** pattern in [`docs/CONTROLS_SPINE.md`](docs/CONTROLS_SPINE.md): equations → citations/concepts → topic front matter → outline HTML citing `eq.*` → rebuild/validate/eval.
 
+## Agent pack API (read-only)
+
+For harness assistants, prefer the pack service over inventing formulas:
+
+```powershell
+python tools/pack_server.py --port 8787
+# GET /v1/agent/skeleton?q=Darcy+pressure+drop
+```
+
+Contract: cite returned `eq.*` id; call harness tools from `/v1/harness_tools/{eq_id}` for arithmetic. See [`docs/AI_PACK.md`](docs/AI_PACK.md).
+
 ## Harness boundary
 
 Never modify `../engineering-harness`. Link tools by name on equation/topic records only.

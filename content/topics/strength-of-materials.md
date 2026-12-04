@@ -15,6 +15,24 @@ requires:
 - derivatives
 citations:
 - cite.civilmaterials.openstax_statics
+equations:
+- eq.civil.axial_stress
+- eq.civil.hookes_law_uniaxial
+- eq.civil.beam_bending
+- eq.civil.shear_stress_avg
+- eq.civil.torsion_round
+- eq.civil.beam_deflection_simple
+- eq.materials.von_mises
+- eq.materials.safety_factor
+- eq.civil.hooke_axial
+- eq.civil.mohr_circle_tau
+- eq.civil.section_modulus
+- eq.materials.thermal_expansion
+- eq.civil.buckling_euler
+- eq.materials.creep_norton
+- eq.civil.deflection_cantilever
+- eq.materials.thermal_stress
+- eq.materials.paris_law
 ---
 
 # Strength of materials

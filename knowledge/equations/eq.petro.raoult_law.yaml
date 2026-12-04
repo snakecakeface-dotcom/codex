@@ -1,0 +1,32 @@
+id: eq.petro.raoult_law
+name: Raoult's law (ideal)
+domain: Petrochemical
+blurb: Partial pressure of component i in an ideal liquid mixture.
+latex: p_i = x_i p_i^{*}(T)
+symbols:
+- symbol: p_i
+  meaning: Partial pressure
+  si_unit: Pa
+- symbol: x_i
+  meaning: Liquid mole fraction
+  si_unit: '1'
+- symbol: p_i^{*}
+  meaning: Pure vapor pressure
+  si_unit: Pa
+assumptions:
+- Ideal liquid solution
+- Pure-component vapor as ideal gas often assumed with Dalton
+methodologies:
+- property-models
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-raoults-law
+related_topics:
+- distillation-intro
+- petrochemical-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

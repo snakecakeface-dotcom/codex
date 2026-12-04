@@ -1,0 +1,32 @@
+id: eq.math.si_coherent
+name: SI coherent derived unit idea
+domain: Mathematics
+blurb: Coherent derived quantity as product of base-unit powers.
+latex: '[Q]=\prod_i\mathrm{B}_i^{e_i}'
+symbols:
+- symbol: Q
+  meaning: Quantity
+  si_unit: '1'
+- symbol: B_i
+  meaning: Base unit
+  si_unit: '1'
+- symbol: e_i
+  meaning: Exponent
+  si_unit: '1'
+assumptions:
+- SI coherent unit system
+methodologies:
+- dimensional-analysis
+- computational-workflow
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- si-units
+- dimensional-analysis
+- pint-units
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

@@ -1,0 +1,35 @@
+id: eq.thermo.ideal_gas_state
+name: Ideal-gas specific form
+domain: Mechanical
+blurb: Ideal gas in mass-specific gas constant form.
+latex: p=\rho R_{\mathrm{specific}} T
+symbols:
+- symbol: p
+  meaning: Pressure
+  si_unit: Pa
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+- symbol: R_{\mathrm{specific}}
+  meaning: Specific gas constant
+  si_unit: J/(kg*K)
+assumptions:
+- Ideal-gas EOS
+methodologies:
+- constitutive-relations
+- property-models
+harness_tools:
+- ideal_gas_state
+citations:
+- cite.nist-si
+related_topics:
+- ideal-gas
+- steam-tables
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

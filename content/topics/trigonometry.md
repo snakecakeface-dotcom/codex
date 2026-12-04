@@ -21,6 +21,12 @@ sources:
 - title: OpenStax — Algebra and Trigonometry
   url: https://openstax.org/details/books/algebra-and-trigonometry-2e
   note: CC textbook
+equations:
+- eq.math.pythagorean
+- eq.math.euler_identity
+- eq.math.trig_identity_pythag
+- eq.math.law_of_cosines
+- eq.math.de_moivre
 ---
 
 # Trigonometry

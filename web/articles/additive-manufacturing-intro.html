@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Additive manufacturing intro — Codex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">Codex</span>
+      <span class="brand-tag">Engineering wiki</span>
+    </a>
+    <div class="search-wrap">
+      <input type="search" data-search placeholder="Search articles…" aria-label="Search articles" autocomplete="off" />
+      <ul class="search-results" data-search-results></ul>
+    </div>
+    <nav class="header-links">
+      <a href="../matrix.html">Matrix</a>
+      <a href="../graph.html">Graph</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Domains</h2>
+      <ul class="nav-domains" data-domain-nav></ul>
+      <h2>Path</h2>
+      <ul class="nav-articles" data-article-nav></ul>
+    </aside>
+
+    <main class="main">
+      <article class="article">
+        <p class="breadcrumb"><a href="../index.html">Codex</a> · <a href="../domain.html?name=Manufacturing">Manufacturing</a> · Additive</p>
+        <h1 class="article-title">Additive manufacturing intro</h1>
+        <p class="article-lead">Processes, materials, DfAM, design/generative tools, FEA/CFD/build sim, medical &amp; powder safety, multi-laser, gas flow/spatter, cost, and adoption.</p>
+        <div class="meta-row">
+          <span class="chip">Manufacturing</span>
+          <span class="chip neutral">outline</span>
+          <span class="chip neutral">framework quality</span>
+        </div>
+        <nav class="toc" aria-label="Contents">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#processes">Process families</a></li>
+            <li><a href="#materials">Materials by process</a></li>
+            <li><a href="#dfam">Design limits</a></li>
+            <li><a href="#powder">Powder make &amp; control</a></li>
+            <li><a href="#properties">Roughness, creep, corrosion</a></li>
+            <li><a href="#post">Post-processing</a></li>
+            <li><a href="#tools">Design &amp; generative tools</a></li>
+            <li><a href="#communities">Communities</a></li>
+            <li><a href="#sim">FEA, CFD &amp; build sim</a></li>
+            <li><a href="#medical">Medical</a></li>
+            <li><a href="#safety">Safety</a></li>
+            <li><a href="#multilaser">Multi-laser</a></li>
+            <li><a href="#gasflow">Gas flow &amp; spatter</a></li>
+            <li><a href="#cost">Cost &amp; when to use</a></li>
+            <li><a href="#adoption">Who uses it</a></li>
+            <li><a href="#future">Future &amp; challenges</a></li>
+            <li><a href="#see-also">See also</a></li>
+            <li><a href="#references">References</a></li>
+          </ol>
+        </nav>
+
+        <p>
+          Additive manufacturing (AM) builds geometry by adding material from a digital model.
+          ISO/ASTM 52900 names seven process categories. NIST metal-AM metrology exists because
+          process settings create microstructure, which creates properties that must be measured —
+          “print it” is not a complete specification.
+        </p>
+
+        <h2 id="processes">Process families</h2>
+        <p>
+          The seven ISO/ASTM categories are powder bed fusion (PBF), directed energy deposition (DED),
+          material extrusion (MEX), vat photopolymerization (VPP), binder jetting (BJT), material jetting (MJT),
+          and sheet lamination (SHL). Metal end-use hardware is dominated by laser/electron PBF and DED.
+        </p>
+        <p>
+          For hatch-based metal PBF, a volumetric build-rate proxy is scan speed × hatch × layer height:
+        </p>
+        <div class="equation-block">
+          <div class="eq-label">eq.mfg.build_rate_am</div>
+          $$
+          \dot{V}=v\,w\,h
+          $$
+        </div>
+        <p>
+          Slice hatch time scales as area over (speed × hatch) (<code>eq.mfg.layer_time_am</code>).
+          Laser process windows are often grouped by volumetric energy density:
+        </p>
+        <div class="equation-block">
+          <div class="eq-label">eq.mfg.am_volumetric_energy_density</div>
+          $$
+          E=\frac{P}{v\,h\,t}
+          $$
+        </div>
+        <p>
+          $E$ is a useful grouping, not a complete melt-pool model (spot size, gas flow, and scan strategy still matter).
+        </p>
+
+        <h2 id="materials">Materials by process</h2>
+        <p>
+          <strong>LB-PBF / EB-PBF metals:</strong> Ti-6Al-4V (specific strength, implants/aero), AlSi10Mg (light, thermal),
+          316L / 17-4PH (corrosion + strength), IN718 / 625 (high-temp / corrosion), CoCr (wear / biocompatibility),
+          specialty copper (conductivity — hard to laser-fuse). Each needs alloy-specific heat treatment; anisotropy and
+          defect populations dominate allowables.
+        </p>
+        <p>
+          <strong>DED:</strong> wire/powder Ti, Ni, steels — repair and large near-net shapes; coarser resolution than PBF.
+          <strong>MEX / VPP:</strong> engineering and commodity polymers / photopolymers — fixtures and detail prototypes;
+          watch temperature, UV, moisture, and creep. <strong>Binder jet:</strong> sand cores and sinterable powders —
+          shrinkage and densification control the outcome.
+        </p>
+
+        <h2 id="dfam">Design limits (typical metal LB-PBF guidelines)</h2>
+        <p>
+          The following are OEM/service-bureau rules of thumb (<code>concept.mfg.dfam_constraints</code>), not universal laws.
+          Confirm on the target machine and alloy.
+        </p>
+        <div class="equation-block">
+          <div class="eq-label">eq.mfg.am_min_wall_guideline</div>
+          $$
+          t_{\mathrm{wall,min}}\approx 0.4\,\mathrm{mm}\ \text{to}\ 0.8\,\mathrm{mm}
+          $$
+        </div>
+        <ul>
+          <li>Process resolution may reach 0.1–0.2&nbsp;mm walls, but they are fragile in handling.</li>
+          <li>Pins ≈ ≥0.5–1&nbsp;mm; tall thin features under ~8:1 height:width or brace them.</li>
+          <li>Lattice struts: treat like mini-walls (~0.3–0.5&nbsp;mm practical); keep cells open to escape paths.</li>
+          <li>Thick-to-thin: use tapers and fillets; abrupt merges raise residual stress and warpage.</li>
+        </ul>
+        <div class="equation-block">
+          <div class="eq-label">eq.mfg.am_self_support_angle</div>
+          $$
+          \theta_{\mathrm{overhang}}\ge 45^{\circ}\ \text{from horizontal}
+          $$
+        </div>
+        <p>30–45° may build with poor downskin; flatter overhangs need supports. Horizontal round holes often print unsupported to ~5–8&nbsp;mm; larger roofs use teardrop/diamond sections.</p>
+        <div class="equation-block">
+          <div class="eq-label">eq.mfg.am_powder_escape_diameter</div>
+          $$
+          d_{\mathrm{escape}}\ge 3\,\mathrm{mm}\ \text{(prefer }5\,\mathrm{mm};\ \ge 2\ \text{holes)}
+          $$
+        </div>
+        <p>
+          Enclosed cavities trap powder. Internal cooling channels should be ≥~3&nbsp;mm with inlet and outlet.
+          Supports you cannot reach cannot be removed — design them out.
+        </p>
+
+        <h2 id="powder">Powder make &amp; control</h2>
+        <p>
+          Metal powder is typically gas- or plasma-atomized, then sieved into a size band (common LB-PBF bands ~15–45&nbsp;µm or 15–63&nbsp;µm).
+          Essential controls (<code>concept.mfg.am_powder_control</code>): chemistry (incl. O/N/H for Ti), atomization route,
+          PSD/morphology, flowability, intended process (PBF vs DED), and a written reuse/sieving/moisture policy.
+          Powder lots are process inputs — changing reuse blend can move the melt window.
+        </p>
+
+        <h2 id="properties">Roughness, creep, corrosion</h2>
+        <p>
+          As-built metal PBF Ra is often ~5–25&nbsp;µm on better faces and ~10–40+&nbsp;µm on sides/downskins (wider bands appear in literature).
+          Heat treat alone does not smooth surfaces; blasting helps modestly; machining/polishing reaches &lt;1–2&nbsp;µm where accessible.
+          Fatigue is frequently surface- and defect-limited. Creep and corrosion allowables must come from AM-conditioned material and surface state —
+          do not assume wrought handbook values.
+        </p>
+        <div class="equation-block">
+          <div class="eq-label">eq.mfg.surface_roughness_ra</div>
+          $$
+          R_a=\frac{1}{L}\int_0^{L}|z(x)|\,dx
+          $$
+        </div>
+
+        <h2 id="post">Post-processing</h2>
+        <p>
+          Typical chain: depowder → stress relief (often on plate) → cut-off / support removal → optional HIP
+          (order-of-magnitude 100–200&nbsp;MPa argon at alloy temperature) → solution/age/anneal → surface finish
+          (blast, peen, CNC, abrasive flow, electropolish) → NDE (CT for channels). HIP closes internal porosity;
+          it does not remove trapped powder or fix free-surface lack of fusion.
+        </p>
+
+        <h2 id="tools">Design &amp; generative tools</h2>
+        <p>
+          Stack: CAD → generative/lattice → mesh/implicit export → build prep → optional process sim
+          (<code>concept.mfg.am_design_sim_stack</code>).
+          <strong>Rhino + Grasshopper</strong> excel at parametric lattices and freeform skins.
+          <strong>nTopology</strong> uses implicit geometry for graded lattices and field-driven design with FEA hooks.
+          Mainstream CAD generative modules (Fusion, SolidWorks, Creo) produce topology results that still need DfAM cleanup.
+          Build prep: Magics, Netfabb, OEM slicers. <strong>Open source:</strong> FreeCAD, Blender, OpenSCAD, CadQuery, gmsh;
+          research TopOpt codes; OpenFOAM-based melt-pool tools (e.g. laserbeamFoam) for process physics — not a turnkey metal PBF shop stack.
+          Shared limit: generative output is not automatically printable (powder escape, overhangs, anisotropy).
+        </p>
+
+        <h2 id="communities">Communities</h2>
+        <p>
+          Reddit (r/3Dprinting, r/AdditiveManufacturing, r/metalprinting), OEM user groups, SME AM community,
+          ASTM F42 / ISO AM committees, LinkedIn professional groups, FDA/ASTM medical AM workshops, and open-source
+          FreeCAD/Blender/OpenFOAM forums.
+        </p>
+
+        <h2 id="sim">FEA, CFD &amp; build simulation</h2>
+        <p>
+          <strong>Part FEA</strong> needs AM allowables: orientation anisotropy, surface/fatigue knockdowns, lattice homogenization or explicit struts.
+          <strong>Channel CFD</strong> must respect rough as-built walls and teardrop hydraulics.
+          <strong>Build simulation</strong> (Netfabb Sim, Amphyon, Simufact, ANSYS Additive, research OpenFOAM melt-pool CFD)
+          predicts distortion, residual stress, and defect mechanisms — a different question from “does the bracket pass static loads?”
+        </p>
+
+        <h2 id="medical">Medical special cases</h2>
+        <p>
+          Biocompatible alloys only; validated cleaning/sterilization of lattices; powder-trap risk is a patient hazard;
+          design control and UDI traceability; ASTM F42 + FDA AM device guidance; HIP/HT/NDE as qualified processes, not optional polish.
+        </p>
+
+        <h2 id="safety">Safety — powders &amp; process</h2>
+        <p>
+          Combustible metal dust (Ti, Al), argon asphyxiation, Class 4 lasers / EB X-ray per OEM, hot plates and sharp supports,
+          filter/fume maintenance. Polymer/resin AM adds VOC and UV-resin hazards. Follow OEM and local industrial hygiene rules.
+        </p>
+
+        <h2 id="multilaser">Multi-laser systems</h2>
+        <p>Idealized productivity upper bound if beams do not interfere:</p>
+        <div class="equation-block">
+          <div class="eq-label">eq.mfg.am_multilaser_productivity</div>
+          $$
+          \dot{V}_{\mathrm{eff}}\lesssim N_{\mathrm{laser}}\,v\,w\,h
+          $$
+        </div>
+        <p>
+          Real limits: shared calibration, thermal cross-talk, plume attenuation between beams, stitch seams, and separate qualification
+          from single-laser allowables.
+        </p>
+
+        <h2 id="gasflow">Gas flow &amp; spatter (argon chamber)</h2>
+        <p>
+          Argon stops bulk oxidation; it does not remove spatter or vapor plume. Condensed soot attenuates the laser;
+          spatter seeds defects; cross-flow must sweep by-products into filters. Dead zones and clogged filters create
+          defect bands even when volumetric energy density looks correct. Multi-laser machines raise the gas-system load further.
+        </p>
+
+        <h2 id="cost">Cost &amp; when to use</h2>
+        <p>
+          AM wins for complex internals, part consolidation, low-to-medium volume, and long tooling lead times.
+          It loses for simple high-volume shapes, everywhere-critical as-printed surfaces, or when powder + machine +
+          finish + qualification exceed casting/forging/CNC. Machine time tracks build height and scanned area; post-process and scrap often dominate.
+        </p>
+
+        <h2 id="adoption">Who uses it — and who does not</h2>
+        <p>
+          Heavy use: aerospace/space, medical implants, energy prototypes, conformal tooling, motorsport, DED repair.
+          Slow adoption for primary high-volume automotive commodity parts and any application that needs certified wrought allowables
+          without an AM qualification program or powder/NDE infrastructure.
+        </p>
+
+        <h2 id="future">Future &amp; challenges</h2>
+        <p>
+          Open problems: aluminum/copper windows, multi-laser productivity without quality loss, in-situ monitoring tied to accept/reject,
+          powder-reuse economics, cross-machine allowables, fatigue without expensive finishing, and DfAM tools that encode powder escape and anisotropy.
+        </p>
+
+        <h2 id="see-also">See also</h2>
+        <ul class="see-also">
+          <li><a href="../topic.html?id=manufacturing-overview">Manufacturing overview</a></li>
+          <li><a href="../topic.html?id=materials-overview">Materials overview</a></li>
+          <li><a href="../topic.html?id=process-capability">Process capability</a></li>
+          <li><a href="../topic.html?id=stress-strain-curves">Stress–strain curves</a></li>
+        </ul>
+
+        <h2 id="references">References</h2>
+        <ol class="references">
+          <li><cite><a href="https://www.iso.org/standard/74514.html">ISO/ASTM 52900 — AM vocabulary</a></cite></li>
+          <li><cite><a href="https://www.nist.gov/programs-projects/additive-manufacturing-metals">NIST — Additive manufacturing of metals</a></cite></li>
+          <li><cite><a href="https://xactmetal.com/designguidelinesformetal3dprinting/">Metal PBF design guidelines (OEM summary)</a></cite></li>
+          <li><cite><a href="https://ntrs.nasa.gov/api/citations/20190030462/downloads/20190030462.pdf">NASA — AM for propulsion systems</a></cite></li>
+          <li><cite><a href="https://ww2.eagle.org/content/dam/eagle/rules-and-guides/current/other/322-requirements-for-additive-manufacturing/322-additive-manufacturing-reqts-July22.pdf">ABS — Requirements for Additive Manufacturing</a></cite></li>
+          <li><cite><a href="https://www.mdpi.com/2076-3417/14/8/3306">MDPI — CAD software for cellular AM structures</a></cite></li>
+          <li><cite><a href="https://github.com/laserbeamFoam/LaserbeamFoam">laserbeamFoam (OpenFOAM laser toolkit)</a></cite></li>
+        </ol>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Codex · Manufacturing · <a href="../matrix.html">Matrix</a>
+  </footer>
+
+  <script src="../js/catalog.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

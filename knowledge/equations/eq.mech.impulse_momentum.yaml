@@ -1,0 +1,29 @@
+id: eq.mech.impulse_momentum
+name: Impulse–momentum
+domain: Mechanical
+blurb: Linear impulse equals change in momentum.
+latex: \int F\,dt=\Delta p
+symbols:
+- symbol: F
+  meaning: Force
+  si_unit: N
+- symbol: p
+  meaning: Momentum
+  si_unit: kg*m/s
+assumptions:
+- Resultant external force on the system
+methodologies:
+- conservation-laws
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-impulse
+related_topics:
+- continuum-and-properties
+- vehicle-dynamics-chassis
+- robot-dynamics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

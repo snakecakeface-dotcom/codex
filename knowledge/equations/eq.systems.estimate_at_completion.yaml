@@ -1,0 +1,31 @@
+id: eq.systems.estimate_at_completion
+name: EAC (CPI method)
+domain: Systems
+blurb: Estimate at completion using current cost performance.
+latex: \mathrm{EAC}=\frac{\mathrm{BAC}}{\mathrm{CPI}}
+symbols:
+- symbol: EAC
+  meaning: Estimate at completion
+  si_unit: '1'
+- symbol: BAC
+  meaning: Budget at completion
+  si_unit: '1'
+- symbol: CPI
+  meaning: Cost performance index
+  si_unit: '1'
+assumptions:
+- Future performance similar to past CPI
+methodologies:
+- systems-engineering
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-earned-value
+related_topics:
+- systems-engineering-overview
+- data-center-techno-economic-analysis
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

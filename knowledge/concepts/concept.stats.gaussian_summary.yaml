@@ -1,0 +1,11 @@
+id: concept.stats.gaussian_summary
+name: Gaussian summary stats
+domain: Mathematics
+blurb: Mean/variance and the normal PDF underpin capability and uncertainty work.
+related_equations:
+- eq.math.mean_variance
+- eq.math.sample_variance
+- eq.math.normal_pdf
+related_topics:
+- probability-statistics
+- process-capability

@@ -1,0 +1,36 @@
+id: eq.fluids.minor_loss_k
+name: Minor head loss
+domain: Mechanical
+blurb: Fitting/entrance head loss via loss coefficient K.
+latex: h_m=K\frac{V^{2}}{2g}
+symbols:
+- symbol: h_m
+  meaning: Minor head loss
+  si_unit: m
+- symbol: K
+  meaning: Loss coefficient
+  si_unit: '1'
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+- symbol: g
+  meaning: Gravity
+  si_unit: m/s^2
+assumptions:
+- Incompressible flow
+- Empirical K
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-minor-loss
+related_topics:
+- minor-losses
+- darcy-weisbach
+- bernoulli
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

@@ -1,0 +1,31 @@
+id: eq.datacenter.cuf
+name: Capacity utilization factor
+domain: Data Centers
+blurb: Average IT/facility load over rated capacity.
+latex: \mathrm{CUF}=\frac{P_{\mathrm{avg}}}{P_{\mathrm{rated}}}
+symbols:
+- symbol: CUF
+  meaning: Capacity utilization
+  si_unit: '1'
+- symbol: P_{\mathrm{avg}}
+  meaning: Average power
+  si_unit: W
+- symbol: P_{\mathrm{rated}}
+  meaning: Rated power
+  si_unit: W
+assumptions:
+- Consistent rating period
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-capacity-factor
+related_topics:
+- data-center-thermal-loads-and-metrics
+- data-center-investment-case
+- energy-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

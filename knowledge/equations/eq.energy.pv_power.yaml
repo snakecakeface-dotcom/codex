@@ -1,0 +1,35 @@
+id: eq.energy.pv_power
+name: PV array power
+domain: Energy
+blurb: Electrical power from efficiency, irradiance, and area.
+latex: P=\eta\,G\,A
+symbols:
+- symbol: P
+  meaning: Power
+  si_unit: W
+- symbol: \eta
+  meaning: Efficiency
+  si_unit: '1'
+- symbol: G
+  meaning: Irradiance
+  si_unit: W/m^2
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+assumptions:
+- STC-like linear efficiency model
+methodologies:
+- techno-economic-analysis
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-pv
+related_topics:
+- renewables-storage-intro
+- energy-systems-overview
+- power-grid-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

@@ -1,0 +1,34 @@
+id: eq.civil.center_of_pressure
+name: Center of pressure depth
+domain: Civil
+blurb: Center-of-pressure shift from centroid for a plane area.
+latex: y_{\mathrm{cp}}=y_c+\frac{I_c}{y_c A}
+symbols:
+- symbol: y_{\mathrm{cp}}
+  meaning: CP depth
+  si_unit: m
+- symbol: y_c
+  meaning: Centroid depth
+  si_unit: m
+- symbol: I_c
+  meaning: 2nd moment
+  si_unit: m^4
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+assumptions:
+- Plane submerged surface
+methodologies:
+- structural-mechanics
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-hydrostatics
+related_topics:
+- hydrostatics
+- statics-structures
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

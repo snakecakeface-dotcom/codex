@@ -1,0 +1,30 @@
+id: eq.coding.pint_dimensionality
+name: Dimensional homogeneity check
+domain: Coding
+blurb: Left and right sides must share dimensions.
+latex: '[L]=[R]'
+symbols:
+- symbol: L
+  meaning: Left expression
+  si_unit: '1'
+- symbol: R
+  meaning: Right expression
+  si_unit: '1'
+assumptions:
+- Quantity calculus
+methodologies:
+- computational-workflow
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- pint-units
+- si-units
+- calling-engineering-harness
+- json-tool-schemas
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

@@ -3,7 +3,8 @@ id: pint-units
 title: Unit-safe quantities with Pint
 domain: Coding
 status: outline
-blurb: Attach units to numerical values and catch dimensionally invalid operations in Python.
+blurb: Attach units to numerical values and catch dimensionally invalid operations
+  in Python.
 tags:
 - units
 - pint
@@ -15,6 +16,12 @@ requires:
 - si-units
 citations:
 - cite.topic-pint-docs
+equations:
+- eq.math.buckingham_pi
+- eq.coding.unit_conversion
+- eq.math.si_coherent
+- eq.coding.unit_test_pass_rate
+- eq.coding.pint_dimensionality
 ---
 
 # Unit-safe quantities with Pint

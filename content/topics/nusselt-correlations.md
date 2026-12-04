@@ -3,7 +3,8 @@ id: nusselt-correlations
 title: Nusselt-number correlations
 domain: Chemical
 status: outline
-blurb: Use dimensionless correlations to estimate convection coefficients for a stated geometry and regime.
+blurb: Use dimensionless correlations to estimate convection coefficients for a stated
+  geometry and regime.
 tags:
 - heat
 - dimensionless
@@ -16,6 +17,14 @@ requires:
 equations:
 - eq.heat.nusselt_definition
 - eq.fluids.reynolds_number_pipe
+- eq.heat.nusselt_number
+- eq.heat.prandtl_number
+- eq.heat.newton_cooling
+- eq.heat.dittus_boelter
+- eq.heat.grashof_number
+- eq.heat.rayleigh_number
+- eq.heat.stanton_number
+- eq.heat.nusselt_flat_plate
 citations:
 - cite.mechchem-doe-heat-transfer
 ---

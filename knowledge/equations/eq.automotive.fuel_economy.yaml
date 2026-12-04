@@ -1,0 +1,34 @@
+id: eq.automotive.fuel_economy
+name: Fuel consumption rate
+domain: Automotive
+blurb: Fuel mass flow from brake power, efficiency, and fuel heating value.
+latex: \dot{m}_{f}=\frac{P}{\eta\,LHV}
+symbols:
+- symbol: \dot{m}_{f}
+  meaning: Fuel mass flow
+  si_unit: kg/s
+- symbol: P
+  meaning: Brake power
+  si_unit: W
+- symbol: \eta
+  meaning: Efficiency
+  si_unit: '1'
+- symbol: LHV
+  meaning: Lower heating value
+  si_unit: J/kg
+assumptions:
+- Quasi-steady efficiency
+methodologies:
+- thermodynamic-cycles
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.eia-electricity
+related_topics:
+- vehicle-operation-maintenance
+- automotive-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

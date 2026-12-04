@@ -1,0 +1,31 @@
+id: eq.controls.lyapunov_idea
+name: Quadratic Lyapunov candidate
+domain: Controls
+blurb: Common positive-definite Lyapunov function candidate.
+latex: V(x)=x^{T}Px,\quad P=P^{T}>0
+symbols:
+- symbol: V
+  meaning: Lyapunov function
+  si_unit: '1'
+- symbol: x
+  meaning: State
+  si_unit: '1'
+- symbol: P
+  meaning: Weighting matrix
+  si_unit: '1'
+assumptions:
+- Continuous-time state-space setting
+methodologies:
+- feedback-control
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-lyapunov
+related_topics:
+- stability-margins
+- control-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

@@ -1,0 +1,32 @@
+id: eq.enviro.dilution_ratio
+name: Simple dilution ratio
+domain: Environmental
+blurb: River+waste flow over waste flow as a dilution factor.
+latex: S=\frac{Q_r+Q_w}{Q_w}
+symbols:
+- symbol: S
+  meaning: Dilution ratio
+  si_unit: '1'
+- symbol: Q_r
+  meaning: River flow
+  si_unit: m^3/s
+- symbol: Q_w
+  meaning: Waste flow
+  si_unit: m^3/s
+assumptions:
+- Instant complete mixing idealization
+methodologies:
+- conservation-laws
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-dilution
+related_topics:
+- water-treatment-intro
+- air-dispersion-intro
+- environmental-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

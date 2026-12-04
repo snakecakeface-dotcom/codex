@@ -1,0 +1,28 @@
+id: eq.fluids.pump_affinity_flow
+name: Pump affinity (flow)
+domain: Mechanical
+blurb: Affinity scaling of flow with speed.
+latex: \frac{Q_2}{Q_1}=\frac{N_2}{N_1}
+symbols:
+- symbol: Q
+  meaning: Flow
+  si_unit: m^3/s
+- symbol: N
+  meaning: Speed
+  si_unit: 1/s
+assumptions:
+- Geometrically similar pumps
+- Similar operating point
+methodologies:
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-affinity
+related_topics:
+- pump-curves
+- affinity-laws
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

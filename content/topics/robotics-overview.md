@@ -3,7 +3,8 @@ id: robotics-overview
 title: Robotics overview
 domain: Robotics
 status: outline
-blurb: Robotics combines physical platforms, sensing, estimation, planning, control, and task execution.
+blurb: Robotics combines physical platforms, sensing, estimation, planning, control,
+  and task execution.
 tags:
 - robotics
 - overview
@@ -18,6 +19,12 @@ concepts:
 citations:
 - cite.robotics-modern-robotics
 - cite.robotics-motion-planning
+equations:
+- eq.robotics.jacobian_velocity
+- eq.robotics.forward_kinematics
+- eq.robotics.manipulator_dynamics
+- eq.robotics.workspace_volume_proxy
+- eq.robotics.trajectory_lerp
 ---
 
 # Robotics

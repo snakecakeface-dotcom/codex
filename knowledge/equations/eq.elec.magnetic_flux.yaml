@@ -1,0 +1,27 @@
+id: eq.elec.magnetic_flux
+name: Magnetic flux
+domain: Electrical
+blurb: Flux of B through a surface.
+latex: \Phi_B=\int\mathbf{B}\cdot d\mathbf{A}
+symbols:
+- symbol: \Phi_B
+  meaning: Magnetic flux
+  si_unit: Wb
+- symbol: \mathbf{B}
+  meaning: Magnetic field
+  si_unit: T
+assumptions:
+- Oriented surface
+methodologies:
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-magnetic-flux
+related_topics:
+- electromagnetics-intro
+- transformers-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

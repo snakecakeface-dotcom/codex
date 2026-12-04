@@ -1,0 +1,29 @@
+id: eq.coding.big_o_sort
+name: Comparison sort lower bound idea
+domain: Coding
+blurb: Information-theoretic lower bound class for comparison sorting.
+latex: T(n)=\Omega(n\log n)
+symbols:
+- symbol: T
+  meaning: Time complexity
+  si_unit: '1'
+- symbol: n
+  meaning: Input size
+  si_unit: '1'
+assumptions:
+- Comparison model
+methodologies:
+- computational-workflow
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-big-o
+related_topics:
+- python-functions-modules
+- numpy-arrays
+- calling-engineering-harness
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

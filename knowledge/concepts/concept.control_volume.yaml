@@ -1,0 +1,13 @@
+id: concept.control_volume
+name: Control volume
+blurb: A defined region in space used to write balance equations for mass, momentum,
+  and energy.
+domain: General
+equations:
+- eq.thermo.steady_energy_balance
+- eq.chemical.mass_balance
+topics:
+- first-law-thermo
+- mass-balances
+- bernoulli
+citations: []

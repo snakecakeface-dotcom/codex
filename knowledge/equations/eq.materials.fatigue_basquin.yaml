@@ -1,0 +1,36 @@
+id: eq.materials.fatigue_basquin
+name: Basquin fatigue relation
+domain: Materials
+blurb: High-cycle stress–life power law.
+latex: \sigma_a=\sigma_f'(2N_f)^{b}
+symbols:
+- symbol: \sigma_a
+  meaning: Stress amplitude
+  si_unit: Pa
+- symbol: \sigma_f'
+  meaning: Fatigue strength coeff
+  si_unit: Pa
+- symbol: N_f
+  meaning: Cycles to failure
+  si_unit: '1'
+- symbol: b
+  meaning: Fatigue exponent
+  si_unit: '1'
+assumptions:
+- High-cycle regime
+- Constant amplitude
+methodologies:
+- structural-mechanics
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-fatigue
+related_topics:
+- materials-selection-intro
+- reliability-overview
+- strength-of-materials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

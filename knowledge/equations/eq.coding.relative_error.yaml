@@ -1,0 +1,29 @@
+id: eq.coding.relative_error
+name: Relative error
+domain: Coding
+blurb: Relative discrepancy vs a reference value.
+latex: e_{\mathrm{rel}}=\frac{\lvert x-\hat{x}\rvert}{\lvert x\rvert}
+symbols:
+- symbol: x
+  meaning: Reference
+  si_unit: '1'
+- symbol: \hat{x}
+  meaning: Approximation
+  si_unit: '1'
+assumptions:
+- x≠0
+methodologies:
+- numerical-approximation
+- computational-workflow
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- testing-numerical-code
+- numerical-methods
+- python-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

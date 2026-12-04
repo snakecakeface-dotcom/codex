@@ -3,7 +3,8 @@ id: biomedical-engineering-overview
 title: Biomedical engineering overview
 domain: Biomedical
 status: outline
-blurb: Frame biomedical engineering as quantitative design at interfaces among engineered systems, biology, and care.
+blurb: Frame biomedical engineering as quantitative design at interfaces among engineered
+  systems, biology, and care.
 tags:
 - biomedical-engineering
 - systems
@@ -18,6 +19,12 @@ requires:
 citations:
 - cite.biomedical.nibib-engineering
 - cite.biomedical.nibib-device-technologies
+equations:
+- eq.biomed.poiseuille_flow
+- eq.biomed.compliance
+- eq.biomed.hooke_soft_tissue
+- eq.biomed.allometric_idea
+- eq.biomed.young_laplace
 ---
 
 # Biomedical engineering overview

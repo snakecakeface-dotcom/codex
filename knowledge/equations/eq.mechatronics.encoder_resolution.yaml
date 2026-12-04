@@ -1,0 +1,29 @@
+id: eq.mechatronics.encoder_resolution
+name: Encoder angular resolution
+domain: Mechatronics
+blurb: Angle per count for an N-cpr encoder.
+latex: \Delta\theta=\frac{2\pi}{N_{\mathrm{cpr}}}
+symbols:
+- symbol: \Delta\theta
+  meaning: Angle step
+  si_unit: rad
+- symbol: N_{\mathrm{cpr}}
+  meaning: Counts per rev
+  si_unit: '1'
+assumptions:
+- Ideal quadrature counting as defined
+methodologies:
+- circuit-analysis
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-encoder
+related_topics:
+- sensors-actuators
+- embedded-control-loops
+- mechatronics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

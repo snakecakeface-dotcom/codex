@@ -1,0 +1,28 @@
+id: eq.datacenter.cooling_load
+name: IT heat load
+domain: Data Centers
+blurb: Nearly all IT electric power becomes heat to be removed.
+latex: Q_{\mathrm{IT}}\approx P_{\mathrm{IT}}
+symbols:
+- symbol: Q_{\mathrm{IT}}
+  meaning: Heat rate
+  si_unit: W
+- symbol: P_{\mathrm{IT}}
+  meaning: IT electric power
+  si_unit: W
+assumptions:
+- Negligible stored energy change in equipment
+methodologies:
+- conservation-laws
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.eia-electricity
+related_topics:
+- data-center-thermal-loads-and-metrics
+- data-center-cooling-design
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

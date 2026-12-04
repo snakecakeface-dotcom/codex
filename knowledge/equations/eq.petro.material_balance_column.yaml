@@ -1,0 +1,32 @@
+id: eq.petro.material_balance_column
+name: Binary column overall balance
+domain: Petrochemical
+blurb: Feed equals distillate plus bottoms molar flows.
+latex: F=D+B
+symbols:
+- symbol: F
+  meaning: Feed
+  si_unit: mol/s
+- symbol: D
+  meaning: Distillate
+  si_unit: mol/s
+- symbol: B
+  meaning: Bottoms
+  si_unit: mol/s
+assumptions:
+- Steady binary column
+- No side draws
+methodologies:
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-distillation
+related_topics:
+- petrochemical-overview
+- distillation-intro
+- mass-balances
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

@@ -1,0 +1,34 @@
+id: eq.materials.conductivity_wiedemann
+name: Wiedemann–Franz idea
+domain: Materials
+blurb: Thermal to electrical conductivity ratio proportional to T.
+latex: \frac{k}{\sigma}=LT
+symbols:
+- symbol: k
+  meaning: Thermal conductivity
+  si_unit: W/(m*K)
+- symbol: \sigma
+  meaning: Electrical conductivity
+  si_unit: S/m
+- symbol: L
+  meaning: Lorenz number
+  si_unit: W*ohm/K^2
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+assumptions:
+- Metals in the WF regime
+methodologies:
+- constitutive-relations
+- property-models
+harness_tools: []
+citations:
+- cite.wikipedia-wiedemann
+related_topics:
+- materials-overview
+- materials-selection-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

@@ -1,0 +1,33 @@
+id: eq.math.determinant_2x2
+name: 2×2 determinant
+domain: Mathematics
+blurb: Determinant of a 2×2 matrix.
+latex: \det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc
+symbols:
+- symbol: a
+  meaning: Entry a
+  si_unit: '1'
+- symbol: b
+  meaning: Entry b
+  si_unit: '1'
+- symbol: c
+  meaning: Entry c
+  si_unit: '1'
+- symbol: d
+  meaning: Entry d
+  si_unit: '1'
+assumptions:
+- 2×2 real/complex matrix
+methodologies:
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-determinant
+related_topics:
+- linear-algebra
+- eigenvalues-eigenvectors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

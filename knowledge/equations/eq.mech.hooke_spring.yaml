@@ -1,0 +1,31 @@
+id: eq.mech.hooke_spring
+name: Linear spring law
+domain: Mechanical
+blurb: Restoring force proportional to displacement.
+latex: F=kx
+symbols:
+- symbol: F
+  meaning: Force
+  si_unit: N
+- symbol: k
+  meaning: Stiffness
+  si_unit: N/m
+- symbol: x
+  meaning: Displacement
+  si_unit: m
+assumptions:
+- Linear elastic spring
+methodologies:
+- constitutive-relations
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-hooke
+related_topics:
+- vibrations-intro
+- continuum-and-properties
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

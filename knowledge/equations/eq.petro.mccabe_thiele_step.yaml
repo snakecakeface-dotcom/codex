@@ -1,0 +1,40 @@
+id: eq.petro.mccabe_thiele_step
+name: Operating-line step idea
+domain: Petrochemical
+blurb: Rectifying-section operating line.
+latex: y=\frac{L}{V}x+\frac{D}{V}x_d
+symbols:
+- symbol: y
+  meaning: Vapor fraction
+  si_unit: '1'
+- symbol: x
+  meaning: Liquid fraction
+  si_unit: '1'
+- symbol: L
+  meaning: Liquid flow
+  si_unit: mol/s
+- symbol: V
+  meaning: Vapor flow
+  si_unit: mol/s
+- symbol: D
+  meaning: Distillate
+  si_unit: mol/s
+- symbol: x_d
+  meaning: Distillate purity
+  si_unit: '1'
+assumptions:
+- Constant molal overflow
+methodologies:
+- transport-phenomena
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-mccabe-thiele
+related_topics:
+- distillation-intro
+- petrochemical-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

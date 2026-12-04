@@ -1,0 +1,30 @@
+id: eq.math.squeeze_idea
+name: Squeeze theorem idea
+domain: Mathematics
+blurb: Sandwiching forces the middle limit.
+latex: g(x)\le f(x)\le h(x)\Rightarrow\lim f=\lim g=\lim h
+symbols:
+- symbol: f
+  meaning: Middle function
+  si_unit: '1'
+- symbol: g
+  meaning: Lower bound
+  si_unit: '1'
+- symbol: h
+  meaning: Upper bound
+  si_unit: '1'
+assumptions:
+- Limits of g and h exist and agree
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-squeeze
+related_topics:
+- limits-continuity
+- functions-graphs
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

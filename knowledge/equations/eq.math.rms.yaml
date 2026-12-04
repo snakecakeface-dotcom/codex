@@ -1,0 +1,25 @@
+id: eq.math.rms
+name: Root-mean-square
+domain: Mathematics
+blurb: RMS of a periodic signal over period T.
+latex: x_{\mathrm{rms}}=\sqrt{\frac{1}{T}\int_{0}^{T}x^{2}(t)\,dt}
+symbols:
+- symbol: T
+  meaning: Period
+  si_unit: s
+assumptions:
+- Periodic or defined averaging window
+methodologies:
+- calculus-foundations
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- ac-phasors
+- electrical-power
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

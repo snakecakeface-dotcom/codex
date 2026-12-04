@@ -1,0 +1,39 @@
+id: eq.mfg.am_volumetric_energy_density
+name: LPBF volumetric energy density
+domain: Manufacturing
+blurb: Common process-window grouping of laser power, speed, hatch, and layer thickness.
+latex: E=\frac{P}{v\,h\,t}
+symbols:
+- symbol: E
+  meaning: Volumetric energy density
+  si_unit: J/m^3
+- symbol: P
+  meaning: Laser power
+  si_unit: W
+- symbol: v
+  meaning: Scan speed
+  si_unit: m/s
+- symbol: h
+  meaning: Hatch spacing
+  si_unit: m
+- symbol: t
+  meaning: Layer thickness
+  si_unit: m
+assumptions:
+- Continuous hatch coverage approximation
+- Does not capture spot size, gas flow, or scan strategy explicitly
+methodologies:
+- manufacturing-process
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.civilmaterials.nist_additive_metals
+- cite.wikipedia-additive
+related_topics:
+- additive-manufacturing-intro
+- manufacturing-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-04'
+  review_notes: DfAM / LPBF process window companion for additive spine.

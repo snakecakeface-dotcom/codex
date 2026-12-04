@@ -1,0 +1,38 @@
+id: eq.materials.diffusivity_arrhenius
+name: Diffusivity Arrhenius
+domain: Materials
+blurb: Temperature-activated solid-state diffusivity.
+latex: D=D_0 e^{-Q/(RT)}
+symbols:
+- symbol: D
+  meaning: Diffusivity
+  si_unit: m^2/s
+- symbol: D_0
+  meaning: Pre-factor
+  si_unit: m^2/s
+- symbol: Q
+  meaning: Activation energy
+  si_unit: J/mol
+- symbol: R
+  meaning: Gas constant
+  si_unit: J/(mol*K)
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+assumptions:
+- Single activated mechanism
+methodologies:
+- property-models
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-diffusion
+related_topics:
+- materials-overview
+- materials-selection-intro
+- fick-diffusion
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

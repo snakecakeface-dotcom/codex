@@ -1,0 +1,38 @@
+id: eq.civil.hooke_axial
+name: Axial deformation
+domain: Civil
+blurb: Axial elongation of a prismatic bar.
+latex: \delta=\frac{PL}{AE}
+symbols:
+- symbol: \delta
+  meaning: Elongation
+  si_unit: m
+- symbol: P
+  meaning: Axial load
+  si_unit: N
+- symbol: L
+  meaning: Length
+  si_unit: m
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+- symbol: E
+  meaning: Modulus
+  si_unit: Pa
+assumptions:
+- Linear elastic
+- Uniform axial stress
+methodologies:
+- structural-mechanics
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-hooke
+related_topics:
+- strength-of-materials
+- statics-structures
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

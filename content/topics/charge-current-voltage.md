@@ -3,7 +3,8 @@ id: charge-current-voltage
 title: Charge, current, and voltage
 domain: Electrical
 status: outline
-blurb: Define charge flow, current, potential difference, and consistent reference directions in circuits.
+blurb: Define charge flow, current, potential difference, and consistent reference
+  directions in circuits.
 tags:
 - circuits
 methodologies:
@@ -15,6 +16,9 @@ requires:
 equations:
 - eq.elec.charge_current
 - eq.elec.ohms_law
+- eq.elec.conductance
+- eq.elec.current_density
+- eq.elec.rc_step_voltage
 citations:
 - cite.electrical-aac-basics
 - cite.electrical-aac-ohms-law

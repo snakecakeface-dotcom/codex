@@ -1,0 +1,37 @@
+id: eq.nuclear.six_factor
+name: Six-factor k∞ idea
+domain: Nuclear
+blurb: Infinite-medium multiplication as product of six-factor groups (condensed).
+latex: k_{\infty}=\eta\varepsilon pf
+symbols:
+- symbol: k_{\infty}
+  meaning: Infinite multiplication
+  si_unit: '1'
+- symbol: \eta
+  meaning: Neutron regeneration
+  si_unit: '1'
+- symbol: \varepsilon
+  meaning: Fast fission factor
+  si_unit: '1'
+- symbol: p
+  meaning: Resonance escape
+  si_unit: '1'
+- symbol: f
+  meaning: Thermal utilization
+  si_unit: '1'
+assumptions:
+- Homogeneous lattice six-factor model
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-six-factor
+related_topics:
+- criticality-intro
+- neutron-moderation
+- fission-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

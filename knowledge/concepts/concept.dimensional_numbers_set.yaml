@@ -1,0 +1,14 @@
+id: concept.dimensional_numbers_set
+name: Dimensionless groups in transport
+blurb: Re, Pr, Nu, Gr, Ra, Pe, St organize convection and similarity.
+domain: Chemical
+equations:
+- eq.heat.nusselt_number
+- eq.heat.prandtl_number
+- eq.heat.grashof_number
+- eq.heat.rayleigh_number
+- eq.fluids.reynolds_number_pipe
+topics:
+- nusselt-correlations
+- dimensional-analysis
+- convection-intro

@@ -1,0 +1,25 @@
+id: eq.civil.equilibrium_force
+name: Static force equilibrium
+domain: Civil
+blurb: Net force vanishes for a static particle/body.
+latex: \sum\mathbf{F}=0
+symbols:
+- symbol: \mathbf{F}
+  meaning: Force
+  si_unit: N
+assumptions:
+- Static (or quasi-static) equilibrium
+methodologies:
+- structural-mechanics
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-statics
+related_topics:
+- statics-structures
+- civil-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

@@ -1,0 +1,31 @@
+id: eq.aerospace.reynolds_aero
+name: Chord Reynolds number
+domain: Aerospace
+blurb: Reynolds number based on chord length.
+latex: \mathrm{Re}_c=\frac{\rho V c}{\mu}
+symbols:
+- symbol: \mathrm{Re}_c
+  meaning: Chord Reynolds
+  si_unit: '1'
+- symbol: c
+  meaning: Chord
+  si_unit: m
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+assumptions:
+- Freestream properties
+methodologies:
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-reynolds
+related_topics:
+- aerodynamics-fundamentals
+- flight-mechanics-intro
+- reynolds-number
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

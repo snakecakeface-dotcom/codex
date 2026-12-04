@@ -1,0 +1,33 @@
+id: eq.automotive.wheel_slip
+name: Longitudinal slip ratio
+domain: Automotive
+blurb: Wheel slip from rotational and longitudinal speeds.
+latex: \kappa=\frac{r\omega-V_x}{V_x}
+symbols:
+- symbol: \kappa
+  meaning: Slip ratio
+  si_unit: '1'
+- symbol: r
+  meaning: Radius
+  si_unit: m
+- symbol: \omega
+  meaning: Wheel speed
+  si_unit: rad/s
+- symbol: V_x
+  meaning: Vehicle speed
+  si_unit: m/s
+assumptions:
+- Planar longitudinal kinematics
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-slip
+related_topics:
+- vehicle-dynamics-chassis
+- automotive-powertrain-systems
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

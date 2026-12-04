@@ -1,0 +1,35 @@
+id: eq.materials.rule_of_mixtures_e
+name: Rule of mixtures (modulus)
+domain: Materials
+blurb: Isostrain composite modulus estimate.
+latex: E_c=E_f V_f+E_m(1-V_f)
+symbols:
+- symbol: E_c
+  meaning: Composite modulus
+  si_unit: Pa
+- symbol: E_f
+  meaning: Fiber modulus
+  si_unit: Pa
+- symbol: E_m
+  meaning: Matrix modulus
+  si_unit: Pa
+- symbol: V_f
+  meaning: Fiber volume fraction
+  si_unit: '1'
+assumptions:
+- Isostrain Voigt bound idealization
+methodologies:
+- constitutive-relations
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-rule-mixtures
+related_topics:
+- materials-selection-intro
+- biomaterials-device-materials
+- materials-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

@@ -1,0 +1,10 @@
+id: concept.biomed.hemodynamics
+name: Hemodynamics idealizations
+domain: Biomedical
+blurb: Laminar tube-flow models used as first-order vascular and catheter estimates.
+related_equations:
+- eq.biomed.poiseuille_flow
+- eq.biomed.wall_shear
+related_topics:
+- physiological-fluid-mechanics
+- biomechanics

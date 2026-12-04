@@ -1,0 +1,11 @@
+id: concept.second_order_prototype
+name: Second-order prototype response
+blurb: Natural frequency and damping ratio classify overshoot and settling for many
+  loops.
+domain: Controls
+equations:
+- eq.controls.second_order_wn
+- eq.controls.phase_margin
+topics:
+- transfer-functions
+- stability-margins

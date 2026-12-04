@@ -1,0 +1,34 @@
+id: eq.nuclear.boiling_crisis_qcrit_idea
+name: Critical heat flux idea
+domain: Nuclear
+blurb: CHF depends on mass flux, quality, pressure, and geometry.
+latex: q''_{\mathrm{CHF}}=f(\mathrm{G},x,p,\mathrm{geometry})
+symbols:
+- symbol: q''_{\mathrm{CHF}}
+  meaning: Critical heat flux
+  si_unit: W/m^2
+- symbol: G
+  meaning: Mass flux
+  si_unit: kg/(m^2*s)
+- symbol: x
+  meaning: Quality
+  si_unit: '1'
+- symbol: p
+  meaning: Pressure
+  si_unit: Pa
+assumptions:
+- Correlation/regime-specific function f
+methodologies:
+- nuclear-methods
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-chf
+related_topics:
+- two-phase-boiling-channel
+- fuel-rod-conduction
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

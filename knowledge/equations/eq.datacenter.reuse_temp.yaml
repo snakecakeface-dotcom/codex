@@ -1,0 +1,32 @@
+id: eq.datacenter.reuse_temp
+name: Waste-heat supply temperature
+domain: Data Centers
+blurb: Us-user supply temperature after heat-exchanger approach drop.
+latex: T_{\mathrm{supply}}=T_{\mathrm{reject}}-\Delta T_{\mathrm{hx}}
+symbols:
+- symbol: T_{\mathrm{supply}}
+  meaning: Supply temperature
+  si_unit: K
+- symbol: T_{\mathrm{reject}}
+  meaning: Reject temperature
+  si_unit: K
+- symbol: \Delta T_{\mathrm{hx}}
+  meaning: HX approach
+  si_unit: K
+assumptions:
+- Single approach ΔT model
+methodologies:
+- transport-phenomena
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-sensible-heat
+related_topics:
+- data-center-cooling-heat-reuse
+- data-center-agricultural-heat-use
+- data-center-district-heating
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

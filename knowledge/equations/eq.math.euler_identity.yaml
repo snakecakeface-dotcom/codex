@@ -1,0 +1,28 @@
+id: eq.math.euler_identity
+name: Euler's formula
+domain: Mathematics
+blurb: Complex exponential on the unit circle.
+latex: e^{j\theta}=\cos\theta+j\sin\theta
+symbols:
+- symbol: \theta
+  meaning: Angle
+  si_unit: rad
+- symbol: j
+  meaning: Imaginary unit
+  si_unit: '1'
+assumptions:
+- Principal branch of complex exponential
+methodologies:
+- calculus-foundations
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- complex-numbers
+- ac-phasors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

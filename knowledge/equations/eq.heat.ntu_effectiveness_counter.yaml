@@ -1,0 +1,32 @@
+id: eq.heat.ntu_effectiveness_counter
+name: ε–NTU counterflow (Cmin/Cmax)
+domain: Chemical
+blurb: Counterflow effectiveness for Cr<1.
+latex: \varepsilon=\frac{1-\exp[-NTU(1-C_r)]}{1-C_r\exp[-NTU(1-C_r)]}
+symbols:
+- symbol: \varepsilon
+  meaning: Effectiveness
+  si_unit: '1'
+- symbol: NTU
+  meaning: Number of transfer units
+  si_unit: '1'
+- symbol: C_r
+  meaning: Capacity ratio
+  si_unit: '1'
+assumptions:
+- Counterflow
+- Cr≠1 form shown
+methodologies:
+- transport-phenomena
+- dimensionless-correlations
+harness_tools: []
+citations:
+- cite.wikipedia-ntu
+related_topics:
+- effectiveness-ntu
+- heat-exchangers-lmtd
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

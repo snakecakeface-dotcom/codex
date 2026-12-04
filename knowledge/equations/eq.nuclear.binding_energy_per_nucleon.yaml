@@ -1,0 +1,30 @@
+id: eq.nuclear.binding_energy_per_nucleon
+name: Binding energy per nucleon
+domain: Nuclear
+blurb: Average binding energy indicating nuclear stability trends.
+latex: BE/A=\frac{\big[Zm_H+(A-Z)m_n-m_{\mathrm{atom}}\big]c^{2}}{A}
+symbols:
+- symbol: BE
+  meaning: Binding energy
+  si_unit: J
+- symbol: A
+  meaning: Mass number
+  si_unit: '1'
+- symbol: Z
+  meaning: Atomic number
+  si_unit: '1'
+assumptions:
+- Atomic mass formulation as stated
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-binding-energy
+related_topics:
+- atomic-nucleus
+- fission-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

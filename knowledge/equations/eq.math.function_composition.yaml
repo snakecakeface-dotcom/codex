@@ -1,0 +1,30 @@
+id: eq.math.function_composition
+name: Function composition
+domain: Mathematics
+blurb: Apply g then f.
+latex: (f\circ g)(x)=f(g(x))
+symbols:
+- symbol: f
+  meaning: Outer map
+  si_unit: '1'
+- symbol: g
+  meaning: Inner map
+  si_unit: '1'
+- symbol: x
+  meaning: Input
+  si_unit: '1'
+assumptions:
+- g(x) in domain of f
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-function-composition
+related_topics:
+- functions-graphs
+- derivatives
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

@@ -1,0 +1,31 @@
+id: eq.controls.nyquist_encirclements
+name: Nyquist stability idea
+domain: Controls
+blurb: Closed-loop RHP zeros from encirclements N and open-loop RHP poles P.
+latex: Z=N+P
+symbols:
+- symbol: Z
+  meaning: Closed-loop RHP poles
+  si_unit: '1'
+- symbol: N
+  meaning: CW encirclements of -1
+  si_unit: '1'
+- symbol: P
+  meaning: Open-loop RHP poles
+  si_unit: '1'
+assumptions:
+- Standard Nyquist contour
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-nyquist-stability
+related_topics:
+- stability-margins
+- transfer-functions
+- control-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

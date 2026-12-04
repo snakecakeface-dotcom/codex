@@ -1,0 +1,32 @@
+id: eq.fluids.venturi
+name: Venturi pressure drop
+domain: Mechanical
+blurb: Ideal incompressible Venturi relation from Bernoulli.
+latex: p_1-p_2=\frac{1}{2}\rho(V_2^{2}-V_1^{2})
+symbols:
+- symbol: p
+  meaning: Pressure
+  si_unit: Pa
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+assumptions:
+- Steady inviscid incompressible streamline
+methodologies:
+- conservation-laws
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-venturi
+related_topics:
+- bernoulli
+- pump-curves
+- minor-losses
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

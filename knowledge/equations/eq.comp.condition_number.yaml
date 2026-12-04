@@ -1,0 +1,30 @@
+id: eq.comp.condition_number
+name: Matrix condition number
+domain: Computational
+blurb: Sensitivity of linear solves to perturbations.
+latex: \kappa(A)=\|A\|\|A^{-1}\|
+symbols:
+- symbol: \kappa
+  meaning: Condition number
+  si_unit: '1'
+- symbol: A
+  meaning: Matrix
+  si_unit: '1'
+assumptions:
+- Invertible A
+- Consistent matrix norm
+methodologies:
+- linear-algebra-methods
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-condition
+related_topics:
+- fea-intro
+- linear-algebra
+- testing-numerical-code
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

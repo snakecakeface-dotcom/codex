@@ -1,0 +1,27 @@
+id: eq.math.lhopital
+name: L'Hôpital's rule
+domain: Mathematics
+blurb: Indeterminate 0/0 or ∞/∞ forms via derivatives.
+latex: \lim\frac{f}{g}=\lim\frac{f'}{g'}
+symbols:
+- symbol: f
+  meaning: Numerator
+  si_unit: '1'
+- symbol: g
+  meaning: Denominator
+  si_unit: '1'
+assumptions:
+- Conditions of the theorem satisfied
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-lhopital
+related_topics:
+- limits-continuity
+- derivatives
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

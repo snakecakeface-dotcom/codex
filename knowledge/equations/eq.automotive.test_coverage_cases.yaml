@@ -1,0 +1,30 @@
+id: eq.automotive.test_coverage_cases
+name: Test-case coverage
+domain: Automotive
+blurb: Executed validation cases over planned cases.
+latex: C_{\mathrm{test}}=\frac{N_{\mathrm{executed}}}{N_{\mathrm{planned}}}
+symbols:
+- symbol: C_{\mathrm{test}}
+  meaning: Test coverage
+  si_unit: '1'
+- symbol: N_{\mathrm{executed}}
+  meaning: Executed cases
+  si_unit: '1'
+- symbol: N_{\mathrm{planned}}
+  meaning: Planned cases
+  si_unit: '1'
+assumptions:
+- Defined planned suite
+methodologies:
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-vv
+related_topics:
+- vehicle-validation-testing
+- verification-validation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

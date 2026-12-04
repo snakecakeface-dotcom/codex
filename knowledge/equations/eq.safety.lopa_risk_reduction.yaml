@@ -1,0 +1,31 @@
+id: eq.safety.lopa_risk_reduction
+name: LOPA risk reduction factor
+domain: Safety
+blurb: Required risk reduction from initiating frequency to tolerable frequency.
+latex: \mathrm{RRF}=\frac{f_{\mathrm{init}}}{f_{\mathrm{tol}}}
+symbols:
+- symbol: RRF
+  meaning: Risk reduction factor
+  si_unit: '1'
+- symbol: f_{\mathrm{init}}
+  meaning: Initiating frequency
+  si_unit: 1/y
+- symbol: f_{\mathrm{tol}}
+  meaning: Tolerable frequency
+  si_unit: 1/y
+assumptions:
+- Independent layers idealized in LOPA
+methodologies:
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-lopa
+related_topics:
+- hazard-analysis-intro
+- functional-safety-intro
+- process-safety-petro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

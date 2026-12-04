@@ -1,0 +1,34 @@
+id: eq.aerospace.turn_rate
+name: Coordinated turn rate
+domain: Aerospace
+blurb: Heading rate in a level coordinated turn.
+latex: \dot{\psi}=\frac{g}{V}\tan\phi
+symbols:
+- symbol: \dot{\psi}
+  meaning: Turn rate
+  si_unit: rad/s
+- symbol: g
+  meaning: Gravity
+  si_unit: m/s^2
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+- symbol: \phi
+  meaning: Bank angle
+  si_unit: rad
+assumptions:
+- Level coordinated turn
+- No sideslip
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-banked-turn
+related_topics:
+- aircraft-stability-control
+- flight-mechanics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

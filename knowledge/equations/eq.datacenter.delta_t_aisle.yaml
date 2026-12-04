@@ -1,0 +1,35 @@
+id: eq.datacenter.delta_t_aisle
+name: Aisle air ΔT
+domain: Data Centers
+blurb: Air temperature rise from IT heat and coolant mass flow.
+latex: \Delta T=\frac{P_{\mathrm{IT}}}{\dot{m}c_p}
+symbols:
+- symbol: \Delta T
+  meaning: Temperature rise
+  si_unit: K
+- symbol: P_{\mathrm{IT}}
+  meaning: IT heat/power
+  si_unit: W
+- symbol: \dot{m}
+  meaning: Air mass flow
+  si_unit: kg/s
+- symbol: c_p
+  meaning: Specific heat
+  si_unit: J/(kg*K)
+assumptions:
+- Steady sensible cooling
+methodologies:
+- conservation-laws
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-sensible-heat
+related_topics:
+- data-center-cooling-design
+- data-center-thermal-loads-and-metrics
+- data-center-waste-heat-characterization
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

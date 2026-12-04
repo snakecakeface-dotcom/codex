@@ -2,11 +2,9 @@
 """Heuristic methodology tags for content/topics (idempotent merge)."""
 from __future__ import annotations
 
-from pathlib import Path
-
 import yaml
 
-from codex_knowledge import CONTENT, load_methodologies, parse_topic_markdown
+from codex_knowledge import iter_topic_markdown, load_methodologies, parse_topic_markdown
 
 # id substring / domain → methodologies
 RULES: list[tuple[list[str], list[str]]] = [
@@ -50,6 +48,9 @@ DOMAIN_DEFAULTS = {
     "Aerospace": ["continuum-fields"],
     "Materials": ["constitutive-relations"],
     "Systems": ["systems-engineering"],
+    "Biomedical": ["transport-phenomena"],
+    "Automotive": ["systems-engineering"],
+    "Data Centers": ["techno-economic-analysis"],
 }
 
 
@@ -67,8 +68,7 @@ def infer(topic_id: str, domain: str) -> list[str]:
 
 def main() -> None:
     valid = {m["id"] for m in load_methodologies()}
-    topics_dir = CONTENT / "topics"
-    for path in sorted(topics_dir.glob("*.md")):
+    for path in iter_topic_markdown():
         meta = parse_topic_markdown(path)
         body = meta.pop("body", "")
         meta.pop("_path", None)

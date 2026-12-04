@@ -3,7 +3,8 @@ id: power-grid-basics
 title: Power grid basics
 domain: Energy
 status: outline
-blurb: Generation, transmission, distribution, and operational balancing form an interconnected power system.
+blurb: Generation, transmission, distribution, and operational balancing form an interconnected
+  power system.
 tags:
 - grid
 - power
@@ -15,6 +16,18 @@ requires:
 - ac-phasors
 citations:
 - cite.grid-eia
+equations:
+- eq.elec.electrical_power
+- eq.energy.capacity_factor
+- eq.energy.electrical_energy
+- eq.energy.heat_rate
+- eq.elec.three_phase_power
+- eq.elec.power_factor
+- eq.elec.transformer_ratio
+- eq.energy.capacity_credit_idea
+- eq.elec.power_triangle
+- eq.elec.power_factor_correction
+- eq.energy.storage_duration
 ---
 
 # Power grid basics: a coordinated network

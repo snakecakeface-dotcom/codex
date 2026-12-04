@@ -1,0 +1,27 @@
+id: eq.math.matrix_multiply
+name: Matrix product entry
+domain: Mathematics
+blurb: Row–column definition of matrix multiplication.
+latex: (AB)_{ij}=\sum_{k}A_{ik}B_{kj}
+symbols:
+- symbol: A
+  meaning: Left matrix
+  si_unit: '1'
+- symbol: B
+  meaning: Right matrix
+  si_unit: '1'
+assumptions:
+- Compatible inner dimensions
+methodologies:
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- linear-algebra
+- numpy-arrays
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

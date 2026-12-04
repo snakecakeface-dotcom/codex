@@ -1,0 +1,32 @@
+id: eq.math.dot_product
+name: Dot product
+domain: Mathematics
+blurb: Geometric definition of the scalar product.
+latex: \mathbf{a}\cdot\mathbf{b}=|\mathbf{a}||\mathbf{b}|\cos\theta
+symbols:
+- symbol: \mathbf{a}
+  meaning: Vector a
+  si_unit: '1'
+- symbol: \mathbf{b}
+  meaning: Vector b
+  si_unit: '1'
+- symbol: \theta
+  meaning: Angle
+  si_unit: rad
+assumptions:
+- Euclidean space
+methodologies:
+- linear-algebra-methods
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-dot-product
+related_topics:
+- linear-algebra
+- vector-calculus
+- statics-structures
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

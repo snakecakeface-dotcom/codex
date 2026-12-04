@@ -1,0 +1,29 @@
+id: eq.robotics.workspace_volume_proxy
+name: Workspace volume proxy
+domain: Robotics
+blurb: Reach envelope volume scales roughly with characteristic link length cubed.
+latex: V_{\mathrm{ws}}\propto L^{3}
+symbols:
+- symbol: V_{\mathrm{ws}}
+  meaning: Workspace volume
+  si_unit: m^3
+- symbol: L
+  meaning: Characteristic length
+  si_unit: m
+assumptions:
+- Geometrically similar manipulators
+methodologies:
+- dimensional-analysis
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-forward-kinematics
+related_topics:
+- robotics-overview
+- robot-kinematics
+- motion-planning-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

@@ -1,0 +1,25 @@
+id: eq.thermo.entropy_balance_idea
+name: Entropy production inequality
+domain: Mechanical
+blurb: 'Second-law statement: entropy generation is nonnegative.'
+latex: \dot{S}_{\mathrm{gen}}\ge 0
+symbols:
+- symbol: \dot{S}_{\mathrm{gen}}
+  meaning: Entropy generation rate
+  si_unit: W/K
+assumptions:
+- Isolated or properly bookkept open system
+methodologies:
+- thermodynamic-cycles
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-entropy
+related_topics:
+- second-law-thermo
+- energy-balances-process
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

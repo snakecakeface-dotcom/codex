@@ -1,0 +1,28 @@
+id: eq.controls.ziegler_nichols_ku
+name: Ziegler–Nichols Ku idea
+domain: Controls
+blurb: Ultimate gain at sustained oscillation period Pu for Z–N tuning.
+latex: K_u=\text{ultimate gain at }P_u
+symbols:
+- symbol: K_u
+  meaning: Ultimate gain
+  si_unit: '1'
+- symbol: P_u
+  meaning: Ultimate period
+  si_unit: s
+assumptions:
+- Plant can be driven to marginal stability safely
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-zn
+related_topics:
+- pid-control
+- stability-margins
+- control-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

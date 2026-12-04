@@ -1,0 +1,32 @@
+id: eq.heat.biot
+name: Biot number
+domain: Chemical
+blurb: Internal conduction vs surface convection resistance.
+latex: \mathrm{Bi}=\frac{h L}{k_s}
+symbols:
+- symbol: h
+  meaning: HTC
+  si_unit: W/(m^2*K)
+- symbol: L
+  meaning: Characteristic length
+  si_unit: m
+- symbol: k_s
+  meaning: Solid conductivity
+  si_unit: W/(m*K)
+assumptions:
+- Lumped vs distributed criterion context
+methodologies:
+- dimensional-analysis
+- lumped-dynamics
+harness_tools:
+- biot_number
+citations:
+- cite.wikipedia-nusselt
+related_topics:
+- thermal-resistance
+- fuel-rod-conduction
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

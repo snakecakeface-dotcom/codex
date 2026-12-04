@@ -1,0 +1,34 @@
+id: eq.mfg.mrr_milling
+name: Milling material removal rate
+domain: Manufacturing
+blurb: Approximate volumetric removal rate for milling.
+latex: \mathrm{MRR}=a_e a_p v_f
+symbols:
+- symbol: MRR
+  meaning: Removal rate
+  si_unit: m^3/s
+- symbol: a_e
+  meaning: Radial depth
+  si_unit: m
+- symbol: a_p
+  meaning: Axial depth
+  si_unit: m
+- symbol: v_f
+  meaning: Feed speed
+  si_unit: m/s
+assumptions:
+- Continuous engagement approximation
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-mrr
+related_topics:
+- manufacturing-overview
+- additive-manufacturing-intro
+- process-capability
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

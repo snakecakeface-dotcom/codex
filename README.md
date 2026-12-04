@@ -32,7 +32,8 @@ See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the three-layer model.
 2. **Incorporate:** `python tools/incorporate_scaffold.py ...` → promote into `knowledge/` + `content/` → `docs/workflows/02-incorporate-knowledge.md`
 
 AI pack entrypoints: [`llms.txt`](llms.txt), [`knowledge/dist/`](knowledge/dist/), [`docs/AI_PACK.md`](docs/AI_PACK.md).  
-Retrieval smoke test: `python tools/eval_retrieval.py`.
+Pack API: `python tools/pack_server.py` → `http://127.0.0.1:8787/v1/health`.  
+Evals: `python tools/eval_retrieval.py` · `python tools/eval_agent_path.py`.
 
 ## Build the knowledge layer
 
@@ -59,11 +60,10 @@ Open [http://localhost:8765](http://localhost:8765).
 
 ### What’s in place
 
-- Twenty disciplines on the matrix (core ME/EE/ChemE/nuclear plus civil, controls, robotics, energy, safety, manufacturing, …)
-- **Controls spine** as the reference vertical (`docs/CONTROLS_SPINE.md`) — outline articles citing `eq.*` SSOT
-- Mathematics outlines + notebooks viewer
-- Knowledge kernel + Wikidata-backed equation pack; catalog embeds equation/concept projections
-- Generated catalog from `content/topics/`
+- ~20+ disciplines on the matrix (including biomedical, automotive, data centers)
+- **Controls spine** as the reference vertical (`docs/CONTROLS_SPINE.md`)
+- Knowledge pack: 100+ equations, 140+ topics, concepts + citations; catalog embeds SSOT projections
+- Read-only pack API (`tools/pack_server.py`) + retrieval/agent-path evals
 - Harness import + drift warnings
 
 ### Docs

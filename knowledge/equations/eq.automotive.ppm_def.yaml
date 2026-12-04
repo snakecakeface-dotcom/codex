@@ -1,0 +1,31 @@
+id: eq.automotive.ppm_def
+name: Defects per million
+domain: Automotive
+blurb: Defect count per million opportunities/units.
+latex: \mathrm{PPM}=10^{6}\frac{D}{N}
+symbols:
+- symbol: PPM
+  meaning: Defects per million
+  si_unit: '1'
+- symbol: D
+  meaning: Defects
+  si_unit: '1'
+- symbol: N
+  meaning: Units
+  si_unit: '1'
+assumptions:
+- Defined opportunity basis
+methodologies:
+- manufacturing-process
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-process-capability
+related_topics:
+- automotive-manufacturing-quality
+- process-capability
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

@@ -3,7 +3,8 @@ id: heat-exchangers-lmtd
 title: Heat exchangers — LMTD
 domain: Chemical
 status: outline
-blurb: Size or rate an exchanger using overall conductance and terminal temperature differences.
+blurb: Size or rate an exchanger using overall conductance and terminal temperature
+  differences.
 tags:
 - HX
 methodologies:
@@ -15,6 +16,9 @@ equations:
 - eq.heat.exchanger_duty
 - eq.heat.lmtd
 - eq.heat.convection_newton
+- eq.heat.lmtd_def
+- eq.heat.overall_u
+- eq.heat.parallel_flow_lmtd_sign
 citations:
 - cite.mechchem-doe-exchangers
 ---

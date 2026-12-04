@@ -24,6 +24,12 @@ sources:
 - title: Wikipedia — Pressurized water reactor
   url: https://en.wikipedia.org/wiki/Pressurized_water_reactor
   note: Plant context
+equations:
+- eq.heat.fourier_law
+- eq.heat.biot
+- eq.nuclear.linear_heat_rate
+- eq.nuclear.conduction_cylinder
+- eq.nuclear.linear_power_peak
 ---
 
 # Nuclear fuel-rod temperatures

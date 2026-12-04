@@ -3,7 +3,8 @@ id: renewables-storage-intro
 title: Renewables and storage intro
 domain: Energy
 status: outline
-blurb: Variable renewable generation and storage as complementary, time-dependent resources.
+blurb: Variable renewable generation and storage as complementary, time-dependent
+  resources.
 tags:
 - renewables
 - storage
@@ -15,6 +16,18 @@ requires:
 - first-law-thermo
 citations:
 - cite.renewables-eia
+equations:
+- eq.energy.capacity_factor
+- eq.energy.battery_energy
+- eq.energy.round_trip_efficiency
+- eq.energy.carnot
+- eq.energy.levelized_storage_cost
+- eq.energy.betz_limit
+- eq.energy.round_trip_storage
+- eq.energy.pv_power
+- eq.energy.wind_power
+- eq.energy.carnot_cop_heat
+- eq.energy.storage_duration
 ---
 
 # Variable generation and storage

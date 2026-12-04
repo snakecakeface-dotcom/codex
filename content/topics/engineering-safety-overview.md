@@ -3,7 +3,8 @@ id: engineering-safety-overview
 title: Engineering safety overview
 domain: Safety
 status: outline
-blurb: Identify hazards, reduce risk, and manage residual risk throughout an engineered system’s life.
+blurb: Identify hazards, reduce risk, and manage residual risk throughout an engineered
+  system’s life.
 tags:
 - safety
 - overview
@@ -15,6 +16,11 @@ requires:
 - probability-statistics
 citations:
 - cite.safety-osha
+equations:
+- eq.safety.risk
+- eq.safety.risk_matrix
+- eq.safety.sil_pfd
+- eq.materials.safety_factor
 ---
 
 # Engineering safety: managing risk by design

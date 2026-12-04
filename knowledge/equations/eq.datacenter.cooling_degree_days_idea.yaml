@@ -1,0 +1,30 @@
+id: eq.datacenter.cooling_degree_days_idea
+name: Cooling load degree proxy
+domain: Data Centers
+blurb: Cooling degree-days style integral above a base temperature.
+latex: CDD=\int\max(T-T_{\mathrm{base}},0)\,dt
+symbols:
+- symbol: CDD
+  meaning: Cooling degree measure
+  si_unit: K*s
+- symbol: T
+  meaning: Outdoor temperature
+  si_unit: K
+- symbol: T_{\mathrm{base}}
+  meaning: Base temperature
+  si_unit: K
+assumptions:
+- Single base temperature
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-degree-day
+related_topics:
+- data-center-cooling-design
+- data-center-techno-economic-analysis
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

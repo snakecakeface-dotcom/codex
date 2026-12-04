@@ -1,0 +1,38 @@
+id: eq.automotive.drag_road_load
+name: Aerodynamic road load
+domain: Automotive
+blurb: Aerodynamic drag force on a vehicle.
+latex: F_a=\tfrac{1}{2}\rho C_d A V^{2}
+symbols:
+- symbol: F_a
+  meaning: Aero drag
+  si_unit: N
+- symbol: \rho
+  meaning: Air density
+  si_unit: kg/m^3
+- symbol: C_d
+  meaning: Drag coeff
+  si_unit: '1'
+- symbol: A
+  meaning: Frontal area
+  si_unit: m^2
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+assumptions:
+- Quadratic drag model
+methodologies:
+- lumped-dynamics
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-drag-coefficient
+related_topics:
+- vehicle-dynamics-chassis
+- vehicle-operation-maintenance
+- automotive-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

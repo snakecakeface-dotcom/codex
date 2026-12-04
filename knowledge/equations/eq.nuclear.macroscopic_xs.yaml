@@ -1,0 +1,31 @@
+id: eq.nuclear.macroscopic_xs
+name: Macroscopic cross section
+domain: Nuclear
+blurb: Macroscopic XS from number density times microscopic XS.
+latex: \Sigma=N\sigma
+symbols:
+- symbol: \Sigma
+  meaning: Macroscopic XS
+  si_unit: 1/m
+- symbol: N
+  meaning: Number density
+  si_unit: 1/m^3
+- symbol: \sigma
+  meaning: Microscopic XS
+  si_unit: m^2
+assumptions:
+- Single nuclide contribution
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-cross-section
+related_topics:
+- neutron-moderation
+- atomic-nucleus
+- criticality-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

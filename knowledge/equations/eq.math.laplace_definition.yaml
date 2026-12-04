@@ -1,0 +1,28 @@
+id: eq.math.laplace_definition
+name: Laplace transform definition
+domain: Mathematics
+blurb: Unilateral Laplace transform.
+latex: F(s)=\int_{0}^{\infty}e^{-st}f(t)\,dt
+symbols:
+- symbol: s
+  meaning: Complex frequency
+  si_unit: 1/s
+- symbol: f
+  meaning: Time function
+  si_unit: '1'
+assumptions:
+- Integral converges in a half-plane
+methodologies:
+- calculus-foundations
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-laplace
+related_topics:
+- ordinary-differential-equations
+- transfer-functions
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

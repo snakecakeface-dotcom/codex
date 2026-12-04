@@ -1,0 +1,28 @@
+id: eq.nuclear.buckling_bare
+name: Bare-reactor geometric buckling (sphere)
+domain: Nuclear
+blurb: Lowest-mode geometric buckling for a bare sphere.
+latex: B_g^{2}=\left(\frac{\pi}{R}\right)^{2}
+symbols:
+- symbol: B_g
+  meaning: Geometric buckling
+  si_unit: 1/m
+- symbol: R
+  meaning: Extrapolated radius
+  si_unit: m
+assumptions:
+- One-group diffusion bare reactor
+methodologies:
+- nuclear-methods
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-buckling
+related_topics:
+- criticality-intro
+- neutron-moderation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

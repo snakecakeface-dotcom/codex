@@ -1,0 +1,31 @@
+id: eq.energy.carnot_cop_heat
+name: Carnot heating COP
+domain: Energy
+blurb: Ideal heat-pump COP between reservoirs.
+latex: \mathrm{COP}_{H,C}=\frac{T_H}{T_H-T_C}
+symbols:
+- symbol: \mathrm{COP}_{H,C}
+  meaning: Carnot heating COP
+  si_unit: '1'
+- symbol: T_H
+  meaning: Hot
+  si_unit: K
+- symbol: T_C
+  meaning: Cold
+  si_unit: K
+assumptions:
+- Reversible heat pump
+methodologies:
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-heat-pump
+related_topics:
+- second-law-thermo
+- renewables-storage-intro
+- data-center-district-heating
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

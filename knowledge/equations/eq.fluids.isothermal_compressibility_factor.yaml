@@ -1,0 +1,26 @@
+id: eq.fluids.isothermal_compressibility_factor
+name: Compressibility factor
+domain: Mechanical
+blurb: Departure of a real gas from ideal-gas p=ρRT.
+latex: Z=\frac{p}{\rho R_{\mathrm{specific}} T}
+symbols:
+- symbol: Z
+  meaning: Compressibility factor
+  si_unit: '1'
+assumptions:
+- Single-component or defined mixture R
+methodologies:
+- property-models
+harness_tools:
+- compressibility_factor
+citations:
+- cite.nist-si
+related_topics:
+- ideal-gas
+- steam-tables
+- compressible-flow-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

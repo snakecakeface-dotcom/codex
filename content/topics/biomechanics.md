@@ -3,7 +3,8 @@ id: biomechanics
 title: Biomechanics
 domain: Biomedical
 status: outline
-blurb: Apply mechanics to biological structures and movement while accounting for geometry, loading, and tissue variability.
+blurb: Apply mechanics to biological structures and movement while accounting for
+  geometry, loading, and tissue variability.
 tags:
 - biomechanics
 - mechanics
@@ -17,6 +18,11 @@ requires:
 - algebra-essentials
 equations:
 - eq.mech.newtons_second
+- eq.biomed.hooke_soft_tissue
+- eq.biomed.wall_shear
+- eq.biomed.young_laplace
+- eq.biomed.strain_gauge
+- eq.biomed.allometric_idea
 citations:
 - cite.biomedical.biomechanics-ncbi
 ---

@@ -3,7 +3,8 @@ id: minor-losses
 title: Minor losses
 domain: Mechanical
 status: outline
-blurb: Estimate additional pressure or head loss through fittings, valves, and area changes.
+blurb: Estimate additional pressure or head loss through fittings, valves, and area
+  changes.
 tags:
 - fluids
 methodologies:
@@ -13,6 +14,8 @@ requires:
 equations:
 - eq.fluids.minor_loss
 - eq.fluids.darcy_weisbach_pressure
+- eq.fluids.minor_loss_k
+- eq.fluids.orifice_flow
 citations:
 - cite.mechchem-doe-head-loss
 ---

@@ -1,0 +1,37 @@
+id: eq.nuclear.one_group_critical
+name: One-group criticality condition
+domain: Nuclear
+blurb: Critical when production balances leakage+absorption (schematic).
+latex: k_{\mathrm{eff}}=\frac{\nu\Sigma_f/D}{B_g^{2}+\Sigma_a/D}
+symbols:
+- symbol: k_{\mathrm{eff}}
+  meaning: Effective multiplication
+  si_unit: '1'
+- symbol: \nu\Sigma_f
+  meaning: Fission production
+  si_unit: 1/m
+- symbol: D
+  meaning: Diffusion coeff
+  si_unit: m
+- symbol: B_g
+  meaning: Geometric buckling
+  si_unit: 1/m
+- symbol: \Sigma_a
+  meaning: Absorption
+  si_unit: 1/m
+assumptions:
+- One-group diffusion bare reactor schematic
+methodologies:
+- nuclear-methods
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-buckling
+related_topics:
+- criticality-intro
+- neutron-moderation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

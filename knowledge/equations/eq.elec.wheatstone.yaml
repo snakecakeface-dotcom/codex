@@ -1,0 +1,34 @@
+id: eq.elec.wheatstone
+name: Wheatstone bridge balance
+domain: Electrical
+blurb: Null-balance condition of a Wheatstone bridge.
+latex: \frac{R_1}{R_2}=\frac{R_3}{R_4}
+symbols:
+- symbol: R_1
+  meaning: Resistance
+  si_unit: ohm
+- symbol: R_2
+  meaning: Resistance
+  si_unit: ohm
+- symbol: R_3
+  meaning: Resistance
+  si_unit: ohm
+- symbol: R_4
+  meaning: Resistance
+  si_unit: ohm
+assumptions:
+- Ideal null detector
+methodologies:
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-wheatstone
+related_topics:
+- ohms-law
+- biomedical-instrumentation
+- sensors-actuators
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

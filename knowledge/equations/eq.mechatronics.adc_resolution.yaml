@@ -1,0 +1,32 @@
+id: eq.mechatronics.adc_resolution
+name: ADC LSB size
+domain: Mechatronics
+blurb: Ideal voltage step for an n-bit full-scale ADC.
+latex: \Delta V=\frac{V_{\mathrm{FS}}}{2^{n}}
+symbols:
+- symbol: \Delta V
+  meaning: LSB voltage
+  si_unit: V
+- symbol: V_{\mathrm{FS}}
+  meaning: Full-scale range
+  si_unit: V
+- symbol: n
+  meaning: Bit depth
+  si_unit: '1'
+assumptions:
+- Ideal binary converter
+methodologies:
+- circuit-analysis
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-adc
+related_topics:
+- sensors-actuators
+- embedded-control-loops
+- biomedical-instrumentation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

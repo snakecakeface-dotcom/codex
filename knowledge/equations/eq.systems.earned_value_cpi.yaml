@@ -1,0 +1,28 @@
+id: eq.systems.earned_value_cpi
+name: Cost performance index
+domain: Systems
+blurb: Earned value over actual cost.
+latex: \mathrm{CPI}=\frac{\mathrm{EV}}{\mathrm{AC}}
+symbols:
+- symbol: EV
+  meaning: Earned value
+  si_unit: '1'
+- symbol: AC
+  meaning: Actual cost
+  si_unit: '1'
+assumptions:
+- Consistent EV/AC accounting
+methodologies:
+- systems-engineering
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-earned-value
+related_topics:
+- systems-engineering-overview
+- requirements-interfaces
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

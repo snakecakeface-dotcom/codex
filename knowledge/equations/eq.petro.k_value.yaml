@@ -1,0 +1,30 @@
+id: eq.petro.k_value
+name: Equilibrium K-value
+domain: Petrochemical
+blurb: Vapor/liquid mole-fraction ratio for species i.
+latex: K_i=\frac{y_i}{x_i}
+symbols:
+- symbol: K_i
+  meaning: K-value
+  si_unit: '1'
+- symbol: y_i
+  meaning: Vapor mole fraction
+  si_unit: '1'
+- symbol: x_i
+  meaning: Liquid mole fraction
+  si_unit: '1'
+assumptions:
+- Phase equilibrium
+methodologies:
+- property-models
+harness_tools: []
+citations:
+- cite.wikipedia-k-value
+related_topics:
+- petrochemical-overview
+- distillation-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

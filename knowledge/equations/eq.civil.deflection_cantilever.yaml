@@ -1,0 +1,37 @@
+id: eq.civil.deflection_cantilever
+name: Cantilever tip deflection
+domain: Civil
+blurb: Tip deflection of a cantilever with end point load.
+latex: \delta=\frac{PL^{3}}{3EI}
+symbols:
+- symbol: \delta
+  meaning: Deflection
+  si_unit: m
+- symbol: P
+  meaning: Load
+  si_unit: N
+- symbol: L
+  meaning: Length
+  si_unit: m
+- symbol: E
+  meaning: Modulus
+  si_unit: Pa
+- symbol: I
+  meaning: Second moment
+  si_unit: m^4
+assumptions:
+- Euler–Bernoulli
+- Small deflection
+methodologies:
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-beam-theory
+related_topics:
+- strength-of-materials
+- statics-structures
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

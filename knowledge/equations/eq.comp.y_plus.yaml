@@ -1,0 +1,35 @@
+id: eq.comp.y_plus
+name: Wall y+
+domain: Computational
+blurb: Dimensionless wall distance for turbulence near-wall resolution.
+latex: y^{+}=\frac{u_{\tau}y}{\nu}
+symbols:
+- symbol: y^{+}
+  meaning: Wall units
+  si_unit: '1'
+- symbol: u_{\tau}
+  meaning: Friction velocity
+  si_unit: m/s
+- symbol: y
+  meaning: Wall distance
+  si_unit: m
+- symbol: \nu
+  meaning: Kinematic viscosity
+  si_unit: m^2/s
+assumptions:
+- Local equilibrium wall scaling
+methodologies:
+- numerical-approximation
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-law-wall
+related_topics:
+- cfd-intro
+- computational-engineering-overview
+- reynolds-number
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

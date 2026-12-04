@@ -1,0 +1,30 @@
+id: eq.math.heat_equation_1d
+name: 1D heat equation
+domain: Mathematics
+blurb: Prototype parabolic PDE for diffusion of heat.
+latex: u_t=\alpha u_{xx}
+symbols:
+- symbol: u
+  meaning: Temperature field
+  si_unit: K
+- symbol: \alpha
+  meaning: Thermal diffusivity
+  si_unit: m^2/s
+assumptions:
+- Constant diffusivity
+- No sources
+methodologies:
+- continuum-fields
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-heat-equation
+related_topics:
+- pde-intro
+- fourier-conduction
+- cfd-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

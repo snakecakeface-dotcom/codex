@@ -1,0 +1,35 @@
+id: eq.reliability.k_out_of_n
+name: k-out-of-n reliability
+domain: Reliability
+blurb: Identical independent units, need ≥k working.
+latex: R=\sum_{i=k}^{n}\binom{n}{i}r^{i}(1-r)^{n-i}
+symbols:
+- symbol: R
+  meaning: System reliability
+  si_unit: '1'
+- symbol: r
+  meaning: Unit reliability
+  si_unit: '1'
+- symbol: n
+  meaning: Units
+  si_unit: '1'
+- symbol: k
+  meaning: Required
+  si_unit: '1'
+assumptions:
+- IID units
+- Active redundancy
+methodologies:
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-k-out-of-n
+related_topics:
+- fault-tree-intro
+- reliability-overview
+- functional-safety-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

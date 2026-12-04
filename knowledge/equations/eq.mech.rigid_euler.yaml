@@ -1,0 +1,33 @@
+id: eq.mech.rigid_euler
+name: Euler rotational equation (principal)
+domain: Mechanical
+blurb: Principal-axis Euler equation component.
+latex: M_1=I_1\dot{\omega}_1-(I_2-I_3)\omega_2\omega_3
+symbols:
+- symbol: M_1
+  meaning: Moment component
+  si_unit: N*m
+- symbol: I_1
+  meaning: Principal inertia
+  si_unit: kg*m^2
+- symbol: \omega
+  meaning: Angular velocity
+  si_unit: rad/s
+assumptions:
+- Principal body axes
+- Rigid body
+methodologies:
+- lumped-dynamics
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-euler-equations
+related_topics:
+- robot-dynamics
+- aircraft-stability-control
+- flight-mechanics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

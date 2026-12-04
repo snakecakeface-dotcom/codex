@@ -1,0 +1,32 @@
+id: eq.heat.newton_cooling
+name: Newton's law of cooling
+domain: Chemical
+blurb: Convective heat flux linear in temperature difference.
+latex: q''=h(T_s-T_{\infty})
+symbols:
+- symbol: h
+  meaning: Heat transfer coefficient
+  si_unit: W/(m^2*K)
+- symbol: T_s
+  meaning: Surface temperature
+  si_unit: K
+- symbol: T_{\infty}
+  meaning: Fluid temperature
+  si_unit: K
+assumptions:
+- Defined h for the configuration
+methodologies:
+- constitutive-relations
+- transport-phenomena
+harness_tools:
+- newton_cooling
+citations:
+- cite.wikipedia-nusselt
+related_topics:
+- convection-intro
+- nusselt-correlations
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

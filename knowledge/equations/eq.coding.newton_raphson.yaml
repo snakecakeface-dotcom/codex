@@ -1,0 +1,29 @@
+id: eq.coding.newton_raphson
+name: Newton–Raphson update
+domain: Coding
+blurb: Local root iteration using value and derivative.
+latex: x_{k+1}=x_k-\frac{f(x_k)}{f'(x_k)}
+symbols:
+- symbol: x_k
+  meaning: Iterate
+  si_unit: '1'
+- symbol: f
+  meaning: Residual function
+  si_unit: '1'
+assumptions:
+- f'≠0 near the root
+methodologies:
+- numerical-approximation
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-newton
+related_topics:
+- numerical-methods
+- testing-numerical-code
+- sympy-symbolic
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

@@ -1,0 +1,24 @@
+id: eq.civil.equilibrium_moment
+name: Static moment equilibrium
+domain: Civil
+blurb: Net moment vanishes in static equilibrium.
+latex: \sum\mathbf{M}=0
+symbols:
+- symbol: \mathbf{M}
+  meaning: Moment
+  si_unit: N*m
+assumptions:
+- Static equilibrium about a chosen point/axis
+methodologies:
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-statics
+related_topics:
+- statics-structures
+- civil-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

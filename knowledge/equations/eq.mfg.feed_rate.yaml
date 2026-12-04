@@ -1,0 +1,30 @@
+id: eq.mfg.feed_rate
+name: Turning feed speed
+domain: Manufacturing
+blurb: Feed speed from feed per rev and spindle speed.
+latex: v_f=f\,n
+symbols:
+- symbol: v_f
+  meaning: Feed speed
+  si_unit: m/s
+- symbol: f
+  meaning: Feed per rev
+  si_unit: m
+- symbol: n
+  meaning: Spindle speed
+  si_unit: 1/s
+assumptions:
+- Constant feed
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-mrr
+related_topics:
+- manufacturing-overview
+- additive-manufacturing-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

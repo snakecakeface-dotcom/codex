@@ -79,12 +79,21 @@ def parse_topic_markdown(path: Path) -> dict[str, Any]:
     return meta
 
 
-def load_topics() -> dict[str, dict[str, Any]]:
+def iter_topic_markdown() -> list[Path]:
+    """Topic articles anywhere under content/topics (flat or domain folders)."""
     topics_dir = CONTENT / "topics"
-    out: dict[str, dict[str, Any]] = {}
     if not topics_dir.exists():
-        return out
-    for path in sorted(topics_dir.glob("*.md")):
+        return []
+    return sorted(
+        path
+        for path in topics_dir.rglob("*.md")
+        if path.is_file() and path.name.lower() != "readme.md"
+    )
+
+
+def load_topics() -> dict[str, dict[str, Any]]:
+    out: dict[str, dict[str, Any]] = {}
+    for path in iter_topic_markdown():
         meta = parse_topic_markdown(path)
         tid = meta.get("id") or path.stem
         meta["id"] = tid

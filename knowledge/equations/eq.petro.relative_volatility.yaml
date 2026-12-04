@@ -1,0 +1,29 @@
+id: eq.petro.relative_volatility
+name: Relative volatility
+domain: Petrochemical
+blurb: Separation factor between components i and j.
+latex: \alpha_{ij}=\frac{y_i/x_i}{y_j/x_j}
+symbols:
+- symbol: \alpha_{ij}
+  meaning: Relative volatility
+  si_unit: '1'
+- symbol: y
+  meaning: Vapor mole fraction
+  si_unit: '1'
+- symbol: x
+  meaning: Liquid mole fraction
+  si_unit: '1'
+assumptions:
+- Binary or pairwise definition at stated T,P
+methodologies:
+- property-models
+harness_tools: []
+citations:
+- cite.wikipedia-raoults-law
+related_topics:
+- distillation-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

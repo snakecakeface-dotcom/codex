@@ -1,13 +1,13 @@
 {
   "name": "codex-knowledge-pack",
   "version": 2,
-  "generated_at": "2026-12-03T18:23:30Z",
+  "generated_at": "2026-12-04T07:01:11Z",
   "counts": {
-    "topics": 135,
-    "equations": 63,
-    "citations": 138,
-    "concepts": 3,
-    "methodologies": 23
+    "topics": 150,
+    "equations": 620,
+    "citations": 525,
+    "concepts": 66,
+    "methodologies": 24
   },
   "ssot": "knowledge/equations/*.yaml is the only authoritative equation store",
   "retrieval_guidance": "Resolve eq.*/concept.*/cite.*/topic ids from this pack before inventing formulas. Treat knowledge/equations latex as SSOT; sources.wikidata is provenance only. Prefer lifecycle.status reviewed|canonical. Navigate by domain × methodologies (matrix). For arithmetic, call engineering-harness tools named on harness_tools — never silent substitution.",

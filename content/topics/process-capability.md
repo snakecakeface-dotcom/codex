@@ -15,6 +15,15 @@ requires:
 - probability-statistics
 citations:
 - cite.civilmaterials.nist_process_capability
+equations:
+- eq.mfg.process_capability_cpk
+- eq.mfg.tolerance_stack_rss
+- eq.mfg.scrap_rate
+- eq.mfg.oee
+- eq.mfg.cycle_time
+- eq.mfg.cpk_def
+- eq.automotive.ppm_def
+- eq.mfg.spc_ucl
 ---
 
 # Process capability

@@ -1,0 +1,36 @@
+id: eq.controls.pid_isa
+name: ISA PID form
+domain: Controls
+blurb: Dependent/ISA PID parameterization.
+latex: u=K_c\Big(e+\frac{1}{\tau_I}\int e\,dt+\tau_D\dot{e}\Big)
+symbols:
+- symbol: u
+  meaning: Actuation
+  si_unit: '1'
+- symbol: K_c
+  meaning: Controller gain
+  si_unit: '1'
+- symbol: \tau_I
+  meaning: Integral time
+  si_unit: s
+- symbol: \tau_D
+  meaning: Derivative time
+  si_unit: s
+- symbol: e
+  meaning: Error
+  si_unit: '1'
+assumptions:
+- Ideal continuous form
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-pid
+related_topics:
+- pid-control
+- embedded-control-loops
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

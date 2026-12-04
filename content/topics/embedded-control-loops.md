@@ -3,7 +3,8 @@ id: embedded-control-loops
 title: Embedded control loops
 domain: Mechatronics
 status: outline
-blurb: Implementing sampled feedback on embedded hardware with explicit timing and signal constraints.
+blurb: Implementing sampled feedback on embedded hardware with explicit timing and
+  signal constraints.
 tags:
 - embedded
 - digital-control
@@ -17,6 +18,14 @@ requires:
 equations:
 - eq.controls.pid_controller
 - eq.controls.first_order_plant
+- eq.mechatronics.motor_torque
+- eq.mechatronics.pwm_duty
+- eq.mechatronics.adc_resolution
+- eq.controls.pid_parallel
+- eq.mechatronics.encoder_resolution
+- eq.mechatronics.servo_error
+- eq.mechatronics.pwm_average
+- eq.mechatronics.h_bridge_duty
 concepts:
 - concept.feedback_loop
 citations:

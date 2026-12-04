@@ -1,0 +1,28 @@
+id: eq.math.integration_by_parts
+name: Integration by parts
+domain: Mathematics
+blurb: Product-rule rearranged for integrals.
+latex: \int u\,dv=uv-\int v\,du
+symbols:
+- symbol: u
+  meaning: Differentiated factor
+  si_unit: '1'
+- symbol: v
+  meaning: Integrated factor
+  si_unit: '1'
+assumptions:
+- Sufficient smoothness
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-ibp
+related_topics:
+- integrals
+- derivatives
+- ordinary-differential-equations
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

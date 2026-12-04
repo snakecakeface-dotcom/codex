@@ -1,0 +1,31 @@
+id: eq.automotive.requirement_coverage
+name: Requirements coverage ratio
+domain: Automotive
+blurb: Fraction of requirements with verification evidence.
+latex: c=\frac{N_{\mathrm{verified}}}{N_{\mathrm{requirements}}}
+symbols:
+- symbol: C
+  meaning: Coverage
+  si_unit: '1'
+- symbol: N_c
+  meaning: Covered requirements
+  si_unit: '1'
+- symbol: N
+  meaning: Total requirements
+  si_unit: '1'
+assumptions:
+- Requirements set frozen for the metric
+methodologies:
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-requirements
+related_topics:
+- vehicle-requirements-architecture
+- vehicle-validation-testing
+- verification-validation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

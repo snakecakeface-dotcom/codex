@@ -1,0 +1,32 @@
+id: eq.mechatronics.h_bridge_duty
+name: Signed PWM command
+domain: Mechatronics
+blurb: Bipolar average voltage from duty cycle about 0.5.
+latex: u= (2D-1)V_{\mathrm{bus}}
+symbols:
+- symbol: u
+  meaning: Average voltage
+  si_unit: V
+- symbol: D
+  meaning: Duty
+  si_unit: '1'
+- symbol: V_{\mathrm{bus}}
+  meaning: Bus
+  si_unit: V
+assumptions:
+- Symmetric H-bridge averaging
+methodologies:
+- circuit-analysis
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-hbridge
+related_topics:
+- embedded-control-loops
+- sensors-actuators
+- mechatronics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

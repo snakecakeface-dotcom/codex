@@ -1,0 +1,25 @@
+id: eq.math.taylor_second
+name: Second-order Taylor
+domain: Mathematics
+blurb: Quadratic local approximation.
+latex: f(x)\approx f(a)+f'(a)(x-a)+\tfrac{1}{2}f''(a)(x-a)^{2}
+symbols:
+- symbol: a
+  meaning: Expansion point
+  si_unit: '1'
+assumptions:
+- Twice differentiable near a
+methodologies:
+- calculus-foundations
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-taylor
+related_topics:
+- derivatives
+- numerical-methods
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

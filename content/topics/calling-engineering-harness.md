@@ -3,7 +3,8 @@ id: calling-engineering-harness
 title: Calling the engineering harness
 domain: Coding
 status: outline
-blurb: Call engineering tools through validated arguments and inspect their audit results.
+blurb: Call engineering tools through validated arguments and inspect their audit
+  results.
 tags:
 - harness
 - API
@@ -15,6 +16,13 @@ requires:
 - python-functions-modules
 citations:
 - cite.topic-harness-local
+equations:
+- eq.fluids.darcy_weisbach_pressure
+- eq.coding.unit_conversion
+- eq.coding.big_o_sort
+- eq.coding.complexity_loop
+- eq.coding.unit_test_pass_rate
+- eq.coding.pint_dimensionality
 ---
 
 # Calling the engineering harness

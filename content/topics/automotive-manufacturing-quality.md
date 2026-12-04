@@ -3,7 +3,8 @@ id: automotive-manufacturing-quality
 title: Automotive manufacturing and quality
 domain: Automotive
 status: outline
-blurb: Vehicle production flow, process integration, supplier interfaces, traceability, and quality control.
+blurb: Vehicle production flow, process integration, supplier interfaces, traceability,
+  and quality control.
 tags:
 - automotive-manufacturing
 - supplier-quality
@@ -21,6 +22,12 @@ requires:
 - materials-overview
 citations:
 - cite.automotive.manufacturing-nist-traceability
+equations:
+- eq.automotive.defect_ppm
+- eq.mfg.process_capability_cpk
+- eq.mfg.scrap_rate
+- eq.mfg.cpk_def
+- eq.automotive.ppm_def
 ---
 
 # Automotive manufacturing and quality

@@ -1,0 +1,38 @@
+id: eq.chem.weisz_prater
+name: Weisz–Prater criterion idea
+domain: Chemical
+blurb: Observable modulus indicating diffusion limitation.
+latex: C_{\mathrm{WP}}=\eta\phi^{2}=\frac{r_{\mathrm{obs}}L^{2}}{D_{\mathrm{eff}}C_s}
+symbols:
+- symbol: C_{\mathrm{WP}}
+  meaning: Weisz–Prater
+  si_unit: '1'
+- symbol: r_{\mathrm{obs}}
+  meaning: Observed rate
+  si_unit: mol/(m^3*s)
+- symbol: L
+  meaning: Length
+  si_unit: m
+- symbol: D_{\mathrm{eff}}
+  meaning: Diffusivity
+  si_unit: m^2/s
+- symbol: C_s
+  meaning: Surface conc
+  si_unit: mol/m^3
+assumptions:
+- Isothermal catalyst particle schematic
+methodologies:
+- transport-phenomena
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-thiele
+related_topics:
+- reactors-intro
+- chemical-kinetics-intro
+- fick-diffusion
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

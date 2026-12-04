@@ -1,0 +1,31 @@
+id: eq.safety.hazop_risk_score
+name: HAZOP risk score
+domain: Safety
+blurb: Likelihood times consequence score for a deviation.
+latex: RS=L\times C
+symbols:
+- symbol: RS
+  meaning: Risk score
+  si_unit: '1'
+- symbol: L
+  meaning: Likelihood
+  si_unit: '1'
+- symbol: C
+  meaning: Consequence
+  si_unit: '1'
+assumptions:
+- Defined ordinal scales
+methodologies:
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-hazop
+related_topics:
+- hazard-analysis-intro
+- process-safety-petro
+- engineering-safety-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

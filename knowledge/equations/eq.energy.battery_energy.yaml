@@ -1,0 +1,30 @@
+id: eq.energy.battery_energy
+name: Battery stored energy
+domain: Energy
+blurb: Nominal energy from voltage and charge capacity.
+latex: E = V_{\mathrm{nom}} Q
+symbols:
+- symbol: E
+  meaning: Energy
+  si_unit: J
+- symbol: V_{\mathrm{nom}}
+  meaning: Nominal voltage
+  si_unit: V
+- symbol: Q
+  meaning: Charge capacity
+  si_unit: C
+assumptions:
+- Nominal/average voltage approximation
+methodologies:
+- property-models
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.eia-electricity
+related_topics:
+- renewables-storage-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

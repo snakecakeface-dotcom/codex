@@ -3,7 +3,8 @@ id: impedance
 title: Impedance
 domain: Electrical
 status: outline
-blurb: Use complex impedance to relate voltage and current in sinusoidal steady-state circuits.
+blurb: Use complex impedance to relate voltage and current in sinusoidal steady-state
+  circuits.
 tags:
 - AC
 methodologies:
@@ -15,6 +16,10 @@ equations:
 - eq.elec.impedance
 - eq.elec.capacitor_constitutive
 - eq.elec.inductor_constitutive
+- eq.elec.reactance_c
+- eq.elec.reactance_l
+- eq.elec.resonant_lc
+- eq.elec.rlc_impedance
 citations:
 - cite.electrical-aac-impedance
 ---

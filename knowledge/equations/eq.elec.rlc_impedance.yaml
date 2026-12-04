@@ -1,0 +1,37 @@
+id: eq.elec.rlc_impedance
+name: Series RLC impedance
+domain: Electrical
+blurb: Complex impedance of series R, L, and C.
+latex: Z=R+j\omega L+\frac{1}{j\omega C}
+symbols:
+- symbol: Z
+  meaning: Impedance
+  si_unit: ohm
+- symbol: R
+  meaning: Resistance
+  si_unit: ohm
+- symbol: L
+  meaning: Inductance
+  si_unit: H
+- symbol: C
+  meaning: Capacitance
+  si_unit: F
+- symbol: \omega
+  meaning: Angular frequency
+  si_unit: rad/s
+assumptions:
+- Sinusoidal steady state
+methodologies:
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-rlc
+related_topics:
+- impedance
+- ac-phasors
+- capacitors-inductors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

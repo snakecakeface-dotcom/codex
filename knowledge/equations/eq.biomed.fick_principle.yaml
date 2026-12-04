@@ -1,0 +1,35 @@
+id: eq.biomed.fick_principle
+name: Fick cardiac output
+domain: Biomedical
+blurb: Cardiac output from oxygen uptake and AV difference.
+latex: \mathrm{CO}=\frac{\dot{V}O_2}{C_a-C_v}
+symbols:
+- symbol: CO
+  meaning: Cardiac output
+  si_unit: m^3/s
+- symbol: \dot{V}O_2
+  meaning: O2 uptake
+  si_unit: m^3/s
+- symbol: C_a
+  meaning: Arterial O2 conc
+  si_unit: '1'
+- symbol: C_v
+  meaning: Venous O2 conc
+  si_unit: '1'
+assumptions:
+- Steady Fick principle conditions
+methodologies:
+- conservation-laws
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-fick-principle
+related_topics:
+- physiological-fluid-mechanics
+- biomedical-engineering-overview
+- biomechanics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

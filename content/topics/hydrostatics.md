@@ -3,7 +3,8 @@ id: hydrostatics
 title: Hydrostatics
 domain: Mechanical
 status: outline
-blurb: Calculate pressure variation, manometer readings, and buoyant forces in static fluids.
+blurb: Calculate pressure variation, manometer readings, and buoyant forces in static
+  fluids.
 tags:
 - fluids
 - pressure
@@ -14,6 +15,10 @@ requires:
 - integrals
 equations:
 - eq.fluids.hydrostatic_pressure
+- eq.fluids.hydrostatic
+- eq.fluids.torricelli
+- eq.civil.hydrostatic_force_plane
+- eq.civil.center_of_pressure
 citations:
 - cite.mechchem-doe-continuity
 ---

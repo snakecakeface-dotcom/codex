@@ -1,0 +1,31 @@
+id: eq.math.fourier_series_def
+name: Fourier series (compact)
+domain: Mathematics
+blurb: Trigonometric Fourier series of a periodic signal.
+latex: f(t)=\frac{a_0}{2}+\sum_{n=1}^{\infty}\big(a_n\cos(n\omega t)+b_n\sin(n\omega
+  t)\big)
+symbols:
+- symbol: \omega
+  meaning: Fundamental frequency
+  si_unit: rad/s
+- symbol: a_n
+  meaning: Cosine coeff
+  si_unit: '1'
+- symbol: b_n
+  meaning: Sine coeff
+  si_unit: '1'
+assumptions:
+- Dirichlet conditions
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-fourier-series
+related_topics:
+- fourier-series
+- ac-phasors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

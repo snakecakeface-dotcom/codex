@@ -1,0 +1,11 @@
+id: concept.process_capability
+name: Process capability
+blurb: Statistical comparison of process variation to specification width (Cp/Cpk
+  family).
+domain: Manufacturing
+equations:
+- eq.mfg.process_capability_cpk
+topics:
+- process-capability
+- manufacturing-overview
+citations: []

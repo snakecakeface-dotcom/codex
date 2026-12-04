@@ -1,0 +1,30 @@
+id: eq.automotive.brake_power
+name: Brake power
+domain: Automotive
+blurb: Shaft power from torque and angular speed.
+latex: P=\tau\omega
+symbols:
+- symbol: P
+  meaning: Power
+  si_unit: W
+- symbol: \tau
+  meaning: Torque
+  si_unit: N*m
+- symbol: \omega
+  meaning: Angular speed
+  si_unit: rad/s
+assumptions:
+- Steady shaft transmission
+methodologies:
+- conservation-laws
+harness_tools: []
+citations:
+- cite.eia-electricity
+related_topics:
+- automotive-engineering-overview
+- vehicle-operation-maintenance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

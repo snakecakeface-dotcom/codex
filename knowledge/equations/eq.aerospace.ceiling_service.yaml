@@ -1,0 +1,24 @@
+id: eq.aerospace.ceiling_service
+name: Service ceiling ROC criterion
+domain: Aerospace
+blurb: Conventional service-ceiling climb-rate threshold (imperial definition).
+latex: \mathrm{ROC}_{\mathrm{min}}\approx 100\,\mathrm{ft/min}
+symbols:
+- symbol: \mathrm{ROC}_{\mathrm{min}}
+  meaning: Min climb rate
+  si_unit: m/s
+assumptions:
+- Regulatory/conventional definition
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-rate-of-climb
+related_topics:
+- aircraft-performance
+- flight-mechanics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

@@ -15,6 +15,10 @@ equations:
 - eq.thermo.steady_energy_balance
 - eq.thermo.closed_first_law
 - eq.thermo.ideal_gas
+- eq.thermo.first_law_closed
+- eq.energy.isothermal_compress_work
+- eq.thermo.cp_cv
+- eq.thermo.polytropic
 concepts:
 - concept.lumped_ode_balance
 citations:

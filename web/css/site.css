@@ -399,6 +399,30 @@ a:hover {
   margin: 0.4rem 0;
 }
 
+.article table,
+.topic-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+  font-size: 0.92rem;
+}
+
+.article th,
+.article td,
+.topic-body th,
+.topic-body td {
+  border: 1px solid var(--rule);
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.article thead th,
+.topic-body thead th {
+  background: var(--bg-elevated);
+  font-weight: 600;
+}
+
 .worked {
   margin: 1.5rem 0;
   border: 1px solid var(--rule);

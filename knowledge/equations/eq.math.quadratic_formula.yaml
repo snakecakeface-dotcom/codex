@@ -1,0 +1,32 @@
+id: eq.math.quadratic_formula
+name: Quadratic formula
+domain: Mathematics
+blurb: Roots of ax²+bx+c=0.
+latex: x=\frac{-b\pm\sqrt{b^{2}-4ac}}{2a}
+symbols:
+- symbol: a
+  meaning: Quadratic coeff
+  si_unit: '1'
+- symbol: b
+  meaning: Linear coeff
+  si_unit: '1'
+- symbol: c
+  meaning: Constant
+  si_unit: '1'
+assumptions:
+- a≠0
+- Real or complex radicals as needed
+methodologies:
+- calculus-foundations
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-quadratic
+related_topics:
+- algebra-essentials
+- complex-numbers
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

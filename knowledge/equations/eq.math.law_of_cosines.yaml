@@ -1,0 +1,35 @@
+id: eq.math.law_of_cosines
+name: Law of cosines
+domain: Mathematics
+blurb: Side–angle relation in a general triangle.
+latex: c^{2}=a^{2}+b^{2}-2ab\cos\gamma
+symbols:
+- symbol: a
+  meaning: Side a
+  si_unit: m
+- symbol: b
+  meaning: Side b
+  si_unit: m
+- symbol: c
+  meaning: Side c
+  si_unit: m
+- symbol: \gamma
+  meaning: Included angle
+  si_unit: rad
+assumptions:
+- Euclidean triangle
+methodologies:
+- calculus-foundations
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-law-cosines
+related_topics:
+- trigonometry
+- statics-structures
+- robot-kinematics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

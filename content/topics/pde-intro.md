@@ -3,7 +3,8 @@ id: pde-intro
 title: Introduction to PDEs
 domain: Mathematics
 status: outline
-blurb: Understand how spatial and temporal variation leads to heat, wave, and potential problems.
+blurb: Understand how spatial and temporal variation leads to heat, wave, and potential
+  problems.
 tags:
 - PDE
 methodologies:
@@ -14,6 +15,12 @@ requires:
 - fourier-series
 citations:
 - cite.topic-pde-mit
+equations:
+- eq.math.divergence
+- eq.chemical.fick_second_law
+- eq.math.heat_equation_1d
+- eq.math.laplacian
+- eq.math.green_identity_2
 ---
 
 # Introduction to PDEs

@@ -1,0 +1,38 @@
+id: eq.materials.paris_law
+name: Paris fatigue crack law
+domain: Materials
+blurb: Crack growth rate vs stress-intensity range.
+latex: \frac{da}{dN}=C(\Delta K)^{m}
+symbols:
+- symbol: a
+  meaning: Crack length
+  si_unit: m
+- symbol: N
+  meaning: Cycles
+  si_unit: '1'
+- symbol: \Delta K
+  meaning: SIF range
+  si_unit: Pa*m^{1/2}
+- symbol: C
+  meaning: Coeff
+  si_unit: '1'
+- symbol: m
+  meaning: Exponent
+  si_unit: '1'
+assumptions:
+- Paris regime
+methodologies:
+- structural-mechanics
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-paris-law
+related_topics:
+- materials-selection-intro
+- strength-of-materials
+- reliability-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

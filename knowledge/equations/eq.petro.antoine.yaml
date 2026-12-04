@@ -1,0 +1,37 @@
+id: eq.petro.antoine
+name: Antoine vapor pressure
+domain: Petrochemical
+blurb: Empirical saturation pressure correlation.
+latex: \log_{10}P^{\mathrm{sat}}=A-\frac{B}{T+C}
+symbols:
+- symbol: P^{\mathrm{sat}}
+  meaning: Vapor pressure
+  si_unit: Pa
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+- symbol: A
+  meaning: Antoine A
+  si_unit: '1'
+- symbol: B
+  meaning: Antoine B
+  si_unit: '1'
+- symbol: C
+  meaning: Antoine C
+  si_unit: '1'
+assumptions:
+- Correlation valid in fitted T range
+methodologies:
+- property-models
+harness_tools: []
+citations:
+- cite.wikipedia-antoine
+related_topics:
+- distillation-intro
+- petrochemical-overview
+- steam-tables
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

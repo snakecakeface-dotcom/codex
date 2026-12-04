@@ -25,6 +25,16 @@ sources:
 - title: OpenStax — Introductory Statistics is not LA; use LibreTexts LA
   url: https://math.libretexts.org/Bookshelves/Linear_Algebra
   note: Open LA texts
+equations:
+- eq.math.matrix_multiply
+- eq.math.eigen_equation
+- eq.math.determinant_2x2
+- eq.math.eigenvalue_problem
+- eq.comp.condition_number
+- eq.math.svd_idea
+- eq.math.dot_product
+- eq.math.cross_product_mag
+- eq.math.svd_rank
 ---
 
 # Matrix algebra

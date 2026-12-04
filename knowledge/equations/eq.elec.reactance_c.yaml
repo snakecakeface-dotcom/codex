@@ -1,0 +1,28 @@
+id: eq.elec.reactance_c
+name: Capacitive reactance
+domain: Electrical
+blurb: Magnitude of capacitor reactance at angular frequency ω.
+latex: X_C=\frac{1}{\omega C}
+symbols:
+- symbol: \omega
+  meaning: Angular frequency
+  si_unit: rad/s
+- symbol: C
+  meaning: Capacitance
+  si_unit: F
+assumptions:
+- Sinusoidal steady state
+methodologies:
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-reactance
+related_topics:
+- impedance
+- ac-phasors
+- capacitors-inductors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

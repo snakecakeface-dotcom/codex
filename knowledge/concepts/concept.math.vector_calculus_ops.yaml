@@ -1,0 +1,11 @@
+id: concept.math.vector_calculus_ops
+name: Gradient and divergence
+domain: Mathematics
+blurb: ∇f and ∇·F connect multivariable calculus to continuum balances.
+related_equations:
+- eq.math.gradient
+- eq.math.divergence
+- eq.math.partial_derivative
+related_topics:
+- multivariable-calculus
+- continuity-equation

@@ -17,6 +17,8 @@ equations:
 - eq.chemical.fick_first_law
 - eq.chemical.fick_second_law
 - eq.chemical.mass_balance
+- eq.chem.sherwood
+- eq.chem.schmidt
 citations:
 - cite.mechchem-nptel-diffusion
 ---

@@ -1,0 +1,29 @@
+id: eq.materials.true_strain
+name: True (logarithmic) strain
+domain: Materials
+blurb: Integrated strain based on instantaneous length.
+latex: \varepsilon_t=\ln\!\left(\frac{L}{L_0}\right)
+symbols:
+- symbol: \varepsilon_t
+  meaning: True strain
+  si_unit: '1'
+- symbol: L
+  meaning: Current length
+  si_unit: m
+- symbol: L_0
+  meaning: Original length
+  si_unit: m
+assumptions:
+- Uniaxial homogeneous deformation
+methodologies:
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-true-stress
+related_topics:
+- stress-strain-curves
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

@@ -15,6 +15,11 @@ requires:
 - linear-algebra
 equations:
 - eq.math.eigen_equation
+- eq.math.eigenvalue_problem
+- eq.math.characteristic_poly
+- eq.math.determinant_2x2
+- eq.math.svd_idea
+- eq.math.eigen_trace
 notebooks:
 - math-eigen-demo
 sources:

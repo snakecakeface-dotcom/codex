@@ -1,0 +1,30 @@
+id: eq.materials.shear_modulus
+name: Shear modulus (isotropic)
+domain: Materials
+blurb: Isotropic relation among E, G, and ν.
+latex: G=\frac{E}{2(1+\nu)}
+symbols:
+- symbol: G
+  meaning: Shear modulus
+  si_unit: Pa
+- symbol: E
+  meaning: Young modulus
+  si_unit: Pa
+- symbol: \nu
+  meaning: Poisson ratio
+  si_unit: '1'
+assumptions:
+- Homogeneous isotropic linear elastic solid
+methodologies:
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-shear-modulus
+related_topics:
+- materials-selection-intro
+- strength-of-materials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

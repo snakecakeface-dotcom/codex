@@ -1,0 +1,34 @@
+id: eq.mfg.cycle_time
+name: Process cycle time
+domain: Manufacturing
+blurb: Batch cycle time from setup plus unit times.
+latex: t_c=t_{\mathrm{setup}}+n\,t_{\mathrm{unit}}
+symbols:
+- symbol: t_c
+  meaning: Cycle time
+  si_unit: s
+- symbol: t_{\mathrm{setup}}
+  meaning: Setup time
+  si_unit: s
+- symbol: n
+  meaning: Batch size
+  si_unit: '1'
+- symbol: t_{\mathrm{unit}}
+  meaning: Unit time
+  si_unit: s
+assumptions:
+- Single-machine serial processing
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-cycle-time
+related_topics:
+- manufacturing-overview
+- process-capability
+- additive-manufacturing-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

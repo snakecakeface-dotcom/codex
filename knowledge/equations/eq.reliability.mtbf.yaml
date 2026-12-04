@@ -1,0 +1,24 @@
+id: eq.reliability.mtbf
+name: MTBF for constant hazard
+domain: Reliability
+blurb: Mean time between failures when λ is constant.
+latex: \mathrm{MTBF}=\frac{1}{\lambda}
+symbols:
+- symbol: \lambda
+  meaning: Failure rate
+  si_unit: 1/s
+assumptions:
+- Constant hazard rate model
+methodologies:
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-mtbf
+related_topics:
+- failure-distributions
+- reliability-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

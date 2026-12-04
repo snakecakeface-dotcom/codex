@@ -3,7 +3,8 @@ id: aerospace-overview
 title: Aerospace engineering overview
 domain: Aerospace
 status: outline
-blurb: Aerospace design coordinates aerodynamic, propulsion, structural, and flight-control disciplines.
+blurb: Aerospace design coordinates aerodynamic, propulsion, structural, and flight-control
+  disciplines.
 tags:
 - aerospace
 - overview
@@ -16,6 +17,9 @@ requires:
 equations:
 - eq.aerospace.lift_force
 - eq.aerospace.rocket_thrust
+- eq.aerospace.dynamic_pressure
+- eq.aerospace.isp
+- eq.aerospace.stall_speed
 citations:
 - cite.aerospace-nasa-four-forces
 - cite.aerospace-nasa-thrust

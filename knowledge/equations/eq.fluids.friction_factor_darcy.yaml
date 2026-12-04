@@ -1,0 +1,41 @@
+id: eq.fluids.friction_factor_darcy
+name: Darcy friction head loss
+domain: Mechanical
+blurb: Head loss form of the Darcy–Weisbach equation.
+latex: h_f=f\frac{L}{D}\frac{V^{2}}{2g}
+symbols:
+- symbol: h_f
+  meaning: Friction head loss
+  si_unit: m
+- symbol: f
+  meaning: Darcy friction factor
+  si_unit: '1'
+- symbol: L
+  meaning: Length
+  si_unit: m
+- symbol: D
+  meaning: Diameter
+  si_unit: m
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+- symbol: g
+  meaning: Gravity
+  si_unit: m/s^2
+assumptions:
+- Incompressible duct flow
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-darcy
+related_topics:
+- darcy-weisbach
+- reynolds-number
+- open-channel-flow
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

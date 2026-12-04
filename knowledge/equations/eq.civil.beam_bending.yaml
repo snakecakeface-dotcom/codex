@@ -1,0 +1,33 @@
+id: eq.civil.beam_bending
+name: Elastic flexure formula
+domain: Civil
+blurb: Bending stress from moment and section modulus geometry.
+latex: \sigma=\frac{M y}{I}
+symbols:
+- symbol: M
+  meaning: Bending moment
+  si_unit: N*m
+- symbol: y
+  meaning: Distance from neutral axis
+  si_unit: m
+- symbol: I
+  meaning: Second moment of area
+  si_unit: m^4
+assumptions:
+- Euler–Bernoulli beam
+- Linear elastic
+- Plane sections remain plane
+methodologies:
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-hookes-law
+related_topics:
+- strength-of-materials
+- statics-structures
+- fea-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

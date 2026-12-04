@@ -1,0 +1,31 @@
+id: eq.mechatronics.back_emf
+name: DC motor back-EMF
+domain: Mechatronics
+blurb: Induced voltage proportional to shaft speed.
+latex: E_b=K_e\omega
+symbols:
+- symbol: E_b
+  meaning: Back EMF
+  si_unit: V
+- symbol: K_e
+  meaning: Voltage constant
+  si_unit: V*s/rad
+- symbol: \omega
+  meaning: Angular speed
+  si_unit: rad/s
+assumptions:
+- Linear motor model
+methodologies:
+- lumped-dynamics
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-dc-motor
+related_topics:
+- sensors-actuators
+- mechatronics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

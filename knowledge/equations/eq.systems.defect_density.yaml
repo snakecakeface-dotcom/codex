@@ -1,0 +1,32 @@
+id: eq.systems.defect_density
+name: Defect density
+domain: Systems
+blurb: Defects per thousand source lines.
+latex: \rho_d=\frac{N_{\mathrm{defects}}}{\mathrm{KSLOC}}
+symbols:
+- symbol: \rho_d
+  meaning: Defect density
+  si_unit: '1'
+- symbol: N_{\mathrm{defects}}
+  meaning: Defects
+  si_unit: '1'
+- symbol: KSLOC
+  meaning: Thousand lines
+  si_unit: '1'
+assumptions:
+- Consistent SLOC counting
+methodologies:
+- systems-engineering
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-defect-density
+related_topics:
+- verification-validation
+- git-basics
+- testing-numerical-code
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

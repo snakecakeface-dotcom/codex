@@ -1,0 +1,26 @@
+id: eq.fluids.torricelli
+name: Torricelli discharge speed
+domain: Mechanical
+blurb: Ideal efflux speed from depth h under gravity.
+latex: V=\sqrt{2 g h}
+symbols:
+- symbol: h
+  meaning: Liquid head
+  si_unit: m
+assumptions:
+- Ideal Bernoulli orifice
+- Atmosphere on free surface and jet
+methodologies:
+- conservation-laws
+harness_tools:
+- torricelli_discharge
+citations:
+- cite.wikipedia-torricelli
+related_topics:
+- hydrostatics
+- bernoulli
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

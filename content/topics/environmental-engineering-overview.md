@@ -3,7 +3,8 @@ id: environmental-engineering-overview
 title: Environmental engineering overview
 domain: Environmental
 status: outline
-blurb: Engineering water, air, waste, and remediation within environmental and public-health constraints.
+blurb: Engineering water, air, waste, and remediation within environmental and public-health
+  constraints.
 tags:
 - environmental
 - overview
@@ -15,6 +16,11 @@ requires:
 - si-units
 citations:
 - cite.environment-epa
+equations:
+- eq.env.reactor_hrt
+- eq.env.hrt_cstr
+- eq.env.bod_removal
+- eq.env.gaussian_plume_centerline
 ---
 
 # Environmental engineering as source–pathway–receptor design

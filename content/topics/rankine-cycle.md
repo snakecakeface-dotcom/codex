@@ -15,6 +15,9 @@ requires:
 equations:
 - eq.thermo.steady_energy_balance
 - eq.thermo.entropy_balance
+- eq.thermo.rankine_efficiency
+- eq.thermo.rankine_net_work
+- eq.energy.carnot
 citations:
 - cite.mechchem-iapws-if97
 - cite.mechchem-doe-energy

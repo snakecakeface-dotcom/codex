@@ -14,6 +14,10 @@ requires:
 - derivatives
 equations:
 - eq.fluids.continuity
+- eq.fluids.mass_flow
+- eq.math.divergence
+- eq.fluids.continuity_incomp
+- eq.fluids.euler_eq_along
 citations:
 - cite.mechchem-doe-continuity
 ---

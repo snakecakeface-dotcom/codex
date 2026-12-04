@@ -1,0 +1,9 @@
+id: concept.neutron_slowing_down
+name: Neutron slowing-down
+blurb: Lethargy and mean free path organize moderation discussions.
+domain: Nuclear
+equations:
+- eq.nuclear.lethargy
+- eq.nuclear.mean_free_path
+topics:
+- neutron-moderation

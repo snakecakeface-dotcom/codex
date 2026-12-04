@@ -3,7 +3,8 @@ id: testing-numerical-code
 title: Testing numerical code
 domain: Coding
 status: outline
-blurb: Test scientific software against mathematical properties, tolerances, and independent evidence.
+blurb: Test scientific software against mathematical properties, tolerances, and independent
+  evidence.
 tags:
 - testing
 - pytest
@@ -14,6 +15,14 @@ requires:
 - numerical-methods
 citations:
 - cite.topic-pytest-docs
+equations:
+- eq.coding.relative_error
+- eq.coding.machine_epsilon_idea
+- eq.coding.newton_raphson
+- eq.coding.floating_ulp
+- eq.comp.condition_number
+- eq.coding.unit_test_pass_rate
+- eq.coding.test_suite_duration
 ---
 
 # Testing numerical code

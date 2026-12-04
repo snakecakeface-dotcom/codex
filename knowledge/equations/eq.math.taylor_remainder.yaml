@@ -1,0 +1,32 @@
+id: eq.math.taylor_remainder
+name: Lagrange remainder idea
+domain: Mathematics
+blurb: Lagrange form of the Taylor remainder.
+latex: R_n(x)=\frac{f^{(n+1)}(\xi)}{(n+1)!}(x-a)^{n+1}
+symbols:
+- symbol: R_n
+  meaning: Remainder
+  si_unit: '1'
+- symbol: a
+  meaning: Expansion point
+  si_unit: '1'
+- symbol: \xi
+  meaning: Intermediate point
+  si_unit: '1'
+assumptions:
+- f sufficiently smooth
+methodologies:
+- calculus-foundations
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-taylor
+related_topics:
+- derivatives
+- numerical-methods
+- integrals
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

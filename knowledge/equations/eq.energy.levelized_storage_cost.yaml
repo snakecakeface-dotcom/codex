@@ -1,0 +1,34 @@
+id: eq.energy.levelized_storage_cost
+name: Simple storage LCOS idea
+domain: Energy
+blurb: Cost per unit energy cycled through storage.
+latex: \mathrm{LCOS}=\frac{C_{\mathrm{cap}}+C_{\mathrm{om}}}{E_{\mathrm{throughput}}}
+symbols:
+- symbol: LCOS
+  meaning: Levelized cost of storage
+  si_unit: 1/J
+- symbol: C_{\mathrm{cap}}
+  meaning: Capital cost
+  si_unit: '1'
+- symbol: C_{\mathrm{om}}
+  meaning: O&M present cost
+  si_unit: '1'
+- symbol: E_{\mathrm{throughput}}
+  meaning: Lifetime throughput
+  si_unit: J
+assumptions:
+- Costs discounted to same basis
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-lcos
+related_topics:
+- renewables-storage-intro
+- data-center-option-optimization
+- data-center-techno-economic-analysis
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

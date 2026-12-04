@@ -1,0 +1,28 @@
+id: eq.coding.regex_backtrack_idea
+name: String scan complexity
+domain: Coding
+blurb: Naive substring search cost for text n and pattern m.
+latex: T(n,m)=O(nm)
+symbols:
+- symbol: n
+  meaning: Text length
+  si_unit: '1'
+- symbol: m
+  meaning: Pattern length
+  si_unit: '1'
+assumptions:
+- Naive algorithm
+methodologies:
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-string-search
+related_topics:
+- python-basics
+- python-functions-modules
+- json-tool-schemas
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

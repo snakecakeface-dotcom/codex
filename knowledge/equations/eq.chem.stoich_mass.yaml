@@ -1,0 +1,32 @@
+id: eq.chem.stoich_mass
+name: Mass from moles
+domain: Chemical
+blurb: Mass equals moles times molar mass.
+latex: m=n M
+symbols:
+- symbol: m
+  meaning: Mass
+  si_unit: kg
+- symbol: n
+  meaning: Moles
+  si_unit: mol
+- symbol: M
+  meaning: Molar mass
+  si_unit: kg/mol
+assumptions:
+- Single species
+methodologies:
+- conservation-laws
+- property-models
+harness_tools: []
+citations:
+- cite.wikipedia-molar-mass
+related_topics:
+- reaction-stoichiometry
+- mass-balances
+- ideal-gas
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

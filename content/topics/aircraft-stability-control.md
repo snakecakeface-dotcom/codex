@@ -3,7 +3,8 @@ id: aircraft-stability-control
 title: Aircraft stability and control
 domain: Aerospace
 status: outline
-blurb: How aircraft respond to disturbances and how control inputs change attitude and flight path.
+blurb: How aircraft respond to disturbances and how control inputs change attitude
+  and flight path.
 tags:
 - aircraft
 - stability
@@ -19,6 +20,12 @@ requires:
 equations:
 - eq.mech.newtons_second
 - eq.aerospace.lift_force
+- eq.aerospace.static_margin
+- eq.aerospace.load_factor
+- eq.aerospace.turn_rate
+- eq.mech.rigid_euler
+- eq.aerospace.lift_curve_slope
+- eq.aerospace.dynamic_stability_idea
 citations:
 - cite.aerospace-faa-pilot-handbook
 - cite.aerospace-nasa-four-forces

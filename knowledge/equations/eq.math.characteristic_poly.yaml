@@ -1,0 +1,27 @@
+id: eq.math.characteristic_poly
+name: Characteristic polynomial
+domain: Mathematics
+blurb: Polynomial whose roots are the eigenvalues of A.
+latex: p_A(\lambda)=\det(A-\lambda I)
+symbols:
+- symbol: A
+  meaning: Matrix
+  si_unit: '1'
+- symbol: \lambda
+  meaning: Eigenvalue variable
+  si_unit: '1'
+assumptions:
+- Square matrix
+methodologies:
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-eigenvalue
+related_topics:
+- eigenvalues-eigenvectors
+- linear-algebra
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

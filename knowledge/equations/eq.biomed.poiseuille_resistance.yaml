@@ -1,0 +1,34 @@
+id: eq.biomed.poiseuille_resistance
+name: Poiseuille resistance
+domain: Biomedical
+blurb: Hydraulic resistance of a rigid circular tube.
+latex: R=\frac{8\mu L}{\pi r^{4}}
+symbols:
+- symbol: R
+  meaning: Resistance
+  si_unit: Pa*s/m^3
+- symbol: \mu
+  meaning: Viscosity
+  si_unit: Pa*s
+- symbol: L
+  meaning: Length
+  si_unit: m
+- symbol: r
+  meaning: Radius
+  si_unit: m
+assumptions:
+- Laminar Newtonian Poiseuille flow
+methodologies:
+- transport-phenomena
+- network-analogy
+harness_tools: []
+citations:
+- cite.wikipedia-poiseuille
+related_topics:
+- physiological-fluid-mechanics
+- biomechanics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

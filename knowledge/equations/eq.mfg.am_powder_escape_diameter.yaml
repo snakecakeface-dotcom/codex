@@ -1,0 +1,24 @@
+id: eq.mfg.am_powder_escape_diameter
+name: Powder escape / evacuation hole diameter
+domain: Manufacturing
+blurb: Recommended minimum openings so unmelted powder can leave enclosed cavities after powder-bed builds.
+latex: d_{\mathrm{escape}}\ge 3\,\mathrm{mm}\ \text{(prefer}\ 5\,\mathrm{mm}\text{;}\ \ge 2\ \text{holes)}
+symbols:
+- symbol: d_{\mathrm{escape}}
+  meaning: Escape-hole diameter
+  si_unit: m
+assumptions:
+- Metal powder-bed fusion with typical 15–63 µm feedstock
+- Accessible cavities; very fine lattices may still trap powder even with nominal openings
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.am-design-guidelines-metal
+related_topics:
+- additive-manufacturing-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-04'
+  review_notes: OEM powder-removal guidance for DfAM teaching.

@@ -3,7 +3,8 @@ id: vehicle-dynamics-chassis
 title: Vehicle dynamics and chassis
 domain: Automotive
 status: outline
-blurb: Explain how tire forces, vehicle motion, suspension, steering, and brakes interact in longitudinal and lateral dynamics.
+blurb: Explain how tire forces, vehicle motion, suspension, steering, and brakes interact
+  in longitudinal and lateral dynamics.
 tags:
 - vehicle-dynamics
 - chassis
@@ -20,6 +21,20 @@ requires:
 equations:
 - eq.mech.newtons_second
 - eq.aerospace.drag_force
+- eq.automotive.tractive_force
+- eq.automotive.grade_resistance
+- eq.automotive.rolling_resistance
+- eq.mech.natural_frequency_mass_spring
+- eq.mech.impulse_momentum
+- eq.mech.centripetal_accel
+- eq.mech.power_force_velocity
+- eq.auto.brake_distance
+- eq.auto.cornering_stiffness
+- eq.auto.ackermann
+- eq.automotive.wheel_slip
+- eq.automotive.drag_road_load
+- eq.mech.friction_coulomb
+- eq.automotive.gradeability
 citations:
 - cite.automotive.design-nhtsa-tires
 - cite.automotive.nhtsa-fmvss

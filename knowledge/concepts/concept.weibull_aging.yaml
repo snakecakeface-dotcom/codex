@@ -1,0 +1,9 @@
+id: concept.weibull_aging
+name: Weibull aging regimes
+blurb: Shape β<1 wear-in, β=1 memoryless, β>1 wear-out hazard behavior.
+domain: Reliability
+equations:
+- eq.reliability.weibull_reliability
+- eq.reliability.failure_rate_weibull
+topics:
+- failure-distributions

@@ -1,0 +1,28 @@
+id: eq.controls.delay_pade_1
+name: First-order Pade delay
+domain: Controls
+blurb: First-order Padé approximation of a pure delay.
+latex: e^{-Ts}\approx\frac{1-Ts/2}{1+Ts/2}
+symbols:
+- symbol: T
+  meaning: Delay
+  si_unit: s
+- symbol: s
+  meaning: Laplace variable
+  si_unit: 1/s
+assumptions:
+- Low-order approximation
+methodologies:
+- feedback-control
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-pade
+related_topics:
+- transfer-functions
+- pid-control
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

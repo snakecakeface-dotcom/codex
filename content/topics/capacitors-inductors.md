@@ -3,7 +3,8 @@ id: capacitors-inductors
 title: Capacitors and inductors
 domain: Electrical
 status: outline
-blurb: Ideal capacitors and inductors store energy and relate current to changing voltage or voltage to changing current.
+blurb: Ideal capacitors and inductors store energy and relate current to changing
+  voltage or voltage to changing current.
 tags:
 - circuits
 - dynamics
@@ -17,6 +18,9 @@ requires:
 equations:
 - eq.elec.capacitor_constitutive
 - eq.elec.inductor_constitutive
+- eq.elec.energy_capacitor
+- eq.elec.energy_inductor
+- eq.elec.capacitance_def
 citations:
 - cite.electrical-aac-capacitor
 - cite.electrical-aac-inductor

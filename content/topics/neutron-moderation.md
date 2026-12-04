@@ -3,7 +3,8 @@ id: neutron-moderation
 title: Neutron moderation (intro)
 domain: Nuclear
 status: outline
-blurb: Explain how elastic scattering in a moderator reduces neutron energy and changes reactor neutron behavior.
+blurb: Explain how elastic scattering in a moderator reduces neutron energy and changes
+  reactor neutron behavior.
 tags:
 - neutronics
 methodologies:
@@ -12,6 +13,13 @@ requires:
 - fission-basics
 citations:
 - cite.nuclear-doe-fission-reactor
+equations:
+- eq.nuclear.mean_free_path
+- eq.nuclear.lethargy
+- eq.nuclear.six_factor
+- eq.nuclear.diffusion_length
+- eq.nuclear.migration_area
+- eq.nuclear.macroscopic_xs
 ---
 
 # Neutron moderation (intro)

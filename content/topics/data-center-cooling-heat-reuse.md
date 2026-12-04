@@ -3,7 +3,8 @@ id: data-center-cooling-heat-reuse
 title: Data-center cooling, heat reuse, and investment pathway
 domain: Data Centers
 status: outline
-blurb: Plan reliable data-center cooling, match recoverable heat to useful sinks, and compare life-cycle value and delivery risks.
+blurb: Plan reliable data-center cooling, match recoverable heat to useful sinks,
+  and compare life-cycle value and delivery risks.
 tags:
 - data centers
 - cooling
@@ -28,6 +29,11 @@ requires:
 citations:
 - cite.datacenter.doe-design-guide
 - cite.datacenter.nist-lcc
+equations:
+- eq.datacenter.cop_cooling
+- eq.datacenter.pue
+- eq.datacenter.cooling_degree
+- eq.datacenter.reuse_temp
 ---
 
 # Data-center cooling, heat reuse, and investment pathway

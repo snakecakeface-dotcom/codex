@@ -3,7 +3,8 @@ id: data-center-thermal-loads-and-metrics
 title: Data-center thermal loads and efficiency metrics
 domain: Data Centers
 status: outline
-blurb: Establish energy and heat-load boundaries, characterize operating profiles, and interpret facility efficiency metrics without confusing their scopes.
+blurb: Establish energy and heat-load boundaries, characterize operating profiles,
+  and interpret facility efficiency metrics without confusing their scopes.
 tags:
 - data-centers
 - thermal-loads
@@ -21,6 +22,12 @@ requires:
 - requirements-interfaces
 citations:
 - cite.datacenter.doe-design-guide
+equations:
+- eq.datacenter.pue
+- eq.datacenter.cooling_load
+- eq.datacenter.ite_load
+- eq.datacenter.cuf
+- eq.datacenter.pue_category
 ---
 
 # Data-center thermal loads and metrics

@@ -3,7 +3,8 @@ id: propulsion-intro
 title: Propulsion intro
 domain: Aerospace
 status: outline
-blurb: How air-breathing engines and rockets generate thrust through momentum and pressure change.
+blurb: How air-breathing engines and rockets generate thrust through momentum and
+  pressure change.
 tags:
 - propulsion
 - nozzle
@@ -16,6 +17,13 @@ requires:
 equations:
 - eq.aerospace.rocket_thrust
 - eq.thermo.ideal_gas
+- eq.aerospace.rocket_equation
+- eq.aerospace.isp
+- eq.aerospace.range_breguet
+- eq.aerospace.ceiling_roc
+- eq.aerospace.thrust_required
+- eq.aerospace.endurance_prop
+- eq.aerospace.prop_efficiency
 citations:
 - cite.aerospace-nasa-thrust
 - cite.aerospace-nasa-four-forces

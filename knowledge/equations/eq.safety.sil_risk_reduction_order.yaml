@@ -1,0 +1,27 @@
+id: eq.safety.sil_risk_reduction_order
+name: Risk reduction decades
+domain: Safety
+blurb: Order-of-magnitude risk reduction factor.
+latex: \mathrm{RRF}=10^{k}
+symbols:
+- symbol: RRF
+  meaning: Risk reduction factor
+  si_unit: '1'
+- symbol: k
+  meaning: Decades
+  si_unit: '1'
+assumptions:
+- Log-scale risk targeting
+methodologies:
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-sil
+related_topics:
+- functional-safety-intro
+- hazard-analysis-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

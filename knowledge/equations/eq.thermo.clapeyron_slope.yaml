@@ -1,0 +1,34 @@
+id: eq.thermo.clapeyron_slope
+name: Clapeyron saturation slope
+domain: Mechanical
+blurb: Slope of the coexistence curve.
+latex: \frac{dp}{dT}=\frac{\Delta h}{T\Delta v}
+symbols:
+- symbol: p
+  meaning: Pressure
+  si_unit: Pa
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+- symbol: \Delta h
+  meaning: Latent enthalpy
+  si_unit: J/kg
+- symbol: \Delta v
+  meaning: Specific volume jump
+  si_unit: m^3/kg
+assumptions:
+- Two-phase equilibrium
+methodologies:
+- property-models
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-clapeyron
+related_topics:
+- steam-tables
+- second-law-thermo
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

@@ -17,6 +17,11 @@ requires:
 - si-units
 equations:
 - eq.heat.fourier_law
+- eq.heat.thermal_diffusivity
+- eq.heat.fourier_number
+- eq.heat.fourier_plane
+- eq.nuclear.conduction_cylinder
+- eq.heat.biot_number
 harness_tools:
 - fourier_heat_flux
 sources:

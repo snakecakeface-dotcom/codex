@@ -1,0 +1,28 @@
+id: eq.controls.rise_time_approx
+name: 10–90% rise time approx
+domain: Controls
+blurb: Approximate rise time for an underdamped second-order step.
+latex: t_r\approx\frac{1.8}{\omega_n}
+symbols:
+- symbol: t_r
+  meaning: Rise time
+  si_unit: s
+- symbol: \omega_n
+  meaning: Natural frequency
+  si_unit: rad/s
+assumptions:
+- Prototype second-order underdamped
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-rise-time
+related_topics:
+- pid-control
+- transfer-functions
+- control-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

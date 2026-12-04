@@ -3,7 +3,8 @@ id: reaction-stoichiometry
 title: Reaction stoichiometry
 domain: Chemical
 status: outline
-blurb: Use balanced reaction coefficients to calculate limiting reactants, theoretical amounts, and yield.
+blurb: Use balanced reaction coefficients to calculate limiting reactants, theoretical
+  amounts, and yield.
 tags:
 - reactions
 - limiting-reactant
@@ -14,6 +15,9 @@ requires:
 equations:
 - eq.chem.reaction_extent
 - eq.chem.percent_yield
+- eq.chem.stoich_extent
+- eq.chem.limiting_reagent
+- eq.chem.stoich_mass
 citations:
 - cite.chem-stoichiometry-openstax
 - cite.chem-reaction-yields-openstax

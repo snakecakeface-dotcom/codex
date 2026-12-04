@@ -1,0 +1,33 @@
+id: eq.mech.virtual_work
+name: Principle of virtual work (static)
+domain: Mechanical
+blurb: Static equilibrium via vanishing virtual work of applied forces.
+latex: \delta W=\sum\mathbf{F}\cdot\delta\mathbf{r}=0
+symbols:
+- symbol: \delta W
+  meaning: Virtual work
+  si_unit: J
+- symbol: \mathbf{F}
+  meaning: Force
+  si_unit: N
+- symbol: \delta\mathbf{r}
+  meaning: Virtual displacement
+  si_unit: m
+assumptions:
+- Ideal constraints
+- Static system
+methodologies:
+- structural-mechanics
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-virtual-work
+related_topics:
+- statics-structures
+- strength-of-materials
+- robot-dynamics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

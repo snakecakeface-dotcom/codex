@@ -1,0 +1,32 @@
+id: eq.mech.natural_frequency_mass_spring
+name: Mass–spring natural frequency
+domain: Mechanical
+blurb: Undamped natural frequency of a 1-DOF oscillator.
+latex: \omega_n=\sqrt{\frac{k}{m}}
+symbols:
+- symbol: \omega_n
+  meaning: Natural frequency
+  si_unit: rad/s
+- symbol: k
+  meaning: Stiffness
+  si_unit: N/m
+- symbol: m
+  meaning: Mass
+  si_unit: kg
+assumptions:
+- Linear spring
+- No damping in ωn definition
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-harmonic-oscillator
+related_topics:
+- vibrations-intro
+- robot-dynamics
+- vehicle-dynamics-chassis
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

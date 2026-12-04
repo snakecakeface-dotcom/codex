@@ -1,0 +1,35 @@
+id: eq.civil.hydrostatic_force_plane
+name: Hydrostatic force on plane area
+domain: Civil
+blurb: Resultant force through the center-of-pressure path on a plane surface.
+latex: F=p_c A=\rho g h_c A
+symbols:
+- symbol: F
+  meaning: Force
+  si_unit: N
+- symbol: p_c
+  meaning: Pressure at centroid
+  si_unit: Pa
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+- symbol: h_c
+  meaning: Centroid depth
+  si_unit: m
+assumptions:
+- Incompressible free-surface hydrostatic
+methodologies:
+- structural-mechanics
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-hydrostatics
+related_topics:
+- hydrostatics
+- open-channel-flow
+- civil-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

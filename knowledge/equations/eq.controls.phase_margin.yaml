@@ -1,0 +1,25 @@
+id: eq.controls.phase_margin
+name: Phase margin
+domain: Controls
+blurb: Phase distance above −180° at gain crossover.
+latex: \mathrm{PM}=\angle L(j\omega_{\mathrm{gc}})+180^{\circ}
+symbols:
+- symbol: \omega_{\mathrm{gc}}
+  meaning: Gain-crossover frequency
+  si_unit: rad/s
+assumptions:
+- Unity-feedback SISO loop
+- Gain crossover defined
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-phase-margin
+related_topics:
+- stability-margins
+- pid-control
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

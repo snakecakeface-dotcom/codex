@@ -1,0 +1,30 @@
+id: eq.coding.git_diff_stat
+name: Net line delta
+domain: Coding
+blurb: Net lines changed in a diff.
+latex: \Delta=\mathrm{ins}-\mathrm{del}
+symbols:
+- symbol: \Delta
+  meaning: Net lines
+  si_unit: '1'
+- symbol: ins
+  meaning: Insertions
+  si_unit: '1'
+- symbol: del
+  meaning: Deletions
+  si_unit: '1'
+assumptions:
+- Line-oriented diff
+methodologies:
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-git
+related_topics:
+- git-basics
+- verification-validation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

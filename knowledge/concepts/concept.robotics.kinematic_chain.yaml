@@ -1,0 +1,11 @@
+id: concept.robotics.kinematic_chain
+name: Kinematic chain
+domain: Robotics
+blurb: Forward map, Jacobian, and joint-space dynamics as the rigid-robot core.
+related_equations:
+- eq.robotics.forward_kinematics
+- eq.robotics.jacobian
+- eq.robotics.manipulator_dynamics
+related_topics:
+- robot-kinematics
+- robot-dynamics

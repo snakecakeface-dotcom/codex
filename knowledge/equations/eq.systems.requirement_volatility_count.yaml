@@ -1,0 +1,25 @@
+id: eq.systems.requirement_volatility_count
+name: Changed requirements count
+domain: Systems
+blurb: Requirements churn count over a baseline interval.
+latex: N_{\Delta}=N_{\mathrm{added}}+N_{\mathrm{modified}}+N_{\mathrm{removed}}
+symbols:
+- symbol: N_{\Delta}
+  meaning: Changed count
+  si_unit: '1'
+assumptions:
+- Consistent requirement IDs
+methodologies:
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-requirements
+related_topics:
+- requirements-interfaces
+- vehicle-requirements-architecture
+- verification-validation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

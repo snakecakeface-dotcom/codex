@@ -15,6 +15,18 @@ requires:
 - continuum-and-properties
 citations:
 - cite.civilmaterials.nist_materials_design
+equations:
+- eq.materials.young_modulus
+- eq.materials.hardness_proxy
+- eq.materials.poisson_ratio
+- eq.materials.shear_modulus
+- eq.materials.hardness_brinell
+- eq.materials.thermal_expansion
+- eq.materials.conductivity_wiedemann
+- eq.materials.diffusivity_arrhenius
+- eq.materials.hardness_vickers
+- eq.materials.thermal_stress
+- eq.materials.hardness_rockwell_idea
 ---
 
 # Materials engineering overview

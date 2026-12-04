@@ -1,0 +1,31 @@
+id: eq.nuclear.buckling_cylinder
+name: Bare cylinder buckling
+domain: Nuclear
+blurb: Geometric buckling for a bare finite cylinder.
+latex: B_g^{2}=\left(\frac{2.405}{R}\right)^{2}+\left(\frac{\pi}{H}\right)^{2}
+symbols:
+- symbol: B_g
+  meaning: Geometric buckling
+  si_unit: 1/m
+- symbol: R
+  meaning: Radius
+  si_unit: m
+- symbol: H
+  meaning: Height
+  si_unit: m
+assumptions:
+- One-group bare reactor
+methodologies:
+- nuclear-methods
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-buckling
+related_topics:
+- criticality-intro
+- neutron-moderation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

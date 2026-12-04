@@ -1,0 +1,34 @@
+id: eq.mech.potential_energy_grav
+name: Gravitational potential energy
+domain: Mechanical
+blurb: Near-earth gravitational potential energy.
+latex: U=m g h
+symbols:
+- symbol: U
+  meaning: Potential energy
+  si_unit: J
+- symbol: m
+  meaning: Mass
+  si_unit: kg
+- symbol: g
+  meaning: Gravity
+  si_unit: m/s^2
+- symbol: h
+  meaning: Height
+  si_unit: m
+assumptions:
+- Constant g
+- Datum at h=0
+methodologies:
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-potential-energy
+related_topics:
+- continuum-and-properties
+- statics-structures
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

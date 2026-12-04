@@ -1,0 +1,32 @@
+id: eq.elec.joule_heating
+name: Joule heating
+domain: Electrical
+blurb: Resistive dissipation.
+latex: P=I^{2}R
+symbols:
+- symbol: P
+  meaning: Power
+  si_unit: W
+- symbol: I
+  meaning: Current
+  si_unit: A
+- symbol: R
+  meaning: Resistance
+  si_unit: ohm
+assumptions:
+- Ohmic resistor
+methodologies:
+- circuit-analysis
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-joule
+related_topics:
+- ohms-law
+- electrical-power
+- electromagnetics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

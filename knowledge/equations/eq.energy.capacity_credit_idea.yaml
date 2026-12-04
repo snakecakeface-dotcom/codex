@@ -1,0 +1,31 @@
+id: eq.energy.capacity_credit_idea
+name: Capacity credit proxy
+domain: Energy
+blurb: Firm capacity contribution over nameplate rating.
+latex: \mathrm{CC}=\frac{P_{\mathrm{firm}}}{P_{\mathrm{rated}}}
+symbols:
+- symbol: CC
+  meaning: Capacity credit
+  si_unit: '1'
+- symbol: P_{\mathrm{firm}}
+  meaning: Firm power
+  si_unit: W
+- symbol: P_{\mathrm{rated}}
+  meaning: Rated power
+  si_unit: W
+assumptions:
+- Planning definition of firm power
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-capacity-factor
+related_topics:
+- power-grid-basics
+- renewables-storage-intro
+- energy-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

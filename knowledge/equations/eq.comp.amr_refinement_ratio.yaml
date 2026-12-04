@@ -1,0 +1,29 @@
+id: eq.comp.amr_refinement_ratio
+name: Mesh refinement ratio
+domain: Computational
+blurb: Grid spacing ratio between successive meshes.
+latex: r=\frac{h_{\mathrm{coarse}}}{h_{\mathrm{fine}}}
+symbols:
+- symbol: r
+  meaning: Refinement ratio
+  si_unit: '1'
+- symbol: h
+  meaning: Mesh size
+  si_unit: m
+assumptions:
+- Comparable mesh metrics
+methodologies:
+- numerical-approximation
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-amr
+related_topics:
+- cfd-intro
+- fea-intro
+- computational-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

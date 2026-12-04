@@ -1,0 +1,30 @@
+id: eq.fluids.continuity_incomp
+name: Incompressible continuity (1D)
+domain: Mechanical
+blurb: Volume flow conservation for incompressible 1D ducts.
+latex: A_1 V_1=A_2 V_2
+symbols:
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+assumptions:
+- Steady incompressible flow
+- Uniform section averages
+methodologies:
+- conservation-laws
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-continuity
+related_topics:
+- continuity-equation
+- bernoulli
+- darcy-weisbach
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

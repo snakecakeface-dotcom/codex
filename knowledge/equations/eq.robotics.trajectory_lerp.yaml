@@ -1,0 +1,29 @@
+id: eq.robotics.trajectory_lerp
+name: Linear pose interpolation
+domain: Robotics
+blurb: Straight-line interpolation between waypoints.
+latex: p(s)=(1-s)p_0+s p_1
+symbols:
+- symbol: p
+  meaning: Position
+  si_unit: m
+- symbol: s
+  meaning: Path parameter
+  si_unit: '1'
+assumptions:
+- Euclidean task space
+methodologies:
+- optimization-simulation
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-motion-planning
+related_topics:
+- motion-planning-intro
+- robot-kinematics
+- robotics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

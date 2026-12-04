@@ -1,0 +1,33 @@
+id: eq.mfg.process_capability_cpk
+name: Process capability Cpk
+domain: Manufacturing
+blurb: Centered capability index vs specification limits.
+latex: C_{pk}=\min\left(\frac{USL-\mu}{3\sigma},\frac{\mu-LSL}{3\sigma}\right)
+symbols:
+- symbol: \mu
+  meaning: Process mean
+  si_unit: '1'
+- symbol: \sigma
+  meaning: Process std. dev.
+  si_unit: '1'
+- symbol: USL
+  meaning: Upper spec
+  si_unit: '1'
+- symbol: LSL
+  meaning: Lower spec
+  si_unit: '1'
+assumptions:
+- Approximately normal, stable process
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-process-capability
+related_topics:
+- process-capability
+- manufacturing-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

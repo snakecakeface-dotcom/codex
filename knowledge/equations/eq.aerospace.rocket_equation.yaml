@@ -1,0 +1,30 @@
+id: eq.aerospace.rocket_equation
+name: Tsiolkovsky rocket equation
+domain: Aerospace
+blurb: Ideal Δv for exhaust speed ve with no external forces.
+latex: \Delta v=v_e\ln\frac{m_0}{m_f}
+symbols:
+- symbol: v_e
+  meaning: Effective exhaust speed
+  si_unit: m/s
+- symbol: m_0
+  meaning: Initial mass
+  si_unit: kg
+- symbol: m_f
+  meaning: Final mass
+  si_unit: kg
+assumptions:
+- No drag/gravity losses in the ideal form
+methodologies:
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-rocket-equation
+related_topics:
+- propulsion-intro
+- aerospace-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

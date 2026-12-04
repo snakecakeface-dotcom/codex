@@ -1,0 +1,38 @@
+id: eq.heat.fourier_plane
+name: Plane Fourier conduction
+domain: Chemical
+blurb: Steady 1D conduction through a plane wall.
+latex: q=-kA\frac{\Delta T}{L}
+symbols:
+- symbol: q
+  meaning: Heat rate
+  si_unit: W
+- symbol: k
+  meaning: Conductivity
+  si_unit: W/(m*K)
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+- symbol: \Delta T
+  meaning: Temperature drop
+  si_unit: K
+- symbol: L
+  meaning: Thickness
+  si_unit: m
+assumptions:
+- 1D steady
+- Constant k
+methodologies:
+- transport-phenomena
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-heat-conduction
+related_topics:
+- fourier-conduction
+- thermal-resistance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

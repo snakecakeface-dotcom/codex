@@ -1,0 +1,39 @@
+id: eq.fluids.orifice_flow
+name: Orifice discharge
+domain: Mechanical
+blurb: Incompressible orifice volume flow.
+latex: Q=C_d A\sqrt{2\Delta p/\rho}
+symbols:
+- symbol: Q
+  meaning: Flow
+  si_unit: m^3/s
+- symbol: C_d
+  meaning: Discharge coeff
+  si_unit: '1'
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+- symbol: \Delta p
+  meaning: Pressure drop
+  si_unit: Pa
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+assumptions:
+- Incompressible
+- Empirical Cd
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-orifice
+related_topics:
+- bernoulli
+- minor-losses
+- pump-curves
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

@@ -1,0 +1,33 @@
+id: eq.coding.rmse
+name: Root-mean-square error
+domain: Coding
+blurb: RMS prediction/error metric.
+latex: \mathrm{RMSE}=\sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat{y}_i)^{2}}
+symbols:
+- symbol: n
+  meaning: Sample count
+  si_unit: '1'
+- symbol: y_i
+  meaning: Reference
+  si_unit: '1'
+- symbol: \hat{y}_i
+  meaning: Prediction
+  si_unit: '1'
+assumptions:
+- Comparable units
+methodologies:
+- numerical-approximation
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-rmse
+related_topics:
+- testing-numerical-code
+- matplotlib-plotting
+- jupyter-notebooks
+- python-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

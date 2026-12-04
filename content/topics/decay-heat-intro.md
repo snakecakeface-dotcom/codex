@@ -3,7 +3,8 @@ id: decay-heat-intro
 title: Decay heat (intro)
 domain: Nuclear
 status: outline
-blurb: Explain why radioactive fission products continue producing heat after reactor shutdown and how that heat is managed.
+blurb: Explain why radioactive fission products continue producing heat after reactor
+  shutdown and how that heat is managed.
 tags:
 - safety
 - decay
@@ -15,6 +16,10 @@ requires:
 - fission-basics
 equations:
 - eq.nuclear.exponential_decay
+- eq.nuclear.decay_heat_power
+- eq.nuclear.activity
+- eq.nuclear.half_life
+- eq.nuclear.decay_heat_way_wigner_idea
 citations:
 - cite.nuclear-nrc-decay-heat
 - cite.nuclear-nrc-radioactive-decay

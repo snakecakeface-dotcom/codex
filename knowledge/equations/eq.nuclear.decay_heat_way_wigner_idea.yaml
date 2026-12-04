@@ -1,0 +1,31 @@
+id: eq.nuclear.decay_heat_way_wigner_idea
+name: Way–Wigner decay heat idea
+domain: Nuclear
+blurb: Classic approximate decay-heat fraction vs time after shutdown (schematic).
+latex: P(t)/P_0\approx 0.066\,t^{-0.2}
+symbols:
+- symbol: P
+  meaning: Decay power
+  si_unit: W
+- symbol: P_0
+  meaning: Operating power
+  si_unit: W
+- symbol: t
+  meaning: Time after shutdown
+  si_unit: s
+assumptions:
+- Way–Wigner style correlation regime
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-decay-heat
+related_topics:
+- decay-heat-intro
+- radioactivity-decay
+- fuel-rod-conduction
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

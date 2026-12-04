@@ -1,0 +1,9 @@
+id: concept.mfg.am_powder_control
+name: AM powder production and control
+domain: Manufacturing
+blurb: Atomization route, size distribution, morphology, chemistry, flow, reuse, and sieving as essential feedstock controls for powder-bed processes.
+related_equations:
+- eq.mfg.am_volumetric_energy_density
+related_topics:
+- additive-manufacturing-intro
+- materials-overview

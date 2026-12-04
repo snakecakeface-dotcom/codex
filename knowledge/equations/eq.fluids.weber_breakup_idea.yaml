@@ -1,0 +1,24 @@
+id: eq.fluids.weber_breakup_idea
+name: Critical Weber idea
+domain: Mechanical
+blurb: Order-of-magnitude Weber numbers where breakup regimes appear.
+latex: \mathrm{We}_{\mathrm{crit}}\sim O(1)\text{–}O(10)
+symbols:
+- symbol: \mathrm{We}_{\mathrm{crit}}
+  meaning: Critical Weber
+  si_unit: '1'
+assumptions:
+- Regime-dependent thresholds
+methodologies:
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-weber
+related_topics:
+- dimensional-analysis
+- reynolds-number
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

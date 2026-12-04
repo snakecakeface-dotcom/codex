@@ -3,7 +3,8 @@ id: jupyter-notebooks
 title: Jupyter notebooks
 domain: Coding
 status: outline
-blurb: Combine executable analysis, explanation, and visual evidence in a shareable document.
+blurb: Combine executable analysis, explanation, and visual evidence in a shareable
+  document.
 tags:
 - jupyter
 methodologies:
@@ -12,6 +13,13 @@ requires:
 - python-basics
 citations:
 - cite.topic-jupyter-docs
+equations:
+- eq.coding.relative_error
+- eq.coding.rmse
+- eq.math.mean_variance
+- eq.coding.plot_dpi
+- eq.coding.unit_test_pass_rate
+- eq.coding.notebook_cell_count
 ---
 
 # Jupyter notebooks

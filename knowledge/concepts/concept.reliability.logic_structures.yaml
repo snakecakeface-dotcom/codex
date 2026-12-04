@@ -1,0 +1,11 @@
+id: concept.reliability.logic_structures
+name: Series/parallel reliability logic
+domain: Reliability
+blurb: Independent series and parallel combinations underpin simple FTA reductions.
+related_equations:
+- eq.reliability.series_reliability
+- eq.reliability.parallel_reliability
+- eq.reliability.mtbf
+related_topics:
+- fault-tree-intro
+- reliability-overview

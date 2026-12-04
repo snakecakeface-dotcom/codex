@@ -3,7 +3,8 @@ id: two-phase-boiling-channel
 title: Two-phase flow in heated channels
 domain: Nuclear
 status: outline
-blurb: Interpret vapor quality, flow regimes, boiling onset, and thermal-hydraulic limits in heated channels.
+blurb: Interpret vapor quality, flow regimes, boiling onset, and thermal-hydraulic
+  limits in heated channels.
 tags:
 - two-phase
 - boiling
@@ -16,6 +17,10 @@ requires:
 equations:
 - eq.chemical.mass_balance
 - eq.thermo.steady_energy_balance
+- eq.nuclear.boiling_crisis_qcrit_idea
+- eq.nuclear.void_fraction
+- eq.thermo.quality
+- eq.nuclear.linear_power_peak
 citations:
 - cite.mechchem-doe-two-phase
 - cite.mechchem-iapws-if97

@@ -1,0 +1,42 @@
+id: eq.fluids.pump_power
+name: Hydraulic pump power
+domain: Mechanical
+blurb: Shaft power from flow, head, and efficiency.
+latex: P=\frac{\rho g Q H}{\eta}
+symbols:
+- symbol: P
+  meaning: Power
+  si_unit: W
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+- symbol: g
+  meaning: Gravity
+  si_unit: m/s^2
+- symbol: Q
+  meaning: Volume flow
+  si_unit: m^3/s
+- symbol: H
+  meaning: Head
+  si_unit: m
+- symbol: \eta
+  meaning: Efficiency
+  si_unit: '1'
+assumptions:
+- Incompressible liquid
+- Defined pump efficiency
+methodologies:
+- conservation-laws
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-pump
+related_topics:
+- pump-curves
+- affinity-laws
+- bernoulli
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

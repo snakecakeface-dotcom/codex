@@ -1,0 +1,28 @@
+id: eq.civil.rankine_active
+name: Rankine active earth pressure
+domain: Civil
+blurb: Active earth-pressure coefficient for a horizontal backfill.
+latex: K_a=\frac{1-\sin\phi}{1+\sin\phi}
+symbols:
+- symbol: K_a
+  meaning: Active coefficient
+  si_unit: '1'
+- symbol: \phi
+  meaning: Friction angle
+  si_unit: rad
+assumptions:
+- Rankine cohesionless soil
+- Vertical wall
+methodologies:
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-rankine-earth
+related_topics:
+- civil-engineering-overview
+- statics-structures
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

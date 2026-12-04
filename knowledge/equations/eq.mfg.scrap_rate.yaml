@@ -1,0 +1,30 @@
+id: eq.mfg.scrap_rate
+name: Fractional scrap rate
+domain: Manufacturing
+blurb: Scrap fraction in a production lot.
+latex: s=\frac{N_{\mathrm{scrap}}}{N_{\mathrm{total}}}
+symbols:
+- symbol: s
+  meaning: Scrap rate
+  si_unit: '1'
+- symbol: N_s
+  meaning: Scrapped units
+  si_unit: '1'
+- symbol: N
+  meaning: Total units
+  si_unit: '1'
+assumptions:
+- Defined lot accounting rules
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-process-capability
+related_topics:
+- process-capability
+- automotive-manufacturing-quality
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

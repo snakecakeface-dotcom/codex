@@ -3,7 +3,8 @@ id: convection-intro
 title: Introduction to convection
 domain: Chemical
 status: outline
-blurb: Interpret convective heat transfer through a surface coefficient and fluid flow.
+blurb: Interpret convective heat transfer through a surface coefficient and fluid
+  flow.
 tags:
 - heat
 - convection
@@ -15,6 +16,12 @@ requires:
 - reynolds-number
 equations:
 - eq.heat.convection_newton
+- eq.heat.newton_cooling
+- eq.heat.nusselt_number
+- eq.heat.grashof_number
+- eq.heat.rayleigh_number
+- eq.heat.fourier_number_transient
+- eq.heat.nusselt_flat_plate
 citations:
 - cite.mechchem-doe-heat-transfer
 ---

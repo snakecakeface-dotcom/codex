@@ -1,0 +1,31 @@
+id: eq.controls.bandwidth_approx
+name: Closed-loop bandwidth proxy
+domain: Controls
+blurb: Approximate −3 dB bandwidth for a second-order prototype.
+latex: \omega_b\approx\omega_n\sqrt{1-2\zeta^{2}+\sqrt{2-4\zeta^{2}+4\zeta^{4}}}
+symbols:
+- symbol: \omega_b
+  meaning: Bandwidth
+  si_unit: rad/s
+- symbol: \omega_n
+  meaning: Natural frequency
+  si_unit: rad/s
+- symbol: \zeta
+  meaning: Damping ratio
+  si_unit: '1'
+assumptions:
+- Standard second-order closed-loop form
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-bandwidth
+related_topics:
+- transfer-functions
+- stability-margins
+- pid-control
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

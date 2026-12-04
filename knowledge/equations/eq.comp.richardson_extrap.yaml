@@ -1,0 +1,31 @@
+id: eq.comp.richardson_extrap
+name: Richardson extrapolation idea
+domain: Computational
+blurb: Combine coarse/fine estimates assuming order-p convergence.
+latex: f^{*}=\frac{r^{p}f_h-f_{rh}}{r^{p}-1}
+symbols:
+- symbol: r
+  meaning: Refinement ratio
+  si_unit: '1'
+- symbol: p
+  meaning: Order
+  si_unit: '1'
+- symbol: h
+  meaning: Fine spacing
+  si_unit: '1'
+assumptions:
+- Asymptotic order-p error
+methodologies:
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-richardson
+related_topics:
+- numerical-methods
+- cfd-intro
+- fea-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

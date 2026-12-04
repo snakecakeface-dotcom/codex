@@ -3,7 +3,8 @@ id: vehicle-operation-maintenance
 title: Vehicle operation, maintenance, and field reliability
 domain: Automotive
 status: outline
-blurb: Manage vehicle use, service information, diagnostics, safety actions, and field evidence across the operating life.
+blurb: Manage vehicle use, service information, diagnostics, safety actions, and field
+  evidence across the operating life.
 tags:
 - automotive-service
 - vehicle-diagnostics
@@ -18,6 +19,12 @@ requires:
 - reliability-overview
 citations:
 - cite.automotive.lifecycle-nhtsa-recalls
+equations:
+- eq.automotive.brake_power
+- eq.automotive.fuel_economy
+- eq.automotive.rolling_resistance
+- eq.automotive.grade_resistance
+- eq.auto.brake_distance
 ---
 
 # Vehicle operation, maintenance, and field reliability

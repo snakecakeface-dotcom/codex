@@ -1,0 +1,10 @@
+id: concept.petro.vle_separation
+name: VLE-based separation
+domain: Petrochemical
+blurb: Raoult/K-value volatility drives stage calculations such as Fenske.
+related_equations:
+- eq.petro.raoult_law
+- eq.petro.relative_volatility
+- eq.petro.fenske
+related_topics:
+- distillation-intro

@@ -1,0 +1,32 @@
+id: eq.heat.gray_body
+name: Gray-body emission
+domain: Chemical
+blurb: Emissive power with emissivity ε.
+latex: E=\varepsilon\sigma T^{4}
+symbols:
+- symbol: E
+  meaning: Emissive power
+  si_unit: W/m^2
+- symbol: \varepsilon
+  meaning: Emissivity
+  si_unit: '1'
+- symbol: \sigma
+  meaning: Stefan–Boltzmann constant
+  si_unit: W/(m^2*K^4)
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+assumptions:
+- Gray, diffuse surface idealization
+methodologies:
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-emissivity
+related_topics:
+- radiation-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

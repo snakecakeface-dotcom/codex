@@ -1,0 +1,33 @@
+id: eq.civil.mohr_circle_tau
+name: Max shear (plane stress)
+domain: Civil
+blurb: In-plane maximum shear from Mohr's circle.
+latex: \tau_{\max}=\sqrt{\left(\frac{\sigma_x-\sigma_y}{2}\right)^{2}+\tau_{xy}^{2}}
+symbols:
+- symbol: \tau_{\max}
+  meaning: Max shear
+  si_unit: Pa
+- symbol: \sigma_x
+  meaning: Normal x
+  si_unit: Pa
+- symbol: \sigma_y
+  meaning: Normal y
+  si_unit: Pa
+- symbol: \tau_{xy}
+  meaning: Shear
+  si_unit: Pa
+assumptions:
+- Plane stress element
+methodologies:
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-mohr
+related_topics:
+- strength-of-materials
+- stress-strain-curves
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

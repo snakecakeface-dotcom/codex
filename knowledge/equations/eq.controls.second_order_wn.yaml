@@ -1,0 +1,28 @@
+id: eq.controls.second_order_wn
+name: Second-order natural frequency form
+domain: Controls
+blurb: Canonical underdamped second-order prototype.
+latex: G(s)=\frac{\omega_n^{2}}{s^{2}+2\zeta\omega_n s+\omega_n^{2}}
+symbols:
+- symbol: \omega_n
+  meaning: Natural frequency
+  si_unit: rad/s
+- symbol: \zeta
+  meaning: Damping ratio
+  si_unit: '1'
+assumptions:
+- LTI second-order
+methodologies:
+- feedback-control
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-control-theory
+related_topics:
+- transfer-functions
+- control-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

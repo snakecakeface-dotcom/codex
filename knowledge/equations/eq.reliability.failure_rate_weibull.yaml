@@ -1,0 +1,32 @@
+id: eq.reliability.failure_rate_weibull
+name: Weibull hazard rate
+domain: Reliability
+blurb: Instantaneous failure rate for Weibull life model.
+latex: h(t)=\frac{\beta}{\eta}\left(\frac{t}{\eta}\right)^{\beta-1}
+symbols:
+- symbol: h
+  meaning: Hazard rate
+  si_unit: 1/s
+- symbol: beta
+  meaning: Shape
+  si_unit: '1'
+- symbol: eta
+  meaning: Scale
+  si_unit: s
+- symbol: t
+  meaning: Time
+  si_unit: s
+assumptions:
+- Same Weibull parameters as R(t)
+methodologies:
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-weibull
+related_topics:
+- failure-distributions
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

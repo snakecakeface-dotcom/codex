@@ -16,6 +16,10 @@ requires:
 - bernoulli
 equations:
 - eq.fluids.darcy_weisbach_pressure
+- eq.fluids.friction_factor_darcy
+- eq.fluids.reynolds_number_pipe
+- eq.fluids.hydraulic_diameter
+- eq.fluids.colebrook_idea
 harness_tools:
 - calculate_pressure_loss
 sources:

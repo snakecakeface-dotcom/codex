@@ -1,0 +1,28 @@
+id: eq.datacenter.pue_category
+name: IT fraction from PUE
+domain: Data Centers
+blurb: IT power share of facility power.
+latex: f_{\mathrm{IT}}=\frac{1}{\mathrm{PUE}}
+symbols:
+- symbol: f_{\mathrm{IT}}
+  meaning: IT fraction
+  si_unit: '1'
+- symbol: PUE
+  meaning: Power usage effectiveness
+  si_unit: '1'
+assumptions:
+- Same PUE metering boundary
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-pue
+related_topics:
+- data-center-thermal-loads-and-metrics
+- data-center-option-optimization
+- data-center-investment-case
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

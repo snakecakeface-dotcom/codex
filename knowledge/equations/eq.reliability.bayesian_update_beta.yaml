@@ -1,0 +1,38 @@
+id: eq.reliability.bayesian_update_beta
+name: Beta–Binomial posterior mean
+domain: Reliability
+blurb: Posterior mean of a Bernoulli rate with Beta(α,β) prior.
+latex: \hat{p}=\frac{\alpha+s}{\alpha+\beta+n}
+symbols:
+- symbol: \hat{p}
+  meaning: Posterior mean
+  si_unit: '1'
+- symbol: \alpha
+  meaning: Prior α
+  si_unit: '1'
+- symbol: \beta
+  meaning: Prior β
+  si_unit: '1'
+- symbol: s
+  meaning: Successes
+  si_unit: '1'
+- symbol: n
+  meaning: Trials
+  si_unit: '1'
+assumptions:
+- Beta prior conjugate to Bernoulli
+methodologies:
+- reliability-methods
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-beta-binomial
+related_topics:
+- reliability-overview
+- probability-statistics
+- vehicle-validation-testing
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

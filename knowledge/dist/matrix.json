@@ -21,7 +21,8 @@
     "Materials",
     "Systems",
     "Biomedical",
-    "Automotive"
+    "Automotive",
+    "Data Centers"
   ],
   "methodologies": [
     "calculus-foundations",
@@ -46,19 +47,24 @@
     "manufacturing-process",
     "reliability-methods",
     "systems-engineering",
-    "optimization-simulation"
+    "optimization-simulation",
+    "techno-economic-analysis"
   ],
   "topics": {
     "Electrical": {
-      "circuit-analysis": 8,
+      "circuit-analysis": 10,
       "constitutive-relations": 2,
       "conservation-laws": 3,
+      "continuum-fields": 1,
       "lumped-dynamics": 1,
-      "network-analogy": 1
+      "network-analogy": 2
     },
     "Manufacturing": {
       "manufacturing-process": 3,
       "constitutive-relations": 1,
+      "techno-economic-analysis": 1,
+      "optimization-simulation": 1,
+      "risk-safety": 1,
       "systems-engineering": 1,
       "reliability-methods": 1
     },
@@ -82,7 +88,8 @@
       "dimensionless-correlations": 4,
       "constitutive-relations": 2,
       "property-models": 2,
-      "thermodynamic-cycles": 2
+      "thermodynamic-cycles": 2,
+      "lumped-dynamics": 1
     },
     "Environmental": {
       "transport-phenomena": 3,
@@ -142,6 +149,16 @@
       "numerical-approximation": 1,
       "continuum-fields": 1
     },
+    "Chemical": {
+      "property-models": 1,
+      "transport-phenomena": 8,
+      "continuum-fields": 4,
+      "conservation-laws": 4,
+      "constitutive-relations": 1,
+      "dimensional-analysis": 1,
+      "dimensionless-correlations": 1,
+      "network-analogy": 1
+    },
     "Civil": {
       "structural-mechanics": 3,
       "systems-engineering": 1,
@@ -155,14 +172,15 @@
       "lumped-dynamics": 2,
       "linear-algebra-methods": 1
     },
-    "Chemical": {
-      "continuum-fields": 4,
-      "transport-phenomena": 6,
-      "conservation-laws": 3,
-      "constitutive-relations": 1,
-      "dimensional-analysis": 1,
-      "dimensionless-correlations": 1,
-      "network-analogy": 1
+    "Data Centers": {
+      "transport-phenomena": 5,
+      "conservation-laws": 10,
+      "systems-engineering": 10,
+      "reliability-methods": 9,
+      "optimization-simulation": 10,
+      "risk-safety": 4,
+      "techno-economic-analysis": 1,
+      "thermodynamic-cycles": 1
     },
     "Petrochemical": {
       "transport-phenomena": 2,
@@ -214,60 +232,199 @@
   },
   "equations": {
     "Aerospace": {
-      "dimensional-analysis": 5,
-      "continuum-fields": 1,
-      "conservation-laws": 4,
-      "thermodynamic-cycles": 4,
+      "dimensional-analysis": 15,
+      "lumped-dynamics": 13,
+      "techno-economic-analysis": 3,
+      "continuum-fields": 3,
+      "feedback-control": 2,
+      "conservation-laws": 7,
+      "thermodynamic-cycles": 6,
+      "structural-mechanics": 1,
       "property-models": 1
     },
-    "Chemical": {
+    "Automotive": {
+      "lumped-dynamics": 13,
+      "systems-engineering": 5,
+      "thermodynamic-cycles": 3,
       "conservation-laws": 3,
-      "transport-phenomena": 10,
-      "constitutive-relations": 3,
-      "continuum-fields": 1,
+      "manufacturing-process": 2,
+      "reliability-methods": 2,
       "dimensional-analysis": 1,
-      "dimensionless-correlations": 1,
-      "network-analogy": 1,
-      "property-models": 1,
-      "thermodynamic-cycles": 1
+      "techno-economic-analysis": 6
+    },
+    "Biomedical": {
+      "dimensional-analysis": 2,
+      "lumped-dynamics": 4,
+      "constitutive-relations": 4,
+      "systems-engineering": 3,
+      "conservation-laws": 1,
+      "transport-phenomena": 5,
+      "structural-mechanics": 1,
+      "numerical-approximation": 1,
+      "circuit-analysis": 4,
+      "network-analogy": 2,
+      "continuum-fields": 1
+    },
+    "Chemical": {
+      "property-models": 8,
+      "transport-phenomena": 45,
+      "conservation-laws": 11,
+      "dimensional-analysis": 15,
+      "thermodynamic-cycles": 3,
+      "dimensionless-correlations": 5,
+      "lumped-dynamics": 3,
+      "network-analogy": 6,
+      "constitutive-relations": 6,
+      "continuum-fields": 3
+    },
+    "Civil": {
+      "structural-mechanics": 18,
+      "conservation-laws": 4,
+      "transport-phenomena": 3,
+      "dimensional-analysis": 2,
+      "constitutive-relations": 2,
+      "dimensionless-correlations": 1
+    },
+    "Coding": {
+      "computational-workflow": 25,
+      "numerical-approximation": 8,
+      "linear-algebra-methods": 1,
+      "systems-engineering": 3,
+      "dimensional-analysis": 1,
+      "calculus-foundations": 1
+    },
+    "Computational": {
+      "numerical-approximation": 15,
+      "computational-workflow": 5,
+      "optimization-simulation": 1,
+      "linear-algebra-methods": 4,
+      "structural-mechanics": 1,
+      "dimensional-analysis": 1
     },
     "Controls": {
-      "feedback-control": 5,
-      "lumped-dynamics": 2
+      "feedback-control": 27,
+      "numerical-approximation": 1,
+      "lumped-dynamics": 5,
+      "linear-algebra-methods": 2
+    },
+    "Data Centers": {
+      "techno-economic-analysis": 14,
+      "transport-phenomena": 4,
+      "conservation-laws": 5,
+      "thermodynamic-cycles": 5,
+      "systems-engineering": 3,
+      "reliability-methods": 1
     },
     "Electrical": {
-      "constitutive-relations": 3,
-      "circuit-analysis": 10,
-      "conservation-laws": 4,
-      "lumped-dynamics": 1,
-      "network-analogy": 2
+      "continuum-fields": 10,
+      "constitutive-relations": 6,
+      "circuit-analysis": 42,
+      "conservation-laws": 5,
+      "feedback-control": 1,
+      "lumped-dynamics": 4,
+      "network-analogy": 8
+    },
+    "Energy": {
+      "property-models": 1,
+      "techno-economic-analysis": 13,
+      "thermodynamic-cycles": 11,
+      "conservation-laws": 4
+    },
+    "Environmental": {
+      "transport-phenomena": 18,
+      "conservation-laws": 10,
+      "continuum-fields": 2,
+      "dimensional-analysis": 3,
+      "property-models": 1
     },
     "Mechanical": {
-      "conservation-laws": 8,
-      "continuum-fields": 2,
-      "transport-phenomena": 5,
-      "constitutive-relations": 1,
-      "dimensionless-correlations": 3,
-      "dimensional-analysis": 2,
-      "lumped-dynamics": 2,
-      "thermodynamic-cycles": 1
+      "dimensional-analysis": 19,
+      "conservation-laws": 28,
+      "continuum-fields": 7,
+      "transport-phenomena": 16,
+      "dimensionless-correlations": 5,
+      "constitutive-relations": 6,
+      "property-models": 10,
+      "lumped-dynamics": 17,
+      "feedback-control": 1,
+      "structural-mechanics": 3,
+      "thermodynamic-cycles": 10
+    },
+    "Materials": {
+      "constitutive-relations": 17,
+      "property-models": 2,
+      "structural-mechanics": 8,
+      "reliability-methods": 2,
+      "manufacturing-process": 4,
+      "risk-safety": 1
     },
     "Mathematics": {
-      "dimensional-analysis": 1,
-      "calculus-foundations": 2,
-      "linear-algebra-methods": 1,
-      "lumped-dynamics": 3
+      "calculus-foundations": 43,
+      "numerical-approximation": 17,
+      "reliability-methods": 4,
+      "dimensional-analysis": 2,
+      "linear-algebra-methods": 15,
+      "continuum-fields": 7,
+      "conservation-laws": 3,
+      "lumped-dynamics": 4,
+      "circuit-analysis": 2,
+      "structural-mechanics": 1,
+      "computational-workflow": 1
+    },
+    "Mechatronics": {
+      "circuit-analysis": 9,
+      "numerical-approximation": 1,
+      "lumped-dynamics": 2,
+      "systems-engineering": 4,
+      "feedback-control": 5,
+      "constitutive-relations": 2
+    },
+    "Manufacturing": {
+      "manufacturing-process": 22,
+      "dimensional-analysis": 2,
+      "reliability-methods": 3,
+      "optimization-simulation": 1,
+      "techno-economic-analysis": 1
     },
     "Nuclear": {
-      "nuclear-methods": 1,
-      "lumped-dynamics": 1,
-      "conservation-laws": 2,
+      "nuclear-methods": 26,
+      "transport-phenomena": 4,
+      "continuum-fields": 4,
+      "conservation-laws": 3,
+      "lumped-dynamics": 2,
       "constitutive-relations": 1
     },
+    "Petrochemical": {
+      "property-models": 6,
+      "transport-phenomena": 7,
+      "optimization-simulation": 2,
+      "conservation-laws": 6,
+      "thermodynamic-cycles": 1
+    },
+    "Reliability": {
+      "reliability-methods": 13,
+      "numerical-approximation": 1,
+      "risk-safety": 1
+    },
     "Robotics": {
-      "linear-algebra-methods": 1,
-      "lumped-dynamics": 1,
-      "conservation-laws": 1
+      "systems-engineering": 8,
+      "linear-algebra-methods": 9,
+      "lumped-dynamics": 3,
+      "optimization-simulation": 6,
+      "feedback-control": 1,
+      "conservation-laws": 1,
+      "dimensional-analysis": 1
+    },
+    "Safety": {
+      "risk-safety": 15,
+      "reliability-methods": 2,
+      "dimensional-analysis": 1,
+      "feedback-control": 1
+    },
+    "Systems": {
+      "systems-engineering": 15,
+      "reliability-methods": 3,
+      "techno-economic-analysis": 7
     }
   }
 }

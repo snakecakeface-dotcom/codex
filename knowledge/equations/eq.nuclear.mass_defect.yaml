@@ -1,0 +1,30 @@
+id: eq.nuclear.mass_defect
+name: Mass defect
+domain: Nuclear
+blurb: Nucleon mass sum minus nuclear mass.
+latex: \Delta m=Z m_p+(A-Z)m_n-m_{\mathrm{nucleus}}
+symbols:
+- symbol: \Delta m
+  meaning: Mass defect
+  si_unit: kg
+- symbol: Z
+  meaning: Proton number
+  si_unit: '1'
+- symbol: A
+  meaning: Mass number
+  si_unit: '1'
+assumptions:
+- Rest masses in consistent units
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-binding-energy
+related_topics:
+- atomic-nucleus
+- fission-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

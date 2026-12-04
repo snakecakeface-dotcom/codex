@@ -1,0 +1,34 @@
+id: eq.materials.hardness_rockwell_idea
+name: Rockwell hardness reading
+domain: Materials
+blurb: Rockwell number from depth reading with scale constants.
+latex: \mathrm{HR}=N-d/s
+symbols:
+- symbol: HR
+  meaning: Rockwell hardness
+  si_unit: '1'
+- symbol: N
+  meaning: Scale constant
+  si_unit: '1'
+- symbol: d
+  meaning: Depth
+  si_unit: m
+- symbol: s
+  meaning: Scale factor
+  si_unit: m
+assumptions:
+- Specified Rockwell scale
+methodologies:
+- constitutive-relations
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-rockwell
+related_topics:
+- materials-overview
+- manufacturing-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

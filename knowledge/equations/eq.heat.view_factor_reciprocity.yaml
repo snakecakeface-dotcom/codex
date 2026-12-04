@@ -1,0 +1,26 @@
+id: eq.heat.view_factor_reciprocity
+name: View-factor reciprocity
+domain: Chemical
+blurb: Area-weighted radiation view-factor reciprocity.
+latex: A_i F_{ij}=A_j F_{ji}
+symbols:
+- symbol: A_i
+  meaning: Area i
+  si_unit: m^2
+- symbol: F_{ij}
+  meaning: View factor i→j
+  si_unit: '1'
+assumptions:
+- Diffuse surfaces
+methodologies:
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-view-factor
+related_topics:
+- radiation-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

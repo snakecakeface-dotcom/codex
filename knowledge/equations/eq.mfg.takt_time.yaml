@@ -1,0 +1,31 @@
+id: eq.mfg.takt_time
+name: Takt time
+domain: Manufacturing
+blurb: Available production time over customer demand count.
+latex: t_{\mathrm{takt}}=\frac{T_{\mathrm{available}}}{D}
+symbols:
+- symbol: t_{\mathrm{takt}}
+  meaning: Takt time
+  si_unit: s
+- symbol: T_{\mathrm{available}}
+  meaning: Available time
+  si_unit: s
+- symbol: D
+  meaning: Demand count
+  si_unit: '1'
+assumptions:
+- Steady demand over the period
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-takt
+related_topics:
+- manufacturing-overview
+- process-capability
+- additive-manufacturing-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

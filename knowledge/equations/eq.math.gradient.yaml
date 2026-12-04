@@ -1,0 +1,26 @@
+id: eq.math.gradient
+name: Gradient of a scalar field
+domain: Mathematics
+blurb: Direction of steepest ascent of φ.
+latex: \nabla\phi=\frac{\partial\phi}{\partial x}\mathbf{i}+\frac{\partial\phi}{\partial
+  y}\mathbf{j}+\frac{\partial\phi}{\partial z}\mathbf{k}
+symbols:
+- symbol: \phi
+  meaning: Scalar field
+  si_unit: '1'
+assumptions:
+- Cartesian coordinates shown
+methodologies:
+- calculus-foundations
+- continuum-fields
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- vector-calculus
+- multivariable-calculus
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

@@ -1,0 +1,32 @@
+id: eq.robotics.dh_transform
+name: Homogeneous transform idea
+domain: Robotics
+blurb: SE(3) pose as rotation plus translation.
+latex: T=\begin{bmatrix}R&p\\0&1\end{bmatrix}
+symbols:
+- symbol: T
+  meaning: Homogeneous transform
+  si_unit: '1'
+- symbol: R
+  meaning: Rotation
+  si_unit: '1'
+- symbol: p
+  meaning: Translation
+  si_unit: m
+assumptions:
+- Rigid frames
+methodologies:
+- linear-algebra-methods
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-forward-kinematics
+related_topics:
+- robot-kinematics
+- robotics-overview
+- motion-planning-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

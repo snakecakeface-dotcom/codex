@@ -1,0 +1,11 @@
+id: concept.civil.stability_geo
+name: Geotechnical strength models
+domain: Civil
+blurb: Rankine/Mohr–Coulomb and Euler buckling bound earth and column capacity ideas.
+related_equations:
+- eq.civil.mohr_coulomb
+- eq.civil.buckling_euler
+- eq.civil.rankine_active
+related_topics:
+- civil-engineering-overview
+- strength-of-materials

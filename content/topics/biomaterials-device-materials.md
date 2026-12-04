@@ -3,7 +3,8 @@ id: biomaterials-device-materials
 title: Biomaterials and device materials
 domain: Biomedical
 status: outline
-blurb: Relate material selection to mechanical function, processing, and biological interaction across a device lifecycle.
+blurb: Relate material selection to mechanical function, processing, and biological
+  interaction across a device lifecycle.
 tags:
 - biomaterials
 - materials
@@ -20,6 +21,12 @@ requires:
 citations:
 - cite.biomedical.nibib-biomaterials
 - cite.biomedical.fda-biocompatibility
+equations:
+- eq.biomed.compliance
+- eq.materials.young_modulus
+- eq.biomed.hooke_soft_tissue
+- eq.materials.rule_of_mixtures_e
+- eq.materials.rule_mixtures_density
 ---
 
 # Biomaterials and device materials

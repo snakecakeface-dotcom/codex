@@ -1,0 +1,30 @@
+id: eq.elec.series_resistors
+name: Series resistances
+domain: Electrical
+blurb: Equivalent resistance of series resistors.
+latex: R_{\mathrm{eq}}=\sum_i R_i
+symbols:
+- symbol: R_{\mathrm{eq}}
+  meaning: Equivalent resistance
+  si_unit: ohm
+- symbol: R_i
+  meaning: Resistance i
+  si_unit: ohm
+assumptions:
+- Series connection
+- Ohmic resistors
+methodologies:
+- circuit-analysis
+- network-analogy
+harness_tools: []
+citations:
+- cite.wikipedia-series-parallel
+related_topics:
+- series-parallel-resistors
+- ohms-law
+- kirchhoff-laws
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

@@ -3,7 +3,8 @@ id: energy-systems-overview
 title: Energy systems overview
 domain: Energy
 status: outline
-blurb: Follow energy from primary resources through conversion, networks, storage, and useful services.
+blurb: Follow energy from primary resources through conversion, networks, storage,
+  and useful services.
 tags:
 - energy
 - overview
@@ -15,6 +16,16 @@ requires:
 - electrical-power
 citations:
 - cite.energy-eia
+equations:
+- eq.energy.carnot
+- eq.energy.capacity_factor
+- eq.energy.heat_rate
+- eq.energy.battery_energy
+- eq.energy.betz_limit
+- eq.energy.pv_power
+- eq.energy.wind_power
+- eq.energy.chp_efficiency
+- eq.energy.efficiency_from_heat_rate
 ---
 
 # Energy systems: follow the service, not just the fuel

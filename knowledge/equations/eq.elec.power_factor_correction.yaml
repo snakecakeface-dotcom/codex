@@ -1,0 +1,31 @@
+id: eq.elec.power_factor_correction
+name: PFC capacitor reactive power
+domain: Electrical
+blurb: Capacitor vars to shift power-factor angle.
+latex: Q_c=P(\tan\phi_1-\tan\phi_2)
+symbols:
+- symbol: Q_c
+  meaning: Capacitor vars
+  si_unit: var
+- symbol: P
+  meaning: Real power
+  si_unit: W
+- symbol: \phi
+  meaning: Phase angle
+  si_unit: rad
+assumptions:
+- Sinusoidal steady state
+methodologies:
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-pfc
+related_topics:
+- electrical-power
+- power-grid-basics
+- ac-phasors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

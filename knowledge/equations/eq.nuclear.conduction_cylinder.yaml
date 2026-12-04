@@ -1,0 +1,37 @@
+id: eq.nuclear.conduction_cylinder
+name: Radial conduction (cylinder)
+domain: Nuclear
+blurb: Radial heat flow through a cylindrical shell.
+latex: q_r=-k\,2\pi r L\frac{dT}{dr}
+symbols:
+- symbol: q_r
+  meaning: Heat flow
+  si_unit: W
+- symbol: k
+  meaning: Conductivity
+  si_unit: W/(m*K)
+- symbol: r
+  meaning: Radius
+  si_unit: m
+- symbol: L
+  meaning: Length
+  si_unit: m
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+assumptions:
+- 1D radial steady conduction
+methodologies:
+- transport-phenomena
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-heat-conduction
+related_topics:
+- fuel-rod-conduction
+- fourier-conduction
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

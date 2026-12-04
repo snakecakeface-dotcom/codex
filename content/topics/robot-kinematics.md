@@ -3,7 +3,8 @@ id: robot-kinematics
 title: Robot kinematics
 domain: Robotics
 status: outline
-blurb: Mapping joint coordinates to robot pose and solving for configurations that achieve a desired task.
+blurb: Mapping joint coordinates to robot pose and solving for configurations that
+  achieve a desired task.
 tags:
 - kinematics
 - transforms
@@ -15,6 +16,16 @@ requires:
 - trigonometry
 equations:
 - eq.robotics.homogeneous_transform
+- eq.robotics.jacobian_velocity
+- eq.robotics.forward_kinematics
+- eq.robotics.jacobian
+- eq.robotics.inverse_kin_idea
+- eq.robotics.dh_transform
+- eq.robotics.manipulability
+- eq.robotics.joint_limit
+- eq.robotics.dh_a_alpha
+- eq.robotics.jacobian_singularity
+- eq.robotics.ik_damped_least_squares
 citations:
 - cite.robotics-modern-robotics
 ---

@@ -1,0 +1,38 @@
+id: eq.controls.pid_parallel
+name: Parallel PID law
+domain: Controls
+blurb: Ideal parallel-form PID control signal.
+latex: u=K_p e+K_i\int e\,dt+K_d\dot{e}
+symbols:
+- symbol: u
+  meaning: Actuation
+  si_unit: '1'
+- symbol: K_p
+  meaning: Proportional gain
+  si_unit: '1'
+- symbol: K_i
+  meaning: Integral gain
+  si_unit: 1/s
+- symbol: K_d
+  meaning: Derivative gain
+  si_unit: s
+- symbol: e
+  meaning: Error
+  si_unit: '1'
+assumptions:
+- Ideal continuous PID
+- No filtering/anti-windup shown
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-pid
+related_topics:
+- pid-control
+- embedded-control-loops
+- control-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

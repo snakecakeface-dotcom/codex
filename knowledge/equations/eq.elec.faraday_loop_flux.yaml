@@ -1,0 +1,31 @@
+id: eq.elec.faraday_loop_flux
+name: Flux linkage EMF
+domain: Electrical
+blurb: N-turn coil EMF from flux change.
+latex: \mathcal{E}=-N\frac{d\Phi}{dt}
+symbols:
+- symbol: \mathcal{E}
+  meaning: EMF
+  si_unit: V
+- symbol: N
+  meaning: Turns
+  si_unit: '1'
+- symbol: \Phi
+  meaning: Flux per turn
+  si_unit: Wb
+assumptions:
+- Lumped coil
+methodologies:
+- circuit-analysis
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-faraday
+related_topics:
+- transformers-intro
+- electromagnetics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

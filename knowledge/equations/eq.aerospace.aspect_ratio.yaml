@@ -1,0 +1,31 @@
+id: eq.aerospace.aspect_ratio
+name: Wing aspect ratio
+domain: Aerospace
+blurb: Span squared over wing area.
+latex: \mathrm{AR}=\frac{b^{2}}{S}
+symbols:
+- symbol: AR
+  meaning: Aspect ratio
+  si_unit: '1'
+- symbol: b
+  meaning: Span
+  si_unit: m
+- symbol: S
+  meaning: Area
+  si_unit: m^2
+assumptions:
+- Projected planform definitions
+methodologies:
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-aspect-ratio
+related_topics:
+- aerodynamics-fundamentals
+- aircraft-performance
+- aerospace-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

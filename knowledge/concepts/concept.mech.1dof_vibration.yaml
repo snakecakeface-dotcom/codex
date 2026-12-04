@@ -1,0 +1,10 @@
+id: concept.mech.1dof_vibration
+name: 1-DOF vibration parameters
+domain: Mechanical
+blurb: ωn, ζ, and transmissibility characterize simple vibration isolation.
+related_equations:
+- eq.mech.natural_frequency_mass_spring
+- eq.mech.damping_ratio
+- eq.mech.transmissibility
+related_topics:
+- vibrations-intro

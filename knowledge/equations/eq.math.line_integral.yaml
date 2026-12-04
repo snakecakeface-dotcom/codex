@@ -1,0 +1,31 @@
+id: eq.math.line_integral
+name: Work line integral
+domain: Mathematics
+blurb: Work of a force field along a path.
+latex: W=\int_C\mathbf{F}\cdot d\mathbf{r}
+symbols:
+- symbol: W
+  meaning: Work
+  si_unit: J
+- symbol: \mathbf{F}
+  meaning: Force field
+  si_unit: N
+- symbol: d\mathbf{r}
+  meaning: Path element
+  si_unit: m
+assumptions:
+- Piecewise smooth path
+methodologies:
+- calculus-foundations
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-line-integral
+related_topics:
+- vector-calculus
+- multivariable-calculus
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

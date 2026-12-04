@@ -14,6 +14,9 @@ requires:
 - first-law-thermo
 equations:
 - eq.thermo.steady_energy_balance
+- eq.thermo.steady_flow_energy
+- eq.thermo.enthalpy_def
+- eq.energy.carnot
 concepts:
 - concept.lumped_ode_balance
 citations:

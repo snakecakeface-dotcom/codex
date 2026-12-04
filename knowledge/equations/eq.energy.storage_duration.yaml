@@ -1,0 +1,31 @@
+id: eq.energy.storage_duration
+name: Storage duration
+domain: Energy
+blurb: Energy capacity over rated power.
+latex: t_{\mathrm{dur}}=\frac{E_{\mathrm{cap}}}{P_{\mathrm{rated}}}
+symbols:
+- symbol: t_{\mathrm{dur}}
+  meaning: Duration
+  si_unit: s
+- symbol: E_{\mathrm{cap}}
+  meaning: Energy capacity
+  si_unit: J
+- symbol: P_{\mathrm{rated}}
+  meaning: Rated power
+  si_unit: W
+assumptions:
+- Constant rated discharge
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-battery
+related_topics:
+- renewables-storage-intro
+- energy-systems-overview
+- power-grid-basics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

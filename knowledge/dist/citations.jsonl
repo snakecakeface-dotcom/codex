@@ -1,4 +1,5 @@
 {"id": "cite.aac-ohms-law", "title": "All About Circuits — Ohm’s law", "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/ohms-law/", "kind": "textbook"}
+{"id": "cite.abs-am-requirements", "title": "ABS — Requirements for Additive Manufacturing", "url": "https://ww2.eagle.org/content/dam/eagle/rules-and-guides/current/other/322-requirements-for-additive-manufacturing/322-additive-manufacturing-reqts-July22.pdf", "kind": "standard", "note": "Metal PBF/DED classification, powder essential parameters, stress relief and HIP expectations for classified use."}
 {"id": "cite.aerospace-faa-pilot-handbook", "title": "FAA — Pilot’s Handbook of Aeronautical Knowledge", "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak", "kind": "agency", "note": "FAA handbook with chapters on aerodynamics of flight, flight controls, aircraft performance, and weight and balance."}
 {"id": "cite.aerospace-nasa-drag-equation", "title": "NASA Glenn — Drag Equation", "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/", "kind": "agency", "note": "Defines drag using dynamic pressure, a stated reference area, and a condition-dependent drag coefficient; discusses coefficient contributions and area conventions."}
 {"id": "cite.aerospace-nasa-four-forces", "title": "NASA Glenn — Four Forces on an Airplane", "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/", "kind": "agency", "note": "Introductory treatment of lift, weight, thrust, and drag."}
@@ -8,6 +9,8 @@
 {"id": "cite.aerospace-nasa-turbofan-thrust", "title": "NASA Glenn — Turbofan Thrust", "url": "https://www.grc.nasa.gov/www/k-12/BGP/turbfan.html", "kind": "agency", "note": "Separate-flow turbofan momentum-thrust derivation, bypass-ratio definition, and core and bypass stream notation."}
 {"id": "cite.aerospace-nasa-turbofan", "title": "NASA Glenn — Turbofan Engine", "url": "https://www.grc.nasa.gov/www/k-12/BGP/Animation/turbtyp/etff.html", "kind": "agency", "note": "NASA Glenn overview of turbofan flow paths, core and bypass streams, bypass ratio, and two-spool architecture."}
 {"id": "cite.air-dispersion-epa", "title": "US EPA — Air Quality Dispersion Modeling", "url": "https://www.epa.gov/scram/air-quality-dispersion-modeling", "kind": "agency"}
+{"id": "cite.am-design-guidelines-metal", "title": "Metal PBF design guidelines (OEM/service summaries)", "url": "https://xactmetal.com/designguidelinesformetal3dprinting/", "kind": "industry", "note": "Typical OEM DfAM numbers for walls, holes, powder escape, overhangs; always reconfirm on the target machine/alloy."}
+{"id": "cite.am-design-software-survey", "title": "Comparison of CAD software for cellular structures for AM (MDPI)", "url": "https://www.mdpi.com/2076-3417/14/8/3306", "kind": "journal", "note": "Compares Rhino/Grasshopper, nTop, and related cellular-structure design workflows for AM."}
 {"id": "cite.automotive.design-afdc-hybrid", "title": "U.S. Department of Energy Alternative Fuels Data Center — How Do Hybrid Electric Cars Work?", "url": "https://afdc.energy.gov/vehicles/how-do-hybrid-electric-cars-work", "kind": "agency", "note": "Describes hybrid powertrain components, energy storage, operating modes, and regenerative braking."}
 {"id": "cite.automotive.design-nhtsa-ev", "title": "NHTSA — Electric and Hybrid Vehicles", "url": "https://www.nhtsa.gov/vehicle-safety/electric-and-hybrid-vehicles", "kind": "agency", "note": "Provides an overview of electric and hybrid vehicle operation and safety considerations."}
 {"id": "cite.automotive.design-nhtsa-tires", "title": "NHTSA — Tires", "url": "https://www.nhtsa.gov/vehicle-safety/tires", "kind": "agency", "note": "Official tire safety guidance covering tire condition, inflation, loading, and maintenance."}
@@ -39,6 +42,13 @@
 {"id": "cite.civilmaterials.usgs_open_channel", "title": "Basic Hydraulic Principles of Open-Channel Flow | USGS", "url": "https://pubs.usgs.gov/of/1988/0707/report.pdf", "kind": "agency", "note": "Technical report covering open-channel flow and resistance relations."}
 {"id": "cite.computational-mit-fea", "title": "MIT OpenCourseWare — Finite Element Analysis of Solids and Fluids I", "url": "https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/", "kind": "course", "note": "Course syllabus and materials covering finite-element analysis of solids and fluids."}
 {"id": "cite.computational-nasa-cfd-vv", "title": "NASA NPARC Alliance — Overview of CFD Verification and Validation", "url": "https://www.grc.nasa.gov/www/wind/valid/tutorial/overview.html", "kind": "agency", "note": "Practical distinction between numerical verification and comparison-based validation for CFD simulations."}
+{"id": "cite.datacenter.doe-design-guide", "title": "DOE/FEMP and NREL — Best Practices Guide for Energy-Efficient Data Center Design", "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf", "kind": "agency", "note": "Revised July 2024 guide covering IT loads, environmental limits, air and liquid cooling, controls, heat reuse, and energy, water, and carbon metrics."}
+{"id": "cite.datacenter.doe-heatpump-guide", "title": "U.S. Department of Energy — Industrial Heat Pumps for Steam and Fuel Savings", "url": "https://www.energy.gov/sites/default/files/2014/05/f15/heatpump.pdf", "kind": "agency", "note": "DOE technical brief defining heat-pump COP and discussing source/sink temperature lift, operating costs, maintenance, and project evaluation."}
+{"id": "cite.datacenter.heatreuse-doe-district-energy", "title": "DOE — District energy / thermal networks context", "url": "https://www.energy.gov/eere/amo/articles/district-energy", "kind": "agency", "note": "District thermal network framing for data-center heat export screening."}
+{"id": "cite.datacenter.heatreuse-pennstate-greenhouse", "title": "Penn State Extension — Greenhouse energy and production", "url": "https://extension.psu.edu/greenhouse-production", "kind": "agency", "note": "Extension guidance on greenhouse production/energy management context for heat-reuse screening."}
+{"id": "cite.datacenter.heatreuse-usda-aquaculture", "title": "USDA — Aquaculture resources", "url": "https://www.usda.gov/topics/farming/aquaculture", "kind": "agency", "note": "Species/system temperature and production constraints relevant to heat-sink screening."}
+{"id": "cite.datacenter.nist-lcc", "title": "NIST Handbook 135 — Life Cycle Costing Manual for the Federal Energy Management Program", "url": "https://doi.org/10.6028/NIST.HB.135e2022-upd1", "kind": "government-standard", "note": "Joshua D. Kneifel and David Webb, 2022. Federal life-cycle cost analysis guidance for energy and water conservation projects."}
+{"id": "cite.eia-electricity", "title": "EIA — Electricity explained", "url": "https://www.eia.gov/energyexplained/electricity/", "kind": "agency"}
 {"id": "cite.electrical-aac-basics", "title": "All About Circuits — Voltage and Current", "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-1/voltage-current/", "kind": "textbook", "note": "Charge flow, voltage as energy per charge, and conventional-current circuit fundamentals."}
 {"id": "cite.electrical-aac-capacitor-transient", "title": "All About Circuits — Capacitor Transient Response", "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-16/capacitor-transient-response/", "kind": "textbook", "note": "Consulted first-order charging response and capacitor transient behavior."}
 {"id": "cite.electrical-aac-capacitor", "title": "All About Circuits — Capacitors and Calculus", "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-13/capacitors-and-calculus/", "kind": "textbook", "note": "Consulted explanation of the ideal capacitor current-voltage relation and sign behavior."}
@@ -54,9 +64,12 @@
 {"id": "cite.electrical-aac-series-resistors", "title": "All About Circuits — Series Circuits and the Application of Ohm’s Law", "url": "https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-series-circuits/", "kind": "textbook", "note": "Consulted series current, voltage, and equivalent-resistance discussion."}
 {"id": "cite.energy-eia", "title": "EIA — Energy Explained", "url": "https://www.eia.gov/energyexplained/", "kind": "agency"}
 {"id": "cite.environment-epa", "title": "US EPA — Environmental Topics", "url": "https://www.epa.gov/environmental-topics", "kind": "agency"}
+{"id": "cite.epa-air-models", "title": "US EPA — Air quality models (SCRAM)", "url": "https://www.epa.gov/scram", "kind": "agency"}
 {"id": "cite.functional-safety-iec", "title": "IEC — Functional Safety FAQ", "url": "https://www.iec.ch/functional-safety/faq", "kind": "standards-body"}
 {"id": "cite.grid-eia", "title": "EIA — Electricity Explained", "url": "https://www.eia.gov/energyexplained/electricity/", "kind": "agency"}
 {"id": "cite.hazard-analysis-osha", "title": "OSHA — Process Safety Management Hazard Recognition", "url": "https://www.osha.gov/process-safety-management/hazards", "kind": "agency"}
+{"id": "cite.iso-astm-52900", "title": "ISO/ASTM 52900 — Additive manufacturing vocabulary", "url": "https://www.iso.org/standard/74514.html", "kind": "standard", "note": "Defines the seven AM process categories (PBF, DED, MEX, VPP, BJT, MJT, SHL)."}
+{"id": "cite.laserbeamfoam", "title": "laserbeamFoam — OpenFOAM laser–substrate toolkit", "url": "https://github.com/laserbeamFoam/LaserbeamFoam", "kind": "software", "note": "Open-source multi-physics laser process modeling including multi-laser and powder-bed coupling research capabilities."}
 {"id": "cite.libretexts-ode", "title": "LibreTexts — Differential Equations bookshelf", "url": "https://math.libretexts.org/Bookshelves/Differential_Equations", "kind": "textbook"}
 {"id": "cite.mechatronics-microchip-sensor-acquisition", "title": "Microchip Technology — Analog Sensor Measurement and Acquisition, AN3521", "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ApplicationNotes/ApplicationNotes/Analog-Sensor-Measurement-and-Acquisition-DS00003521A.pdf", "kind": "docs", "note": "Microcontroller application note on analog sensor signal acquisition and conversion."}
 {"id": "cite.mechchem-buet-ntu", "title": "Md. Zahurul Haq, BUET — Heat Exchanger Effectiveness–NTU Method", "url": "http://zahurul.buet.ac.bd/ME307/ME307_HeatExchangerNTUmethod.pdf", "kind": "course"}
@@ -78,7 +91,9 @@
 {"id": "cite.mit-18.01sc", "title": "MIT OCW — 18.01SC Single Variable Calculus", "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/", "kind": "course"}
 {"id": "cite.mit-18.03sc", "title": "MIT OCW — 18.03SC Differential Equations", "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/", "kind": "course"}
 {"id": "cite.mit-18.06", "title": "MIT OCW — 18.06 Linear Algebra", "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/", "kind": "course"}
+{"id": "cite.nasa-am-propulsion", "title": "NASA — Introduction to Additive Manufacturing for Propulsion Systems", "url": "https://ntrs.nasa.gov/api/citations/20190030462/downloads/20190030462.pdf", "kind": "agency", "note": "Propulsion-focused AM overview including as-built roughness, stress relief, and surface finishing options."}
 {"id": "cite.nasa-reynolds", "title": "NASA Glenn — Reynolds number", "url": "https://www.grc.nasa.gov/www/k-12/airplane/reynolds.html", "kind": "agency"}
+{"id": "cite.nist-si", "title": "NIST — SI units", "url": "https://www.nist.gov/pml/owm/metric-si/si-units", "kind": "agency"}
 {"id": "cite.nuclear-doe-fission-reactor", "title": "U.S. Department of Energy — Nuclear 101: How Does a Nuclear Reactor Work?", "url": "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work", "kind": "agency", "note": "Fission heat, neutron moderation, control rods, and light-water reactor context."}
 {"id": "cite.nuclear-nrc-atomic-number", "title": "U.S. Nuclear Regulatory Commission — Atomic number", "url": "https://www.nrc.gov/education-regulatory-research/glossary/atomic-number", "kind": "agency", "note": "NRC glossary definition of atomic number as the proton count in an atomic nucleus."}
 {"id": "cite.nuclear-nrc-decay-heat", "title": "U.S. Nuclear Regulatory Commission — Decay heat", "url": "https://www.nrc.gov/education-regulatory-research/glossary/decay-heat", "kind": "agency", "note": "NRC glossary definition of heat produced by radioactive fission-product decay after reactor shutdown."}
@@ -123,16 +138,388 @@
 {"id": "cite.wikidata-newtons-second", "title": "Wikidata — Newton's second law for constant mass (Q2397319)", "url": "https://www.wikidata.org/wiki/Q2397319", "kind": "wikidata", "wikidata_qid": "Q2397319", "note": "Defining-formula provenance for eq.mech.newtons_second."}
 {"id": "cite.wikidata-ohms-law", "title": "Wikidata — Ohm's law (Q41591)", "url": "https://www.wikidata.org/wiki/Q41591", "kind": "wikidata", "wikidata_qid": "Q41591", "note": "Defining-formula provenance for eq.elec.ohms_law; latex SSOT remains Codex."}
 {"id": "cite.wikidata-reynolds-number", "title": "Wikidata — Reynolds number (Q178932)", "url": "https://www.wikidata.org/wiki/Q178932", "kind": "wikidata", "wikidata_qid": "Q178932", "note": "Defining-formula provenance for eq.fluids.reynolds_number_pipe."}
+{"id": "cite.wikipedia-ac-power", "title": "Wikipedia — AC power", "url": "https://en.wikipedia.org/wiki/AC_power", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-ackermann", "title": "Wikipedia — Ackermann steering geometry", "url": "https://en.wikipedia.org/wiki/Ackermann_steering_geometry", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-activity", "title": "Wikipedia — Specific activity", "url": "https://en.wikipedia.org/wiki/Specific_activity", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-adc", "title": "Wikipedia — Analog-to-digital converter", "url": "https://en.wikipedia.org/wiki/Analog-to-digital_converter", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-additive", "title": "Wikipedia — Additive manufacturing", "url": "https://en.wikipedia.org/wiki/Additive_manufacturing", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-affinity", "title": "Wikipedia — Affinity laws", "url": "https://en.wikipedia.org/wiki/Affinity_laws", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-allometry", "title": "Wikipedia — Allometry", "url": "https://en.wikipedia.org/wiki/Allometry", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-ampere", "title": "Wikipedia — Ampère's circuital law", "url": "https://en.wikipedia.org/wiki/Amp%C3%A8re%27s_circuital_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-amr", "title": "Wikipedia — Adaptive mesh refinement", "url": "https://en.wikipedia.org/wiki/Adaptive_mesh_refinement", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-angular-momentum", "title": "Wikipedia — Angular momentum", "url": "https://en.wikipedia.org/wiki/Angular_momentum", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-antoine", "title": "Wikipedia — Antoine equation", "url": "https://en.wikipedia.org/wiki/Antoine_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-array", "title": "Wikipedia — Array data structure", "url": "https://en.wikipedia.org/wiki/Array_(data_structure)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-arrhenius", "title": "Wikipedia — Arrhenius equation", "url": "https://en.wikipedia.org/wiki/Arrhenius_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-aspect-ratio", "title": "Wikipedia — Aspect ratio (aeronautics)", "url": "https://en.wikipedia.org/wiki/Aspect_ratio_(aeronautics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-availability", "title": "Wikipedia — Availability", "url": "https://en.wikipedia.org/wiki/Availability", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-bandwidth", "title": "Wikipedia — Bandwidth (signal processing)", "url": "https://en.wikipedia.org/wiki/Bandwidth_(signal_processing)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-banked-turn", "title": "Wikipedia — Banked turn", "url": "https://en.wikipedia.org/wiki/Banked_turn", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-bathtub", "title": "Wikipedia — Bathtub curve", "url": "https://en.wikipedia.org/wiki/Bathtub_curve", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-battery", "title": "Wikipedia — Electric battery", "url": "https://en.wikipedia.org/wiki/Electric_battery", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-bayes", "title": "Wikipedia — Bayes' theorem", "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-beam-theory", "title": "Wikipedia — Euler–Bernoulli beam theory", "url": "https://en.wikipedia.org/wiki/Euler%E2%80%93Bernoulli_beam_theory", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-bending", "title": "Wikipedia — Bending", "url": "https://en.wikipedia.org/wiki/Bending", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-beta-binomial", "title": "Wikipedia — Beta-binomial distribution", "url": "https://en.wikipedia.org/wiki/Beta-binomial_distribution", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-betz", "title": "Wikipedia — Betz's law", "url": "https://en.wikipedia.org/wiki/Betz%27s_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-big-o", "title": "Wikipedia — Big O notation", "url": "https://en.wikipedia.org/wiki/Big_O_notation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-binding-energy", "title": "Wikipedia — Binding energy", "url": "https://en.wikipedia.org/wiki/Nuclear_binding_energy", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-binomial-theorem", "title": "Wikipedia — Binomial theorem", "url": "https://en.wikipedia.org/wiki/Binomial_theorem", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-binomial", "title": "Wikipedia — Binomial distribution", "url": "https://en.wikipedia.org/wiki/Binomial_distribution", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-bioimpedance", "title": "Wikipedia — Bioelectrical impedance analysis", "url": "https://en.wikipedia.org/wiki/Bioelectrical_impedance_analysis", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-biot", "title": "Wikipedia — Biot number", "url": "https://en.wikipedia.org/wiki/Biot_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-blasius", "title": "Wikipedia — Blasius boundary layer", "url": "https://en.wikipedia.org/wiki/Blasius_boundary_layer", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-blast", "title": "Wikipedia — Blast wave", "url": "https://en.wikipedia.org/wiki/Blast_wave", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-bmep", "title": "Wikipedia — Mean effective pressure", "url": "https://en.wikipedia.org/wiki/Mean_effective_pressure", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-bod", "title": "Wikipedia — Biochemical oxygen demand", "url": "https://en.wikipedia.org/wiki/Biochemical_oxygen_demand", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-bowtie", "title": "Wikipedia — Bow-tie diagram", "url": "https://en.wikipedia.org/wiki/Bow-tie_diagram", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-braking", "title": "Wikipedia — Braking distance", "url": "https://en.wikipedia.org/wiki/Braking_distance", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-breguet", "title": "Wikipedia — Breguet range equation", "url": "https://en.wikipedia.org/wiki/Range_(aeronautics)#Breguet_range_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-brinell", "title": "Wikipedia — Brinell scale", "url": "https://en.wikipedia.org/wiki/Brinell_scale", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-buckling-column", "title": "Wikipedia — Euler's critical load", "url": "https://en.wikipedia.org/wiki/Euler%27s_critical_load", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-buckling", "title": "Wikipedia — Buckling (nuclear)", "url": "https://en.wikipedia.org/wiki/Six_factor_formula", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-cache", "title": "Wikipedia — Cache (computing)", "url": "https://en.wikipedia.org/wiki/Cache_(computing)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-capacitance", "title": "Wikipedia — Capacitance", "url": "https://en.wikipedia.org/wiki/Capacitance", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-capacitor", "title": "Wikipedia — Capacitor", "url": "https://en.wikipedia.org/wiki/Capacitor", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-capacity-factor", "title": "Wikipedia — Capacity factor", "url": "https://en.wikipedia.org/wiki/Capacity_factor", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-capex", "title": "Wikipedia — Capital expenditure", "url": "https://en.wikipedia.org/wiki/Capital_expenditure", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-capillary-number", "title": "Wikipedia — Capillary number", "url": "https://en.wikipedia.org/wiki/Capillary_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-carnot", "title": "Wikipedia — Carnot cycle", "url": "https://en.wikipedia.org/wiki/Carnot_cycle", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-centripetal", "title": "Wikipedia — Centripetal force", "url": "https://en.wikipedia.org/wiki/Centripetal_force", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-cfl", "title": "Wikipedia — Courant–Friedrichs–Lewy condition", "url": "https://en.wikipedia.org/wiki/Courant%E2%80%93Friedrichs%E2%80%93Lewy_condition", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-chezy", "title": "Wikipedia — Chézy formula", "url": "https://en.wikipedia.org/wiki/Ch%C3%A9zy_formula", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-chf", "title": "Wikipedia — Critical heat flux", "url": "https://en.wikipedia.org/wiki/Critical_heat_flux", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-chp", "title": "Wikipedia — Cogeneration", "url": "https://en.wikipedia.org/wiki/Cogeneration", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-clapeyron", "title": "Wikipedia — Clausius–Clapeyron relation", "url": "https://en.wikipedia.org/wiki/Clausius%E2%80%93Clapeyron_relation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-clt", "title": "Wikipedia — Central limit theorem", "url": "https://en.wikipedia.org/wiki/Central_limit_theorem", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-colebrook", "title": "Wikipedia — Darcy friction factor formulae", "url": "https://en.wikipedia.org/wiki/Darcy_friction_factor_formulae", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-complex", "title": "Wikipedia — Complex number", "url": "https://en.wikipedia.org/wiki/Complex_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-compliance", "title": "Wikipedia — Compliance (physiology)", "url": "https://en.wikipedia.org/wiki/Compliance_(physiology)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-computer-algebra", "title": "Wikipedia — Computer algebra", "url": "https://en.wikipedia.org/wiki/Computer_algebra", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-condition", "title": "Wikipedia — Condition number", "url": "https://en.wikipedia.org/wiki/Condition_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-continuity", "title": "Wikipedia — Continuity equation", "url": "https://en.wikipedia.org/wiki/Continuity_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-control-chart", "title": "Wikipedia — Control chart", "url": "https://en.wikipedia.org/wiki/Control_chart", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-control-theory", "title": "Wikipedia — Control theory", "url": "https://en.wikipedia.org/wiki/Control_theory", "kind": "encyclopedia", "note": "Survey of feedback control concepts."}
+{"id": "cite.wikipedia-cooling-tower", "title": "Wikipedia — Cooling tower", "url": "https://en.wikipedia.org/wiki/Cooling_tower", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-coriolis", "title": "Wikipedia — Coriolis force", "url": "https://en.wikipedia.org/wiki/Coriolis_force", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-cornering", "title": "Wikipedia — Cornering force", "url": "https://en.wikipedia.org/wiki/Cornering_force", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-creep", "title": "Wikipedia — Creep (deformation)", "url": "https://en.wikipedia.org/wiki/Creep_(deformation)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-critical-radius", "title": "Wikipedia — Critical insulation thickness", "url": "https://en.wikipedia.org/wiki/Critical_insulation_thickness", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-cross-product", "title": "Wikipedia — Cross product", "url": "https://en.wikipedia.org/wiki/Cross_product", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-cross-section", "title": "Wikipedia — Neutron cross section", "url": "https://en.wikipedia.org/wiki/Neutron_cross_section", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-cstr", "title": "Wikipedia — Continuous stirred-tank reactor", "url": "https://en.wikipedia.org/wiki/Continuous_stirred-tank_reactor", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-curl", "title": "Wikipedia — Curl (mathematics)", "url": "https://en.wikipedia.org/wiki/Curl_(mathematics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-current-density", "title": "Wikipedia — Current density", "url": "https://en.wikipedia.org/wiki/Current_density", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-cycle-time", "title": "Wikipedia — Cycle time", "url": "https://en.wikipedia.org/wiki/Cycle_time", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-damkohler", "title": "Wikipedia — Damköhler numbers", "url": "https://en.wikipedia.org/wiki/Damk%C3%B6hler_numbers", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-damping-ratio", "title": "Wikipedia — Damping ratio", "url": "https://en.wikipedia.org/wiki/Damping_ratio", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-darcy-weisbach", "title": "Wikipedia — Darcy–Weisbach equation", "url": "https://en.wikipedia.org/wiki/Darcy%E2%80%93Weisbach_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-darcy", "title": "Wikipedia — Darcy–Weisbach equation", "url": "https://en.wikipedia.org/wiki/Darcy%E2%80%93Weisbach_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-dc-motor", "title": "Wikipedia — DC motor", "url": "https://en.wikipedia.org/wiki/DC_motor", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-decay-heat", "title": "Wikipedia — Decay heat", "url": "https://en.wikipedia.org/wiki/Decay_heat", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-decibel", "title": "Wikipedia — Decibel", "url": "https://en.wikipedia.org/wiki/Decibel", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-defect-density", "title": "Wikipedia — Defect density", "url": "https://en.wikipedia.org/wiki/Software_metric", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-degree-day", "title": "Wikipedia — Degree day", "url": "https://en.wikipedia.org/wiki/Degree_day", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-demoivre", "title": "Wikipedia — De Moivre's formula", "url": "https://en.wikipedia.org/wiki/De_Moivre%27s_formula", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-derivative", "title": "Wikipedia — Derivative", "url": "https://en.wikipedia.org/wiki/Derivative", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-determinant", "title": "Wikipedia — Determinant", "url": "https://en.wikipedia.org/wiki/Determinant", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-dh", "title": "Wikipedia — Denavit–Hartenberg parameters", "url": "https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-diffusion", "title": "Wikipedia — Diffusion", "url": "https://en.wikipedia.org/wiki/Diffusion", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-dilution", "title": "Wikipedia — Dilution (equation)", "url": "https://en.wikipedia.org/wiki/Dilution_(equation)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-distillation", "title": "Wikipedia — Distillation", "url": "https://en.wikipedia.org/wiki/Distillation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-dittus", "title": "Wikipedia — Dittus–Boelter equation", "url": "https://en.wikipedia.org/wiki/Dittus%E2%80%93Boelter_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-divergence-theorem", "title": "Wikipedia — Divergence theorem", "url": "https://en.wikipedia.org/wiki/Divergence_theorem", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-divergence", "title": "Wikipedia — Divergence", "url": "https://en.wikipedia.org/wiki/Divergence", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-doppler", "title": "Wikipedia — Doppler broadening", "url": "https://en.wikipedia.org/wiki/Doppler_broadening", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-dot-product", "title": "Wikipedia — Dot product", "url": "https://en.wikipedia.org/wiki/Dot_product", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-dpi", "title": "Wikipedia — Dots per inch", "url": "https://en.wikipedia.org/wiki/Dots_per_inch", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-drag-coefficient", "title": "Wikipedia — Drag coefficient", "url": "https://en.wikipedia.org/wiki/Drag_coefficient", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-dynamic-pressure", "title": "Wikipedia — Dynamic pressure", "url": "https://en.wikipedia.org/wiki/Dynamic_pressure", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-earned-value", "title": "Wikipedia — Earned value management", "url": "https://en.wikipedia.org/wiki/Earned_value_management", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-eigen", "title": "Wikipedia — Eigenvalues and eigenvectors", "url": "https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-eigenvalue", "title": "Wikipedia — Eigenvalues and eigenvectors", "url": "https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-ejection-fraction", "title": "Wikipedia — Ejection fraction", "url": "https://en.wikipedia.org/wiki/Ejection_fraction", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-electric-power", "title": "Wikipedia — Electric power", "url": "https://en.wikipedia.org/wiki/Electric_power", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-emissivity", "title": "Wikipedia — Emissivity", "url": "https://en.wikipedia.org/wiki/Emissivity", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-encoder", "title": "Wikipedia — Rotary encoder", "url": "https://en.wikipedia.org/wiki/Rotary_encoder", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-enthalpy", "title": "Wikipedia — Enthalpy", "url": "https://en.wikipedia.org/wiki/Enthalpy", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-entropy", "title": "Wikipedia — Entropy", "url": "https://en.wikipedia.org/wiki/Entropy", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-eoq", "title": "Wikipedia — Economic order quantity", "url": "https://en.wikipedia.org/wiki/Economic_order_quantity", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-equilibrium-constant", "title": "Wikipedia — Equilibrium constant", "url": "https://en.wikipedia.org/wiki/Equilibrium_constant", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-ergun", "title": "Wikipedia — Ergun equation", "url": "https://en.wikipedia.org/wiki/Ergun_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-euler-equations", "title": "Wikipedia — Euler's equations (rigid body dynamics)", "url": "https://en.wikipedia.org/wiki/Euler%27s_equations_(rigid_body_dynamics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-euler-fluid", "title": "Wikipedia — Euler equations (fluid dynamics)", "url": "https://en.wikipedia.org/wiki/Euler_equations_(fluid_dynamics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-euler-formula", "title": "Wikipedia — Euler's formula", "url": "https://en.wikipedia.org/wiki/Euler%27s_formula", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-euler-method", "title": "Wikipedia — Euler method", "url": "https://en.wikipedia.org/wiki/Euler_method", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-event-tree", "title": "Wikipedia — Event tree analysis", "url": "https://en.wikipedia.org/wiki/Event_tree_analysis", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-exergy", "title": "Wikipedia — Exergy", "url": "https://en.wikipedia.org/wiki/Exergy", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-extent", "title": "Wikipedia — Extent of reaction", "url": "https://en.wikipedia.org/wiki/Extent_of_reaction", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-factor-safety", "title": "Wikipedia — Factor of safety", "url": "https://en.wikipedia.org/wiki/Factor_of_safety", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-faraday", "title": "Wikipedia — Faraday's law of induction", "url": "https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-fatigue", "title": "Wikipedia — Fatigue (material)", "url": "https://en.wikipedia.org/wiki/Fatigue_(material)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-fault-tree", "title": "Wikipedia — Fault tree analysis", "url": "https://en.wikipedia.org/wiki/Fault_tree_analysis", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-fea", "title": "Wikipedia — Finite element method", "url": "https://en.wikipedia.org/wiki/Finite_element_method", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-fenske", "title": "Wikipedia — Fenske equation", "url": "https://en.wikipedia.org/wiki/Fenske_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-fft", "title": "Wikipedia — Fast Fourier transform", "url": "https://en.wikipedia.org/wiki/Fast_Fourier_transform", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-fick-principle", "title": "Wikipedia — Fick principle", "url": "https://en.wikipedia.org/wiki/Fick_principle", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-fin", "title": "Wikipedia — Fin (extended surface)", "url": "https://en.wikipedia.org/wiki/Fin_(extended_surface)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-finite-difference", "title": "Wikipedia — Finite difference", "url": "https://en.wikipedia.org/wiki/Finite_difference", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-first-law", "title": "Wikipedia — First law of thermodynamics", "url": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-first-order", "title": "Wikipedia — First-order reaction", "url": "https://en.wikipedia.org/wiki/Order_of_reaction#First-order_reactions", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-flash", "title": "Wikipedia — Flash evaporation", "url": "https://en.wikipedia.org/wiki/Flash_evaporation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-fmea", "title": "Wikipedia — Failure mode and effects analysis", "url": "https://en.wikipedia.org/wiki/Failure_mode_and_effects_analysis", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-forward-kinematics", "title": "Wikipedia — Forward kinematics", "url": "https://en.wikipedia.org/wiki/Forward_kinematics", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-fourier-number", "title": "Wikipedia — Fourier number", "url": "https://en.wikipedia.org/wiki/Fourier_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-fourier-series", "title": "Wikipedia — Fourier series", "url": "https://en.wikipedia.org/wiki/Fourier_series", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-friction-factor-formulae", "title": "Wikipedia — Darcy friction factor formulae", "url": "https://en.wikipedia.org/wiki/Darcy_friction_factor_formulae", "kind": "encyclopedia", "harness_prior_art": "prior-art/churchill-1977.md"}
+{"id": "cite.wikipedia-friction", "title": "Wikipedia — Friction", "url": "https://en.wikipedia.org/wiki/Friction", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-froude", "title": "Wikipedia — Froude number", "url": "https://en.wikipedia.org/wiki/Froude_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-fubini", "title": "Wikipedia — Fubini's theorem", "url": "https://en.wikipedia.org/wiki/Fubini%27s_theorem", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-function-composition", "title": "Wikipedia — Function composition", "url": "https://en.wikipedia.org/wiki/Function_composition", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-gain-margin", "title": "Wikipedia — Gain margin", "url": "https://en.wikipedia.org/wiki/Gain_margin", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-gauss-seidel", "title": "Wikipedia — Gauss–Seidel method", "url": "https://en.wikipedia.org/wiki/Gauss%E2%80%93Seidel_method", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-gaussian-plume", "title": "Wikipedia — Gaussian plume model", "url": "https://en.wikipedia.org/wiki/Atmospheric_dispersion_modeling", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-gear", "title": "Wikipedia — Gear", "url": "https://en.wikipedia.org/wiki/Gear", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-geometric-series", "title": "Wikipedia — Geometric series", "url": "https://en.wikipedia.org/wiki/Geometric_series", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-git", "title": "Wikipedia — Git", "url": "https://en.wikipedia.org/wiki/Git", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-glide-ratio", "title": "Wikipedia — Lift-to-drag ratio", "url": "https://en.wikipedia.org/wiki/Lift-to-drag_ratio", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-gradeability", "title": "Wikipedia — Gradeability", "url": "https://en.wikipedia.org/wiki/Gradeability", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-gradient", "title": "Wikipedia — Gradient", "url": "https://en.wikipedia.org/wiki/Gradient", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-grashof", "title": "Wikipedia — Grashof number", "url": "https://en.wikipedia.org/wiki/Grashof_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-green-identities", "title": "Wikipedia — Green's identities", "url": "https://en.wikipedia.org/wiki/Green%27s_identities", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-half-life", "title": "Wikipedia — Half-life", "url": "https://en.wikipedia.org/wiki/Half-life", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-hardness", "title": "Wikipedia — Hardness", "url": "https://en.wikipedia.org/wiki/Hardness", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-harmonic-mean", "title": "Wikipedia — Harmonic mean", "url": "https://en.wikipedia.org/wiki/Harmonic_mean", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-harmonic-oscillator", "title": "Wikipedia — Harmonic oscillator", "url": "https://en.wikipedia.org/wiki/Harmonic_oscillator", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-hash-table", "title": "Wikipedia — Hash table", "url": "https://en.wikipedia.org/wiki/Hash_table", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-hazop", "title": "Wikipedia — HAZOP", "url": "https://en.wikipedia.org/wiki/Hazard_and_operability_study", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-hbridge", "title": "Wikipedia — H-bridge", "url": "https://en.wikipedia.org/wiki/H-bridge", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-heart-rate", "title": "Wikipedia — Heart rate", "url": "https://en.wikipedia.org/wiki/Heart_rate", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-heat-capacity", "title": "Wikipedia — Heat capacity", "url": "https://en.wikipedia.org/wiki/Heat_capacity", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-heat-conduction", "title": "Wikipedia — Thermal conduction", "url": "https://en.wikipedia.org/wiki/Thermal_conduction", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-heat-equation", "title": "Wikipedia — Heat equation", "url": "https://en.wikipedia.org/wiki/Heat_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-heat-pump", "title": "Wikipedia — Heat pump", "url": "https://en.wikipedia.org/wiki/Heat_pump", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-heat-rate", "title": "Wikipedia — Heat rate (efficiency)", "url": "https://en.wikipedia.org/wiki/Heat_rate_(efficiency)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-henry", "title": "Wikipedia — Henry's law", "url": "https://en.wikipedia.org/wiki/Henry%27s_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-high-availability", "title": "Wikipedia — High availability", "url": "https://en.wikipedia.org/wiki/High_availability", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-hooke", "title": "Wikipedia — Hooke's law", "url": "https://en.wikipedia.org/wiki/Hooke%27s_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-hookes-law", "title": "Wikipedia — Hooke's law", "url": "https://en.wikipedia.org/wiki/Hooke%27s_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-hrt", "title": "Wikipedia — Hydraulic retention time", "url": "https://en.wikipedia.org/wiki/Hydraulic_retention_time", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-hydraulic-diameter", "title": "Wikipedia — Hydraulic diameter", "url": "https://en.wikipedia.org/wiki/Hydraulic_diameter", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-hydrostatics", "title": "Wikipedia — Hydrostatics", "url": "https://en.wikipedia.org/wiki/Hydrostatics", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-ibp", "title": "Wikipedia — Integration by parts", "url": "https://en.wikipedia.org/wiki/Integration_by_parts", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-impulse", "title": "Wikipedia — Impulse (physics)", "url": "https://en.wikipedia.org/wiki/Impulse_(physics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-induced-drag", "title": "Wikipedia — Induced drag", "url": "https://en.wikipedia.org/wiki/Induced_drag", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-inductor", "title": "Wikipedia — Inductor", "url": "https://en.wikipedia.org/wiki/Inductor", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-integral", "title": "Wikipedia — Integral", "url": "https://en.wikipedia.org/wiki/Integral", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-inverse-kinematics", "title": "Wikipedia — Inverse kinematics", "url": "https://en.wikipedia.org/wiki/Inverse_kinematics", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-isentropic", "title": "Wikipedia — Isentropic process", "url": "https://en.wikipedia.org/wiki/Isentropic_process", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-isothermal", "title": "Wikipedia — Isothermal process", "url": "https://en.wikipedia.org/wiki/Isothermal_process", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-isp", "title": "Wikipedia — Specific impulse", "url": "https://en.wikipedia.org/wiki/Specific_impulse", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-jacobi", "title": "Wikipedia — Jacobi method", "url": "https://en.wikipedia.org/wiki/Jacobi_method", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-jacobian-robotics", "title": "Wikipedia — Robot Jacobian", "url": "https://en.wikipedia.org/wiki/Robotics#Kinematics", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-joule", "title": "Wikipedia — Joule heating", "url": "https://en.wikipedia.org/wiki/Joule_heating", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-json", "title": "Wikipedia — JSON", "url": "https://en.wikipedia.org/wiki/JSON", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-jupyter", "title": "Wikipedia — Project Jupyter", "url": "https://en.wikipedia.org/wiki/Project_Jupyter", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-k-out-of-n", "title": "Wikipedia — k-out-of-n system", "url": "https://en.wikipedia.org/wiki/K-out-of-n_system", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-k-value", "title": "Wikipedia — Vapor–liquid equilibrium", "url": "https://en.wikipedia.org/wiki/Vapor%E2%80%93liquid_equilibrium", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-kcl", "title": "Wikipedia — Kirchhoff's current law", "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-kvl", "title": "Wikipedia — Kirchhoff's voltage law", "url": "https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-laplace", "title": "Wikipedia — Laplace transform", "url": "https://en.wikipedia.org/wiki/Laplace_transform", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-laplacian", "title": "Wikipedia — Laplace operator", "url": "https://en.wikipedia.org/wiki/Laplace_operator", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-law-cosines", "title": "Wikipedia — Law of cosines", "url": "https://en.wikipedia.org/wiki/Law_of_cosines", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-law-wall", "title": "Wikipedia — Law of the wall", "url": "https://en.wikipedia.org/wiki/Law_of_the_wall", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-lcos", "title": "Wikipedia — Levelized cost of energy", "url": "https://en.wikipedia.org/wiki/Levelized_cost_of_energy", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-lead-lag", "title": "Wikipedia — Lead–lag compensator", "url": "https://en.wikipedia.org/wiki/Lead%E2%80%93lag_compensator", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-lel", "title": "Wikipedia — Flammability limit", "url": "https://en.wikipedia.org/wiki/Flammability_limit", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-lhopital", "title": "Wikipedia — L'Hôpital's rule", "url": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-lift-coefficient", "title": "Wikipedia — Lift coefficient", "url": "https://en.wikipedia.org/wiki/Lift_coefficient", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-limit", "title": "Wikipedia — Limit (mathematics)", "url": "https://en.wikipedia.org/wiki/Limit_(mathematics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-limiting-reagent", "title": "Wikipedia — Limiting reagent", "url": "https://en.wikipedia.org/wiki/Limiting_reagent", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-line-integral", "title": "Wikipedia — Line integral", "url": "https://en.wikipedia.org/wiki/Line_integral", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-lmtd", "title": "Wikipedia — LMTD", "url": "https://en.wikipedia.org/wiki/Log_mean_temperature_difference", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-load-factor", "title": "Wikipedia — Load factor (aeronautics)", "url": "https://en.wikipedia.org/wiki/Load_factor_(aeronautics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-lopa", "title": "Wikipedia — Layer of protection analysis", "url": "https://en.wikipedia.org/wiki/Layer_of_protection_analysis", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-lumped-capacitance", "title": "Wikipedia — Lumped-capacitance model", "url": "https://en.wikipedia.org/wiki/Lumped-capacitance_model", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-lyapunov", "title": "Wikipedia — Lyapunov function", "url": "https://en.wikipedia.org/wiki/Lyapunov_function", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mach-wave", "title": "Wikipedia — Mach wave", "url": "https://en.wikipedia.org/wiki/Mach_wave", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mach", "title": "Wikipedia — Mach number", "url": "https://en.wikipedia.org/wiki/Mach_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-magnetic-flux", "title": "Wikipedia — Magnetic flux", "url": "https://en.wikipedia.org/wiki/Magnetic_flux", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-manning-formula", "title": "Wikipedia — Manning formula", "url": "https://en.wikipedia.org/wiki/Manning_formula", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-manning", "title": "Wikipedia — Manning formula", "url": "https://en.wikipedia.org/wiki/Manning_formula", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-manometer", "title": "Wikipedia — Pressure measurement", "url": "https://en.wikipedia.org/wiki/Pressure_measurement", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mass-balance", "title": "Wikipedia — Mass balance", "url": "https://en.wikipedia.org/wiki/Mass_balance", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-matrix-mult", "title": "Wikipedia — Matrix multiplication", "url": "https://en.wikipedia.org/wiki/Matrix_multiplication", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-maxwell", "title": "Wikipedia — Maxwell's equations", "url": "https://en.wikipedia.org/wiki/Maxwell%27s_equations", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mccabe-thiele", "title": "Wikipedia — McCabe–Thiele method", "url": "https://en.wikipedia.org/wiki/McCabe%E2%80%93Thiele_method", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mean-free-path", "title": "Wikipedia — Mean free path", "url": "https://en.wikipedia.org/wiki/Mean_free_path", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mean", "title": "Wikipedia — Mean", "url": "https://en.wikipedia.org/wiki/Mean", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-minor-loss", "title": "Wikipedia — Minor losses", "url": "https://en.wikipedia.org/wiki/Minor_losses_in_pipe_flow", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mohr-coulomb", "title": "Wikipedia — Mohr–Coulomb theory", "url": "https://en.wikipedia.org/wiki/Mohr%E2%80%93Coulomb_theory", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mohr", "title": "Wikipedia — Mohr's circle", "url": "https://en.wikipedia.org/wiki/Mohr%27s_circle", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-molar-mass", "title": "Wikipedia — Molar mass", "url": "https://en.wikipedia.org/wiki/Molar_mass", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-moody-chart", "title": "Wikipedia — Moody chart", "url": "https://en.wikipedia.org/wiki/Moody_chart", "kind": "encyclopedia", "harness_prior_art": "prior-art/moody-1944.md"}
+{"id": "cite.wikipedia-motion-planning", "title": "Wikipedia — Motion planning", "url": "https://en.wikipedia.org/wiki/Motion_planning", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mrr", "title": "Wikipedia — Material removal rate", "url": "https://en.wikipedia.org/wiki/Specific_material_removal_rate", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mtbf", "title": "Wikipedia — MTBF", "url": "https://en.wikipedia.org/wiki/Mean_time_between_failures", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mttr", "title": "Wikipedia — Mean time to repair", "url": "https://en.wikipedia.org/wiki/Mean_time_to_repair", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-mutual", "title": "Wikipedia — Inductance", "url": "https://en.wikipedia.org/wiki/Inductance#Mutual_inductance", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-neutron-diffusion", "title": "Wikipedia — Neutron diffusion", "url": "https://en.wikipedia.org/wiki/Neutron_transport#Diffusion_theory", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-neutron-lifetime", "title": "Wikipedia — Neutron lifetime", "url": "https://en.wikipedia.org/wiki/Neutron_lifetime", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-neutron-moderation", "title": "Wikipedia — Neutron moderator", "url": "https://en.wikipedia.org/wiki/Neutron_moderator", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-newton", "title": "Wikipedia — Newton's method", "url": "https://en.wikipedia.org/wiki/Newton%27s_method", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-normal", "title": "Wikipedia — Normal distribution", "url": "https://en.wikipedia.org/wiki/Normal_distribution", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-norton", "title": "Wikipedia — Norton's theorem", "url": "https://en.wikipedia.org/wiki/Norton%27s_theorem", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-npv", "title": "Wikipedia — Net present value", "url": "https://en.wikipedia.org/wiki/Net_present_value", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-ntu", "title": "Wikipedia — NTU method", "url": "https://en.wikipedia.org/wiki/NTU_method", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-nusselt", "title": "Wikipedia — Nusselt number", "url": "https://en.wikipedia.org/wiki/Nusselt_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-nyquist-stability", "title": "Wikipedia — Nyquist stability criterion", "url": "https://en.wikipedia.org/wiki/Nyquist_stability_criterion", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-nyquist", "title": "Wikipedia — Nyquist–Shannon sampling theorem", "url": "https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-oee", "title": "Wikipedia — Overall equipment effectiveness", "url": "https://en.wikipedia.org/wiki/Overall_equipment_effectiveness", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-ohm", "title": "Wikipedia — Ohm's law", "url": "https://en.wikipedia.org/wiki/Ohm%27s_law", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-ohms-law", "title": "Wikipedia — Ohm's law", "url": "https://en.wikipedia.org/wiki/Ohm%27s_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-orifice", "title": "Wikipedia — Orifice plate", "url": "https://en.wikipedia.org/wiki/Orifice_plate", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-overall-htc", "title": "Wikipedia — Heat transfer coefficient", "url": "https://en.wikipedia.org/wiki/Heat_transfer_coefficient", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-overshoot", "title": "Wikipedia — Overshoot (signal)", "url": "https://en.wikipedia.org/wiki/Overshoot_(signal)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-pade", "title": "Wikipedia — Padé approximant", "url": "https://en.wikipedia.org/wiki/Pad%C3%A9_approximant", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-parallel-axis", "title": "Wikipedia — Parallel axis theorem", "url": "https://en.wikipedia.org/wiki/Parallel_axis_theorem", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-paris-law", "title": "Wikipedia — Paris' law", "url": "https://en.wikipedia.org/wiki/Paris%27_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-partial-fractions", "title": "Wikipedia — Partial fraction decomposition", "url": "https://en.wikipedia.org/wiki/Partial_fraction_decomposition", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-partial", "title": "Wikipedia — Partial derivative", "url": "https://en.wikipedia.org/wiki/Partial_derivative", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-peclet", "title": "Wikipedia — Péclet number", "url": "https://en.wikipedia.org/wiki/P%C3%A9clet_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-pfc", "title": "Wikipedia — Power factor correction", "url": "https://en.wikipedia.org/wiki/Power_factor_correction", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-pfr", "title": "Wikipedia — Plug flow reactor", "url": "https://en.wikipedia.org/wiki/Plug_flow_reactor_model", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-phase-margin", "title": "Wikipedia — Phase margin", "url": "https://en.wikipedia.org/wiki/Phase_margin", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-pid", "title": "Wikipedia — PID controller", "url": "https://en.wikipedia.org/wiki/PID_controller", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-pitot", "title": "Wikipedia — Pitot tube", "url": "https://en.wikipedia.org/wiki/Pitot_tube", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-plume-rise", "title": "Wikipedia — Plume (fluid dynamics)", "url": "https://en.wikipedia.org/wiki/Plume_(fluid_dynamics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-poiseuille", "title": "Wikipedia — Hagen–Poiseuille equation", "url": "https://en.wikipedia.org/wiki/Hagen%E2%80%93Poiseuille_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-poisson", "title": "Wikipedia — Poisson's ratio", "url": "https://en.wikipedia.org/wiki/Poisson%27s_ratio", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-polytropic", "title": "Wikipedia — Polytropic process", "url": "https://en.wikipedia.org/wiki/Polytropic_process", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-potential-energy", "title": "Wikipedia — Potential energy", "url": "https://en.wikipedia.org/wiki/Potential_energy", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-power-factor", "title": "Wikipedia — Power factor", "url": "https://en.wikipedia.org/wiki/Power_factor", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-power", "title": "Wikipedia — Power (physics)", "url": "https://en.wikipedia.org/wiki/Power_(physics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-powertrain", "title": "Wikipedia — Powertrain", "url": "https://en.wikipedia.org/wiki/Powertrain", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-process-capability", "title": "Wikipedia — Process capability", "url": "https://en.wikipedia.org/wiki/Process_capability_index", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-propulsive", "title": "Wikipedia — Propulsive efficiency", "url": "https://en.wikipedia.org/wiki/Propulsive_efficiency", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-pue", "title": "Wikipedia — Power usage effectiveness", "url": "https://en.wikipedia.org/wiki/Power_usage_effectiveness", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-pump", "title": "Wikipedia — Pump", "url": "https://en.wikipedia.org/wiki/Pump", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-pv", "title": "Wikipedia — Solar panel", "url": "https://en.wikipedia.org/wiki/Solar_panel", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-pwm", "title": "Wikipedia — Pulse-width modulation", "url": "https://en.wikipedia.org/wiki/Pulse-width_modulation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-quadratic", "title": "Wikipedia — Quadratic formula", "url": "https://en.wikipedia.org/wiki/Quadratic_formula", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-radiosity", "title": "Wikipedia — Radiosity (heat transfer)", "url": "https://en.wikipedia.org/wiki/Radiosity_(heat_transfer)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rankine-earth", "title": "Wikipedia — Rankine theory", "url": "https://en.wikipedia.org/wiki/Rankine_theory", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rankine", "title": "Wikipedia — Rankine cycle", "url": "https://en.wikipedia.org/wiki/Rankine_cycle", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-raoult", "title": "Wikipedia — Raoult's law", "url": "https://en.wikipedia.org/wiki/Raoult%27s_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-raoults-law", "title": "Wikipedia — Raoult's law", "url": "https://en.wikipedia.org/wiki/Raoult%27s_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rate-equation", "title": "Wikipedia — Rate equation", "url": "https://en.wikipedia.org/wiki/Rate_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rate-of-climb", "title": "Wikipedia — Rate of climb", "url": "https://en.wikipedia.org/wiki/Rate_of_climb", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rayleigh", "title": "Wikipedia — Rayleigh number", "url": "https://en.wikipedia.org/wiki/Rayleigh_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rc", "title": "Wikipedia — RC circuit", "url": "https://en.wikipedia.org/wiki/RC_circuit", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-reactance", "title": "Wikipedia — Electrical reactance", "url": "https://en.wikipedia.org/wiki/Electrical_reactance", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-reactivity", "title": "Wikipedia — Reactivity (nuclear)", "url": "https://en.wikipedia.org/wiki/Reactivity_(nuclear)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-recycling", "title": "Wikipedia — Recycling", "url": "https://en.wikipedia.org/wiki/Recycling", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-regen", "title": "Wikipedia — Regenerative braking", "url": "https://en.wikipedia.org/wiki/Regenerative_braking", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-relative-volatility", "title": "Wikipedia — Relative volatility", "url": "https://en.wikipedia.org/wiki/Relative_volatility", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-requirements", "title": "Wikipedia — Requirements engineering", "url": "https://en.wikipedia.org/wiki/Requirements_engineering", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-residual", "title": "Wikipedia — Residual (numerical analysis)", "url": "https://en.wikipedia.org/wiki/Residual_(numerical_analysis)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-resistivity", "title": "Wikipedia — Electrical resistivity and conductivity", "url": "https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-resonance", "title": "Wikipedia — LC circuit", "url": "https://en.wikipedia.org/wiki/LC_circuit", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-reynolds-number", "title": "Wikipedia — Reynolds number", "url": "https://en.wikipedia.org/wiki/Reynolds_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-reynolds", "title": "Wikipedia — Reynolds number", "url": "https://en.wikipedia.org/wiki/Reynolds_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-richardson", "title": "Wikipedia — Richardson extrapolation", "url": "https://en.wikipedia.org/wiki/Richardson_extrapolation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rise-time", "title": "Wikipedia — Rise time", "url": "https://en.wikipedia.org/wiki/Rise_time", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-risk", "title": "Wikipedia — Risk", "url": "https://en.wikipedia.org/wiki/Risk", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rl", "title": "Wikipedia — RL circuit", "url": "https://en.wikipedia.org/wiki/RL_circuit", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rlc", "title": "Wikipedia — RLC circuit", "url": "https://en.wikipedia.org/wiki/RLC_circuit", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rms", "title": "Wikipedia — Root mean square", "url": "https://en.wikipedia.org/wiki/Root_mean_square", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rmse", "title": "Wikipedia — Root-mean-square deviation", "url": "https://en.wikipedia.org/wiki/Root-mean-square_deviation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-robot-dynamics", "title": "Wikipedia — Rigid body dynamics", "url": "https://en.wikipedia.org/wiki/Rigid_body_dynamics", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rocket-equation", "title": "Wikipedia — Tsiolkovsky rocket equation", "url": "https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rockwell", "title": "Wikipedia — Rockwell scale", "url": "https://en.wikipedia.org/wiki/Rockwell_scale", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-roi", "title": "Wikipedia — Return on investment", "url": "https://en.wikipedia.org/wiki/Return_on_investment", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rolling-resistance", "title": "Wikipedia — Rolling resistance", "url": "https://en.wikipedia.org/wiki/Rolling_resistance", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-root-locus", "title": "Wikipedia — Root locus", "url": "https://en.wikipedia.org/wiki/Root_locus", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rotational-ke", "title": "Wikipedia — Rotational energy", "url": "https://en.wikipedia.org/wiki/Rotational_energy", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rrt", "title": "Wikipedia — Rapidly exploring random tree", "url": "https://en.wikipedia.org/wiki/Rapidly_exploring_random_tree", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-rule-mixtures", "title": "Wikipedia — Rule of mixtures", "url": "https://en.wikipedia.org/wiki/Rule_of_mixtures", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-schmidt", "title": "Wikipedia — Schmidt number", "url": "https://en.wikipedia.org/wiki/Schmidt_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-section-modulus", "title": "Wikipedia — Section modulus", "url": "https://en.wikipedia.org/wiki/Section_modulus", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-sensible-heat", "title": "Wikipedia — Sensible heat", "url": "https://en.wikipedia.org/wiki/Sensible_heat", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-sensitivity-control", "title": "Wikipedia — Sensitivity (control systems)", "url": "https://en.wikipedia.org/wiki/Sensitivity_(control_systems)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-sensitivity", "title": "Wikipedia — Sensitivity (electronics)", "url": "https://en.wikipedia.org/wiki/Sensitivity_(electronics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-series-parallel", "title": "Wikipedia — Series and parallel circuits", "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-settling-time", "title": "Wikipedia — Settling time", "url": "https://en.wikipedia.org/wiki/Settling_time", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-shear-modulus", "title": "Wikipedia — Shear modulus", "url": "https://en.wikipedia.org/wiki/Shear_modulus", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-shear-stress", "title": "Wikipedia — Shear stress", "url": "https://en.wikipedia.org/wiki/Shear_stress", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-sherwood", "title": "Wikipedia — Sherwood number", "url": "https://en.wikipedia.org/wiki/Sherwood_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-sil", "title": "Wikipedia — Safety integrity level", "url": "https://en.wikipedia.org/wiki/Safety_integrity_level", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-six-factor", "title": "Wikipedia — Six factor formula", "url": "https://en.wikipedia.org/wiki/Six_factor_formula", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-skin-effect", "title": "Wikipedia — Skin effect", "url": "https://en.wikipedia.org/wiki/Skin_effect", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-slip", "title": "Wikipedia — Slip (vehicle dynamics)", "url": "https://en.wikipedia.org/wiki/Slip_(vehicle_dynamics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-smith", "title": "Wikipedia — Smith predictor", "url": "https://en.wikipedia.org/wiki/Smith_predictor", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-snr", "title": "Wikipedia — Signal-to-noise ratio", "url": "https://en.wikipedia.org/wiki/Signal-to-noise_ratio", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-speed-of-sound", "title": "Wikipedia — Speed of sound", "url": "https://en.wikipedia.org/wiki/Speed_of_sound", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-squeeze", "title": "Wikipedia — Squeeze theorem", "url": "https://en.wikipedia.org/wiki/Squeeze_theorem", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-stall", "title": "Wikipedia — Stall (fluid dynamics)", "url": "https://en.wikipedia.org/wiki/Stall_(fluid_dynamics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-stanton", "title": "Wikipedia — Stanton number", "url": "https://en.wikipedia.org/wiki/Stanton_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-state-space", "title": "Wikipedia — State-space representation", "url": "https://en.wikipedia.org/wiki/State-space_representation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-static-margin", "title": "Wikipedia — Static margin", "url": "https://en.wikipedia.org/wiki/Static_margin", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-statics", "title": "Wikipedia — Statics", "url": "https://en.wikipedia.org/wiki/Statics", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-stefan-boltzmann", "title": "Wikipedia — Stefan–Boltzmann law", "url": "https://en.wikipedia.org/wiki/Stefan%E2%80%93Boltzmann_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-stepper", "title": "Wikipedia — Stepper motor", "url": "https://en.wikipedia.org/wiki/Stepper_motor", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-stokes", "title": "Wikipedia — Stokes's law", "url": "https://en.wikipedia.org/wiki/Stokes%27_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-strain-gauge", "title": "Wikipedia — Strain gauge", "url": "https://en.wikipedia.org/wiki/Strain_gauge", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-streeter", "title": "Wikipedia — Streeter–Phelps equation", "url": "https://en.wikipedia.org/wiki/Streeter%E2%80%93Phelps_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-string-search", "title": "Wikipedia — String-searching algorithm", "url": "https://en.wikipedia.org/wiki/String-searching_algorithm", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-surface-roughness", "title": "Wikipedia — Surface roughness", "url": "https://en.wikipedia.org/wiki/Surface_roughness", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-svd", "title": "Wikipedia — Singular value decomposition", "url": "https://en.wikipedia.org/wiki/Singular_value_decomposition", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-systems-engineering", "title": "Wikipedia — Systems engineering", "url": "https://en.wikipedia.org/wiki/Systems_engineering", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-takt", "title": "Wikipedia — Takt time", "url": "https://en.wikipedia.org/wiki/Takt_time", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-taylor-tool", "title": "Wikipedia — Taylor's equation", "url": "https://en.wikipedia.org/wiki/Taylor_tool_life_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-taylor", "title": "Wikipedia — Taylor series", "url": "https://en.wikipedia.org/wiki/Taylor_series", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-thermal-conduction", "title": "Wikipedia — Thermal conduction", "url": "https://en.wikipedia.org/wiki/Thermal_conduction", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-thermal-diffusivity", "title": "Wikipedia — Thermal diffusivity", "url": "https://en.wikipedia.org/wiki/Thermal_diffusivity", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-thermal-expansion", "title": "Wikipedia — Thermal expansion", "url": "https://en.wikipedia.org/wiki/Thermal_expansion", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-thermal-resistance", "title": "Wikipedia — Thermal resistance", "url": "https://en.wikipedia.org/wiki/Thermal_resistance", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-thermal-stress", "title": "Wikipedia — Thermal stress", "url": "https://en.wikipedia.org/wiki/Thermal_stress", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-thevenin", "title": "Wikipedia — Thévenin's theorem", "url": "https://en.wikipedia.org/wiki/Th%C3%A9venin%27s_theorem", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-thiele", "title": "Wikipedia — Thiele modulus", "url": "https://en.wikipedia.org/wiki/Thiele_modulus", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-thin-airfoil", "title": "Wikipedia — Thin airfoil theory", "url": "https://en.wikipedia.org/wiki/Thin_airfoil_theory", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-three-phase", "title": "Wikipedia — Three-phase electric power", "url": "https://en.wikipedia.org/wiki/Three-phase_electric_power", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-time-constant", "title": "Wikipedia — Time constant", "url": "https://en.wikipedia.org/wiki/Time_constant", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-tolerance", "title": "Wikipedia — Engineering tolerance", "url": "https://en.wikipedia.org/wiki/Engineering_tolerance", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-torque", "title": "Wikipedia — Torque", "url": "https://en.wikipedia.org/wiki/Torque", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-torricelli", "title": "Wikipedia — Torricelli's law", "url": "https://en.wikipedia.org/wiki/Torricelli%27s_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-torsion", "title": "Wikipedia — Torsion (mechanics)", "url": "https://en.wikipedia.org/wiki/Torsion_(mechanics)", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-tractive-force", "title": "Wikipedia — Tractive force", "url": "https://en.wikipedia.org/wiki/Tractive_force", "kind": "encyclopedia"}
 {"id": "cite.wikipedia-transfer-function", "title": "Wikipedia — Transfer function", "url": "https://en.wikipedia.org/wiki/Transfer_function", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-transformer", "title": "Wikipedia — Transformer", "url": "https://en.wikipedia.org/wiki/Transformer", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-trapezoidal", "title": "Wikipedia — Trapezoidal rule", "url": "https://en.wikipedia.org/wiki/Trapezoidal_rule", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-trig-identity", "title": "Wikipedia — List of trigonometric identities", "url": "https://en.wikipedia.org/wiki/List_of_trigonometric_identities", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-true-stress", "title": "Wikipedia — True stress", "url": "https://en.wikipedia.org/wiki/True_stress_and_strain", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-ulp", "title": "Wikipedia — Unit in the last place", "url": "https://en.wikipedia.org/wiki/Unit_in_the_last_place", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-underwood", "title": "Wikipedia — Underwood equation", "url": "https://en.wikipedia.org/wiki/Underwood_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-unit-test", "title": "Wikipedia — Unit testing", "url": "https://en.wikipedia.org/wiki/Unit_testing", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-upwind", "title": "Wikipedia — Upwind scheme", "url": "https://en.wikipedia.org/wiki/Upwind_scheme", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-vapor-quality", "title": "Wikipedia — Vapor quality", "url": "https://en.wikipedia.org/wiki/Vapor_quality", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-variance", "title": "Wikipedia — Variance", "url": "https://en.wikipedia.org/wiki/Variance", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-venturi", "title": "Wikipedia — Venturi effect", "url": "https://en.wikipedia.org/wiki/Venturi_effect", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-vibration-isolation", "title": "Wikipedia — Vibration isolation", "url": "https://en.wikipedia.org/wiki/Vibration_isolation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-vickers", "title": "Wikipedia — Vickers hardness test", "url": "https://en.wikipedia.org/wiki/Vickers_hardness_test", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-view-factor", "title": "Wikipedia — View factor", "url": "https://en.wikipedia.org/wiki/View_factor", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-virtual-work", "title": "Wikipedia — Virtual work", "url": "https://en.wikipedia.org/wiki/Virtual_work", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-viscosity", "title": "Wikipedia — Viscosity", "url": "https://en.wikipedia.org/wiki/Viscosity", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-void-fraction", "title": "Wikipedia — Void fraction", "url": "https://en.wikipedia.org/wiki/Void_fraction", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-von-mises", "title": "Wikipedia — Von Mises yield criterion", "url": "https://en.wikipedia.org/wiki/Von_Mises_yield_criterion", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-vv", "title": "Wikipedia — Verification and validation", "url": "https://en.wikipedia.org/wiki/Verification_and_validation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-weber", "title": "Wikipedia — Weber number", "url": "https://en.wikipedia.org/wiki/Weber_number", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-weibull", "title": "Wikipedia — Weibull distribution", "url": "https://en.wikipedia.org/wiki/Weibull_distribution", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-weir", "title": "Wikipedia — Weir", "url": "https://en.wikipedia.org/wiki/Weir", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-wheatstone", "title": "Wikipedia — Wheatstone bridge", "url": "https://en.wikipedia.org/wiki/Wheatstone_bridge", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-wiedemann", "title": "Wikipedia — Wiedemann–Franz law", "url": "https://en.wikipedia.org/wiki/Wiedemann%E2%80%93Franz_law", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-wind-power", "title": "Wikipedia — Wind power", "url": "https://en.wikipedia.org/wiki/Wind_power", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-work-energy", "title": "Wikipedia — Work–energy principle", "url": "https://en.wikipedia.org/wiki/Work_(physics)#Work%E2%80%93energy_principle", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-young-laplace", "title": "Wikipedia — Young–Laplace equation", "url": "https://en.wikipedia.org/wiki/Young%E2%80%93Laplace_equation", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-young-modulus", "title": "Wikipedia — Young's modulus", "url": "https://en.wikipedia.org/wiki/Young%27s_modulus", "kind": "encyclopedia"}
+{"id": "cite.wikipedia-zn", "title": "Wikipedia — Ziegler–Nichols method", "url": "https://en.wikipedia.org/wiki/Ziegler%E2%80%93Nichols_method", "kind": "encyclopedia"}

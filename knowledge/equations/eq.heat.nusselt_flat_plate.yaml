@@ -1,0 +1,33 @@
+id: eq.heat.nusselt_flat_plate
+name: Flat-plate Nu (laminar local idea)
+domain: Chemical
+blurb: Local laminar forced-convection Nu on an isothermal plate.
+latex: \mathrm{Nu}_x=0.332\,\mathrm{Re}_x^{1/2}\mathrm{Pr}^{1/3}
+symbols:
+- symbol: \mathrm{Nu}_x
+  meaning: Local Nusselt
+  si_unit: '1'
+- symbol: \mathrm{Re}_x
+  meaning: Local Reynolds
+  si_unit: '1'
+- symbol: \mathrm{Pr}
+  meaning: Prandtl
+  si_unit: '1'
+assumptions:
+- Laminar boundary layer
+- Constant properties
+- Pr≳0.6 typical
+methodologies:
+- dimensionless-correlations
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-nusselt
+related_topics:
+- nusselt-correlations
+- convection-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

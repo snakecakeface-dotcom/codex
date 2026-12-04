@@ -1,0 +1,27 @@
+id: eq.biomed.snr
+name: Signal-to-noise ratio
+domain: Biomedical
+blurb: Power SNR for instrumentation channels.
+latex: \mathrm{SNR}=\frac{P_{\mathrm{signal}}}{P_{\mathrm{noise}}}
+symbols:
+- symbol: P_{\mathrm{signal}}
+  meaning: Signal power
+  si_unit: W
+- symbol: P_{\mathrm{noise}}
+  meaning: Noise power
+  si_unit: W
+assumptions:
+- Powers measured in same bandwidth
+methodologies:
+- circuit-analysis
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-snr
+related_topics:
+- biomedical-instrumentation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

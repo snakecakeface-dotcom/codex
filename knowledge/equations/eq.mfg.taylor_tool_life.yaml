@@ -1,0 +1,33 @@
+id: eq.mfg.taylor_tool_life
+name: Taylor tool-life equation
+domain: Manufacturing
+blurb: Cutting speed–tool life power law.
+latex: VT^{n}=C
+symbols:
+- symbol: V
+  meaning: Cutting speed
+  si_unit: m/s
+- symbol: T
+  meaning: Tool life
+  si_unit: s
+- symbol: n
+  meaning: Exponent
+  si_unit: '1'
+- symbol: C
+  meaning: Constant
+  si_unit: '1'
+assumptions:
+- Defined wear endpoint
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-taylor-tool
+related_topics:
+- manufacturing-overview
+- process-capability
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

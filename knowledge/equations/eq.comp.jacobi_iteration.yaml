@@ -1,0 +1,32 @@
+id: eq.comp.jacobi_iteration
+name: Jacobi update
+domain: Computational
+blurb: Jacobi iterative linear solve update.
+latex: x_i^{(k+1)}=\frac{1}{a_{ii}}\Big(b_i-\sum_{j\neq i}a_{ij}x_j^{(k)}\Big)
+symbols:
+- symbol: x
+  meaning: Solution iterate
+  si_unit: '1'
+- symbol: a
+  meaning: Matrix entries
+  si_unit: '1'
+- symbol: b
+  meaning: RHS
+  si_unit: '1'
+assumptions:
+- Nonzero diagonals
+methodologies:
+- numerical-approximation
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-jacobi
+related_topics:
+- fea-intro
+- numerical-methods
+- linear-algebra
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

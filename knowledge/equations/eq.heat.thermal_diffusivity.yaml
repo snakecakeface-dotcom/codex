@@ -1,0 +1,31 @@
+id: eq.heat.thermal_diffusivity
+name: Thermal diffusivity
+domain: Chemical
+blurb: Diffusivity of temperature in the heat equation.
+latex: \alpha=\frac{k}{\rho c_p}
+symbols:
+- symbol: k
+  meaning: Conductivity
+  si_unit: W/(m*K)
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+- symbol: c_p
+  meaning: Specific heat
+  si_unit: J/(kg*K)
+assumptions:
+- Constant properties
+methodologies:
+- property-models
+- continuum-fields
+harness_tools:
+- thermal_diffusivity
+citations:
+- cite.wikipedia-thermal-diffusivity
+related_topics:
+- fourier-conduction
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

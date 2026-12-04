@@ -3,7 +3,8 @@ id: data-center-cooling-design
 title: Data-center cooling system design
 domain: Data Centers
 status: outline
-blurb: Frame reliable data-center cooling choices around environmental requirements, load profiles, heat rejection, control, and opportunities for useful heat recovery.
+blurb: Frame reliable data-center cooling choices around environmental requirements,
+  load profiles, heat rejection, control, and opportunities for useful heat recovery.
 tags:
 - data-centers
 - cooling
@@ -27,6 +28,15 @@ requires:
 - verification-validation
 citations:
 - cite.datacenter.doe-design-guide
+equations:
+- eq.datacenter.cooling_load
+- eq.datacenter.cop_cooling
+- eq.datacenter.pue
+- eq.datacenter.cooling_degree
+- eq.datacenter.wue
+- eq.datacenter.delta_t_aisle
+- eq.datacenter.cooling_degree_days_idea
+- eq.datacenter.cooling_tower_approach
 ---
 
 # Data-center cooling system design

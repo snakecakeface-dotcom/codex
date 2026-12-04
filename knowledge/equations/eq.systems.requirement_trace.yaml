@@ -1,0 +1,31 @@
+id: eq.systems.requirement_trace
+name: Requirements trace coverage
+domain: Systems
+blurb: Fraction of requirements with upstream/downstream links.
+latex: C_{\mathrm{trace}}=\frac{N_{\mathrm{traced}}}{N_{\mathrm{req}}}
+symbols:
+- symbol: C_{\mathrm{trace}}
+  meaning: Trace coverage
+  si_unit: '1'
+- symbol: N_{\mathrm{traced}}
+  meaning: Traced requirements
+  si_unit: '1'
+- symbol: N_{\mathrm{req}}
+  meaning: Total requirements
+  si_unit: '1'
+assumptions:
+- Consistent requirements baseline
+methodologies:
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-requirements
+related_topics:
+- requirements-interfaces
+- systems-engineering-overview
+- verification-validation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

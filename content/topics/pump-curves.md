@@ -15,6 +15,13 @@ requires:
 citations:
 - cite.mechchem-doe-pumps
 - cite.mechchem-doe-head-loss
+equations:
+- eq.fluids.mass_flow
+- eq.mechanical.pump_affinity
+- eq.fluids.pump_power
+- eq.fluids.pump_affinity_flow
+- eq.mechanical.affinity_head
+- eq.fluids.affinity_diameter
 ---
 
 # Pump curves & operating point

@@ -1,0 +1,27 @@
+id: eq.mechanical.affinity_power
+name: Pump affinity (power)
+domain: Mechanical
+blurb: Affinity scaling of power with speed.
+latex: \frac{P_2}{P_1}=\left(\frac{N_2}{N_1}\right)^{3}
+symbols:
+- symbol: P
+  meaning: Power
+  si_unit: W
+- symbol: N
+  meaning: Rotational speed
+  si_unit: 1/s
+assumptions:
+- Same fluid density
+- Similar operating point
+methodologies:
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-affinity
+related_topics:
+- affinity-laws
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

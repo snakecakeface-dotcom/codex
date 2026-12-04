@@ -1,0 +1,30 @@
+id: eq.math.binomial_theorem
+name: Binomial theorem
+domain: Mathematics
+blurb: Expansion of a binomial power.
+latex: (x+y)^{n}=\sum_{k=0}^{n}\binom{n}{k}x^{n-k}y^{k}
+symbols:
+- symbol: x
+  meaning: Term
+  si_unit: '1'
+- symbol: y
+  meaning: Term
+  si_unit: '1'
+- symbol: n
+  meaning: Nonneg. integer
+  si_unit: '1'
+assumptions:
+- Nonnegative integer n
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-binomial-theorem
+related_topics:
+- algebra-essentials
+- probability-statistics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

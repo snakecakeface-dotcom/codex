@@ -1,0 +1,31 @@
+id: eq.systems.vv_pass_rate
+name: V&V pass rate
+domain: Systems
+blurb: Share of verification/validation tests that pass.
+latex: P_{\mathrm{VV}}=\frac{N_{\mathrm{pass}}}{N_{\mathrm{tests}}}
+symbols:
+- symbol: P_{\mathrm{VV}}
+  meaning: Pass rate
+  si_unit: '1'
+- symbol: N_{\mathrm{pass}}
+  meaning: Passed tests
+  si_unit: '1'
+- symbol: N_{\mathrm{tests}}
+  meaning: Total tests
+  si_unit: '1'
+assumptions:
+- Defined test suite and verdicts
+methodologies:
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-vv
+related_topics:
+- verification-validation
+- systems-engineering-overview
+- vehicle-validation-testing
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

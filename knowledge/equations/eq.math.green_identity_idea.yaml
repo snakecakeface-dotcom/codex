@@ -1,0 +1,33 @@
+id: eq.math.green_identity_idea
+name: Divergence theorem
+domain: Mathematics
+blurb: Volume divergence equals flux through the closed surface.
+latex: \int_V(\nabla\cdot\mathbf{F})\,dV=\oint_S\mathbf{F}\cdot\mathbf{n}\,dS
+symbols:
+- symbol: \mathbf{F}
+  meaning: Vector field
+  si_unit: '1'
+- symbol: V
+  meaning: Volume
+  si_unit: m^3
+- symbol: S
+  meaning: Boundary
+  si_unit: m^2
+assumptions:
+- Sufficient smoothness
+methodologies:
+- calculus-foundations
+- continuum-fields
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-divergence-theorem
+related_topics:
+- vector-calculus
+- pde-intro
+- continuity-equation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

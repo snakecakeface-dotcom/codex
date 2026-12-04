@@ -1,0 +1,27 @@
+id: eq.aerospace.oswald_efficiency
+name: Oswald efficiency factor
+domain: Aerospace
+blurb: Span efficiency accounting for nonelliptic loading via δ.
+latex: e=\frac{1}{1+\delta}
+symbols:
+- symbol: e
+  meaning: Oswald factor
+  si_unit: '1'
+- symbol: \delta
+  meaning: Induced-drag factor
+  si_unit: '1'
+assumptions:
+- Lifting-line correction model
+methodologies:
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-induced-drag
+related_topics:
+- aerodynamics-fundamentals
+- aircraft-performance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

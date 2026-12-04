@@ -1,0 +1,26 @@
+id: eq.math.geometric_series
+name: Geometric series sum
+domain: Mathematics
+blurb: Finite geometric series closed form.
+latex: \sum_{k=0}^{n-1}r^{k}=\frac{1-r^{n}}{1-r}
+symbols:
+- symbol: r
+  meaning: Ratio
+  si_unit: '1'
+- symbol: n
+  meaning: Terms
+  si_unit: '1'
+assumptions:
+- r≠1
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-geometric-series
+related_topics:
+- algebra-essentials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

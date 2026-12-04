@@ -1,0 +1,35 @@
+id: eq.mfg.eoq
+name: Economic order quantity
+domain: Manufacturing
+blurb: Classic EOQ minimizing order+holding cost.
+latex: Q^{*}=\sqrt{\frac{2DS}{H}}
+symbols:
+- symbol: Q^{*}
+  meaning: Order quantity
+  si_unit: '1'
+- symbol: D
+  meaning: Demand rate
+  si_unit: 1/s
+- symbol: S
+  meaning: Order cost
+  si_unit: '1'
+- symbol: H
+  meaning: Holding cost rate
+  si_unit: 1/s
+assumptions:
+- Constant demand
+- Instant replenishment
+methodologies:
+- manufacturing-process
+- optimization-simulation
+harness_tools: []
+citations:
+- cite.wikipedia-eoq
+related_topics:
+- manufacturing-overview
+- process-capability
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

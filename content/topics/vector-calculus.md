@@ -13,6 +13,16 @@ requires:
 - multivariable-calculus
 citations:
 - cite.topic-vector-calculus-mit
+equations:
+- eq.math.gradient
+- eq.math.divergence
+- eq.math.curl
+- eq.math.laplacian
+- eq.math.green_identity_idea
+- eq.math.dot_product
+- eq.math.cross_product_mag
+- eq.math.line_integral
+- eq.math.green_identity_2
 ---
 
 # Vector calculus

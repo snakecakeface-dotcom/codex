@@ -3,7 +3,8 @@ id: requirements-interfaces
 title: Requirements and interfaces
 domain: Systems
 status: outline
-blurb: Translate stakeholder needs into verifiable requirements and explicit interface agreements.
+blurb: Translate stakeholder needs into verifiable requirements and explicit interface
+  agreements.
 tags:
 - requirements
 - interfaces
@@ -13,6 +14,12 @@ requires:
 - systems-engineering-overview
 citations:
 - cite.requirements-nasa
+equations:
+- eq.systems.npv_sum
+- eq.systems.requirement_trace
+- eq.systems.interface_count
+- eq.systems.interface_n2
+- eq.systems.requirement_volatility_count
 ---
 
 # Requirements and interfaces

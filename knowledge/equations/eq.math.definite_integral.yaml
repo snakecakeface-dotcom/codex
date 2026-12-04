@@ -1,0 +1,31 @@
+id: eq.math.definite_integral
+name: Definite integral (FTC idea)
+domain: Mathematics
+blurb: Net accumulation equals antiderivative difference.
+latex: \int_{a}^{b}f(x)\,dx=F(b)-F(a)
+symbols:
+- symbol: a
+  meaning: Lower limit
+  si_unit: '1'
+- symbol: b
+  meaning: Upper limit
+  si_unit: '1'
+- symbol: F
+  meaning: Antiderivative
+  si_unit: '1'
+assumptions:
+- F'=f on [a,b]
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-integral
+related_topics:
+- integrals
+- derivatives
+- multivariable-calculus
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

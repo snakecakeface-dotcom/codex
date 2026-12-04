@@ -1,0 +1,29 @@
+id: eq.elec.thevenin_voltage
+name: Thévenin open-circuit voltage
+domain: Electrical
+blurb: Thévenin voltage equals port open-circuit voltage.
+latex: V_{Th}=V_{\mathrm{oc}}
+symbols:
+- symbol: V_{Th}
+  meaning: Thévenin voltage
+  si_unit: V
+- symbol: V_{\mathrm{oc}}
+  meaning: Open-circuit voltage
+  si_unit: V
+assumptions:
+- Linear network
+methodologies:
+- circuit-analysis
+- network-analogy
+harness_tools: []
+citations:
+- cite.wikipedia-thevenin
+related_topics:
+- ohms-law
+- kirchhoff-laws
+- electrical-power
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

@@ -1,0 +1,32 @@
+id: eq.heat.fin_efficiency_idea
+name: Fin efficiency definition
+domain: Chemical
+blurb: Actual fin heat transfer over ideal isothermal-fin heat transfer.
+latex: \eta_f=\frac{q_f}{q_{\mathrm{ideal}}}
+symbols:
+- symbol: \eta_f
+  meaning: Fin efficiency
+  si_unit: '1'
+- symbol: q_f
+  meaning: Fin heat rate
+  si_unit: W
+- symbol: q_{\mathrm{ideal}}
+  meaning: Ideal heat rate
+  si_unit: W
+assumptions:
+- Defined ideal reference
+methodologies:
+- transport-phenomena
+- network-analogy
+harness_tools: []
+citations:
+- cite.wikipedia-fin
+related_topics:
+- thermal-resistance
+- convection-intro
+- fourier-conduction
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

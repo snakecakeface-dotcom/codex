@@ -1,0 +1,33 @@
+id: eq.coding.unit_test_pass_rate
+name: Unit-test pass rate
+domain: Coding
+blurb: Passed tests over total tests.
+latex: P=\frac{N_{\mathrm{pass}}}{N_{\mathrm{tests}}}
+symbols:
+- symbol: P
+  meaning: Pass rate
+  si_unit: '1'
+- symbol: N_{\mathrm{pass}}
+  meaning: Passed
+  si_unit: '1'
+- symbol: N_{\mathrm{tests}}
+  meaning: Total
+  si_unit: '1'
+assumptions:
+- Defined suite
+methodologies:
+- computational-workflow
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-unit-test
+related_topics:
+- testing-numerical-code
+- git-basics
+- jupyter-notebooks
+- calling-engineering-harness
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

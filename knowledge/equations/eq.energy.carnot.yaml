@@ -1,0 +1,29 @@
+id: eq.energy.carnot
+name: Carnot efficiency
+domain: Energy
+blurb: Upper bound for a heat engine between two reservoirs.
+latex: \eta_{\mathrm{C}}=1-\frac{T_{C}}{T_{H}}
+symbols:
+- symbol: T_{H}
+  meaning: Hot reservoir
+  si_unit: K
+- symbol: T_{C}
+  meaning: Cold reservoir
+  si_unit: K
+assumptions:
+- Absolute temperatures
+- Reversible Carnot cycle
+methodologies:
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-carnot
+related_topics:
+- energy-systems-overview
+- rankine-cycle
+- second-law-thermo
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

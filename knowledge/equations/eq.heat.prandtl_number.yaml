@@ -1,0 +1,29 @@
+id: eq.heat.prandtl_number
+name: Prandtl number
+domain: Chemical
+blurb: Momentum vs thermal diffusivity ratio.
+latex: \mathrm{Pr}=\frac{\nu}{\alpha}=\frac{\mu c_p}{k}
+symbols:
+- symbol: \nu
+  meaning: Kinematic viscosity
+  si_unit: m^2/s
+- symbol: \alpha
+  meaning: Thermal diffusivity
+  si_unit: m^2/s
+assumptions:
+- Newtonian fluid properties at reference state
+methodologies:
+- dimensional-analysis
+- property-models
+harness_tools:
+- prandtl_number
+citations:
+- cite.wikipedia-nusselt
+related_topics:
+- nusselt-correlations
+- convection-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

@@ -1,0 +1,30 @@
+id: eq.math.chain_rule
+name: Chain rule
+domain: Mathematics
+blurb: Derivative of a composition.
+latex: (f\circ g)'(x)=f'(g(x))\,g'(x)
+symbols:
+- symbol: f
+  meaning: Outer function
+  si_unit: '1'
+- symbol: g
+  meaning: Inner function
+  si_unit: '1'
+- symbol: x
+  meaning: Independent variable
+  si_unit: '1'
+assumptions:
+- Differentiable composition
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-derivative
+related_topics:
+- derivatives
+- functions-graphs
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

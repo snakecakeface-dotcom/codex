@@ -1,0 +1,29 @@
+id: eq.datacenter.tier_availability_idea
+name: Nines availability
+domain: Data Centers
+blurb: Availability corresponding to n nines (approx).
+latex: A=1-10^{-n}
+symbols:
+- symbol: A
+  meaning: Availability
+  si_unit: '1'
+- symbol: n
+  meaning: Number of nines
+  si_unit: '1'
+assumptions:
+- Order-of-magnitude SLA mapping
+methodologies:
+- reliability-methods
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-high-availability
+related_topics:
+- data-center-investment-case
+- reliability-overview
+- data-center-option-optimization
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

@@ -1,0 +1,29 @@
+id: eq.systems.mttr_def
+name: MTTR definition
+domain: Systems
+blurb: Average repair duration over N repairs.
+latex: \mathrm{MTTR}=\frac{1}{N}\sum_i t_{\mathrm{repair},i}
+symbols:
+- symbol: MTTR
+  meaning: Mean time to repair
+  si_unit: s
+- symbol: N
+  meaning: Repairs
+  si_unit: '1'
+assumptions:
+- Comparable repair events
+methodologies:
+- systems-engineering
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-mttr
+related_topics:
+- verification-validation
+- reliability-overview
+- systems-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

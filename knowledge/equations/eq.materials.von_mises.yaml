@@ -1,0 +1,35 @@
+id: eq.materials.von_mises
+name: von Mises yield criterion
+domain: Materials
+blurb: Equivalent stress for ductile yielding comparison to σy.
+latex: \sigma_v=\sqrt{\frac{(\sigma_1-\sigma_2)^{2}+(\sigma_2-\sigma_3)^{2}+(\sigma_3-\sigma_1)^{2}}{2}}
+symbols:
+- symbol: \sigma_v
+  meaning: von Mises stress
+  si_unit: Pa
+- symbol: \sigma_1
+  meaning: Principal stress 1
+  si_unit: Pa
+- symbol: \sigma_2
+  meaning: Principal stress 2
+  si_unit: Pa
+- symbol: \sigma_3
+  meaning: Principal stress 3
+  si_unit: Pa
+assumptions:
+- Isotropic ductile metal idealization
+methodologies:
+- structural-mechanics
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-von-mises
+related_topics:
+- stress-strain-curves
+- materials-selection-intro
+- strength-of-materials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

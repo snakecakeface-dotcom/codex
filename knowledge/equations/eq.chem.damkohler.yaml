@@ -1,0 +1,31 @@
+id: eq.chem.damkohler
+name: Damköhler number
+domain: Chemical
+blurb: Residence time relative to reaction time.
+latex: \mathrm{Da}=\frac{\tau}{\tau_{\mathrm{rxn}}}
+symbols:
+- symbol: Da
+  meaning: Damköhler number
+  si_unit: '1'
+- symbol: \tau
+  meaning: Residence time
+  si_unit: s
+- symbol: \tau_{\mathrm{rxn}}
+  meaning: Reaction time scale
+  si_unit: s
+assumptions:
+- Single characteristic times chosen consistently
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-damkohler
+related_topics:
+- reactors-intro
+- dimensional-analysis
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

@@ -1,0 +1,31 @@
+id: eq.elec.maxwell_ampere_diff
+name: Ampère–Maxwell law
+domain: Electrical
+blurb: Differential Ampère law with displacement current.
+latex: \nabla\times\mathbf{B}=\mu_0\mathbf{J}+\mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial
+  t}
+symbols:
+- symbol: \mathbf{B}
+  meaning: Magnetic field
+  si_unit: T
+- symbol: \mathbf{J}
+  meaning: Current density
+  si_unit: A/m^2
+- symbol: \mathbf{E}
+  meaning: Electric field
+  si_unit: V/m
+assumptions:
+- SI Maxwell equations in vacuum form shown
+methodologies:
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-maxwell
+related_topics:
+- electromagnetics-intro
+- transformers-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

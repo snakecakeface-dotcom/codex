@@ -1,0 +1,32 @@
+id: eq.biomed.strain_gauge
+name: Strain-gauge factor
+domain: Biomedical
+blurb: Fractional resistance change per strain.
+latex: GF=\frac{\Delta R/R}{\varepsilon}
+symbols:
+- symbol: GF
+  meaning: Gauge factor
+  si_unit: '1'
+- symbol: R
+  meaning: Resistance
+  si_unit: ohm
+- symbol: \varepsilon
+  meaning: Strain
+  si_unit: '1'
+assumptions:
+- Linear gauge response
+methodologies:
+- circuit-analysis
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-strain-gauge
+related_topics:
+- biomedical-instrumentation
+- biomechanics
+- sensors-actuators
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

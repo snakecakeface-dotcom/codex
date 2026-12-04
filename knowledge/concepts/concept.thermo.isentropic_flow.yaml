@@ -1,0 +1,10 @@
+id: concept.thermo.isentropic_flow
+name: Isentropic gas relations
+domain: Mechanical
+blurb: Isentropic p–T links and Mach angle structure compressible performance estimates.
+related_equations:
+- eq.thermo.isentropic_relation
+- eq.fluids.mach_angle
+related_topics:
+- compressible-flow-intro
+- ideal-gas

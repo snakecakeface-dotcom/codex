@@ -14,6 +14,12 @@ requires:
 - python-functions-modules
 citations:
 - cite.topic-jsonschema-guide
+equations:
+- eq.fluids.darcy_weisbach_pressure
+- eq.coding.unit_conversion
+- eq.coding.json_schema_size
+- eq.coding.unit_test_pass_rate
+- eq.coding.json_bytes
 ---
 
 # JSON tool schemas

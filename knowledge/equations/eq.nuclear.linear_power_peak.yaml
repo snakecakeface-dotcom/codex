@@ -1,0 +1,31 @@
+id: eq.nuclear.linear_power_peak
+name: Peaking factor
+domain: Nuclear
+blurb: Local heat-flux peaking relative to core average.
+latex: F_q=\frac{q''_{\max}}{q''_{\mathrm{avg}}}
+symbols:
+- symbol: F_q
+  meaning: Peaking factor
+  si_unit: '1'
+- symbol: q''_{\max}
+  meaning: Peak heat flux
+  si_unit: W/m^2
+- symbol: q''_{\mathrm{avg}}
+  meaning: Average heat flux
+  si_unit: W/m^2
+assumptions:
+- Defined core averaging domain
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-chf
+related_topics:
+- fuel-rod-conduction
+- two-phase-boiling-channel
+- criticality-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

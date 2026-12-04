@@ -3,7 +3,8 @@ id: effectiveness-ntu
 title: Effectiveness–NTU method
 domain: Chemical
 status: outline
-blurb: Predict heat-exchanger duty from capacity rates and conductance without known outlet temperatures.
+blurb: Predict heat-exchanger duty from capacity rates and conductance without known
+  outlet temperatures.
 tags:
 - HX
 methodologies:
@@ -14,6 +15,8 @@ requires:
 equations:
 - eq.heat.ntu
 - eq.heat.effectiveness
+- eq.heat.overall_u
+- eq.heat.ntu_effectiveness_counter
 citations:
 - cite.mechchem-buet-ntu
 - cite.mechchem-doe-exchangers

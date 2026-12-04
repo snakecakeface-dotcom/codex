@@ -1,0 +1,33 @@
+id: eq.biomed.wall_shear
+name: Pipe wall shear (Poiseuille)
+domain: Biomedical
+blurb: Wall shear stress for laminar circular-tube flow.
+latex: \tau_w=\frac{4\mu Q}{\pi r^{3}}
+symbols:
+- symbol: \tau_w
+  meaning: Wall shear stress
+  si_unit: Pa
+- symbol: \mu
+  meaning: Viscosity
+  si_unit: Pa*s
+- symbol: Q
+  meaning: Flow rate
+  si_unit: m^3/s
+- symbol: r
+  meaning: Radius
+  si_unit: m
+assumptions:
+- Same Poiseuille idealizations
+methodologies:
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-poiseuille
+related_topics:
+- physiological-fluid-mechanics
+- biomechanics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

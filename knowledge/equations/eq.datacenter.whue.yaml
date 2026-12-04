@@ -1,0 +1,32 @@
+id: eq.datacenter.whue
+name: Waste-heat utilization effectiveness idea
+domain: Data Centers
+blurb: Reused reject heat over total reject heat.
+latex: \mathrm{WHUE}=\frac{Q_{\mathrm{reused}}}{Q_{\mathrm{reject}}}
+symbols:
+- symbol: WHUE
+  meaning: Waste-heat utilization
+  si_unit: '1'
+- symbol: Q_{\mathrm{reused}}
+  meaning: Reused heat
+  si_unit: J
+- symbol: Q_{\mathrm{reject}}
+  meaning: Reject heat
+  si_unit: J
+assumptions:
+- Consistent thermal boundary
+methodologies:
+- techno-economic-analysis
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-exergy
+related_topics:
+- data-center-waste-heat-characterization
+- data-center-district-heating
+- data-center-agricultural-heat-use
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

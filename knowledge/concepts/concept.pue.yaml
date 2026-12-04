@@ -1,0 +1,10 @@
+id: concept.pue
+name: Power usage effectiveness
+blurb: 'Facility energy overhead metric: total energy over IT energy.'
+domain: Data Centers
+equations:
+- eq.datacenter.pue
+topics:
+- data-center-thermal-loads-and-metrics
+- data-center-techno-economic-analysis
+citations: []

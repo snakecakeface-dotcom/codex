@@ -14,6 +14,15 @@ requires:
 - probability-statistics
 citations:
 - cite.civilmaterials.nist_weibull
+equations:
+- eq.reliability.exponential_reliability
+- eq.reliability.mtbf
+- eq.math.gaussian_pdf
+- eq.reliability.weibull_reliability
+- eq.reliability.failure_rate_weibull
+- eq.reliability.bathtub_regions
+- eq.reliability.weibull_cdf
+- eq.reliability.mttf_exponential
 ---
 
 # Failure distributions

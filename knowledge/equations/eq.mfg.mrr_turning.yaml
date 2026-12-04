@@ -1,0 +1,29 @@
+id: eq.mfg.mrr_turning
+name: Turning material removal rate
+domain: Manufacturing
+blurb: Approximate MRR for single-point turning.
+latex: \mathrm{MRR}=v\,f\,d
+symbols:
+- symbol: v
+  meaning: Cutting speed
+  si_unit: m/s
+- symbol: f
+  meaning: Feed
+  si_unit: m
+- symbol: d
+  meaning: Depth of cut
+  si_unit: m
+assumptions:
+- Continuous cutting approximation
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-process-capability
+related_topics:
+- manufacturing-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

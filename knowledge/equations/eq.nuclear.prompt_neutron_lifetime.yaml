@@ -1,0 +1,31 @@
+id: eq.nuclear.prompt_neutron_lifetime
+name: Prompt neutron lifetime idea
+domain: Nuclear
+blurb: Characteristic prompt lifetime scale in one-group theory.
+latex: \ell^*=\frac{1}{v\Sigma_a}
+symbols:
+- symbol: \ell^*
+  meaning: Lifetime
+  si_unit: s
+- symbol: v
+  meaning: Speed
+  si_unit: m/s
+- symbol: \Sigma_a
+  meaning: Absorption
+  si_unit: 1/m
+assumptions:
+- One-group infinite-medium schematic
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-neutron-lifetime
+related_topics:
+- criticality-intro
+- fission-basics
+- neutron-moderation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

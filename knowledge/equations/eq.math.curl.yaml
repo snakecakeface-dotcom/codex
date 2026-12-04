@@ -1,0 +1,26 @@
+id: eq.math.curl
+name: Curl (Cartesian idea)
+domain: Mathematics
+blurb: z-component of curl in Cartesian coordinates.
+latex: (\nabla\times\mathbf{F})_z=\partial_x F_y-\partial_y F_x
+symbols:
+- symbol: \mathbf{F}
+  meaning: Vector field
+  si_unit: '1'
+assumptions:
+- Cartesian components
+methodologies:
+- calculus-foundations
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-curl
+related_topics:
+- vector-calculus
+- electromagnetics-intro
+- pde-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

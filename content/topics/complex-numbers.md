@@ -22,6 +22,13 @@ sources:
 - title: All About Circuits — Complex numbers
   url: https://www.allaboutcircuits.com/textbook/alternating-current/chpt-2/complex-numbers/
   note: EE-oriented
+equations:
+- eq.math.euler_identity
+- eq.math.euler_formula
+- eq.math.quadratic_formula
+- eq.math.complex_modulus
+- eq.math.quadratic_mean_root
+- eq.math.de_moivre
 ---
 
 # Complex numbers

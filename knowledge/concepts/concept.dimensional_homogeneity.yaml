@@ -1,0 +1,11 @@
+id: concept.dimensional_homogeneity
+name: Dimensional homogeneity
+blurb: Every additive term in a physical equation must share the same dimensions.
+domain: Mathematics
+equations:
+- eq.math.buckingham_pi
+topics:
+- si-units
+- dimensional-analysis
+- pint-units
+citations: []

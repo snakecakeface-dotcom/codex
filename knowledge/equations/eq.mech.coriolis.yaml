@@ -1,0 +1,28 @@
+id: eq.mech.coriolis
+name: Coriolis acceleration
+domain: Mechanical
+blurb: Coriolis term in rotating frames.
+latex: \mathbf{a}_{\mathrm{Cor}}=2\boldsymbol{\omega}\times\mathbf{v}_{\mathrm{rel}}
+symbols:
+- symbol: \boldsymbol{\omega}
+  meaning: Frame angular velocity
+  si_unit: rad/s
+- symbol: \mathbf{v}_{\mathrm{rel}}
+  meaning: Relative velocity
+  si_unit: m/s
+assumptions:
+- Rotating frame kinematics
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-coriolis
+related_topics:
+- robot-dynamics
+- flight-mechanics-intro
+- vehicle-dynamics-chassis
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

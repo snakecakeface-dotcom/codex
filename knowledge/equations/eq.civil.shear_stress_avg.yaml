@@ -1,0 +1,27 @@
+id: eq.civil.shear_stress_avg
+name: Average shear stress
+domain: Civil
+blurb: Average shear on a section.
+latex: \tau=\frac{V}{A}
+symbols:
+- symbol: V
+  meaning: Shear force
+  si_unit: N
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+assumptions:
+- Average, not local peak
+methodologies:
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-shear-stress
+related_topics:
+- strength-of-materials
+- statics-structures
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

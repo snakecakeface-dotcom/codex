@@ -1,0 +1,26 @@
+id: eq.robotics.joint_limit
+name: Joint limit inequality
+domain: Robotics
+blurb: Configuration must stay inside joint limits.
+latex: q_{\min}\le q\le q_{\max}
+symbols:
+- symbol: q
+  meaning: Joint angle
+  si_unit: rad
+assumptions:
+- Independent joint bounds
+methodologies:
+- systems-engineering
+- optimization-simulation
+harness_tools: []
+citations:
+- cite.wikipedia-forward-kinematics
+related_topics:
+- robot-kinematics
+- motion-planning-intro
+- robotics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

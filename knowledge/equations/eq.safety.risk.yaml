@@ -1,0 +1,30 @@
+id: eq.safety.risk
+name: Risk as likelihood × consequence
+domain: Safety
+blurb: Simple risk index used in screening matrices.
+latex: R = L \times C
+symbols:
+- symbol: R
+  meaning: Risk index
+  si_unit: '1'
+- symbol: L
+  meaning: Likelihood score
+  si_unit: '1'
+- symbol: C
+  meaning: Consequence score
+  si_unit: '1'
+assumptions:
+- Ordinal/semi-quantitative scores as defined by the method
+methodologies:
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-mtbf
+related_topics:
+- hazard-analysis-intro
+- engineering-safety-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

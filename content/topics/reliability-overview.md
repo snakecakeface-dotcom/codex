@@ -14,6 +14,14 @@ requires:
 - probability-statistics
 citations:
 - cite.civilmaterials.nasa_reliability
+equations:
+- eq.reliability.availability
+- eq.reliability.mtbf
+- eq.reliability.series_reliability
+- eq.reliability.weibull_cdf
+- eq.reliability.mttf_exponential
+- eq.reliability.binomial_reliability_demo
+- eq.reliability.bayesian_update_beta
 ---
 
 # Reliability engineering overview

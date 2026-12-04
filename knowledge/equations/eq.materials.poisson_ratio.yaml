@@ -1,0 +1,30 @@
+id: eq.materials.poisson_ratio
+name: Poisson's ratio
+domain: Materials
+blurb: Negative ratio of lateral to axial strain under uniaxial load.
+latex: \nu=-\frac{\varepsilon_{\mathrm{lat}}}{\varepsilon_{\mathrm{axial}}}
+symbols:
+- symbol: \nu
+  meaning: Poisson ratio
+  si_unit: '1'
+- symbol: \varepsilon_{\mathrm{lat}}
+  meaning: Lateral strain
+  si_unit: '1'
+- symbol: \varepsilon_{\mathrm{axial}}
+  meaning: Axial strain
+  si_unit: '1'
+assumptions:
+- Isotropic continuum in elastic range
+methodologies:
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-poisson
+related_topics:
+- stress-strain-curves
+- materials-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

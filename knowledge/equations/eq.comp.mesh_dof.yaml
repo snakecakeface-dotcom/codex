@@ -1,0 +1,31 @@
+id: eq.comp.mesh_dof
+name: Mesh degrees of freedom proxy
+domain: Computational
+blurb: DOF scale with elements and nodes-per-element.
+latex: N_{\mathrm{dof}}\propto N_{\mathrm{elem}}\cdot n_{\mathrm{node}}
+symbols:
+- symbol: N_{\mathrm{dof}}
+  meaning: Degrees of freedom
+  si_unit: '1'
+- symbol: N_{\mathrm{elem}}
+  meaning: Elements
+  si_unit: '1'
+- symbol: n_{\mathrm{node}}
+  meaning: Nodes per element
+  si_unit: '1'
+assumptions:
+- Fixed element family
+methodologies:
+- numerical-approximation
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-fea
+related_topics:
+- fea-intro
+- cfd-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

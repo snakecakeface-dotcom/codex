@@ -1,0 +1,31 @@
+id: eq.petro.reflux_ratio
+name: Reflux ratio
+domain: Petrochemical
+blurb: Liquid reflux returned over distillate product.
+latex: R=\frac{L}{D}
+symbols:
+- symbol: R
+  meaning: Reflux ratio
+  si_unit: '1'
+- symbol: L
+  meaning: Reflux molar flow
+  si_unit: mol/s
+- symbol: D
+  meaning: Distillate
+  si_unit: mol/s
+assumptions:
+- Steady column operation
+methodologies:
+- transport-phenomena
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-distillation
+related_topics:
+- distillation-intro
+- petrochemical-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

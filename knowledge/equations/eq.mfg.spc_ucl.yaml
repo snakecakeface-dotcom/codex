@@ -1,0 +1,33 @@
+id: eq.mfg.spc_ucl
+name: 3σ control limit
+domain: Manufacturing
+blurb: Upper Shewhart control limit at three standard deviations.
+latex: \mathrm{UCL}=\bar{x}+3\sigma
+symbols:
+- symbol: UCL
+  meaning: Upper control limit
+  si_unit: '1'
+- symbol: \bar{x}
+  meaning: Mean
+  si_unit: '1'
+- symbol: \sigma
+  meaning: Std-dev
+  si_unit: '1'
+assumptions:
+- Approximate normality
+- Stable process
+methodologies:
+- manufacturing-process
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-control-chart
+related_topics:
+- process-capability
+- automotive-manufacturing-quality
+- probability-statistics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

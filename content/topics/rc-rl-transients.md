@@ -3,7 +3,8 @@ id: rc-rl-transients
 title: RC and RL transients
 domain: Electrical
 status: outline
-blurb: Analyze first-order voltage and current responses after switching in resistor-capacitor and resistor-inductor circuits.
+blurb: Analyze first-order voltage and current responses after switching in resistor-capacitor
+  and resistor-inductor circuits.
 tags:
 - circuits
 - ODE
@@ -17,6 +18,8 @@ equations:
 - eq.elec.capacitor_constitutive
 - eq.elec.inductor_constitutive
 - eq.elec.first_order_time_constants
+- eq.elec.rc_step_voltage
+- eq.elec.rl_current
 citations:
 - cite.electrical-aac-capacitor-transient
 - cite.electrical-aac-inductor-transient

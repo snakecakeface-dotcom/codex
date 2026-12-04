@@ -1,0 +1,32 @@
+id: eq.elec.decibel_power
+name: Power decibel
+domain: Electrical
+blurb: Power gain/level in decibels.
+latex: G_{\mathrm{dB}}=10\log_{10}\frac{P}{P_0}
+symbols:
+- symbol: G_{\mathrm{dB}}
+  meaning: Level
+  si_unit: '1'
+- symbol: P
+  meaning: Power
+  si_unit: W
+- symbol: P_0
+  meaning: Reference power
+  si_unit: W
+assumptions:
+- P,P0>0
+methodologies:
+- circuit-analysis
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-decibel
+related_topics:
+- stability-margins
+- electrical-power
+- biomedical-instrumentation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

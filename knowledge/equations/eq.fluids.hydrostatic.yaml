@@ -1,0 +1,31 @@
+id: eq.fluids.hydrostatic
+name: Hydrostatic pressure rise
+domain: Mechanical
+blurb: Pressure change over depth h in a static fluid.
+latex: \Delta p=\rho g h
+symbols:
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+- symbol: g
+  meaning: Gravity
+  si_unit: m/s^2
+- symbol: h
+  meaning: Depth
+  si_unit: m
+assumptions:
+- Constant density
+- Inertialess fluid
+methodologies:
+- conservation-laws
+harness_tools:
+- hydrostatic_pressure
+citations:
+- cite.nist-si
+related_topics:
+- hydrostatics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

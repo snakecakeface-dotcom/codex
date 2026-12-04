@@ -1,0 +1,8 @@
+id: concept.energy.betz
+name: Betz limit
+domain: Energy
+blurb: Actuator-disk theory caps ideal wind turbine Cp at 16/27.
+related_equations:
+- eq.energy.betz_limit
+related_topics:
+- renewables-storage-intro

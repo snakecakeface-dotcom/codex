@@ -1,0 +1,32 @@
+id: eq.math.cross_product_mag
+name: Cross product magnitude
+domain: Mathematics
+blurb: Area of the parallelogram spanned by a and b.
+latex: '|\mathbf{a}\times\mathbf{b}|=|\mathbf{a}||\mathbf{b}|\sin\theta'
+symbols:
+- symbol: \mathbf{a}
+  meaning: Vector a
+  si_unit: '1'
+- symbol: \mathbf{b}
+  meaning: Vector b
+  si_unit: '1'
+- symbol: \theta
+  meaning: Angle
+  si_unit: rad
+assumptions:
+- 3D Euclidean vectors
+methodologies:
+- linear-algebra-methods
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-cross-product
+related_topics:
+- vector-calculus
+- statics-structures
+- robot-kinematics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

@@ -1,0 +1,37 @@
+id: eq.elec.rl_current
+name: RL rising current
+domain: Electrical
+blurb: Series RL current toward V/R after a step.
+latex: i(t)=\frac{V}{R}(1-e^{-(R/L)t})
+symbols:
+- symbol: i
+  meaning: Current
+  si_unit: A
+- symbol: V
+  meaning: Step voltage
+  si_unit: V
+- symbol: R
+  meaning: Resistance
+  si_unit: ohm
+- symbol: L
+  meaning: Inductance
+  si_unit: H
+- symbol: t
+  meaning: Time
+  si_unit: s
+assumptions:
+- Zero initial current
+methodologies:
+- circuit-analysis
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-rl
+related_topics:
+- rc-rl-transients
+- capacitors-inductors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

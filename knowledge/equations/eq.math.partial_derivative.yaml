@@ -1,0 +1,27 @@
+id: eq.math.partial_derivative
+name: Partial derivative
+domain: Mathematics
+blurb: Rate of change of multivariable f holding other variables fixed.
+latex: f_x=\frac{\partial f}{\partial x}
+symbols:
+- symbol: f
+  meaning: Scalar field
+  si_unit: '1'
+- symbol: x
+  meaning: Independent variable
+  si_unit: '1'
+assumptions:
+- Differentiable neighborhood
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-partial
+related_topics:
+- multivariable-calculus
+- derivatives
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

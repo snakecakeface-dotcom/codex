@@ -1,0 +1,34 @@
+id: eq.chem.stoich_extent
+name: Reaction extent
+domain: Chemical
+blurb: Moles of species i from extent of reaction ξ.
+latex: n_i=n_{i0}+\nu_i\xi
+symbols:
+- symbol: n_i
+  meaning: Moles of i
+  si_unit: mol
+- symbol: n_{i0}
+  meaning: Initial moles
+  si_unit: mol
+- symbol: \nu_i
+  meaning: Stoichiometric coeff
+  si_unit: '1'
+- symbol: \xi
+  meaning: Extent
+  si_unit: mol
+assumptions:
+- Single reaction progress variable
+methodologies:
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-extent
+related_topics:
+- reaction-stoichiometry
+- reactors-intro
+- mass-balances
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

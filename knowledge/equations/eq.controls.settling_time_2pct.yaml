@@ -1,0 +1,34 @@
+id: eq.controls.settling_time_2pct
+name: 2% settling time (approx)
+domain: Controls
+blurb: Approximate 2% settling time for a second-order system.
+latex: t_s\approx\frac{4}{\zeta\omega_n}
+symbols:
+- symbol: t_s
+  meaning: Settling time
+  si_unit: s
+- symbol: \zeta
+  meaning: Damping ratio
+  si_unit: '1'
+- symbol: \omega_n
+  meaning: Natural frequency
+  si_unit: rad/s
+assumptions:
+- Dominant second-order poles
+- Underdamped
+methodologies:
+- feedback-control
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-settling-time
+related_topics:
+- pid-control
+- transfer-functions
+- control-systems-overview
+- stability-margins
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

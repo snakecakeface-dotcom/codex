@@ -1,0 +1,32 @@
+id: eq.mech.torsional_spring
+name: Torsional spring
+domain: Mechanical
+blurb: Moment proportional to twist angle.
+latex: M=\kappa\theta
+symbols:
+- symbol: M
+  meaning: Moment
+  si_unit: N*m
+- symbol: \kappa
+  meaning: Torsional stiffness
+  si_unit: N*m/rad
+- symbol: \theta
+  meaning: Angle
+  si_unit: rad
+assumptions:
+- Linear torsional spring
+methodologies:
+- constitutive-relations
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-hooke
+related_topics:
+- vibrations-intro
+- robot-dynamics
+- sensors-actuators
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

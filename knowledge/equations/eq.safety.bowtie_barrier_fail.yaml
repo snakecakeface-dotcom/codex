@@ -1,0 +1,28 @@
+id: eq.safety.bowtie_barrier_fail
+name: Barrier failure probability product
+domain: Safety
+blurb: Path probability through independent failed barriers.
+latex: P_{\mathrm{path}}=P_{\mathrm{init}}\prod_i P_{\mathrm{barrier},i}
+symbols:
+- symbol: P_{\mathrm{path}}
+  meaning: Path probability
+  si_unit: '1'
+- symbol: P_{\mathrm{init}}
+  meaning: Initiating
+  si_unit: '1'
+assumptions:
+- Independent barriers
+methodologies:
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-bowtie
+related_topics:
+- hazard-analysis-intro
+- process-safety-petro
+- fault-tree-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

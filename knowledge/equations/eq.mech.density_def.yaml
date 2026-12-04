@@ -1,0 +1,31 @@
+id: eq.mech.density_def
+name: Density
+domain: Mechanical
+blurb: Mass per unit volume.
+latex: \rho=\frac{m}{V}
+symbols:
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+- symbol: m
+  meaning: Mass
+  si_unit: kg
+- symbol: V
+  meaning: Volume
+  si_unit: m^3
+assumptions:
+- Homogeneous sample
+methodologies:
+- constitutive-relations
+- conservation-laws
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- continuum-and-properties
+- si-units
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

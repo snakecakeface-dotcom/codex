@@ -1,0 +1,33 @@
+id: eq.datacenter.lcoe_simple
+name: Simple levelized cost proxy
+domain: Data Centers
+blurb: Discounted cost over discounted energy — screening form.
+latex: \mathrm{LCOE}\approx\frac{\sum_t (I_t+O_t)/(1+r)^t}{\sum_t E_t/(1+r)^t}
+symbols:
+- symbol: I_t
+  meaning: Investment
+  si_unit: '1'
+- symbol: O_t
+  meaning: O&M
+  si_unit: '1'
+- symbol: E_t
+  meaning: Energy
+  si_unit: J
+- symbol: r
+  meaning: Discount rate
+  si_unit: '1'
+assumptions:
+- Teaching/screening structure; real LCOE needs careful boundaries
+methodologies:
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.datacenter.nist-lcc
+related_topics:
+- data-center-option-optimization
+- data-center-techno-economic-analysis
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

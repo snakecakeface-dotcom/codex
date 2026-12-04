@@ -1,0 +1,24 @@
+id: eq.math.fubini_idea
+name: Iterated integral (rectangle)
+domain: Mathematics
+blurb: Double integral as an iterated integral on a rectangle.
+latex: \iint_R f=\int_a^b\int_c^d f(x,y)\,dy\,dx
+symbols:
+- symbol: f
+  meaning: Integrand
+  si_unit: '1'
+assumptions:
+- Integrable on rectangle R
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-fubini
+related_topics:
+- multivariable-calculus
+- integrals
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

@@ -15,6 +15,19 @@ requires:
 - algebra-essentials
 citations:
 - cite.civilmaterials.nist_am
+equations:
+- eq.mfg.mrr_turning
+- eq.mfg.process_capability_cpk
+- eq.mfg.tolerance_stack_rss
+- eq.mfg.oee
+- eq.mfg.mrr_milling
+- eq.mfg.cycle_time
+- eq.mfg.taylor_tool_life
+- eq.mfg.feed_rate
+- eq.mfg.surface_roughness_ra
+- eq.mfg.scrap_cost
+- eq.mfg.eoq
+- eq.mfg.takt_time
 ---
 
 # Manufacturing overview

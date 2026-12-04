@@ -1,0 +1,9 @@
+id: concept.gaussian_dispersion
+name: Gaussian atmospheric dispersion
+blurb: Steady plume model with Gaussian spreads σy, σz used for screening air assessments.
+domain: Environmental
+equations:
+- eq.env.gaussian_plume
+topics:
+- air-dispersion-intro
+citations: []

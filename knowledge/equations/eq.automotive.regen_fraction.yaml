@@ -1,0 +1,32 @@
+id: eq.automotive.regen_fraction
+name: Regen energy fraction
+domain: Automotive
+blurb: Recovered braking energy over total braking energy.
+latex: f_{\mathrm{regen}}=\frac{E_{\mathrm{regen}}}{E_{\mathrm{brake}}}
+symbols:
+- symbol: f_{\mathrm{regen}}
+  meaning: Regen fraction
+  si_unit: '1'
+- symbol: E_{\mathrm{regen}}
+  meaning: Recovered
+  si_unit: J
+- symbol: E_{\mathrm{brake}}
+  meaning: Braking energy
+  si_unit: J
+assumptions:
+- Defined drive-cycle boundary
+methodologies:
+- techno-economic-analysis
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-regen
+related_topics:
+- automotive-powertrain-systems
+- vehicle-operation-maintenance
+- automotive-circularity-recycling
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

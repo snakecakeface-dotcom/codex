@@ -3,7 +3,8 @@ id: ac-phasors
 title: AC phasors
 domain: Electrical
 status: outline
-blurb: Represent single-frequency sinusoids with complex amplitudes so linear AC circuits can be solved algebraically.
+blurb: Represent single-frequency sinusoids with complex amplitudes so linear AC circuits
+  can be solved algebraically.
 tags:
 - AC
 - phasors
@@ -15,6 +16,15 @@ requires:
 equations:
 - eq.elec.capacitor_constitutive
 - eq.elec.inductor_constitutive
+- eq.math.rms
+- eq.elec.reactance_c
+- eq.elec.reactance_l
+- eq.elec.power_factor
+- eq.elec.skin_depth
+- eq.elec.rlc_impedance
+- eq.elec.decibel_power
+- eq.elec.rms_sine
+- eq.elec.kvl_impedance
 citations:
 - cite.electrical-aac-complex-numbers
 ---

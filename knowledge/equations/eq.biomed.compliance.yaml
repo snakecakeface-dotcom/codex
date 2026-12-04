@@ -1,0 +1,31 @@
+id: eq.biomed.compliance
+name: Linear compliance
+domain: Biomedical
+blurb: Volume change per pressure change (vessels, chambers).
+latex: C=\frac{\Delta V}{\Delta p}
+symbols:
+- symbol: C
+  meaning: Compliance
+  si_unit: m^3/Pa
+- symbol: \Delta V
+  meaning: Volume change
+  si_unit: m^3
+- symbol: \Delta p
+  meaning: Pressure change
+  si_unit: Pa
+assumptions:
+- Locally linear
+methodologies:
+- lumped-dynamics
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-poiseuille
+related_topics:
+- biomedical-engineering-overview
+- biomaterials-device-materials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

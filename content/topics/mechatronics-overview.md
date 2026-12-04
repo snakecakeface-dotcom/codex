@@ -3,7 +3,8 @@ id: mechatronics-overview
 title: Mechatronics overview
 domain: Mechatronics
 status: outline
-blurb: Designing the mechanical, electrical, sensing, control, and software interfaces of engineered devices.
+blurb: Designing the mechanical, electrical, sensing, control, and software interfaces
+  of engineered devices.
 tags:
 - mechatronics
 - overview
@@ -18,6 +19,14 @@ concepts:
 - concept.feedback_loop
 citations:
 - cite.mechatronics-microchip-sensor-acquisition
+equations:
+- eq.mechatronics.sensor_gain
+- eq.mechatronics.motor_torque
+- eq.mechatronics.sensor_sensitivity
+- eq.mechatronics.gear_ratio
+- eq.mechatronics.servo_error
+- eq.mechatronics.stepper_angle
+- eq.mechatronics.pwm_average
 ---
 
 # Mechatronics

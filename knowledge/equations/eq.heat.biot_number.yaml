@@ -1,0 +1,35 @@
+id: eq.heat.biot_number
+name: Biot number
+domain: Chemical
+blurb: Surface convection vs internal conduction resistance.
+latex: \mathrm{Bi}=\frac{hL}{k}
+symbols:
+- symbol: Bi
+  meaning: Biot number
+  si_unit: '1'
+- symbol: h
+  meaning: HTC
+  si_unit: W/(m^2*K)
+- symbol: L
+  meaning: Length
+  si_unit: m
+- symbol: k
+  meaning: Conductivity
+  si_unit: W/(m*K)
+assumptions:
+- Consistent characteristic length
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-biot
+related_topics:
+- thermal-resistance
+- fourier-conduction
+- convection-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

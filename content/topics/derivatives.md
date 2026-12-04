@@ -13,6 +13,14 @@ requires:
 - limits-continuity
 equations:
 - eq.math.derivative_limit
+- eq.math.central_difference
+- eq.math.chain_rule
+- eq.math.product_rule
+- eq.math.taylor_first
+- eq.math.lhopital
+- eq.comp.finite_difference_1st
+- eq.math.taylor_second
+- eq.math.taylor_remainder
 notebooks:
 - math-derivatives-demo
 sources:

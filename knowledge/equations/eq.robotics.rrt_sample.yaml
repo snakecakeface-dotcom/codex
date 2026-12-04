@@ -1,0 +1,27 @@
+id: eq.robotics.rrt_sample
+name: RRT sample acceptance idea
+domain: Robotics
+blurb: Steer a fixed step toward a random sample.
+latex: q_{\mathrm{new}}=q_{\mathrm{near}}+\epsilon\frac{q_{\mathrm{rand}}-q_{\mathrm{near}}}{\|q_{\mathrm{rand}}-q_{\mathrm{near}}\|}
+symbols:
+- symbol: \epsilon
+  meaning: Step size
+  si_unit: '1'
+- symbol: q
+  meaning: Configuration
+  si_unit: '1'
+assumptions:
+- Euclidean configuration metric
+methodologies:
+- optimization-simulation
+harness_tools: []
+citations:
+- cite.wikipedia-rrt
+related_topics:
+- motion-planning-intro
+- robot-kinematics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

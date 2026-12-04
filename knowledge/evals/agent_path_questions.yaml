@@ -1,0 +1,56 @@
+# Golden agent path: retrieve → must cite eq.* → optional harness tool names
+version: 1
+questions:
+  - id: ap-ohms
+    question: Ohm's law voltage current resistance
+    expect_equation_id: eq.elec.ohms_law
+    require_harness_tool: false
+  - id: ap-darcy
+    question: Darcy-Weisbach frictional pressure drop in a pipe
+    expect_equation_id: eq.fluids.darcy_weisbach_pressure
+    require_harness_tool: true
+    expect_harness_tool: calculate_pressure_loss
+  - id: ap-reynolds
+    question: Pipe Reynolds number formula
+    expect_equation_id: eq.fluids.reynolds_number_pipe
+    require_harness_tool: true
+    expect_harness_tool: reynolds_number
+  - id: ap-fourier
+    question: Fourier's law of heat conduction
+    expect_equation_id: eq.heat.fourier_law
+    require_harness_tool: true
+    expect_harness_tool: fourier_heat_flux
+  - id: ap-pid
+    question: Ideal PID controller transfer function
+    expect_equation_id: eq.controls.pid_controller
+    require_harness_tool: false
+  - id: ap-bernoulli
+    question: Bernoulli equation along a streamline
+    expect_equation_id: eq.fluids.bernoulli
+    require_harness_tool: false
+  - id: ap-hooke
+    question: Hooke's law uniaxial stress equals E times strain
+    expect_equation_id: eq.civil.hookes_law_uniaxial
+    require_harness_tool: false
+  - id: ap-carnot
+    question: Carnot efficiency one minus Tc over Th
+    expect_equation_id: eq.energy.carnot
+    require_harness_tool: false
+  - id: ap-nusselt
+    question: Nusselt number h L over k
+    expect_equation_id: eq.heat.nusselt_number
+    require_harness_tool: true
+    expect_harness_tool: nusselt_number
+  - id: ap-poiseuille
+    question: Hagen Poiseuille laminar pipe flow rate
+    expect_equation_id: eq.biomed.poiseuille_flow
+    require_harness_tool: true
+    expect_harness_tool: hagen_poiseuille_flow
+  - id: ap-mtbf
+    question: MTBF equals one over lambda constant hazard
+    expect_equation_id: eq.reliability.mtbf
+    require_harness_tool: false
+  - id: ap-cpk
+    question: Process capability index Cpk specification limits
+    expect_equation_id: eq.mfg.process_capability_cpk
+    require_harness_tool: false

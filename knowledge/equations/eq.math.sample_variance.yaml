@@ -1,0 +1,29 @@
+id: eq.math.sample_variance
+name: Sample variance
+domain: Mathematics
+blurb: Unbiased sample variance estimator.
+latex: s^{2}=\frac{1}{n-1}\sum_{i=1}^{n}(x_i-\bar{x})^{2}
+symbols:
+- symbol: s
+  meaning: Sample std-dev
+  si_unit: '1'
+- symbol: n
+  meaning: Sample size
+  si_unit: '1'
+assumptions:
+- n>1
+methodologies:
+- numerical-approximation
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-variance
+related_topics:
+- probability-statistics
+- process-capability
+- automotive-manufacturing-quality
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

@@ -1,0 +1,35 @@
+id: eq.fluids.colebrook_idea
+name: Colebrook–White implicit f
+domain: Mechanical
+blurb: Implicit turbulent friction-factor relation.
+latex: \frac{1}{\sqrt{f}}=-2\log_{10}\!\left(\frac{\varepsilon/D}{3.7}+\frac{2.51}{\mathrm{Re}\sqrt{f}}\right)
+symbols:
+- symbol: f
+  meaning: Darcy friction factor
+  si_unit: '1'
+- symbol: \varepsilon
+  meaning: Roughness
+  si_unit: m
+- symbol: D
+  meaning: Diameter
+  si_unit: m
+- symbol: \mathrm{Re}
+  meaning: Reynolds number
+  si_unit: '1'
+assumptions:
+- Fully developed turbulent pipe flow
+methodologies:
+- dimensionless-correlations
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-colebrook
+related_topics:
+- friction-factor
+- darcy-weisbach
+- reynolds-number
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

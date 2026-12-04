@@ -16,6 +16,22 @@ requires:
 - mass-balances
 citations:
 - cite.petroleum-eia
+equations:
+- eq.petro.raoult_law
+- eq.petro.relative_volatility
+- eq.petro.fenske
+- eq.petro.k_value
+- eq.petro.material_balance_column
+- eq.petro.antoine
+- eq.chem.henry_law
+- eq.petro.reflux_ratio
+- eq.petro.tray_efficiency
+- eq.petro.rachford_rice
+- eq.petro.heat_of_vaporization_balance
+- eq.petro.wallace_ideal_stage
+- eq.petro.mccabe_thiele_step
+- eq.petro.underwood_min_reflux
+- eq.petro.k_factor_wilson
 ---
 
 # Distillation: volatility, contact, and energy

@@ -1,0 +1,35 @@
+id: eq.heat.conduction_resistance
+name: Plane-wall conduction resistance
+domain: Chemical
+blurb: Thermal resistance of a plane wall.
+latex: R_{\mathrm{cond}}=\frac{L}{kA}
+symbols:
+- symbol: R_{\mathrm{cond}}
+  meaning: Conduction resistance
+  si_unit: K/W
+- symbol: L
+  meaning: Thickness
+  si_unit: m
+- symbol: k
+  meaning: Conductivity
+  si_unit: W/(m*K)
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+assumptions:
+- 1D steady conduction
+- Constant k
+methodologies:
+- network-analogy
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-thermal-resistance
+related_topics:
+- thermal-resistance
+- fourier-conduction
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

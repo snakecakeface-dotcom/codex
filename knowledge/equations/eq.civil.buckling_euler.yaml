@@ -1,0 +1,38 @@
+id: eq.civil.buckling_euler
+name: Euler buckling load
+domain: Civil
+blurb: Critical load for an ideal slender column.
+latex: P_{cr}=\frac{\pi^{2}EI}{(KL)^{2}}
+symbols:
+- symbol: P_{cr}
+  meaning: Critical load
+  si_unit: N
+- symbol: E
+  meaning: Modulus
+  si_unit: Pa
+- symbol: I
+  meaning: Second moment
+  si_unit: m^4
+- symbol: K
+  meaning: Effective length factor
+  si_unit: '1'
+- symbol: L
+  meaning: Length
+  si_unit: m
+assumptions:
+- Pinned/ideal Euler column
+- Elastic buckling
+methodologies:
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-buckling-column
+related_topics:
+- strength-of-materials
+- statics-structures
+- civil-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

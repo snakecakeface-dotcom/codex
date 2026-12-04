@@ -1,0 +1,35 @@
+id: eq.safety.risk_priority_number
+name: FMEA RPN
+domain: Safety
+blurb: Severity × occurrence × detection risk priority number.
+latex: \mathrm{RPN}=S\times O\times D
+symbols:
+- symbol: RPN
+  meaning: Risk priority number
+  si_unit: '1'
+- symbol: S
+  meaning: Severity
+  si_unit: '1'
+- symbol: O
+  meaning: Occurrence
+  si_unit: '1'
+- symbol: D
+  meaning: Detection
+  si_unit: '1'
+assumptions:
+- Ordinal scores on a defined scale
+methodologies:
+- risk-safety
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-fmea
+related_topics:
+- hazard-analysis-intro
+- reliability-overview
+- automotive-manufacturing-quality
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

@@ -1,0 +1,32 @@
+id: eq.mechatronics.sensor_sensitivity
+name: Sensor sensitivity
+domain: Mechatronics
+blurb: Output change per unit change in measurand.
+latex: S=\frac{\Delta y}{\Delta x}
+symbols:
+- symbol: S
+  meaning: Sensitivity
+  si_unit: '1'
+- symbol: \Delta y
+  meaning: Output change
+  si_unit: '1'
+- symbol: \Delta x
+  meaning: Input change
+  si_unit: '1'
+assumptions:
+- Locally linear calibration
+methodologies:
+- circuit-analysis
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-sensitivity
+related_topics:
+- sensors-actuators
+- mechatronics-overview
+- biomedical-instrumentation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

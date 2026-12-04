@@ -1,0 +1,12 @@
+id: concept.math.pde_prototypes
+name: Prototype PDEs
+domain: Mathematics
+blurb: Heat equation and Laplacian structure show up across continuum engineering
+  models.
+related_equations:
+- eq.math.heat_equation_1d
+- eq.math.laplacian
+- eq.math.curl
+related_topics:
+- pde-intro
+- vector-calculus

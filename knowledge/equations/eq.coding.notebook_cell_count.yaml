@@ -1,0 +1,24 @@
+id: eq.coding.notebook_cell_count
+name: Notebook cell count
+domain: Coding
+blurb: Total cells as code plus markdown.
+latex: N_{\mathrm{cells}}=N_{\mathrm{code}}+N_{\mathrm{md}}
+symbols:
+- symbol: N_{\mathrm{cells}}
+  meaning: Cells
+  si_unit: '1'
+assumptions:
+- Two cell types
+methodologies:
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-jupyter
+related_topics:
+- jupyter-notebooks
+- matplotlib-plotting
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

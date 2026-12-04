@@ -1,0 +1,32 @@
+id: eq.comp.gauss_seidel
+name: Gauss–Seidel update
+domain: Computational
+blurb: Gauss–Seidel uses newest available components.
+latex: x_i^{(k+1)}=\frac{1}{a_{ii}}\Big(b_i-\sum_{j<i}a_{ij}x_j^{(k+1)}-\sum_{j>i}a_{ij}x_j^{(k)}\Big)
+symbols:
+- symbol: x
+  meaning: Iterate
+  si_unit: '1'
+- symbol: a
+  meaning: Matrix
+  si_unit: '1'
+- symbol: b
+  meaning: RHS
+  si_unit: '1'
+assumptions:
+- Nonzero diagonals
+methodologies:
+- numerical-approximation
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-gauss-seidel
+related_topics:
+- fea-intro
+- numerical-methods
+- cfd-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

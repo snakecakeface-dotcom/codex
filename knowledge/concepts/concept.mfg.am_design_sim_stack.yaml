@@ -1,0 +1,12 @@
+id: concept.mfg.am_design_sim_stack
+name: AM design–simulation stack
+domain: Manufacturing
+blurb: CAD/generative geometry, DfAM checks, build prep, part FEA/CFD, and process (build) simulation are different layers — not interchangeable.
+related_equations:
+- eq.mfg.build_rate_am
+- eq.mfg.am_multilaser_productivity
+- eq.mfg.am_volumetric_energy_density
+related_topics:
+- additive-manufacturing-intro
+- fea-intro
+- cfd-intro

@@ -1,0 +1,32 @@
+id: eq.systems.test_escape_rate
+name: Defect escape rate
+domain: Systems
+blurb: Field defects over field+test-found defects.
+latex: E=\frac{N_{\mathrm{field}}}{N_{\mathrm{field}}+N_{\mathrm{found}}}
+symbols:
+- symbol: E
+  meaning: Escape rate
+  si_unit: '1'
+- symbol: N_{\mathrm{field}}
+  meaning: Field defects
+  si_unit: '1'
+- symbol: N_{\mathrm{found}}
+  meaning: Test-found defects
+  si_unit: '1'
+assumptions:
+- Consistent defect taxonomy
+methodologies:
+- systems-engineering
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-vv
+related_topics:
+- verification-validation
+- vehicle-validation-testing
+- vehicle-requirements-architecture
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

@@ -1,0 +1,31 @@
+id: eq.nuclear.diffusion_length
+name: Neutron diffusion length
+domain: Nuclear
+blurb: Characteristic diffusion length from D and absorption.
+latex: L=\sqrt{D/\Sigma_a}
+symbols:
+- symbol: L
+  meaning: Diffusion length
+  si_unit: m
+- symbol: D
+  meaning: Diffusion coeff
+  si_unit: m
+- symbol: \Sigma_a
+  meaning: Absorption XS
+  si_unit: 1/m
+assumptions:
+- One-group diffusion theory
+methodologies:
+- nuclear-methods
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-neutron-diffusion
+related_topics:
+- neutron-moderation
+- criticality-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

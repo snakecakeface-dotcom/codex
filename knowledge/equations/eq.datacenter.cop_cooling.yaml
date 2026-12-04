@@ -1,0 +1,27 @@
+id: eq.datacenter.cop_cooling
+name: Cooling COP
+domain: Data Centers
+blurb: Cooling effect per electric work input.
+latex: \mathrm{COP}=\frac{Q_{\mathrm{cold}}}{W_{\mathrm{in}}}
+symbols:
+- symbol: Q_{\mathrm{cold}}
+  meaning: Cooling rate
+  si_unit: W
+- symbol: W_{\mathrm{in}}
+  meaning: Work input
+  si_unit: W
+assumptions:
+- Defined at stated operating point
+methodologies:
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.eia-electricity
+related_topics:
+- data-center-cooling-design
+- data-center-cooling-heat-reuse
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

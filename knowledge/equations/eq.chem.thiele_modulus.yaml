@@ -1,0 +1,35 @@
+id: eq.chem.thiele_modulus
+name: Thiele modulus
+domain: Chemical
+blurb: Reaction vs diffusion rate inside a catalyst particle.
+latex: \phi=L\sqrt{\frac{k}{D_{\mathrm{eff}}}}
+symbols:
+- symbol: \phi
+  meaning: Thiele modulus
+  si_unit: '1'
+- symbol: L
+  meaning: Length
+  si_unit: m
+- symbol: k
+  meaning: Rate constant
+  si_unit: 1/s
+- symbol: D_{\mathrm{eff}}
+  meaning: Effective diffusivity
+  si_unit: m^2/s
+assumptions:
+- Isothermal first-order schematic
+methodologies:
+- transport-phenomena
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-thiele
+related_topics:
+- reactors-intro
+- chemical-kinetics-intro
+- fick-diffusion
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-12 seed

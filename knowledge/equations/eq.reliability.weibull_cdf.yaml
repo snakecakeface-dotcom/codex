@@ -1,0 +1,33 @@
+id: eq.reliability.weibull_cdf
+name: Weibull CDF
+domain: Reliability
+blurb: Failure probability for Weibull lifetime.
+latex: F(t)=1-e^{-(t/\eta)^{\beta}}
+symbols:
+- symbol: F
+  meaning: CDF
+  si_unit: '1'
+- symbol: t
+  meaning: Time
+  si_unit: s
+- symbol: \eta
+  meaning: Scale
+  si_unit: s
+- symbol: \beta
+  meaning: Shape
+  si_unit: '1'
+assumptions:
+- Two-parameter Weibull
+methodologies:
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-weibull
+related_topics:
+- failure-distributions
+- reliability-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

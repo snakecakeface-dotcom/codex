@@ -1,0 +1,10 @@
+id: concept.sensor_linearity
+name: Sensor linearity
+blurb: Many industrial sensors are modeled as affine maps in a calibrated range.
+domain: Mechatronics
+equations:
+- eq.mechatronics.sensor_gain
+topics:
+- sensors-actuators
+- mechatronics-overview
+citations: []

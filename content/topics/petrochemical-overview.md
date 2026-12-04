@@ -3,7 +3,8 @@ id: petrochemical-overview
 title: Petrochemical / refining overview
 domain: Petrochemical
 status: outline
-blurb: Petroleum and chemical value chains connect feedstocks, conversion units, logistics, and products.
+blurb: Petroleum and chemical value chains connect feedstocks, conversion units, logistics,
+  and products.
 tags:
 - petrochemical
 - overview
@@ -15,6 +16,15 @@ requires:
 - energy-balances-process
 citations:
 - cite.petroleum-eia
+equations:
+- eq.petro.relative_volatility
+- eq.petro.raoult_law
+- eq.petro.k_value
+- eq.petro.material_balance_column
+- eq.petro.reflux_ratio
+- eq.chem.henry_law
+- eq.petro.rachford_rice
+- eq.petro.heat_of_vaporization_balance
 ---
 
 # Refining and petrochemicals: connected process networks

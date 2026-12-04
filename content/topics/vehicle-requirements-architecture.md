@@ -3,7 +3,8 @@ id: vehicle-requirements-architecture
 title: Vehicle requirements and architecture
 domain: Automotive
 status: outline
-blurb: Translate vehicle stakeholder needs into traceable requirements, subsystem allocations, and controlled interfaces.
+blurb: Translate vehicle stakeholder needs into traceable requirements, subsystem
+  allocations, and controlled interfaces.
 tags:
 - vehicle-requirements
 - automotive-architecture
@@ -20,6 +21,12 @@ requires:
 citations:
 - cite.requirements-nasa
 - cite.automotive.nhtsa-fmvss
+equations:
+- eq.automotive.requirement_coverage
+- eq.systems.req_volatility
+- eq.systems.requirement_trace
+- eq.systems.test_escape_rate
+- eq.systems.requirement_volatility_count
 ---
 
 # Vehicle requirements and architecture

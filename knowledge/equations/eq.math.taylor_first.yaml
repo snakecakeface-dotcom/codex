@@ -1,0 +1,25 @@
+id: eq.math.taylor_first
+name: First-order Taylor expansion
+domain: Mathematics
+blurb: Local linear approximation.
+latex: f(x)\approx f(a)+f'(a)(x-a)
+symbols:
+- symbol: a
+  meaning: Expansion point
+  si_unit: '1'
+assumptions:
+- Differentiable near a
+methodologies:
+- calculus-foundations
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-derivative
+related_topics:
+- derivatives
+- numerical-methods
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

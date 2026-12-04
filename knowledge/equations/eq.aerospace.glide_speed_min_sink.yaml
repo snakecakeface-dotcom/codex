@@ -1,0 +1,34 @@
+id: eq.aerospace.glide_speed_min_sink
+name: Min-sink speed idea
+domain: Aerospace
+blurb: Minimum-sink speed scales with wing loading.
+latex: V_{\mathrm{ms}}\propto\sqrt{W/(\rho S)}
+symbols:
+- symbol: V_{\mathrm{ms}}
+  meaning: Min-sink speed
+  si_unit: m/s
+- symbol: W
+  meaning: Weight
+  si_unit: N
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+- symbol: S
+  meaning: Area
+  si_unit: m^2
+assumptions:
+- Steady glide polar scaling
+methodologies:
+- lumped-dynamics
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-glide-ratio
+related_topics:
+- flight-mechanics-intro
+- aircraft-performance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

@@ -16,6 +16,13 @@ requires:
 - series-parallel-resistors
 equations:
 - eq.heat.plane_wall_resistance
+- eq.heat.conduction_resistance
+- eq.heat.convection_resistance
+- eq.heat.fourier_number_transient
+- eq.heat.fin_efficiency_idea
+- eq.heat.biot_number
+- eq.heat.heisler_lumped_check
+- eq.heat.critical_radius_insulation
 concepts:
 - concept.thermal_electrical_analogy
 harness_tools:

@@ -13,6 +13,14 @@ requires:
 - linear-algebra
 citations:
 - cite.topic-numpy-beginners
+equations:
+- eq.math.matrix_multiply
+- eq.coding.complexity_matmul
+- eq.coding.machine_epsilon_idea
+- eq.coding.complexity_loop
+- eq.coding.broadcast_shape
+- eq.coding.astype_bytes
+- eq.coding.cache_hit_rate
 ---
 
 # NumPy arrays

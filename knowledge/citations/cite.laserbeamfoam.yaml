@@ -1,0 +1,5 @@
+id: cite.laserbeamfoam
+title: laserbeamFoam — OpenFOAM laser–substrate toolkit
+url: https://github.com/laserbeamFoam/LaserbeamFoam
+kind: software
+note: Open-source multi-physics laser process modeling including multi-laser and powder-bed coupling research capabilities.

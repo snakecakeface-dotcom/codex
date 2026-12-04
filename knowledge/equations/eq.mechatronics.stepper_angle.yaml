@@ -1,0 +1,28 @@
+id: eq.mechatronics.stepper_angle
+name: Stepper step angle
+domain: Mechatronics
+blurb: Full-step angle from steps per revolution.
+latex: \theta_{\mathrm{step}}=\frac{360^{\circ}}{N_{\mathrm{steps}}}
+symbols:
+- symbol: \theta_{\mathrm{step}}
+  meaning: Step angle
+  si_unit: deg
+- symbol: N_{\mathrm{steps}}
+  meaning: Steps per rev
+  si_unit: '1'
+assumptions:
+- Full-step mode
+methodologies:
+- circuit-analysis
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-stepper
+related_topics:
+- sensors-actuators
+- mechatronics-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

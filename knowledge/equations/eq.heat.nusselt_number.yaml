@@ -1,0 +1,32 @@
+id: eq.heat.nusselt_number
+name: Nusselt number
+domain: Chemical
+blurb: Dimensionless heat-transfer coefficient.
+latex: \mathrm{Nu}=\frac{h L}{k}
+symbols:
+- symbol: h
+  meaning: Convective HTC
+  si_unit: W/(m^2*K)
+- symbol: L
+  meaning: Length scale
+  si_unit: m
+- symbol: k
+  meaning: Fluid conductivity
+  si_unit: W/(m*K)
+assumptions:
+- Defined with consistent L
+methodologies:
+- dimensional-analysis
+- transport-phenomena
+harness_tools:
+- nusselt_number
+citations:
+- cite.wikipedia-nusselt
+related_topics:
+- nusselt-correlations
+- convection-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

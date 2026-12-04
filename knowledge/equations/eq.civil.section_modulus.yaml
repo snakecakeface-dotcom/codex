@@ -1,0 +1,30 @@
+id: eq.civil.section_modulus
+name: Elastic section modulus
+domain: Civil
+blurb: Second moment divided by extreme-fiber distance.
+latex: S=\frac{I}{c}
+symbols:
+- symbol: S
+  meaning: Section modulus
+  si_unit: m^3
+- symbol: I
+  meaning: Second moment
+  si_unit: m^4
+- symbol: c
+  meaning: Extreme fiber distance
+  si_unit: m
+assumptions:
+- Elastic bending theory
+methodologies:
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-section-modulus
+related_topics:
+- strength-of-materials
+- statics-structures
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

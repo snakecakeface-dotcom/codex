@@ -1,0 +1,10 @@
+id: concept.controls.lead_lag
+name: Lead/lag compensation
+domain: Controls
+blurb: Lead adds phase near crossover; lag boosts low-frequency gain.
+related_equations:
+- eq.controls.lead_compensator
+- eq.controls.lag_compensator
+related_topics:
+- stability-margins
+- transfer-functions

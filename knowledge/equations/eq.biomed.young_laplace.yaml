@@ -1,0 +1,35 @@
+id: eq.biomed.young_laplace
+name: Young–Laplace pressure
+domain: Biomedical
+blurb: Pressure jump across a curved interface.
+latex: \Delta P=\sigma\left(\frac{1}{R_1}+\frac{1}{R_2}\right)
+symbols:
+- symbol: \Delta P
+  meaning: Pressure jump
+  si_unit: Pa
+- symbol: \sigma
+  meaning: Surface tension
+  si_unit: N/m
+- symbol: R_1
+  meaning: Radius 1
+  si_unit: m
+- symbol: R_2
+  meaning: Radius 2
+  si_unit: m
+assumptions:
+- Static interface
+methodologies:
+- continuum-fields
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-young-laplace
+related_topics:
+- biomechanics
+- physiological-fluid-mechanics
+- biomedical-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

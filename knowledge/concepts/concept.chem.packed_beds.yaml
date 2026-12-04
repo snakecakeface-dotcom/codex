@@ -1,0 +1,9 @@
+id: concept.chem.packed_beds
+name: Packed-bed pressure drop
+domain: Chemical
+blurb: Ergun combines viscous and inertial losses through porous media.
+related_equations:
+- eq.chem.ergun
+related_topics:
+- reactors-intro
+- darcy-weisbach

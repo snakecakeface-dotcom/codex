@@ -1,0 +1,36 @@
+id: eq.enviro.thod_removal
+name: First-order removal
+domain: Environmental
+blurb: Exponential concentration decay for first-order removal.
+latex: C=C_0 e^{-kt}
+symbols:
+- symbol: C
+  meaning: Concentration
+  si_unit: kg/m^3
+- symbol: C_0
+  meaning: Initial concentration
+  si_unit: kg/m^3
+- symbol: k
+  meaning: Rate constant
+  si_unit: 1/s
+- symbol: t
+  meaning: Time
+  si_unit: s
+assumptions:
+- First-order kinetics
+- Batch / batch-like
+methodologies:
+- transport-phenomena
+- conservation-laws
+harness_tools: []
+citations:
+- cite.wikipedia-first-order
+related_topics:
+- water-treatment-intro
+- environmental-engineering-overview
+- chemical-kinetics-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

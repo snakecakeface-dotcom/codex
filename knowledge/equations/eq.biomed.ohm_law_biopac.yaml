@@ -1,0 +1,31 @@
+id: eq.biomed.ohm_law_biopac
+name: Tissue impedance magnitude
+domain: Biomedical
+blurb: Magnitude impedance from voltage and current amplitudes.
+latex: '|Z|=\frac{V}{I}'
+symbols:
+- symbol: Z
+  meaning: Impedance
+  si_unit: ohm
+- symbol: V
+  meaning: Voltage amp
+  si_unit: V
+- symbol: I
+  meaning: Current amp
+  si_unit: A
+assumptions:
+- Linear sinusoidal measurement
+methodologies:
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-bioimpedance
+related_topics:
+- biomedical-instrumentation
+- biomechanics
+- ohms-law
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

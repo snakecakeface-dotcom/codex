@@ -1,0 +1,36 @@
+id: eq.mech.work_energy
+name: Work–kinetic energy
+domain: Mechanical
+blurb: Net work equals change in kinetic energy.
+latex: W=\Delta K=\tfrac{1}{2}m(v^{2}-v_0^{2})
+symbols:
+- symbol: W
+  meaning: Net work
+  si_unit: J
+- symbol: m
+  meaning: Mass
+  si_unit: kg
+- symbol: v
+  meaning: Final speed
+  si_unit: m/s
+- symbol: v_0
+  meaning: Initial speed
+  si_unit: m/s
+assumptions:
+- Particle / rigid translation
+- Inertial frame
+methodologies:
+- conservation-laws
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-work-energy
+related_topics:
+- continuum-and-properties
+- vehicle-dynamics-chassis
+- robot-dynamics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

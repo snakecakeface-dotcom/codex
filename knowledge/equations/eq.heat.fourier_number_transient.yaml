@@ -1,0 +1,50 @@
+id: eq.heat.fourier_number_transient
+name: Lumped Bi≪1 cooling
+domain: Chemical
+blurb: Lumped capacitance exponential cooling.
+latex: \frac{T-T_{\infty}}{T_i-T_{\infty}}=e^{-(hA/(\rho V c))t}
+symbols:
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+- symbol: T_{\infty}
+  meaning: Fluid temperature
+  si_unit: K
+- symbol: T_i
+  meaning: Initial temperature
+  si_unit: K
+- symbol: h
+  meaning: HTC
+  si_unit: W/(m^2*K)
+- symbol: A
+  meaning: Area
+  si_unit: m^2
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+- symbol: V
+  meaning: Volume
+  si_unit: m^3
+- symbol: c
+  meaning: Specific heat
+  si_unit: J/(kg*K)
+- symbol: t
+  meaning: Time
+  si_unit: s
+assumptions:
+- Spatially uniform solid temperature (Bi≪1)
+methodologies:
+- lumped-dynamics
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-lumped-capacitance
+related_topics:
+- thermal-resistance
+- convection-intro
+- fourier-conduction
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

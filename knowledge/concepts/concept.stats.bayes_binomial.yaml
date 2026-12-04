@@ -1,0 +1,9 @@
+id: concept.stats.bayes_binomial
+name: Bayes and binomial models
+domain: Mathematics
+blurb: Binomial likelihoods and Bayes updates support validation and reliability reasoning.
+related_equations:
+- eq.math.bayes
+- eq.math.binomial_pmf
+related_topics:
+- probability-statistics

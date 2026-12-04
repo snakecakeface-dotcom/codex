@@ -1,0 +1,29 @@
+id: eq.math.bayes
+name: Bayes' theorem
+domain: Mathematics
+blurb: Update beliefs given evidence.
+latex: P(A\mid B)=\frac{P(B\mid A)P(A)}{P(B)}
+symbols:
+- symbol: A
+  meaning: Hypothesis
+  si_unit: '1'
+- symbol: B
+  meaning: Evidence
+  si_unit: '1'
+assumptions:
+- P(B)>0
+methodologies:
+- numerical-approximation
+- reliability-methods
+harness_tools: []
+citations:
+- cite.wikipedia-bayes
+related_topics:
+- probability-statistics
+- fault-tree-intro
+- vehicle-validation-testing
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-7 seed

@@ -17,6 +17,17 @@ requires:
 citations:
 - cite.computational-mit-fea
 - cite.computational-nasa-cfd-vv
+equations:
+- eq.comp.residual_norm
+- eq.civil.beam_bending
+- eq.comp.mesh_dof
+- eq.math.eigenvalue_problem
+- eq.comp.condition_number
+- eq.comp.element_stiffness
+- eq.comp.jacobi_iteration
+- eq.comp.gauss_seidel
+- eq.math.svd_rank
+- eq.math.green_identity_2
 ---
 
 # Finite element analysis

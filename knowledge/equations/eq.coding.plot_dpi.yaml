@@ -1,0 +1,30 @@
+id: eq.coding.plot_dpi
+name: Pixel count from DPI
+domain: Coding
+blurb: Horizontal pixels from width in inches and DPI.
+latex: N_x=w_{\mathrm{in}}\cdot\mathrm{DPI}
+symbols:
+- symbol: N_x
+  meaning: Pixels
+  si_unit: '1'
+- symbol: w_{\mathrm{in}}
+  meaning: Width
+  si_unit: in
+- symbol: DPI
+  meaning: Dots per inch
+  si_unit: 1/in
+assumptions:
+- Raster output
+methodologies:
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-dpi
+related_topics:
+- matplotlib-plotting
+- jupyter-notebooks
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

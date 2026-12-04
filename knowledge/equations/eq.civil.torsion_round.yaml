@@ -1,0 +1,30 @@
+id: eq.civil.torsion_round
+name: Round-shaft torsion stress
+domain: Civil
+blurb: Shear stress in elastic circular shaft torsion.
+latex: \tau=\frac{T r}{J}
+symbols:
+- symbol: T
+  meaning: Torque
+  si_unit: N*m
+- symbol: r
+  meaning: Radius
+  si_unit: m
+- symbol: J
+  meaning: Polar moment
+  si_unit: m^4
+assumptions:
+- Circular cross-section
+- Linear elastic
+methodologies:
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-torsion
+related_topics:
+- strength-of-materials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

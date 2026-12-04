@@ -1,0 +1,33 @@
+id: eq.petro.heat_of_vaporization_balance
+name: Simple vaporizer duty
+domain: Petrochemical
+blurb: Heat rate to vaporize mass flow at latent enthalpy.
+latex: Q=\dot{m}\,\Delta h_{\mathrm{vap}}
+symbols:
+- symbol: Q
+  meaning: Heat rate
+  si_unit: W
+- symbol: \dot{m}
+  meaning: Mass flow
+  si_unit: kg/s
+- symbol: \Delta h_{\mathrm{vap}}
+  meaning: Latent heat
+  si_unit: J/kg
+assumptions:
+- Complete vaporization
+- Neglected sensible heat
+methodologies:
+- conservation-laws
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.wikipedia-enthalpy
+related_topics:
+- distillation-intro
+- petrochemical-overview
+- steam-tables
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

@@ -13,6 +13,11 @@ requires:
 - derivatives
 equations:
 - eq.math.fundamental_theorem_calculus
+- eq.math.definite_integral
+- eq.math.average_value
+- eq.coding.trapezoid_rule
+- eq.math.integration_by_parts
+- eq.math.partial_fractions_idea
 sources:
 - title: OpenStax — Calculus Vol. 1 (integration)
   url: https://openstax.org/details/books/calculus-volume-1

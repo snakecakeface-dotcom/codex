@@ -1,0 +1,33 @@
+id: eq.systems.req_volatility
+name: Requirements change rate
+domain: Systems
+blurb: Fraction of requirements changed per unit time.
+latex: v_{\mathrm{req}}=\frac{N_{\mathrm{changed}}}{N_{\mathrm{req}}\,\Delta t}
+symbols:
+- symbol: v_{\mathrm{req}}
+  meaning: Change rate
+  si_unit: 1/s
+- symbol: N_{\mathrm{changed}}
+  meaning: Changed requirements
+  si_unit: '1'
+- symbol: N_{\mathrm{req}}
+  meaning: Total requirements
+  si_unit: '1'
+- symbol: \Delta t
+  meaning: Interval
+  si_unit: s
+assumptions:
+- Stable ID inventory over Δt
+methodologies:
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-requirements
+related_topics:
+- vehicle-requirements-architecture
+- requirements-interfaces
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

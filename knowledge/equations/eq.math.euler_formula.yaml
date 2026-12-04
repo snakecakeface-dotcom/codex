@@ -1,0 +1,26 @@
+id: eq.math.euler_formula
+name: Euler's formula
+domain: Mathematics
+blurb: Complex exponential on the unit circle.
+latex: e^{i\theta}=\cos\theta+i\sin\theta
+symbols:
+- symbol: \theta
+  meaning: Angle
+  si_unit: rad
+assumptions:
+- Complex analysis / Euler identity setting
+methodologies:
+- calculus-foundations
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-euler-formula
+related_topics:
+- complex-numbers
+- fourier-series
+- ac-phasors
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

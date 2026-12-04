@@ -1,0 +1,33 @@
+id: eq.petro.k_factor_wilson
+name: Wilson K-factor estimate
+domain: Petrochemical
+blurb: Approximate K-value from critical properties and acentric factor.
+latex: K_i=\frac{P_{c,i}}{P}\exp\!\big[5.37(1+\omega_i)(1-T_{c,i}/T)\big]
+symbols:
+- symbol: K_i
+  meaning: K-value
+  si_unit: '1'
+- symbol: P
+  meaning: Pressure
+  si_unit: Pa
+- symbol: T
+  meaning: Temperature
+  si_unit: K
+- symbol: \omega_i
+  meaning: Acentric factor
+  si_unit: '1'
+assumptions:
+- Wilson correlation regime
+methodologies:
+- property-models
+harness_tools: []
+citations:
+- cite.wikipedia-k-value
+related_topics:
+- distillation-intro
+- petrochemical-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-15 seed

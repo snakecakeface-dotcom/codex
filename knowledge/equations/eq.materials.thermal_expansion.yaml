@@ -1,0 +1,35 @@
+id: eq.materials.thermal_expansion
+name: Linear thermal expansion
+domain: Materials
+blurb: Fractional length change with temperature.
+latex: \frac{\Delta L}{L}=\alpha\Delta T
+symbols:
+- symbol: \Delta L
+  meaning: Length change
+  si_unit: m
+- symbol: L
+  meaning: Original length
+  si_unit: m
+- symbol: \alpha
+  meaning: Expansion coeff
+  si_unit: 1/K
+- symbol: \Delta T
+  meaning: Temperature change
+  si_unit: K
+assumptions:
+- Linear isotropic expansion
+methodologies:
+- constitutive-relations
+- structural-mechanics
+harness_tools: []
+citations:
+- cite.wikipedia-thermal-expansion
+related_topics:
+- materials-overview
+- materials-selection-intro
+- strength-of-materials
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

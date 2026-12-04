@@ -3,7 +3,8 @@ id: kirchhoff-laws
 title: Kirchhoff’s laws
 domain: Electrical
 status: outline
-blurb: Apply charge conservation at nodes and voltage balance around closed paths in lumped circuits.
+blurb: Apply charge conservation at nodes and voltage balance around closed paths
+  in lumped circuits.
 tags:
 - circuits
 methodologies:
@@ -15,6 +16,12 @@ requires:
 equations:
 - eq.elec.kcl
 - eq.elec.kvl
+- eq.elec.series_resistors
+- eq.elec.parallel_resistors
+- eq.elec.ohms_law
+- eq.elec.thevenin_voltage
+- eq.elec.norton_current
+- eq.elec.kvl_impedance
 citations:
 - cite.electrical-aac-kcl
 - cite.electrical-aac-kvl

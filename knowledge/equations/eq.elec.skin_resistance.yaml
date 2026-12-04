@@ -1,0 +1,35 @@
+id: eq.elec.skin_resistance
+name: AC resistance skin factor idea
+domain: Electrical
+blurb: High-frequency resistance rise when radius ≫ skin depth.
+latex: R_{\mathrm{ac}}\approx R_{\mathrm{dc}}\frac{a}{2\delta}
+symbols:
+- symbol: R_{\mathrm{ac}}
+  meaning: AC resistance
+  si_unit: ohm
+- symbol: R_{\mathrm{dc}}
+  meaning: DC resistance
+  si_unit: ohm
+- symbol: a
+  meaning: Conductor radius
+  si_unit: m
+- symbol: \delta
+  meaning: Skin depth
+  si_unit: m
+assumptions:
+- Good-conductor round wire asymptotic
+methodologies:
+- continuum-fields
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-skin-effect
+related_topics:
+- electromagnetics-intro
+- ac-phasors
+- electrical-power
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

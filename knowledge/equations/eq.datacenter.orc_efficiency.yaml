@@ -1,0 +1,30 @@
+id: eq.datacenter.orc_efficiency
+name: Heat-engine thermal efficiency
+domain: Data Centers
+blurb: Net work over heat input for a waste-heat power cycle.
+latex: \eta=\frac{W_{\mathrm{net}}}{Q_{\mathrm{in}}}
+symbols:
+- symbol: eta
+  meaning: ORC efficiency
+  si_unit: '1'
+- symbol: W
+  meaning: Net work
+  si_unit: J
+- symbol: Q
+  meaning: Heat input
+  si_unit: J
+assumptions:
+- Defined cycle boundary
+methodologies:
+- thermodynamic-cycles
+harness_tools: []
+citations:
+- cite.datacenter.doe-design-guide
+related_topics:
+- data-center-waste-heat-power-generation
+- rankine-cycle
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

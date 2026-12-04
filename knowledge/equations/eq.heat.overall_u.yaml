@@ -1,0 +1,35 @@
+id: eq.heat.overall_u
+name: Overall heat transfer coefficient (plane)
+domain: Chemical
+blurb: Series resistances defining U based on a reference area.
+latex: \frac{1}{U}=\frac{1}{h_i}+R''+\frac{1}{h_o}
+symbols:
+- symbol: U
+  meaning: Overall HTC
+  si_unit: W/(m^2*K)
+- symbol: h_i
+  meaning: Inner HTC
+  si_unit: W/(m^2*K)
+- symbol: h_o
+  meaning: Outer HTC
+  si_unit: W/(m^2*K)
+- symbol: R''
+  meaning: Foul/wall resistance
+  si_unit: m^2*K/W
+assumptions:
+- Same area basis for each term
+methodologies:
+- network-analogy
+- transport-phenomena
+harness_tools:
+- overall_heat_transfer_coefficient
+citations:
+- cite.wikipedia-overall-htc
+related_topics:
+- heat-exchangers-lmtd
+- thermal-resistance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

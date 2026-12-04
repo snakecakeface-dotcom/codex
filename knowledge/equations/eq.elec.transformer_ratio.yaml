@@ -1,0 +1,35 @@
+id: eq.elec.transformer_ratio
+name: Ideal transformer ratio
+domain: Electrical
+blurb: Primary/secondary voltage equals turns ratio.
+latex: \frac{V_p}{V_s}=\frac{N_p}{N_s}
+symbols:
+- symbol: V_p
+  meaning: Primary voltage
+  si_unit: V
+- symbol: V_s
+  meaning: Secondary voltage
+  si_unit: V
+- symbol: N_p
+  meaning: Primary turns
+  si_unit: '1'
+- symbol: N_s
+  meaning: Secondary turns
+  si_unit: '1'
+assumptions:
+- Ideal transformer
+methodologies:
+- circuit-analysis
+- network-analogy
+harness_tools: []
+citations:
+- cite.wikipedia-transformer
+related_topics:
+- power-grid-basics
+- transformers-intro
+- electrical-power
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

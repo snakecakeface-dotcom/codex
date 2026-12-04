@@ -1,0 +1,35 @@
+id: eq.petro.fenske
+name: Fenske minimum stages
+domain: Petrochemical
+blurb: Minimum theoretical stages at total reflux for binary ideal separation.
+latex: N_{\min}=\frac{\ln\!\big[(x_d/(1-x_d))/(x_b/(1-x_b))\big]}{\ln\alpha}
+symbols:
+- symbol: N_{\min}
+  meaning: Minimum stages
+  si_unit: '1'
+- symbol: x_d
+  meaning: Distillate light fraction
+  si_unit: '1'
+- symbol: x_b
+  meaning: Bottoms light fraction
+  si_unit: '1'
+- symbol: \alpha
+  meaning: Relative volatility
+  si_unit: '1'
+assumptions:
+- Constant relative volatility
+- Binary mixture
+methodologies:
+- transport-phenomena
+- optimization-simulation
+harness_tools: []
+citations:
+- cite.wikipedia-fenske
+related_topics:
+- distillation-intro
+- petrochemical-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

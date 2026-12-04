@@ -1,0 +1,26 @@
+id: eq.mfg.am_min_wall_guideline
+name: Practical minimum wall thickness (LPBF guideline)
+domain: Manufacturing
+blurb: OEM-style lower bound on reliable solid walls in laser powder-bed fusion (not a physics law).
+latex: t_{\mathrm{wall,min}}\approx 0.4\,\mathrm{mm}\ \text{to}\ 0.8\,\mathrm{mm}
+symbols:
+- symbol: t_{\mathrm{wall,min}}
+  meaning: Practical minimum solid wall thickness
+  si_unit: m
+assumptions:
+- Laser powder-bed fusion of common engineering alloys
+- Machine-, alloy-, and orientation-dependent; confirm on the target system
+- Load-bearing or sealing walls often need the upper end of the range
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.am-design-guidelines-metal
+- cite.civilmaterials.nist_additive_metals
+related_topics:
+- additive-manufacturing-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-04'
+  review_notes: Aggregated OEM DfAM guidance for teaching; not a universal limit.

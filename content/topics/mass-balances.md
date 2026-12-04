@@ -3,7 +3,8 @@ id: mass-balances
 title: Mass balances
 domain: Chemical
 status: outline
-blurb: Account for accumulation, inlets, outlets, generation, and consumption in process systems.
+blurb: Account for accumulation, inlets, outlets, generation, and consumption in process
+  systems.
 tags:
 - balances
 methodologies:
@@ -14,6 +15,9 @@ requires:
 equations:
 - eq.chemical.mass_balance
 - eq.fluids.continuity
+- eq.chem.mass_balance_open
+- eq.chem.stoich_extent
+- eq.chem.stoich_mass
 concepts:
 - concept.lumped_ode_balance
 citations:

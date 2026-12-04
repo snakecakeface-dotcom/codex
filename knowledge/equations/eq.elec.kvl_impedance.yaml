@@ -1,0 +1,25 @@
+id: eq.elec.kvl_impedance
+name: Phasor KVL
+domain: Electrical
+blurb: Phasor voltages around a loop sum to zero.
+latex: \sum_k \mathbf{V}_k=0
+symbols:
+- symbol: \mathbf{V}_k
+  meaning: Phasor voltage
+  si_unit: V
+assumptions:
+- Lumped sinusoidal steady state
+methodologies:
+- circuit-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-kvl
+related_topics:
+- kirchhoff-laws
+- ac-phasors
+- impedance
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-13 seed

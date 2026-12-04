@@ -1,0 +1,24 @@
+---
+id: json-tool-schemas
+title: JSON tool schemas
+domain: Coding
+status: outline
+blurb: Specify and validate machine-readable tool inputs and outputs.
+tags:
+- json
+- tools
+- AI
+methodologies:
+- computational-workflow
+requires:
+- python-functions-modules
+citations:
+- cite.topic-jsonschema-guide
+equations:
+- eq.fluids.darcy_weisbach_pressure
+- eq.coding.unit_conversion
+- eq.coding.json_schema_size
+- eq.coding.unit_test_pass_rate
+- eq.coding.json_bytes
+---
+

@@ -3,7 +3,8 @@ id: fourier-series
 title: Fourier series
 domain: Mathematics
 status: outline
-blurb: Represent periodic behavior with harmonics and connect it to boundary-value problems.
+blurb: Represent periodic behavior with harmonics and connect it to boundary-value
+  problems.
 tags:
 - Fourier
 methodologies:
@@ -13,6 +14,11 @@ requires:
 - trigonometry
 citations:
 - cite.topic-fourier-mit
+equations:
+- eq.math.fourier_coefficient
+- eq.math.fourier_series_def
+- eq.math.euler_formula
+- eq.math.fft_complexity
 ---
 
 # Fourier series

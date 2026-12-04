@@ -24,6 +24,18 @@ sources:
 - title: MIT OCW — 18.330 / computational science materials
   url: https://ocw.mit.edu/search/?q=numerical+methods
   note: OCW search hub
+equations:
+- eq.math.central_difference
+- eq.comp.cfl
+- eq.comp.residual_norm
+- eq.coding.newton_raphson
+- eq.coding.trapezoid_rule
+- eq.comp.explicit_euler
+- eq.comp.finite_difference_1st
+- eq.math.taylor_second
+- eq.comp.jacobi_iteration
+- eq.comp.gauss_seidel
+- eq.comp.richardson_extrap
 ---
 
 # Numerical methods

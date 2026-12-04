@@ -3,7 +3,8 @@ id: vehicle-validation-testing
 title: Vehicle validation and testing
 domain: Automotive
 status: outline
-blurb: Vehicle-level verification and validation across safety, durability, environment, energy, emissions, noise, and software.
+blurb: Vehicle-level verification and validation across safety, durability, environment,
+  energy, emissions, noise, and software.
 tags:
 - automotive-validation
 - vehicle-test-engineering
@@ -25,6 +26,12 @@ citations:
 - cite.automotive.manufacturing-nhtsa-ncap
 - cite.automotive.manufacturing-epa-tests
 - cite.automotive.manufacturing-epa-compliance-testing
+equations:
+- eq.automotive.requirement_coverage
+- eq.coding.relative_error
+- eq.automotive.test_coverage_cases
+- eq.systems.vv_pass_rate
+- eq.systems.test_escape_rate
 ---
 
 # Vehicle validation and testing

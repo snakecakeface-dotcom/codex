@@ -1,0 +1,11 @@
+id: concept.carnot_limit
+name: Carnot limit
+blurb: No heat engine between two reservoirs can exceed Carnot efficiency.
+domain: Energy
+equations:
+- eq.energy.carnot
+topics:
+- energy-systems-overview
+- second-law-thermo
+- rankine-cycle
+citations: []

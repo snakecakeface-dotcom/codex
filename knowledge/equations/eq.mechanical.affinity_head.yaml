@@ -1,0 +1,26 @@
+id: eq.mechanical.affinity_head
+name: Pump affinity (head)
+domain: Mechanical
+blurb: Affinity scaling of head with speed (geom. similar).
+latex: \frac{H_2}{H_1}=\left(\frac{N_2}{N_1}\right)^{2}
+symbols:
+- symbol: H
+  meaning: Head
+  si_unit: m
+- symbol: N
+  meaning: Rotational speed
+  si_unit: 1/s
+assumptions:
+- Dynamically similar incompressible turbomachine
+methodologies:
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-affinity
+related_topics:
+- affinity-laws
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed

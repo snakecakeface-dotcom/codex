@@ -18,6 +18,11 @@ sources:
 - title: OpenStax — Precalculus (functions)
   url: https://openstax.org/details/books/precalculus-2e
   note: CC textbook
+equations:
+- eq.math.limit_definition
+- eq.math.chain_rule
+- eq.math.function_composition
+- eq.math.squeeze_idea
 ---
 
 # Functions and graphs

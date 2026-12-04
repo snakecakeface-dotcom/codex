@@ -1,0 +1,31 @@
+id: eq.safety.hazard_rate_event
+name: Event frequency from exposure
+domain: Safety
+blurb: Initiating frequency from exposures times failure probability.
+latex: f=N_{\mathrm{exp}}\,p_{\mathrm{fail}}
+symbols:
+- symbol: f
+  meaning: Event frequency
+  si_unit: 1/s
+- symbol: N_{\mathrm{exp}}
+  meaning: Exposure rate
+  si_unit: 1/s
+- symbol: p_{\mathrm{fail}}
+  meaning: Failure probability
+  si_unit: '1'
+assumptions:
+- Independent exposure trials idealization
+methodologies:
+- risk-safety
+harness_tools: []
+citations:
+- cite.wikipedia-sil
+related_topics:
+- functional-safety-intro
+- hazard-analysis-intro
+- process-safety-petro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-6 seed

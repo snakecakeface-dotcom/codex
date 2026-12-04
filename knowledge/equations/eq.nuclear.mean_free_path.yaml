@@ -1,0 +1,24 @@
+id: eq.nuclear.mean_free_path
+name: Neutron mean free path
+domain: Nuclear
+blurb: Average distance between interactions for total macroscopic cross section Σt.
+latex: \lambda=\frac{1}{\Sigma_t}
+symbols:
+- symbol: \Sigma_t
+  meaning: Macroscopic total cross section
+  si_unit: 1/m
+assumptions:
+- Homogeneous medium teaching definition
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-mean-free-path
+related_topics:
+- neutron-moderation
+- atomic-nucleus
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

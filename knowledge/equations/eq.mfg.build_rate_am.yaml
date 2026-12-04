@@ -1,0 +1,33 @@
+id: eq.mfg.build_rate_am
+name: AM volumetric build rate
+domain: Manufacturing
+blurb: Scan speed × hatch width × layer height as a build-rate proxy.
+latex: \dot{V}=v\,w\,h
+symbols:
+- symbol: \dot{V}
+  meaning: Build rate
+  si_unit: m^3/s
+- symbol: v
+  meaning: Scan speed
+  si_unit: m/s
+- symbol: w
+  meaning: Hatch width
+  si_unit: m
+- symbol: h
+  meaning: Layer height
+  si_unit: m
+assumptions:
+- Continuous hatch coverage idealization
+methodologies:
+- manufacturing-process
+harness_tools: []
+citations:
+- cite.wikipedia-additive
+related_topics:
+- additive-manufacturing-intro
+- manufacturing-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

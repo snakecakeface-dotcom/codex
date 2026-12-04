@@ -1,0 +1,27 @@
+id: eq.systems.interface_n2
+name: Interface count scaling
+domain: Systems
+blurb: Pairwise interface count grows quadratically with components.
+latex: N_{\mathrm{IF}}\propto n(n-1)/2
+symbols:
+- symbol: N_{\mathrm{IF}}
+  meaning: Interfaces
+  si_unit: '1'
+- symbol: n
+  meaning: Components
+  si_unit: '1'
+assumptions:
+- Fully connected pairwise idealization
+methodologies:
+- systems-engineering
+harness_tools: []
+citations:
+- cite.wikipedia-systems-engineering
+related_topics:
+- requirements-interfaces
+- systems-engineering-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-10 seed

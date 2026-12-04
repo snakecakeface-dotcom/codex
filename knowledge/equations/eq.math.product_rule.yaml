@@ -1,0 +1,26 @@
+id: eq.math.product_rule
+name: Product rule
+domain: Mathematics
+blurb: Derivative of a product of functions.
+latex: (uv)'=u'v+uv'
+symbols:
+- symbol: u
+  meaning: First factor
+  si_unit: '1'
+- symbol: v
+  meaning: Second factor
+  si_unit: '1'
+assumptions:
+- Differentiable u,v
+methodologies:
+- calculus-foundations
+harness_tools: []
+citations:
+- cite.wikipedia-derivative
+related_topics:
+- derivatives
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

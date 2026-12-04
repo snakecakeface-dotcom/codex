@@ -1,0 +1,29 @@
+id: eq.mech.transmissibility
+name: Force transmissibility (approx)
+domain: Mechanical
+blurb: Steady force transmissibility vs frequency ratio r=ω/ωn.
+latex: TR=\sqrt{\frac{1+(2\zeta r)^{2}}{(1-r^{2})^{2}+(2\zeta r)^{2}}}
+symbols:
+- symbol: TR
+  meaning: Transmissibility
+  si_unit: '1'
+- symbol: \zeta
+  meaning: Damping ratio
+  si_unit: '1'
+- symbol: r
+  meaning: Frequency ratio
+  si_unit: '1'
+assumptions:
+- Forced 1-DOF base/force model as stated
+methodologies:
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-vibration-isolation
+related_topics:
+- vibrations-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

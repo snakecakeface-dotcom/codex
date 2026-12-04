@@ -1,0 +1,685 @@
+==== eq.nuclear.mass_energy
+name: Mass–energy equivalence
+blurb: Rest energy associated with a rest mass.
+latex: E = m c^{2}
+symbols:
+assumptions:
+- Rest-frame form shown (relativistic total energy includes kinetic terms separately)
+
+==== eq.nuclear.half_life
+name: Half-life from decay constant
+blurb: Time for population to fall by half under exponential decay.
+latex: t_{1/2}=\frac{\ln 2}{\lambda}
+symbols:
+assumptions:
+- Single exponential mode
+
+==== eq.nuclear.binding_energy_per_nucleon
+name: Binding energy per nucleon
+blurb: Average binding energy indicating nuclear stability trends.
+latex: BE/A=\frac{\big[Zm_H+(A-Z)m_n-m_{\mathrm{atom}}\big]c^{2}}{A}
+symbols:
+assumptions:
+- Atomic mass formulation as stated
+
+==== eq.nuclear.mass_defect
+name: Mass defect
+blurb: Nucleon mass sum minus nuclear mass.
+latex: \Delta m=Z m_p+(A-Z)m_n-m_{\mathrm{nucleus}}
+symbols:
+assumptions:
+- Rest masses in consistent units
+
+==== eq.nuclear.effective_multiplication
+name: Effective neutron multiplication factor
+latex: k_{\mathrm{eff}} = \frac{N_{g+1}}{N_g}
+blurb: Compare successive generations of neutrons in a finite multiplying system, including neutron losses through absorption and leakage.
+symbols:
+  - symbol: k_{\mathrm{eff}}
+    meaning: Effective neutron multiplication factor
+    si_unit: '1'
+  - symbol: N_g
+    meaning: Neutron population in generation g
+    si_unit: '1'
+  - symbol: N_{g+1}
+    meaning: Neutron population in the following generation
+    si_unit: '1'
+assumptions:
+  - Neutron populations are interpreted as generation-averaged quantities for a fixed system configuration.
+  - The effective factor includes neutron loss by absorption and leakage; external source strength is not part of the multiplication ratio.
+
+==== eq.nuclear.reactivity
+name: Reactivity
+blurb: Fractional departure of k from criticality.
+latex: \rho=\frac{k-1}{k}
+symbols:
+assumptions:
+- Point-kinetics / effective k definition
+
+==== eq.nuclear.six_factor
+name: Six-factor k∞ idea
+blurb: Infinite-medium multiplication as product of six-factor groups (condensed).
+latex: k_{\infty}=\eta\varepsilon pf
+symbols:
+assumptions:
+- Homogeneous lattice six-factor model
+
+==== eq.nuclear.buckling_bare
+name: Bare-reactor geometric buckling (sphere)
+blurb: Lowest-mode geometric buckling for a bare sphere.
+latex: B_g^{2}=\left(\frac{\pi}{R}\right)^{2}
+symbols:
+assumptions:
+- One-group diffusion bare reactor
+
+==== eq.nuclear.diffusion_length
+name: Neutron diffusion length
+blurb: Characteristic diffusion length from D and absorption.
+latex: L=\sqrt{D/\Sigma_a}
+symbols:
+assumptions:
+- One-group diffusion theory
+
+==== eq.nuclear.one_group_critical
+name: One-group criticality condition
+blurb: Critical when production balances leakage+absorption (schematic).
+latex: k_{\mathrm{eff}}=\frac{\nu\Sigma_f/D}{B_g^{2}+\Sigma_a/D}
+symbols:
+assumptions:
+- One-group diffusion bare reactor schematic
+
+==== eq.nuclear.prompt_neutron_lifetime
+name: Prompt neutron lifetime idea
+blurb: Characteristic prompt lifetime scale in one-group theory.
+latex: \ell^*=\frac{1}{v\Sigma_a}
+symbols:
+assumptions:
+- One-group infinite-medium schematic
+
+==== eq.nuclear.buckling_cylinder
+name: Bare cylinder buckling
+blurb: Geometric buckling for a bare finite cylinder.
+latex: B_g^{2}=\left(\frac{2.405}{R}\right)^{2}+\left(\frac{\pi}{H}\right)^{2}
+symbols:
+assumptions:
+- One-group bare reactor
+
+==== eq.nuclear.doppler_coeff_idea
+name: Fuel temperature reactivity idea
+blurb: Reactivity derivative w.r.t. fuel temperature (Doppler).
+latex: \alpha_T=\frac{\partial\rho}{\partial T_{\mathrm{fuel}}}
+symbols:
+assumptions:
+- Defined operating point
+
+==== eq.nuclear.macroscopic_xs
+name: Macroscopic cross section
+blurb: Macroscopic XS from number density times microscopic XS.
+latex: \Sigma=N\sigma
+symbols:
+assumptions:
+- Single nuclide contribution
+
+==== eq.nuclear.exponential_decay
+name: Exponential decay law
+blurb: First-order decay of a population (e.g. radionuclide inventory) with constant decay constant.
+latex: \frac{dN}{dt} = -\lambda N
+symbols:
+assumptions:
+- Constant \lambda (no time-varying environment effects)
+- Single species / single decay mode in the balance shown
+
+==== eq.nuclear.decay_heat_power
+name: Decay heat power proxy
+blurb: Shutdown thermal power as a fraction of prior operating power.
+latex: P_{\mathrm{decay}}(t)=P_0\,f(t)
+symbols:
+assumptions:
+- Known irradiation history encoded in f(t)
+
+==== eq.nuclear.activity
+name: Activity
+blurb: Decay rate (becquerels) for population N.
+latex: A=\lambda N
+symbols:
+assumptions:
+- Constant λ
+
+==== eq.nuclear.decay_heat_way_wigner_idea
+name: Way–Wigner decay heat idea
+blurb: Classic approximate decay-heat fraction vs time after shutdown (schematic).
+latex: P(t)/P_0\approx 0.066\,t^{-0.2}
+symbols:
+assumptions:
+- Way–Wigner style correlation regime
+
+==== eq.nuclear.linear_heat_rate
+name: Linear heat rate
+blurb: Power per unit length of fuel.
+latex: q'=\frac{Q}{L}
+symbols:
+assumptions:
+- Averaging length defined
+
+==== eq.heat.fourier_law
+name: Fourier’s law of conduction
+blurb: Conductive heat flux proportional to the negative temperature gradient.
+latex: \mathbf{q}'' = -k\,\nabla T
+symbols:
+assumptions:
+- Continuum medium
+- Isotropic form shown (tensor k for anisotropic solids)
+
+==== eq.heat.biot
+name: Biot number
+blurb: Internal conduction vs surface convection resistance.
+latex: \mathrm{Bi}=\frac{h L}{k_s}
+symbols:
+assumptions:
+- Lumped vs distributed criterion context
+
+==== eq.nuclear.conduction_cylinder
+name: Radial conduction (cylinder)
+blurb: Radial heat flow through a cylindrical shell.
+latex: q_r=-k\,2\pi r L\frac{dT}{dr}
+symbols:
+assumptions:
+- 1D radial steady conduction
+
+==== eq.nuclear.linear_power_peak
+name: Peaking factor
+blurb: Local heat-flux peaking relative to core average.
+latex: F_q=\frac{q''_{\max}}{q''_{\mathrm{avg}}}
+symbols:
+assumptions:
+- Defined core averaging domain
+
+==== eq.nuclear.mean_free_path
+name: Neutron mean free path
+blurb: Average distance between interactions for total macroscopic cross section Σt.
+latex: \lambda=\frac{1}{\Sigma_t}
+symbols:
+assumptions:
+- Homogeneous medium teaching definition
+
+==== eq.nuclear.lethargy
+name: Lethargy increment
+blurb: Logarithmic energy variable used in moderation theory.
+latex: u=\ln\frac{E_0}{E}
+symbols:
+assumptions:
+- E>0
+
+==== eq.nuclear.migration_area
+name: Migration area
+blurb: Diffusion area plus Fermi age (migration area).
+latex: M^{2}=L^{2}+\tau
+symbols:
+assumptions:
+- Age-diffusion theory grouping
+
+==== eq.nuclear.decay_chain_bateman_idea
+name: Parent–daughter activity idea
+blurb: Daughter activity from its inventory in a decay chain.
+latex: A_2(t)=\lambda_2 N_2(t)
+symbols:
+assumptions:
+- Defined chain inventories
+
+==== eq.nuclear.decay_constant_half
+name: Decay constant from half-life
+blurb: Convert half-life to decay constant.
+latex: \lambda=\frac{\ln 2}{t_{1/2}}
+symbols:
+assumptions:
+- Single exponential mode
+
+==== eq.chemical.mass_balance
+name: General mass balance
+blurb: Accumulation equals inflow minus outflow plus generation minus consumption.
+latex: \frac{dM}{dt}=\sum \dot{m}_{in}-\sum \dot{m}_{out}+\dot{m}_{gen}-\dot{m}_{cons}
+symbols:
+assumptions:
+- The control volume and component basis are defined consistently
+- Generation and consumption terms represent reactions or sources within the boundary
+
+==== eq.thermo.steady_energy_balance
+name: Steady control-volume energy balance
+latex: 0=\dot{Q}-\dot{W}_{s}+\sum_{in}\dot{m}(h+V^2/2+gz)-\sum_{out}\dot{m}(h+V^2/2+gz)
+blurb: Steady-flow first-law balance with heat in, shaft work out, and stream energy transport.
+symbols:
+assumptions:
+- Steady operation with no energy accumulation
+- Heat into and shaft work out are positive
+- Each inlet and outlet stream is included
+
+==== eq.nuclear.boiling_crisis_qcrit_idea
+name: Critical heat flux idea
+blurb: CHF depends on mass flux, quality, pressure, and geometry.
+latex: q''_{\mathrm{CHF}}=f(\mathrm{G},x,p,\mathrm{geometry})
+symbols:
+assumptions:
+- Correlation/regime-specific function f
+
+==== eq.nuclear.void_fraction
+name: Homogeneous void fraction
+blurb: Void fraction from quality in a homogeneous-density model.
+latex: \alpha=\frac{1}{1+\frac{1-x}{x}\frac{\rho_g}{\rho_f}}
+symbols:
+assumptions:
+- Homogeneous flow
+- No slip
+
+==== eq.thermo.quality
+name: Vapor quality
+blurb: Mass fraction of vapor in a saturated mixture.
+latex: x=\frac{m_g}{m_f+m_g}
+symbols:
+assumptions:
+- Saturated two-phase mixture
+
+==== eq.materials.young_modulus
+name: Young's modulus definition
+blurb: Slope of the linear elastic stress–strain region.
+latex: E=\frac{\sigma}{\varepsilon}\big|_{\text{elastic}}
+symbols:
+assumptions:
+- Uniaxial test
+- Elastic regime
+
+==== eq.materials.hardness_proxy
+name: Simple strength–hardness proxy
+blurb: Order-of-magnitude link between hardness H and ultimate strength (material-class
+latex: \sigma_{u}\approx c\,H
+symbols:
+assumptions:
+- Empirical, alloy-class specific — not universal
+
+==== eq.materials.poisson_ratio
+name: Poisson's ratio
+blurb: Negative ratio of lateral to axial strain under uniaxial load.
+latex: \nu=-\frac{\varepsilon_{\mathrm{lat}}}{\varepsilon_{\mathrm{axial}}}
+symbols:
+assumptions:
+- Isotropic continuum in elastic range
+
+==== eq.materials.shear_modulus
+name: Shear modulus (isotropic)
+blurb: Isotropic relation among E, G, and ν.
+latex: G=\frac{E}{2(1+\nu)}
+symbols:
+assumptions:
+- Homogeneous isotropic linear elastic solid
+
+==== eq.materials.hardness_brinell
+name: Brinell hardness number
+blurb: Brinell hardness from load and indentation diameters.
+latex: \mathrm{HB}=\frac{2F}{\pi D(D-\sqrt{D^{2}-d^{2}})}
+symbols:
+assumptions:
+- Standard Brinell test geometry
+
+==== eq.materials.thermal_expansion
+name: Linear thermal expansion
+blurb: Fractional length change with temperature.
+latex: \frac{\Delta L}{L}=\alpha\Delta T
+symbols:
+assumptions:
+- Linear isotropic expansion
+
+==== eq.materials.conductivity_wiedemann
+name: Wiedemann–Franz idea
+blurb: Thermal to electrical conductivity ratio proportional to T.
+latex: \frac{k}{\sigma}=LT
+symbols:
+assumptions:
+- Metals in the WF regime
+
+==== eq.materials.diffusivity_arrhenius
+name: Diffusivity Arrhenius
+blurb: Temperature-activated solid-state diffusivity.
+latex: D=D_0 e^{-Q/(RT)}
+symbols:
+assumptions:
+- Single activated mechanism
+
+==== eq.materials.hardness_vickers
+name: Vickers hardness
+blurb: Vickers number from load and diagonal (conventional units form).
+latex: \mathrm{HV}=1.854\frac{F}{d^{2}}
+symbols:
+assumptions:
+- Standard Vickers geometry / unit convention
+
+==== eq.materials.thermal_stress
+name: Constrained thermal stress
+blurb: Stress from fully constrained thermal strain.
+latex: \sigma=E\alpha\Delta T
+symbols:
+assumptions:
+- Fully constrained uniaxial bar
+
+==== eq.materials.hardness_rockwell_idea
+name: Rockwell hardness reading
+blurb: Rockwell number from depth reading with scale constants.
+latex: \mathrm{HR}=N-d/s
+symbols:
+assumptions:
+- Specified Rockwell scale
+
+==== eq.materials.safety_factor
+name: Deterministic safety factor
+blurb: Ratio of allowable to working stress.
+latex: n=\frac{\sigma_{\mathrm{allow}}}{\sigma_{\mathrm{working}}}
+symbols:
+assumptions:
+- Defined allowables from code/material data
+
+==== eq.materials.von_mises
+name: von Mises yield criterion
+blurb: Equivalent stress for ductile yielding comparison to σy.
+latex: \sigma_v=\sqrt{\frac{(\sigma_1-\sigma_2)^{2}+(\sigma_2-\sigma_3)^{2}+(\sigma_3-\sigma_1)^{2}}{2}}
+symbols:
+assumptions:
+- Isotropic ductile metal idealization
+
+==== eq.materials.fatigue_basquin
+name: Basquin fatigue relation
+blurb: High-cycle stress–life power law.
+latex: \sigma_a=\sigma_f'(2N_f)^{b}
+symbols:
+assumptions:
+- High-cycle regime
+- Constant amplitude
+
+==== eq.materials.rule_of_mixtures_e
+name: Rule of mixtures (modulus)
+blurb: Isostrain composite modulus estimate.
+latex: E_c=E_f V_f+E_m(1-V_f)
+symbols:
+assumptions:
+- Isostrain Voigt bound idealization
+
+==== eq.materials.creep_norton
+name: Norton creep power law
+blurb: Steady-state creep rate vs stress.
+latex: \dot{\varepsilon}=A\sigma^{n}
+symbols:
+assumptions:
+- Secondary creep regime
+
+==== eq.materials.rule_mixtures_density
+name: Composite density ROM
+blurb: Volume-weighted composite density.
+latex: \rho_c=\rho_f V_f+\rho_m(1-V_f)
+symbols:
+assumptions:
+- Void-free two-phase composite
+
+==== eq.materials.paris_law
+name: Paris fatigue crack law
+blurb: Crack growth rate vs stress-intensity range.
+latex: \frac{da}{dN}=C(\Delta K)^{m}
+symbols:
+assumptions:
+- Paris regime
+
+==== eq.civil.hookes_law_uniaxial
+name: Hooke's law (uniaxial)
+blurb: Linear elastic uniaxial constitutive law.
+latex: \sigma=E\varepsilon
+symbols:
+assumptions:
+- Linear elastic isotropic material
+- Small strain
+
+==== eq.materials.true_stress
+name: True stress
+blurb: Load divided by instantaneous cross-section area.
+latex: \sigma_t=\frac{F}{A}
+symbols:
+assumptions:
+- Uniform stress over the section
+
+==== eq.materials.true_strain
+name: True (logarithmic) strain
+blurb: Integrated strain based on instantaneous length.
+latex: \varepsilon_t=\ln\!\left(\frac{L}{L_0}\right)
+symbols:
+assumptions:
+- Uniaxial homogeneous deformation
+
+==== eq.safety.risk
+name: Risk as likelihood × consequence
+blurb: Simple risk index used in screening matrices.
+latex: R = L \times C
+symbols:
+assumptions:
+- Ordinal/semi-quantitative scores as defined by the method
+
+==== eq.safety.risk_matrix
+name: Risk as likelihood × severity
+blurb: Simple risk index from likelihood and severity scores.
+latex: R=L\times S
+symbols:
+assumptions:
+- Ordinal scores treated as multiplicative index
+
+==== eq.safety.sil_pfd
+name: PFDavg order-of-magnitude (SIL)
+blurb: Rough order linking SIL target to average probability of failure on demand.
+latex: \mathrm{PFD}_{\mathrm{avg}} \sim 10^{-\mathrm{SIL}}
+symbols:
+assumptions:
+- Demand mode framing
+- Order-of-magnitude teaching aid, not a design calc
+
+==== eq.safety.lopa_risk_reduction
+name: LOPA risk reduction factor
+blurb: Required risk reduction from initiating frequency to tolerable frequency.
+latex: \mathrm{RRF}=\frac{f_{\mathrm{init}}}{f_{\mathrm{tol}}}
+symbols:
+assumptions:
+- Independent layers idealized in LOPA
+
+==== eq.safety.hazard_rate_event
+name: Event frequency from exposure
+blurb: Initiating frequency from exposures times failure probability.
+latex: f=N_{\mathrm{exp}}\,p_{\mathrm{fail}}
+symbols:
+assumptions:
+- Independent exposure trials idealization
+
+==== eq.reliability.parallel_reliability
+name: Parallel reliability (1-of-n)
+blurb: Reliability of an active parallel redundant set.
+latex: R_{\mathrm{sys}}=1-\prod_i(1-R_i)
+symbols:
+assumptions:
+- Independent failures
+- 1-of-n success
+
+==== eq.safety.sil_risk_graph_idea
+name: Risk graph reduction idea
+blurb: SIL selection from consequence/frequency/possibility/demand parameters.
+latex: \mathrm{SIL}=g(C,F,P,W)
+symbols:
+assumptions:
+- Standard risk-graph calibration as adopted by the project
+
+==== eq.safety.sil_pfd_target
+name: SIL PFD band idea
+blurb: Order-of-magnitude PFD bands used in SIL tables.
+latex: 10^{-(n+1)}<\mathrm{PFD}_{\mathrm{avg}}\le 10^{-n}
+symbols:
+assumptions:
+- Low-demand mode table mapping
+
+==== eq.safety.sil_risk_reduction_order
+name: Risk reduction decades
+blurb: Order-of-magnitude risk reduction factor.
+latex: \mathrm{RRF}=10^{k}
+symbols:
+assumptions:
+- Log-scale risk targeting
+
+==== eq.safety.event_tree_freq
+name: Event-tree outcome frequency
+blurb: Initiating frequency times path probabilities.
+latex: f_{\mathrm{out}}=f_{\mathrm{init}}\prod_i p_i
+symbols:
+assumptions:
+- Independent successive branches
+
+==== eq.safety.risk_priority_number
+name: FMEA RPN
+blurb: Severity × occurrence × detection risk priority number.
+latex: \mathrm{RPN}=S\times O\times D
+symbols:
+assumptions:
+- Ordinal scores on a defined scale
+
+==== eq.safety.far_field_overpressure_idea
+name: Blast scaled distance
+blurb: Hopkinson–Cranz scaled distance for blast charts.
+latex: Z=\frac{R}{W^{1/3}}
+symbols:
+assumptions:
+- Free-field hemispherical charts
+
+==== eq.safety.hazop_risk_score
+name: HAZOP risk score
+blurb: Likelihood times consequence score for a deviation.
+latex: RS=L\times C
+symbols:
+assumptions:
+- Defined ordinal scales
+
+==== eq.safety.bowtie_barrier_fail
+name: Barrier failure probability product
+blurb: Path probability through independent failed barriers.
+latex: P_{\mathrm{path}}=P_{\mathrm{init}}\prod_i P_{\mathrm{barrier},i}
+symbols:
+assumptions:
+- Independent barriers
+
+==== eq.reliability.exponential_reliability
+name: Constant-hazard reliability
+blurb: Reliability under constant failure rate λ.
+latex: R(t)=e^{-\lambda t}
+symbols:
+assumptions:
+- Constant hazard
+- Non-repairable item for R(t)
+
+==== eq.reliability.mtbf
+name: MTBF for constant hazard
+blurb: Mean time between failures when λ is constant.
+latex: \mathrm{MTBF}=\frac{1}{\lambda}
+symbols:
+assumptions:
+- Constant hazard rate model
+
+==== eq.math.gaussian_pdf
+name: Normal (Gaussian) PDF
+blurb: Continuous normal density.
+latex: f(x)=\frac{1}{\sigma\sqrt{2\pi}}\exp\!\left(-\frac{(x-\mu)^{2}}{2\sigma^{2}}\right)
+symbols:
+assumptions:
+- \sigma>0
+
+==== eq.reliability.weibull_reliability
+name: Weibull reliability
+blurb: Two-parameter Weibull reliability function.
+latex: R(t)=\exp\!\left(-\left(\frac{t}{\eta}\right)^{\beta}\right)
+symbols:
+assumptions:
+- t≥0
+- η>0
+- β>0
+
+==== eq.reliability.failure_rate_weibull
+name: Weibull hazard rate
+blurb: Instantaneous failure rate for Weibull life model.
+latex: h(t)=\frac{\beta}{\eta}\left(\frac{t}{\eta}\right)^{\beta-1}
+symbols:
+assumptions:
+- Same Weibull parameters as R(t)
+
+==== eq.reliability.bathtub_regions
+name: Piecewise hazard idea
+blurb: Bathtub curve as early-life, useful-life, and wear-out hazards.
+latex: h(t)=\begin{cases}h_1&t<t_a\\h_2&t_a\le t<t_b\\h_3&t\ge t_b\end{cases}
+symbols:
+assumptions:
+- Piecewise-constant schematic
+
+==== eq.reliability.weibull_cdf
+name: Weibull CDF
+blurb: Failure probability for Weibull lifetime.
+latex: F(t)=1-e^{-(t/\eta)^{\beta}}
+symbols:
+assumptions:
+- Two-parameter Weibull
+
+==== eq.reliability.mttf_exponential
+name: MTTF exponential
+blurb: Mean time to failure for constant hazard.
+latex: \mathrm{MTTF}=\frac{1}{\lambda}
+symbols:
+assumptions:
+- Non-repairable exponential item
+
+==== eq.reliability.availability
+name: Inherent availability
+blurb: Steady availability from MTBF and MTTR.
+latex: A=\frac{\mathrm{MTBF}}{\mathrm{MTBF}+\mathrm{MTTR}}
+symbols:
+assumptions:
+- Alternating up/down cycles
+- Steady-state
+
+==== eq.reliability.series_reliability
+name: Series reliability
+blurb: System reliability for independent series components.
+latex: R_{\mathrm{sys}}=\prod_i R_i
+symbols:
+assumptions:
+- Independent failures
+- Series success logic
+
+==== eq.safety.event_probability_indep
+name: Independent AND probability
+blurb: Joint probability for independent events.
+latex: P(A\cap B)=P(A)P(B)
+symbols:
+assumptions:
+- Statistical independence
+
+==== eq.reliability.k_out_of_n
+name: k-out-of-n reliability
+blurb: Identical independent units, need ≥k working.
+latex: R=\sum_{i=k}^{n}\binom{n}{i}r^{i}(1-r)^{n-i}
+symbols:
+assumptions:
+- IID units
+- Active redundancy
+
+==== eq.reliability.binomial_reliability_demo
+name: Success-run reliability bound idea
+blurb: Demonstration reliability lower bound after n successes (approx form).
+latex: R\ge (1-C)^{1/n}
+symbols:
+assumptions:
+- IID Bernoulli trials
+- Zero failures
+
+==== eq.reliability.bayesian_update_beta
+name: Beta–Binomial posterior mean
+blurb: Posterior mean of a Bernoulli rate with Beta(α,β) prior.
+latex: \hat{p}=\frac{\alpha+s}{\alpha+\beta+n}
+symbols:
+assumptions:
+- Beta prior conjugate to Bernoulli
+
+MISSING

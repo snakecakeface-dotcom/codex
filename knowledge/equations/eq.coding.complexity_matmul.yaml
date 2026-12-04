@@ -1,0 +1,26 @@
+id: eq.coding.complexity_matmul
+name: Naive matmul complexity
+domain: Coding
+blurb: Classical triple-loop multiply cost for n×n matrices.
+latex: T(n)=\Theta(n^{3})
+symbols:
+- symbol: n
+  meaning: Dimension
+  si_unit: '1'
+assumptions:
+- Schoolbook algorithm
+methodologies:
+- computational-workflow
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.nist-si
+related_topics:
+- numpy-arrays
+- linear-algebra
+- python-functions-modules
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

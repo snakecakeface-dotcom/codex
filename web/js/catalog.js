@@ -114,6 +114,11 @@ window.CODEX_DOMAINS = [
     blurb: "Vehicle requirements, design, production, validation, operation, and circularity.",
     order: 21,
   },
+  {
+    id: "Data Centers",
+    blurb: "Compute infrastructure, cooling, energy reuse, resilience, and facility economics.",
+    order: 22,
+  },
 ];
 
 window.CODEX_METHODOLOGIES = [
@@ -232,6 +237,11 @@ window.CODEX_METHODOLOGIES = [
     name: "Optimization and simulation",
     blurb: "Model-based design, CFD/FEA workflows, and numerical optimization.",
   },
+  {
+    id: "techno-economic-analysis",
+    name: "Techno-economic analysis",
+    blurb: "Capital and operating costs, life-cycle value, scenarios, and investment trade studies.",
+  },
 ];
 
 window.CODEX_CATALOG = [
@@ -246,6 +256,7 @@ window.CODEX_CATALOG = [
     tags: ["algebra"],
     methodologies: ["calculus-foundations"],
     requires: [],
+    equations: ["eq.math.pythagorean", "eq.math.quadratic_formula", "eq.math.mean_variance", "eq.math.quadratic_mean_root", "eq.math.binomial_theorem", "eq.math.geometric_series"],
     sources: [
       { title: "Khan Academy — Algebra", url: "https://www.khanacademy.org/math/algebra", note: "Free structured practice" },
       { title: "LibreTexts — Elementary Algebra", url: "https://math.libretexts.org/Bookshelves/Algebra/Elementary_Algebra_(OpenStax)", note: "Open textbook" },
@@ -263,6 +274,7 @@ window.CODEX_CATALOG = [
     tags: ["complex"],
     methodologies: ["calculus-foundations"],
     requires: ["trigonometry", "algebra-essentials"],
+    equations: ["eq.math.euler_identity", "eq.math.euler_formula", "eq.math.quadratic_formula", "eq.math.complex_modulus", "eq.math.quadratic_mean_root", "eq.math.de_moivre"],
     sources: [
       { title: "Khan Academy — Complex numbers", url: "https://www.khanacademy.org/math/algebra2/x2ec2f6f830c9fb89:complex", note: "Intro" },
       { title: "Wikipedia — Complex number", url: "https://en.wikipedia.org/wiki/Complex_number", note: "Survey" },
@@ -280,7 +292,7 @@ window.CODEX_CATALOG = [
     tags: ["calculus"],
     methodologies: ["calculus-foundations"],
     requires: ["limits-continuity"],
-    equations: ["eq.math.derivative_limit"],
+    equations: ["eq.math.derivative_limit", "eq.math.central_difference", "eq.math.chain_rule", "eq.math.product_rule", "eq.math.taylor_first", "eq.math.lhopital", "eq.comp.finite_difference_1st", "eq.math.taylor_second", "eq.math.taylor_remainder"],
     notebooks: ["math-derivatives-demo"],
     sources: [
       { title: "OpenStax — Calculus Vol. 1 (derivatives)", url: "https://openstax.org/details/books/calculus-volume-1", note: "Differentiation chapters" },
@@ -298,7 +310,7 @@ window.CODEX_CATALOG = [
     tags: ["Pi theorem", "similarity"],
     methodologies: ["dimensional-analysis"],
     requires: ["si-units", "algebra-essentials"],
-    equations: ["eq.math.buckingham_pi"],
+    equations: ["eq.math.buckingham_pi", "eq.fluids.froude_number", "eq.fluids.weber_number", "eq.heat.peclet_number", "eq.chem.schmidt", "eq.chem.damkohler", "eq.chem.sherwood", "eq.fluids.stokes_drag", "eq.fluids.capillary_number", "eq.fluids.weber_breakup_idea"],
     citations: ["cite.topic-dimensional-analysis-nasa"],
     sources: [
       { title: "NASA — Prediction of propellant tank pressurization requirements by dimensional analysis", url: "https://ntrs.nasa.gov/citations/19660019780", note: "NASA technical note applying dimensional analysis to tank pressurization." },
@@ -315,7 +327,7 @@ window.CODEX_CATALOG = [
     tags: ["eigen", "matrices", "modes"],
     methodologies: ["linear-algebra-methods"],
     requires: ["linear-algebra"],
-    equations: ["eq.math.eigen_equation"],
+    equations: ["eq.math.eigen_equation", "eq.math.eigenvalue_problem", "eq.math.characteristic_poly", "eq.math.determinant_2x2", "eq.math.svd_idea", "eq.math.eigen_trace"],
     notebooks: ["math-eigen-demo"],
     sources: [
       { title: "Wikipedia — Eigenvalues and eigenvectors", url: "https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors", note: "Definitions + applications" },
@@ -334,6 +346,7 @@ window.CODEX_CATALOG = [
     tags: ["Fourier"],
     methodologies: ["calculus-foundations"],
     requires: ["integrals", "trigonometry"],
+    equations: ["eq.math.fourier_coefficient", "eq.math.fourier_series_def", "eq.math.euler_formula", "eq.math.fft_complexity"],
     citations: ["cite.topic-fourier-mit"],
     sources: [
       { title: "MIT OpenCourseWare — Linear Partial Differential Equations", url: "https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-fall-2006/", note: "Course description includes Fourier series and transforms as PDE solution methods." },
@@ -350,6 +363,7 @@ window.CODEX_CATALOG = [
     tags: ["functions"],
     methodologies: ["calculus-foundations"],
     requires: ["algebra-essentials"],
+    equations: ["eq.math.limit_definition", "eq.math.chain_rule", "eq.math.function_composition", "eq.math.squeeze_idea"],
     sources: [
       { title: "Khan Academy — Functions", url: "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:functions", note: "Intro functions" },
       { title: "OpenStax — Precalculus (functions)", url: "https://openstax.org/details/books/precalculus-2e", note: "CC textbook" },
@@ -366,7 +380,7 @@ window.CODEX_CATALOG = [
     tags: ["calculus"],
     methodologies: ["calculus-foundations"],
     requires: ["derivatives"],
-    equations: ["eq.math.fundamental_theorem_calculus"],
+    equations: ["eq.math.fundamental_theorem_calculus", "eq.math.definite_integral", "eq.math.average_value", "eq.coding.trapezoid_rule", "eq.math.integration_by_parts", "eq.math.partial_fractions_idea"],
     sources: [
       { title: "OpenStax — Calculus Vol. 1 (integration)", url: "https://openstax.org/details/books/calculus-volume-1", note: "Integration chapters" },
       { title: "MIT OCW — 18.01SC", url: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/", note: "Integration unit" },
@@ -383,6 +397,7 @@ window.CODEX_CATALOG = [
     tags: ["PDE"],
     methodologies: ["lumped-dynamics"],
     requires: ["ordinary-differential-equations", "multivariable-calculus", "fourier-series"],
+    equations: ["eq.math.divergence", "eq.chemical.fick_second_law", "eq.math.heat_equation_1d", "eq.math.laplacian", "eq.math.green_identity_2"],
     citations: ["cite.topic-pde-mit"],
     sources: [
       { title: "MIT OpenCourseWare — Linear Partial Differential Equations", url: "https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-fall-2006/", note: "Course overview of diffusion, Laplace/Poisson, and wave equations." },
@@ -399,6 +414,7 @@ window.CODEX_CATALOG = [
     tags: ["calculus"],
     methodologies: ["calculus-foundations", "conservation-laws"],
     requires: ["functions-graphs"],
+    equations: ["eq.math.limit_definition", "eq.math.continuity_point", "eq.math.squeeze_idea", "eq.math.lhopital"],
     sources: [
       { title: "OpenStax — Calculus Vol. 1", url: "https://openstax.org/details/books/calculus-volume-1", note: "Ch. on limits" },
       { title: "MIT OCW — Single Variable Calculus", url: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/", note: "Lecture videos + notes" },
@@ -416,6 +432,7 @@ window.CODEX_CATALOG = [
     tags: ["matrices", "systems"],
     methodologies: ["calculus-foundations", "linear-algebra-methods"],
     requires: ["algebra-essentials"],
+    equations: ["eq.math.matrix_multiply", "eq.math.eigen_equation", "eq.math.determinant_2x2", "eq.math.eigenvalue_problem", "eq.comp.condition_number", "eq.math.svd_idea", "eq.math.dot_product", "eq.math.cross_product_mag", "eq.math.svd_rank"],
     notebooks: ["math-eigen-demo"],
     sources: [
       { title: "MIT OCW — 18.06 Linear Algebra", url: "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/", note: "Gilbert Strang lectures" },
@@ -434,6 +451,7 @@ window.CODEX_CATALOG = [
     tags: ["calculus"],
     methodologies: ["calculus-foundations"],
     requires: ["integrals", "trigonometry"],
+    equations: ["eq.math.gradient", "eq.math.partial_derivative", "eq.math.divergence", "eq.math.chain_rule_multi", "eq.math.fubini_idea", "eq.math.line_integral"],
     sources: [
       { title: "OpenStax — Calculus Vol. 3", url: "https://openstax.org/details/books/calculus-volume-3", note: "Multivariable" },
       { title: "MIT OCW — 18.02", url: "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/", note: "OCW course" },
@@ -450,6 +468,7 @@ window.CODEX_CATALOG = [
     tags: ["numerics"],
     methodologies: ["numerical-approximation"],
     requires: ["derivatives", "integrals", "linear-algebra", "eigenvalues-eigenvectors"],
+    equations: ["eq.math.central_difference", "eq.comp.cfl", "eq.comp.residual_norm", "eq.coding.newton_raphson", "eq.coding.trapezoid_rule", "eq.comp.explicit_euler", "eq.comp.finite_difference_1st", "eq.math.taylor_second", "eq.comp.jacobi_iteration", "eq.comp.gauss_seidel", "eq.comp.richardson_extrap"],
     sources: [
       { title: "NIST DLC — Digital Library of Mathematical Functions notes", url: "https://dlmf.nist.gov/", note: "Special functions + refs" },
       { title: "Wikipedia — Numerical analysis", url: "https://en.wikipedia.org/wiki/Numerical_analysis", note: "Survey" },
@@ -467,7 +486,7 @@ window.CODEX_CATALOG = [
     tags: ["ODE", "dynamics"],
     methodologies: ["lumped-dynamics"],
     requires: ["derivatives", "integrals"],
-    equations: ["eq.math.separable_ode", "eq.math.linear_first_order_ode"],
+    equations: ["eq.math.separable_ode", "eq.math.linear_first_order_ode", "eq.math.laplace_definition", "eq.comp.explicit_euler"],
     concepts: ["concept.lumped_ode_balance"],
     notebooks: ["math-ode-demo"],
     sources: [
@@ -486,6 +505,7 @@ window.CODEX_CATALOG = [
     tags: ["stats", "uncertainty"],
     methodologies: ["calculus-foundations"],
     requires: ["integrals", "algebra-essentials"],
+    equations: ["eq.math.gaussian_pdf", "eq.math.mean_variance", "eq.math.sample_variance", "eq.math.bayes", "eq.math.binomial_pmf", "eq.math.poisson_pdf", "eq.reliability.bayesian_update_beta", "eq.math.clt_idea", "eq.math.harmonic_mean"],
     citations: ["cite.topic-probability-nist"],
     sources: [
       { title: "NIST/SEMATECH e-Handbook of Statistical Methods", url: "https://www.itl.nist.gov/div898/handbook/", note: "Engineering-oriented statistical methods handbook." },
@@ -501,6 +521,7 @@ window.CODEX_CATALOG = [
     tags: ["units", "dimensions"],
     methodologies: ["calculus-foundations", "dimensional-analysis"],
     requires: [],
+    equations: ["eq.math.buckingham_pi", "eq.math.si_coherent", "eq.mech.density_def", "eq.mech.pressure_def", "eq.coding.pint_dimensionality"],
     citations: ["cite.topic-si-units-nist"],
     sources: [
       { title: "NIST — SI Units", url: "https://www.nist.gov/pml/owm/metric-si/si-units", note: "SI defining constants, base and derived units, prefixes, and writing conventions." },
@@ -517,6 +538,7 @@ window.CODEX_CATALOG = [
     tags: ["trig"],
     methodologies: ["calculus-foundations"],
     requires: ["algebra-essentials"],
+    equations: ["eq.math.pythagorean", "eq.math.euler_identity", "eq.math.trig_identity_pythag", "eq.math.law_of_cosines", "eq.math.de_moivre"],
     sources: [
       { title: "Khan Academy — Trigonometry", url: "https://www.khanacademy.org/math/trigonometry", note: "Course path" },
       { title: "LibreTexts — Trigonometry", url: "https://math.libretexts.org/Bookshelves/Precalculus/Book%3A_Trigonometry_(OpenStax)", note: "OpenStax via LibreTexts" },
@@ -533,6 +555,7 @@ window.CODEX_CATALOG = [
     tags: ["calculus", "vectors"],
     methodologies: ["calculus-foundations"],
     requires: ["multivariable-calculus"],
+    equations: ["eq.math.gradient", "eq.math.divergence", "eq.math.curl", "eq.math.laplacian", "eq.math.green_identity_idea", "eq.math.dot_product", "eq.math.cross_product_mag", "eq.math.line_integral", "eq.math.green_identity_2"],
     citations: ["cite.topic-vector-calculus-mit"],
     sources: [
       { title: "MIT OpenCourseWare — Multivariable Calculus", url: "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/", note: "Course covers differential, integral, and vector calculus in multiple variables." },
@@ -548,6 +571,7 @@ window.CODEX_CATALOG = [
     tags: ["harness", "API"],
     methodologies: ["computational-workflow"],
     requires: ["pint-units", "json-tool-schemas", "python-functions-modules"],
+    equations: ["eq.fluids.darcy_weisbach_pressure", "eq.coding.unit_conversion", "eq.coding.big_o_sort", "eq.coding.complexity_loop", "eq.coding.unit_test_pass_rate", "eq.coding.pint_dimensionality"],
     citations: ["cite.topic-harness-local"],
     sources: [
       { title: "Codex — Harness bridge", url: "harness.html", note: "Local project reference for the read-only engineering-harness interface." },
@@ -563,6 +587,7 @@ window.CODEX_CATALOG = [
     tags: ["python"],
     methodologies: ["calculus-foundations", "computational-workflow"],
     requires: ["python-basics"],
+    equations: ["eq.coding.complexity_matmul", "eq.coding.big_o_sort", "eq.math.matrix_multiply", "eq.coding.complexity_loop", "eq.coding.cache_hit_rate"],
     citations: ["cite.topic-python-modules"],
     sources: [
       { title: "Python Tutorial — Modules", url: "https://docs.python.org/3/tutorial/modules.html", note: "Official explanation of modules, imports, packages, and script entry points." },
@@ -578,6 +603,7 @@ window.CODEX_CATALOG = [
     tags: ["git"],
     methodologies: ["computational-workflow"],
     requires: [],
+    equations: ["eq.automotive.requirement_coverage", "eq.systems.requirement_trace", "eq.coding.git_churn", "eq.coding.unit_test_pass_rate", "eq.coding.git_diff_stat", "eq.systems.defect_density"],
     citations: ["cite.topic-git-progit"],
     sources: [
       { title: "Pro Git, second edition", url: "https://git-scm.com/book/en/v2", note: "Officially hosted book covering repositories, staging, commits, branches, and remotes." },
@@ -593,6 +619,7 @@ window.CODEX_CATALOG = [
     tags: ["json", "tools", "AI"],
     methodologies: ["computational-workflow"],
     requires: ["python-functions-modules"],
+    equations: ["eq.fluids.darcy_weisbach_pressure", "eq.coding.unit_conversion", "eq.coding.json_schema_size", "eq.coding.unit_test_pass_rate", "eq.coding.json_bytes"],
     citations: ["cite.topic-jsonschema-guide"],
     sources: [
       { title: "JSON Schema — Creating your first schema", url: "https://json-schema.org/learn/getting-started-step-by-step", note: "Official guide to describing and validating JSON instances." },
@@ -608,6 +635,7 @@ window.CODEX_CATALOG = [
     tags: ["jupyter"],
     methodologies: ["computational-workflow"],
     requires: ["python-basics"],
+    equations: ["eq.coding.relative_error", "eq.coding.rmse", "eq.math.mean_variance", "eq.coding.plot_dpi", "eq.coding.unit_test_pass_rate", "eq.coding.notebook_cell_count"],
     citations: ["cite.topic-jupyter-docs"],
     sources: [
       { title: "Project Jupyter Documentation", url: "https://docs.jupyter.org/en/latest/", note: "Project documentation describing notebooks and their interactive-computing uses." },
@@ -623,6 +651,7 @@ window.CODEX_CATALOG = [
     tags: ["plots"],
     methodologies: ["computational-workflow"],
     requires: ["numpy-arrays"],
+    equations: ["eq.math.rms", "eq.coding.rmse", "eq.math.mean_variance", "eq.coding.plot_dpi"],
     citations: ["cite.topic-matplotlib-quickstart"],
     sources: [
       { title: "Matplotlib — Quick start guide", url: "https://matplotlib.org/stable/users/explain/quick_start.html", note: "Official figure, axes, plotting, and object-oriented interface guide." },
@@ -638,6 +667,7 @@ window.CODEX_CATALOG = [
     tags: ["numpy"],
     methodologies: ["linear-algebra-methods"],
     requires: ["python-functions-modules", "linear-algebra"],
+    equations: ["eq.math.matrix_multiply", "eq.coding.complexity_matmul", "eq.coding.machine_epsilon_idea", "eq.coding.complexity_loop", "eq.coding.broadcast_shape", "eq.coding.astype_bytes", "eq.coding.cache_hit_rate"],
     citations: ["cite.topic-numpy-beginners"],
     sources: [
       { title: "NumPy — Absolute basics for beginners", url: "https://numpy.org/doc/stable/user/absolute_beginners.html", note: "Official introduction to ndarray shape, dtype, indexing, and operations." },
@@ -653,6 +683,7 @@ window.CODEX_CATALOG = [
     tags: ["python"],
     methodologies: ["computational-workflow"],
     requires: ["algebra-essentials"],
+    equations: ["eq.coding.relative_error", "eq.coding.rmse", "eq.coding.big_o_sort", "eq.coding.hash_load_factor", "eq.coding.big_o_hash", "eq.coding.broadcast_shape", "eq.coding.regex_backtrack_idea"],
     citations: ["cite.topic-python-tutorial"],
     sources: [
       { title: "Python Tutorial", url: "https://docs.python.org/3/tutorial/", note: "Official Python language tutorial for expressions, data types, and control flow." },
@@ -668,6 +699,7 @@ window.CODEX_CATALOG = [
     tags: ["sympy"],
     methodologies: ["computational-workflow"],
     requires: ["python-functions-modules", "derivatives"],
+    equations: ["eq.math.derivative_limit", "eq.math.chain_rule", "eq.coding.newton_raphson", "eq.math.quadratic_mean_root", "eq.coding.sympy_subs_count"],
     citations: ["cite.topic-sympy-tutorial"],
     sources: [
       { title: "SymPy — Introductory Tutorial", url: "https://docs.sympy.org/latest/tutorials/intro-tutorial/index.html", note: "Official tutorial introducing symbolic computation and common workflows." },
@@ -683,6 +715,7 @@ window.CODEX_CATALOG = [
     tags: ["testing", "pytest"],
     methodologies: ["numerical-approximation"],
     requires: ["python-functions-modules", "numerical-methods"],
+    equations: ["eq.coding.relative_error", "eq.coding.machine_epsilon_idea", "eq.coding.newton_raphson", "eq.coding.floating_ulp", "eq.comp.condition_number", "eq.coding.unit_test_pass_rate", "eq.coding.test_suite_duration"],
     citations: ["cite.topic-pytest-docs"],
     sources: [
       { title: "pytest Documentation", url: "https://docs.pytest.org/en/stable/", note: "Official test discovery, assertions, parametrization, and fixture documentation." },
@@ -698,6 +731,7 @@ window.CODEX_CATALOG = [
     tags: ["units", "pint"],
     methodologies: ["property-models", "computational-workflow"],
     requires: ["python-functions-modules", "si-units"],
+    equations: ["eq.math.buckingham_pi", "eq.coding.unit_conversion", "eq.math.si_coherent", "eq.coding.unit_test_pass_rate", "eq.coding.pint_dimensionality"],
     citations: ["cite.topic-pint-docs"],
     sources: [
       { title: "Pint Documentation", url: "https://pint.readthedocs.io/en/stable/", note: "Official Pint getting-started and user guides for quantities and units." },
@@ -714,7 +748,7 @@ window.CODEX_CATALOG = [
     tags: ["fluids", "energy"],
     methodologies: ["conservation-laws"],
     requires: ["continuity-equation", "hydrostatics", "integrals"],
-    equations: ["eq.fluids.bernoulli", "eq.mech.kinetic_energy"],
+    equations: ["eq.fluids.bernoulli", "eq.mech.kinetic_energy", "eq.fluids.pitot", "eq.fluids.torricelli", "eq.fluids.orifice_flow", "eq.fluids.venturi", "eq.fluids.orifice_cd"],
     citations: ["cite.wikidata-bernoulli"],
     sources: [
       { title: "Wikidata — Bernoulli's principle (Q181328)", url: "https://www.wikidata.org/wiki/Q181328", note: "Defining-formula provenance for eq.fluids.bernoulli." },
@@ -730,7 +764,7 @@ window.CODEX_CATALOG = [
     tags: ["fluids", "conservation"],
     methodologies: ["conservation-laws"],
     requires: ["continuum-and-properties", "derivatives"],
-    equations: ["eq.fluids.continuity"],
+    equations: ["eq.fluids.continuity", "eq.fluids.mass_flow", "eq.math.divergence", "eq.fluids.continuity_incomp", "eq.fluids.euler_eq_along"],
     citations: ["cite.mechchem-doe-continuity"],
     sources: [
       { title: "U.S. Department of Energy Fundamentals Handbook — Continuity Equation", url: "https://engineeringlibrary.org/reference/continuity-equation-fluid-flow-doe-handbook" },
@@ -746,7 +780,7 @@ window.CODEX_CATALOG = [
     tags: ["fluids", "properties"],
     methodologies: ["continuum-fields", "transport-phenomena"],
     requires: ["si-units", "algebra-essentials"],
-    equations: ["eq.fluids.reynolds_number_pipe"],
+    equations: ["eq.fluids.reynolds_number_pipe", "eq.mech.density_def", "eq.mech.pressure_def", "eq.mech.newtons_second", "eq.mech.work_energy", "eq.mech.power_force_velocity", "eq.mech.potential_energy_grav", "eq.fluids.dynamic_viscosity_def"],
     citations: ["cite.mechchem-nist-fluid-data", "cite.mechchem-doe-continuity"],
     sources: [
       { title: "NIST Chemistry WebBook — Thermophysical Properties of Fluid Systems", url: "https://webbook.nist.gov/chemistry/fluid/" },
@@ -764,7 +798,7 @@ window.CODEX_CATALOG = [
     tags: ["fluids", "friction"],
     methodologies: ["dimensionless-correlations", "transport-phenomena"],
     requires: ["reynolds-number", "bernoulli"],
-    equations: ["eq.fluids.darcy_weisbach_pressure"],
+    equations: ["eq.fluids.darcy_weisbach_pressure", "eq.fluids.friction_factor_darcy", "eq.fluids.reynolds_number_pipe", "eq.fluids.hydraulic_diameter", "eq.fluids.colebrook_idea"],
     harness_tools: ["calculate_pressure_loss"],
     sources: [
       { title: "Wikipedia — Darcy–Weisbach equation", url: "https://en.wikipedia.org/wiki/Darcy%E2%80%93Weisbach_equation", note: "Formula + history" },
@@ -782,7 +816,7 @@ window.CODEX_CATALOG = [
     tags: ["thermo"],
     methodologies: ["conservation-laws"],
     requires: ["si-units", "integrals"],
-    equations: ["eq.thermo.steady_energy_balance", "eq.thermo.closed_first_law", "eq.thermo.ideal_gas"],
+    equations: ["eq.thermo.steady_energy_balance", "eq.thermo.closed_first_law", "eq.thermo.ideal_gas", "eq.thermo.first_law_closed", "eq.energy.isothermal_compress_work", "eq.thermo.cp_cv", "eq.thermo.polytropic"],
     concepts: ["concept.lumped_ode_balance"],
     citations: ["cite.mechchem-doe-energy"],
     sources: [
@@ -799,7 +833,7 @@ window.CODEX_CATALOG = [
     tags: ["fluids", "pressure"],
     methodologies: ["transport-phenomena"],
     requires: ["continuum-and-properties", "integrals"],
-    equations: ["eq.fluids.hydrostatic_pressure"],
+    equations: ["eq.fluids.hydrostatic_pressure", "eq.fluids.hydrostatic", "eq.fluids.torricelli", "eq.civil.hydrostatic_force_plane", "eq.civil.center_of_pressure"],
     citations: ["cite.mechchem-doe-continuity"],
     sources: [
       { title: "U.S. Department of Energy Fundamentals Handbook — Continuity Equation", url: "https://engineeringlibrary.org/reference/continuity-equation-fluid-flow-doe-handbook" },
@@ -815,7 +849,7 @@ window.CODEX_CATALOG = [
     tags: ["thermo", "gas"],
     methodologies: ["constitutive-relations", "property-models"],
     requires: ["first-law-thermo", "algebra-essentials"],
-    equations: ["eq.thermo.ideal_gas"],
+    equations: ["eq.thermo.ideal_gas", "eq.thermo.ideal_gas_state", "eq.thermo.gamma", "eq.thermo.speed_of_sound_ideal", "eq.energy.isothermal_compress_work", "eq.thermo.cp_cv", "eq.thermo.polytropic", "eq.thermo.isentropic_relation"],
     citations: ["cite.mechchem-nasa-mass-flow"],
     sources: [
       { title: "NASA Glenn Research Center — Mass Flow Rate Equations", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/mass-flow-rate-equations/" },
@@ -831,11 +865,23 @@ window.CODEX_CATALOG = [
     tags: ["compressible", "Mach"],
     methodologies: ["continuum-fields", "transport-phenomena"],
     requires: ["ideal-gas", "continuity-equation", "reynolds-number"],
-    equations: ["eq.fluids.continuity", "eq.thermo.ideal_gas", "eq.fluids.mach_number"],
+    equations: ["eq.fluids.continuity", "eq.thermo.ideal_gas", "eq.fluids.mach_number", "eq.fluids.mach_number_def", "eq.thermo.speed_of_sound_ideal", "eq.fluids.isothermal_compressibility_factor", "eq.fluids.euler_eq_along", "eq.fluids.mach_angle", "eq.thermo.isentropic_relation"],
     citations: ["cite.mechchem-nasa-mass-flow"],
     sources: [
       { title: "NASA Glenn Research Center — Mass Flow Rate Equations", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/mass-flow-rate-equations/" },
     ],
+  },
+  {
+    id: "vibrations-intro",
+    title: "Mechanical vibrations intro",
+    domain: "Mechanical",
+    status: "outline",
+    blurb: "Natural frequency, damping ratio, and force transmissibility for 1-DOF systems.",
+    body: "# Mechanical vibrations intro\n\nA mass–spring–damper is the canonical 1-DOF vibration model. Undamped natural frequency [eq.mech.natural_frequency_mass_spring] sets the resonance scale; the damping ratio [eq.mech.damping_ratio] governs overshoot and decay. Force transmissibility [eq.mech.transmissibility] shows how isolation improves above resonance for a given ζ.\n\n## Related\n\nSecond-order plant intuition also appears in [PID control](topic.html?id=pid-control) and [transfer functions](topic.html?id=transfer-functions).\n",
+    tags: ["vibration", "dynamics"],
+    methodologies: ["lumped-dynamics"],
+    requires: ["ordinary-differential-equations", "continuum-and-properties"],
+    equations: ["eq.mech.natural_frequency_mass_spring", "eq.mech.damping_ratio", "eq.mech.transmissibility", "eq.mech.hooke_spring", "eq.mech.torsional_spring", "eq.mech.kinetic_energy_rotation"],
   },
   {
     id: "minor-losses",
@@ -847,7 +893,7 @@ window.CODEX_CATALOG = [
     tags: ["fluids"],
     methodologies: ["dimensionless-correlations"],
     requires: ["darcy-weisbach"],
-    equations: ["eq.fluids.minor_loss", "eq.fluids.darcy_weisbach_pressure"],
+    equations: ["eq.fluids.minor_loss", "eq.fluids.darcy_weisbach_pressure", "eq.fluids.minor_loss_k", "eq.fluids.orifice_flow"],
     citations: ["cite.mechchem-doe-head-loss"],
     sources: [
       { title: "U.S. Department of Energy Fundamentals Handbook — Head Loss", url: "https://engineeringlibrary.org/reference/head-loss-fluid-flow-doe-handbook" },
@@ -863,7 +909,7 @@ window.CODEX_CATALOG = [
     tags: ["fluids", "friction"],
     methodologies: ["dimensionless-correlations"],
     requires: ["darcy-weisbach", "numerical-methods"],
-    equations: ["eq.fluids.laminar_friction", "eq.fluids.reynolds_number_pipe", "eq.fluids.darcy_weisbach_pressure"],
+    equations: ["eq.fluids.laminar_friction", "eq.fluids.reynolds_number_pipe", "eq.fluids.darcy_weisbach_pressure", "eq.fluids.colebrook_idea"],
     citations: ["cite.mechchem-doe-head-loss", "cite.mechchem-doe-flow-regimes"],
     sources: [
       { title: "U.S. Department of Energy Fundamentals Handbook — Head Loss", url: "https://engineeringlibrary.org/reference/head-loss-fluid-flow-doe-handbook" },
@@ -880,7 +926,7 @@ window.CODEX_CATALOG = [
     tags: ["pumps", "similarity"],
     methodologies: ["dimensional-analysis"],
     requires: ["pump-curves", "dimensional-analysis"],
-    equations: ["eq.mechanical.pump_affinity"],
+    equations: ["eq.mechanical.pump_affinity", "eq.mechanical.affinity_head", "eq.mechanical.affinity_power", "eq.fluids.pump_affinity_flow", "eq.fluids.affinity_diameter"],
     citations: ["cite.mechchem-doe-pumps"],
     sources: [
       { title: "U.S. Department of Energy Fundamentals Handbook — Centrifugal Pumps", url: "https://engineeringlibrary.org/reference/centrifugal-pumps-fluid-flow-doe-handbook" },
@@ -896,6 +942,7 @@ window.CODEX_CATALOG = [
     tags: ["pumps"],
     methodologies: ["dimensionless-correlations", "transport-phenomena"],
     requires: ["darcy-weisbach", "minor-losses"],
+    equations: ["eq.fluids.mass_flow", "eq.mechanical.pump_affinity", "eq.fluids.pump_power", "eq.fluids.pump_affinity_flow", "eq.mechanical.affinity_head", "eq.fluids.affinity_diameter"],
     citations: ["cite.mechchem-doe-pumps", "cite.mechchem-doe-head-loss"],
     sources: [
       { title: "U.S. Department of Energy Fundamentals Handbook — Centrifugal Pumps", url: "https://engineeringlibrary.org/reference/centrifugal-pumps-fluid-flow-doe-handbook" },
@@ -912,7 +959,7 @@ window.CODEX_CATALOG = [
     tags: ["thermo", "cycles"],
     methodologies: ["thermodynamic-cycles"],
     requires: ["steam-tables", "second-law-thermo"],
-    equations: ["eq.thermo.steady_energy_balance", "eq.thermo.entropy_balance"],
+    equations: ["eq.thermo.steady_energy_balance", "eq.thermo.entropy_balance", "eq.thermo.rankine_efficiency", "eq.thermo.rankine_net_work", "eq.energy.carnot"],
     citations: ["cite.mechchem-iapws-if97", "cite.mechchem-doe-energy"],
     sources: [
       { title: "IAPWS — Revised Release on the Industrial Formulation 1997 for Water and Steam", url: "https://iapws.org/technical-guidance/release/IF97-Rev" },
@@ -930,7 +977,7 @@ window.CODEX_CATALOG = [
     tags: ["dimensionless", "fluids"],
     methodologies: ["dimensional-analysis"],
     requires: ["continuum-and-properties", "dimensional-analysis"],
-    equations: ["eq.fluids.reynolds_number_pipe"],
+    equations: ["eq.fluids.reynolds_number_pipe", "eq.fluids.friction_factor_darcy", "eq.fluids.laminar_friction", "eq.fluids.minor_loss_k", "eq.fluids.stokes_drag", "eq.fluids.hydraulic_diameter", "eq.fluids.blasius_cf", "eq.fluids.dynamic_viscosity_def"],
     harness_tools: ["reynolds_number"],
     sources: [
       { title: "Wikipedia — Reynolds number", url: "https://en.wikipedia.org/wiki/Reynolds_number", note: "Definition + refs" },
@@ -948,7 +995,7 @@ window.CODEX_CATALOG = [
     tags: ["thermo"],
     methodologies: ["conservation-laws", "thermodynamic-cycles"],
     requires: ["first-law-thermo"],
-    equations: ["eq.thermo.entropy_balance"],
+    equations: ["eq.thermo.entropy_balance", "eq.energy.carnot", "eq.thermo.entropy_balance_idea", "eq.energy.exergy_heat", "eq.energy.carnot_cop_heat"],
     citations: ["cite.mechchem-nasa-entropy"],
     sources: [
       { title: "NASA Glenn Research Center — Second Law and Entropy", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/second-law-entropy/" },
@@ -964,6 +1011,7 @@ window.CODEX_CATALOG = [
     tags: ["thermo", "IAPWS"],
     methodologies: ["constitutive-relations", "property-models"],
     requires: ["first-law-thermo", "pint-units"],
+    equations: ["eq.thermo.ideal_gas_state", "eq.thermo.enthalpy_def", "eq.thermo.quality", "eq.thermo.clapeyron_slope"],
     citations: ["cite.mechchem-iapws-if97", "cite.mechchem-nist-fluid-data"],
     sources: [
       { title: "IAPWS — Revised Release on the Industrial Formulation 1997 for Water and Steam", url: "https://iapws.org/technical-guidance/release/IF97-Rev" },
@@ -980,7 +1028,7 @@ window.CODEX_CATALOG = [
     tags: ["AC", "phasors"],
     methodologies: ["circuit-analysis"],
     requires: ["complex-numbers", "capacitors-inductors"],
-    equations: ["eq.elec.capacitor_constitutive", "eq.elec.inductor_constitutive"],
+    equations: ["eq.elec.capacitor_constitutive", "eq.elec.inductor_constitutive", "eq.math.rms", "eq.elec.reactance_c", "eq.elec.reactance_l", "eq.elec.power_factor", "eq.elec.skin_depth", "eq.elec.rlc_impedance", "eq.elec.decibel_power", "eq.elec.rms_sine", "eq.elec.kvl_impedance"],
     citations: ["cite.electrical-aac-complex-numbers"],
     sources: [
       { title: "All About Circuits — Introduction to Complex Numbers", url: "https://www.allaboutcircuits.com/textbook/alternating-current/chpt-2/introduction-to-complex-numbers/", note: "Consulted complex-number representation of AC magnitude and phase." },
@@ -996,7 +1044,7 @@ window.CODEX_CATALOG = [
     tags: ["circuits", "dynamics"],
     methodologies: ["circuit-analysis", "constitutive-relations"],
     requires: ["ohms-law", "derivatives", "integrals"],
-    equations: ["eq.elec.capacitor_constitutive", "eq.elec.inductor_constitutive"],
+    equations: ["eq.elec.capacitor_constitutive", "eq.elec.inductor_constitutive", "eq.elec.energy_capacitor", "eq.elec.energy_inductor", "eq.elec.capacitance_def"],
     citations: ["cite.electrical-aac-capacitor", "cite.electrical-aac-inductor"],
     sources: [
       { title: "All About Circuits — Capacitors and Calculus", url: "https://www.allaboutcircuits.com/textbook/direct-current/chpt-13/capacitors-and-calculus/", note: "Consulted explanation of the ideal capacitor current-voltage relation and sign behavior." },
@@ -1013,7 +1061,7 @@ window.CODEX_CATALOG = [
     tags: ["circuits"],
     methodologies: ["circuit-analysis", "conservation-laws"],
     requires: ["si-units", "algebra-essentials"],
-    equations: ["eq.elec.charge_current", "eq.elec.ohms_law"],
+    equations: ["eq.elec.charge_current", "eq.elec.ohms_law", "eq.elec.conductance", "eq.elec.current_density", "eq.elec.rc_step_voltage"],
     citations: ["cite.electrical-aac-basics", "cite.electrical-aac-ohms-law"],
     sources: [
       { title: "All About Circuits — Voltage and Current", url: "https://www.allaboutcircuits.com/textbook/direct-current/chpt-1/voltage-current/", note: "Charge flow, voltage as energy per charge, and conventional-current circuit fundamentals." },
@@ -1030,12 +1078,24 @@ window.CODEX_CATALOG = [
     tags: ["power"],
     methodologies: ["circuit-analysis", "conservation-laws"],
     requires: ["ohms-law"],
-    equations: ["eq.elec.electrical_power", "eq.elec.ohms_law"],
+    equations: ["eq.elec.electrical_power", "eq.elec.ohms_law", "eq.math.rms", "eq.energy.electrical_energy", "eq.elec.three_phase_power", "eq.elec.power_factor", "eq.elec.transformer_ratio", "eq.elec.rms_sine", "eq.elec.power_triangle", "eq.elec.joule_heating", "eq.elec.power_factor_correction"],
     citations: ["cite.electrical-aac-power", "cite.electrical-aac-ohms-law"],
     sources: [
       { title: "All About Circuits — Power in Electric Circuits", url: "https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/power-electric-circuits/", note: "Consulted introduction to electrical power as voltage-current product." },
       { title: "All About Circuits — Ohm’s Law: How Voltage, Current, and Resistance Relate", url: "https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/voltage-current-resistance-relate/", note: "Consulted reference on Ohm’s law, voltage, current, resistance, and charge units." },
     ],
+  },
+  {
+    id: "electromagnetics-intro",
+    title: "Electromagnetics intro",
+    domain: "Electrical",
+    status: "outline",
+    blurb: "Field penetration and skin depth in conductors at AC frequencies.",
+    body: "# Electromagnetics intro\n\nAt AC frequencies, fields decay inside good conductors over a skin depth [eq.elec.skin_depth]. That length scale explains why high-frequency current crowds toward the surface and why conductor geometry matters for effective resistance.\n\n## Related\n\nPhasor circuit models live in [AC phasors](topic.html?id=ac-phasors).\n",
+    tags: ["em", "fields"],
+    methodologies: ["continuum-fields", "circuit-analysis"],
+    requires: ["ac-phasors", "ohms-law"],
+    equations: ["eq.elec.skin_depth", "eq.elec.faraday_emf", "eq.elec.ampere_law_idea", "eq.math.curl", "eq.elec.maxwell_faraday_diff", "eq.elec.mutual_inductance", "eq.elec.maxwell_ampere_diff", "eq.elec.skin_resistance", "eq.elec.magnetic_flux", "eq.elec.faraday_loop_flux"],
   },
   {
     id: "impedance",
@@ -1047,7 +1107,7 @@ window.CODEX_CATALOG = [
     tags: ["AC"],
     methodologies: ["circuit-analysis"],
     requires: ["ac-phasors", "series-parallel-resistors"],
-    equations: ["eq.elec.impedance", "eq.elec.capacitor_constitutive", "eq.elec.inductor_constitutive"],
+    equations: ["eq.elec.impedance", "eq.elec.capacitor_constitutive", "eq.elec.inductor_constitutive", "eq.elec.reactance_c", "eq.elec.reactance_l", "eq.elec.resonant_lc", "eq.elec.rlc_impedance"],
     citations: ["cite.electrical-aac-impedance"],
     sources: [
       { title: "All About Circuits — Series R, L, and C", url: "https://www.allaboutcircuits.com/textbook/alternating-current/chpt-5/series-r-l-and-c/", note: "Consulted impedance, reactive element, and AC network analysis examples." },
@@ -1063,7 +1123,7 @@ window.CODEX_CATALOG = [
     tags: ["circuits"],
     methodologies: ["circuit-analysis", "conservation-laws"],
     requires: ["ohms-law", "linear-algebra"],
-    equations: ["eq.elec.kcl", "eq.elec.kvl"],
+    equations: ["eq.elec.kcl", "eq.elec.kvl", "eq.elec.series_resistors", "eq.elec.parallel_resistors", "eq.elec.ohms_law", "eq.elec.thevenin_voltage", "eq.elec.norton_current", "eq.elec.kvl_impedance"],
     citations: ["cite.electrical-aac-kcl", "cite.electrical-aac-kvl"],
     sources: [
       { title: "All About Circuits — Kirchhoff’s Current Law", url: "https://www.allaboutcircuits.com/textbook/direct-current/chpt-6/kirchhoffs-current-law-kcl/", note: "Consulted statement and node-current example for KCL." },
@@ -1081,7 +1141,7 @@ window.CODEX_CATALOG = [
     tags: ["circuits", "analogy"],
     methodologies: ["constitutive-relations"],
     requires: ["charge-current-voltage"],
-    equations: ["eq.elec.ohms_law"],
+    equations: ["eq.elec.ohms_law", "eq.elec.conductance", "eq.elec.resistivity", "eq.elec.thevenin_voltage", "eq.elec.norton_current", "eq.elec.wheatstone", "eq.elec.joule_heating"],
     concepts: ["concept.thermal_electrical_analogy"],
     sources: [
       { title: "All About Circuits — Ohm’s law", url: "https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/ohms-law/", note: "Open textbook" },
@@ -1099,7 +1159,7 @@ window.CODEX_CATALOG = [
     tags: ["circuits", "ODE"],
     methodologies: ["lumped-dynamics", "circuit-analysis"],
     requires: ["capacitors-inductors", "ordinary-differential-equations"],
-    equations: ["eq.elec.capacitor_constitutive", "eq.elec.inductor_constitutive", "eq.elec.first_order_time_constants"],
+    equations: ["eq.elec.capacitor_constitutive", "eq.elec.inductor_constitutive", "eq.elec.first_order_time_constants", "eq.elec.rc_step_voltage", "eq.elec.rl_current"],
     citations: ["cite.electrical-aac-capacitor-transient", "cite.electrical-aac-inductor-transient"],
     sources: [
       { title: "All About Circuits — Capacitor Transient Response", url: "https://www.allaboutcircuits.com/textbook/direct-current/chpt-16/capacitor-transient-response/", note: "Consulted first-order charging response and capacitor transient behavior." },
@@ -1116,13 +1176,49 @@ window.CODEX_CATALOG = [
     tags: ["circuits"],
     methodologies: ["network-analogy", "circuit-analysis"],
     requires: ["ohms-law"],
-    equations: ["eq.elec.resistor_combinations", "eq.elec.ohms_law"],
+    equations: ["eq.elec.resistor_combinations", "eq.elec.ohms_law", "eq.elec.series_resistors", "eq.elec.parallel_resistors"],
     citations: ["cite.electrical-aac-series-resistors", "cite.electrical-aac-parallel-resistors", "cite.electrical-aac-ohms-law"],
     sources: [
       { title: "All About Circuits — Series Circuits and the Application of Ohm’s Law", url: "https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-series-circuits/", note: "Consulted series current, voltage, and equivalent-resistance discussion." },
       { title: "All About Circuits — Parallel Circuits and the Application of Ohm’s Law", url: "https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-parallel-circuits/", note: "Consulted parallel voltage, branch current, and equivalent-resistance discussion." },
       { title: "All About Circuits — Ohm’s Law: How Voltage, Current, and Resistance Relate", url: "https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/voltage-current-resistance-relate/", note: "Consulted reference on Ohm’s law, voltage, current, resistance, and charge units." },
     ],
+  },
+  {
+    id: "transformers-intro",
+    title: "Transformers intro",
+    domain: "Electrical",
+    status: "outline",
+    blurb: "Ideal turns ratio and the role of transformers in power delivery.",
+    body: "# Transformers intro\n\nAn ideal transformer relates primary and secondary voltages by the turns ratio [eq.elec.transformer_ratio]. Real devices add magnetizing current, leakage impedance, and losses, but the ratio remains the first sizing relation for AC power conversion.\n\n## Related\n\nSee [electrical power](topic.html?id=electrical-power) and [power grid basics](topic.html?id=power-grid-basics).\n",
+    tags: ["power", "magnetics"],
+    methodologies: ["circuit-analysis", "network-analogy"],
+    requires: ["ohms-law", "electrical-power"],
+    equations: ["eq.elec.transformer_ratio", "eq.elec.transformer_current", "eq.elec.faraday_emf", "eq.elec.mutual_inductance", "eq.elec.magnetic_flux", "eq.elec.faraday_loop_flux"],
+  },
+  {
+    id: "chemical-kinetics-intro",
+    title: "Chemical kinetics intro",
+    domain: "Chemical",
+    status: "outline",
+    blurb: "Rate laws, activation energy, and characteristic reaction times.",
+    body: "# Chemical kinetics intro\n\nA rate law expresses how fast a reaction proceeds as a function of composition and temperature. The Arrhenius form [eq.chem.arrhenius] captures the strong temperature sensitivity through an activation energy. Comparing the reaction time scale to a process residence time yields a Damköhler number [eq.chem.damkohler].\n\n## Related\n\nReactor volume follows once the rate law is known—see [reactors intro](topic.html?id=reactors-intro).\n",
+    tags: ["kinetics", "reaction"],
+    methodologies: ["property-models", "transport-phenomena"],
+    requires: ["reactors-intro", "ideal-gas"],
+    equations: ["eq.chem.arrhenius", "eq.chem.damkohler", "eq.chem.rate_law_power", "eq.chem.equilibrium_const", "eq.chem.thiele_modulus", "eq.chem.effectiveness_factor", "eq.chem.residence_time_pfr"],
+  },
+  {
+    id: "reactors-intro",
+    title: "Chemical reactors intro",
+    domain: "Chemical",
+    status: "outline",
+    blurb: "Ideal CSTR/PFR sizing from rate laws and conversion targets.",
+    body: "# Chemical reactors intro\n\nIdeal reactor models convert a rate law into equipment volume for a desired conversion. The continuous stirred-tank reactor (CSTR) design equation [eq.chem.cstr_design] assumes perfect mixing so the exit concentration equals the tank concentration. The plug-flow reactor (PFR) integrates the reciprocal rate along conversion [eq.chem.pfr_design].\n\nTemperature dependence often enters through an Arrhenius rate constant [eq.chem.arrhenius]. The Damköhler number [eq.chem.damkohler] compares residence time to reaction time and helps judge whether conversion is residence-limited or kinetics-limited.\n\n## Related\n\nSee [mass balances](topic.html?id=mass-balances), [energy balances](topic.html?id=energy-balances-process), and [Fick diffusion](topic.html?id=fick-diffusion).\n",
+    tags: ["reactors", "kinetics"],
+    methodologies: ["conservation-laws", "transport-phenomena"],
+    requires: ["mass-balances", "energy-balances-process"],
+    equations: ["eq.chem.cstr_design", "eq.chem.pfr_design", "eq.chem.arrhenius", "eq.chem.damkohler", "eq.chem.ergun", "eq.chem.thiele_modulus", "eq.chem.effectiveness_factor", "eq.chem.residence_time_pfr", "eq.chem.weisz_prater"],
   },
   {
     id: "effectiveness-ntu",
@@ -1134,7 +1230,7 @@ window.CODEX_CATALOG = [
     tags: ["HX"],
     methodologies: ["transport-phenomena"],
     requires: ["heat-exchangers-lmtd", "energy-balances-process"],
-    equations: ["eq.heat.ntu", "eq.heat.effectiveness"],
+    equations: ["eq.heat.ntu", "eq.heat.effectiveness", "eq.heat.overall_u", "eq.heat.ntu_effectiveness_counter"],
     citations: ["cite.mechchem-buet-ntu", "cite.mechchem-doe-exchangers"],
     sources: [
       { title: "Md. Zahurul Haq, BUET — Heat Exchanger Effectiveness–NTU Method", url: "http://zahurul.buet.ac.bd/ME307/ME307_HeatExchangerNTUmethod.pdf" },
@@ -1151,7 +1247,7 @@ window.CODEX_CATALOG = [
     tags: ["transport", "diffusion"],
     methodologies: ["continuum-fields", "transport-phenomena"],
     requires: ["derivatives", "mass-balances"],
-    equations: ["eq.chemical.fick_first_law", "eq.chemical.fick_second_law", "eq.chemical.mass_balance"],
+    equations: ["eq.chemical.fick_first_law", "eq.chemical.fick_second_law", "eq.chemical.mass_balance", "eq.chem.sherwood", "eq.chem.schmidt"],
     citations: ["cite.mechchem-nptel-diffusion"],
     sources: [
       { title: "NPTEL, IIT Kharagpur — Conservation of Mass for Each Species and Fick’s Law", url: "https://archive.nptel.ac.in/content/storage2/courses/103105052/AdvHeatMass_L_05.pdf" },
@@ -1168,7 +1264,7 @@ window.CODEX_CATALOG = [
     tags: ["heat", "conduction"],
     methodologies: ["continuum-fields", "transport-phenomena", "constitutive-relations"],
     requires: ["derivatives", "si-units"],
-    equations: ["eq.heat.fourier_law"],
+    equations: ["eq.heat.fourier_law", "eq.heat.thermal_diffusivity", "eq.heat.fourier_number", "eq.heat.fourier_plane", "eq.nuclear.conduction_cylinder", "eq.heat.biot_number"],
     harness_tools: ["fourier_heat_flux"],
     sources: [
       { title: "Wikipedia — Thermal conduction", url: "https://en.wikipedia.org/wiki/Thermal_conduction", note: "Fourier’s law" },
@@ -1186,7 +1282,7 @@ window.CODEX_CATALOG = [
     tags: ["HX"],
     methodologies: ["transport-phenomena"],
     requires: ["convection-intro", "energy-balances-process"],
-    equations: ["eq.heat.exchanger_duty", "eq.heat.lmtd", "eq.heat.convection_newton"],
+    equations: ["eq.heat.exchanger_duty", "eq.heat.lmtd", "eq.heat.convection_newton", "eq.heat.lmtd_def", "eq.heat.overall_u", "eq.heat.parallel_flow_lmtd_sign"],
     citations: ["cite.mechchem-doe-exchangers"],
     sources: [
       { title: "U.S. Department of Energy Fundamentals Handbook — Heat Exchangers", url: "https://engineeringlibrary.org/reference/heat-exchangers-heat-transfer-doe-handbook" },
@@ -1202,7 +1298,7 @@ window.CODEX_CATALOG = [
     tags: ["heat", "convection"],
     methodologies: ["continuum-fields", "transport-phenomena"],
     requires: ["fourier-conduction", "reynolds-number"],
-    equations: ["eq.heat.convection_newton"],
+    equations: ["eq.heat.convection_newton", "eq.heat.newton_cooling", "eq.heat.nusselt_number", "eq.heat.grashof_number", "eq.heat.rayleigh_number", "eq.heat.fourier_number_transient", "eq.heat.nusselt_flat_plate"],
     citations: ["cite.mechchem-doe-heat-transfer"],
     sources: [
       { title: "U.S. Department of Energy Fundamentals Handbook — Convection Heat Transfer", url: "https://engineeringlibrary.org/reference/convection-heat-transfer-doe-handbook" },
@@ -1218,7 +1314,7 @@ window.CODEX_CATALOG = [
     tags: ["balances"],
     methodologies: ["conservation-laws"],
     requires: ["algebra-essentials", "si-units"],
-    equations: ["eq.chemical.mass_balance", "eq.fluids.continuity"],
+    equations: ["eq.chemical.mass_balance", "eq.fluids.continuity", "eq.chem.mass_balance_open", "eq.chem.stoich_extent", "eq.chem.stoich_mass"],
     concepts: ["concept.lumped_ode_balance"],
     citations: ["cite.mechchem-doe-continuity"],
     sources: [
@@ -1235,7 +1331,7 @@ window.CODEX_CATALOG = [
     tags: ["heat", "dimensionless"],
     methodologies: ["dimensional-analysis", "dimensionless-correlations"],
     requires: ["convection-intro", "dimensional-analysis"],
-    equations: ["eq.heat.nusselt_definition", "eq.fluids.reynolds_number_pipe"],
+    equations: ["eq.heat.nusselt_definition", "eq.fluids.reynolds_number_pipe", "eq.heat.nusselt_number", "eq.heat.prandtl_number", "eq.heat.newton_cooling", "eq.heat.dittus_boelter", "eq.heat.grashof_number", "eq.heat.rayleigh_number", "eq.heat.stanton_number", "eq.heat.nusselt_flat_plate"],
     citations: ["cite.mechchem-doe-heat-transfer"],
     sources: [
       { title: "U.S. Department of Energy Fundamentals Handbook — Convection Heat Transfer", url: "https://engineeringlibrary.org/reference/convection-heat-transfer-doe-handbook" },
@@ -1251,7 +1347,7 @@ window.CODEX_CATALOG = [
     tags: ["balances", "thermo"],
     methodologies: ["conservation-laws"],
     requires: ["mass-balances", "first-law-thermo"],
-    equations: ["eq.thermo.steady_energy_balance"],
+    equations: ["eq.thermo.steady_energy_balance", "eq.thermo.steady_flow_energy", "eq.thermo.enthalpy_def", "eq.energy.carnot"],
     concepts: ["concept.lumped_ode_balance"],
     citations: ["cite.mechchem-doe-energy", "cite.mechchem-doe-exchangers"],
     sources: [
@@ -1269,7 +1365,7 @@ window.CODEX_CATALOG = [
     tags: ["reactions", "limiting-reactant"],
     methodologies: ["conservation-laws"],
     requires: ["mass-balances"],
-    equations: ["eq.chem.reaction_extent", "eq.chem.percent_yield"],
+    equations: ["eq.chem.reaction_extent", "eq.chem.percent_yield", "eq.chem.stoich_extent", "eq.chem.limiting_reagent", "eq.chem.stoich_mass"],
     citations: ["cite.chem-stoichiometry-openstax", "cite.chem-reaction-yields-openstax"],
     sources: [
       { title: "OpenStax — Reaction Stoichiometry", url: "https://openstax.org/books/chemistry-atoms-first-2e/pages/7-3-reaction-stoichiometry", note: "Balanced reaction ratios, limiting reactants, and theoretical amounts." },
@@ -1286,7 +1382,7 @@ window.CODEX_CATALOG = [
     tags: ["heat", "radiation"],
     methodologies: ["continuum-fields", "transport-phenomena"],
     requires: ["si-units", "algebra-essentials"],
-    equations: ["eq.heat.radiation_exchange"],
+    equations: ["eq.heat.radiation_exchange", "eq.heat.stefan_boltzmann", "eq.heat.gray_body", "eq.heat.view_factor_reciprocity", "eq.heat.schwarzschild_radiosity_idea"],
     citations: ["cite.mechchem-doe-radiation"],
     sources: [
       { title: "U.S. Department of Energy Fundamentals Handbook — Radiant Heat Transfer", url: "https://engineeringlibrary.org/reference/radiant-heat-transfer-doe-handbook" },
@@ -1303,7 +1399,7 @@ window.CODEX_CATALOG = [
     tags: ["heat", "analogy"],
     methodologies: ["network-analogy"],
     requires: ["fourier-conduction", "ohms-law", "series-parallel-resistors"],
-    equations: ["eq.heat.plane_wall_resistance"],
+    equations: ["eq.heat.plane_wall_resistance", "eq.heat.conduction_resistance", "eq.heat.convection_resistance", "eq.heat.fourier_number_transient", "eq.heat.fin_efficiency_idea", "eq.heat.biot_number", "eq.heat.heisler_lumped_check", "eq.heat.critical_radius_insulation"],
     concepts: ["concept.thermal_electrical_analogy"],
     harness_tools: ["plane_wall_resistance", "heat_rate_through_resistance"],
     sources: [
@@ -1321,7 +1417,7 @@ window.CODEX_CATALOG = [
     tags: ["neutronics"],
     methodologies: ["nuclear-methods"],
     requires: ["neutron-moderation", "fission-basics"],
-    equations: ["eq.nuclear.effective_multiplication"],
+    equations: ["eq.nuclear.effective_multiplication", "eq.nuclear.reactivity", "eq.nuclear.six_factor", "eq.nuclear.buckling_bare", "eq.nuclear.diffusion_length", "eq.nuclear.one_group_critical", "eq.nuclear.prompt_neutron_lifetime", "eq.nuclear.buckling_cylinder", "eq.nuclear.doppler_coeff_idea", "eq.nuclear.macroscopic_xs"],
     citations: ["cite.nuclear-doe-fission-reactor", "cite.nuclear-nrc-reactor-physics"],
     sources: [
       { title: "U.S. Department of Energy — Nuclear 101: How Does a Nuclear Reactor Work?", url: "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work", note: "Fission heat, neutron moderation, control rods, and light-water reactor context." },
@@ -1338,7 +1434,7 @@ window.CODEX_CATALOG = [
     tags: ["safety", "decay"],
     methodologies: ["lumped-dynamics", "nuclear-methods"],
     requires: ["radioactivity-decay", "fission-basics"],
-    equations: ["eq.nuclear.exponential_decay"],
+    equations: ["eq.nuclear.exponential_decay", "eq.nuclear.decay_heat_power", "eq.nuclear.activity", "eq.nuclear.half_life", "eq.nuclear.decay_heat_way_wigner_idea"],
     citations: ["cite.nuclear-nrc-decay-heat", "cite.nuclear-nrc-radioactive-decay"],
     sources: [
       { title: "U.S. Nuclear Regulatory Commission — Decay heat", url: "https://www.nrc.gov/education-regulatory-research/glossary/decay-heat", note: "NRC glossary definition of heat produced by radioactive fission-product decay after reactor shutdown." },
@@ -1355,6 +1451,7 @@ window.CODEX_CATALOG = [
     tags: ["neutronics"],
     methodologies: ["nuclear-methods"],
     requires: ["fission-basics"],
+    equations: ["eq.nuclear.mean_free_path", "eq.nuclear.lethargy", "eq.nuclear.six_factor", "eq.nuclear.diffusion_length", "eq.nuclear.migration_area", "eq.nuclear.macroscopic_xs"],
     citations: ["cite.nuclear-doe-fission-reactor"],
     sources: [
       { title: "U.S. Department of Energy — Nuclear 101: How Does a Nuclear Reactor Work?", url: "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work", note: "Fission heat, neutron moderation, control rods, and light-water reactor context." },
@@ -1370,7 +1467,7 @@ window.CODEX_CATALOG = [
     tags: ["fission"],
     methodologies: ["nuclear-methods"],
     requires: ["atomic-nucleus", "first-law-thermo"],
-    equations: ["eq.nuclear.mass_energy"],
+    equations: ["eq.nuclear.mass_energy", "eq.nuclear.linear_heat_rate", "eq.nuclear.six_factor", "eq.nuclear.reactivity"],
     citations: ["cite.nuclear-doe-fission-reactor"],
     sources: [
       { title: "U.S. Department of Energy — Nuclear 101: How Does a Nuclear Reactor Work?", url: "https://www.energy.gov/ne/articles/nuclear-101-how-does-nuclear-reactor-work", note: "Fission heat, neutron moderation, control rods, and light-water reactor context." },
@@ -1387,6 +1484,7 @@ window.CODEX_CATALOG = [
     tags: ["fuel", "heat"],
     methodologies: ["nuclear-methods"],
     requires: ["fission-basics", "thermal-resistance", "fourier-conduction"],
+    equations: ["eq.heat.fourier_law", "eq.heat.biot", "eq.nuclear.linear_heat_rate", "eq.nuclear.conduction_cylinder", "eq.nuclear.linear_power_peak"],
     sources: [
       { title: "Wikipedia — Nuclear fuel", url: "https://en.wikipedia.org/wiki/Nuclear_fuel", note: "Fuel forms" },
       { title: "DOE / NRC educational materials hub", url: "https://www.nrc.gov/reading-rm/basic-ref/students.html", note: "Student references" },
@@ -1403,7 +1501,7 @@ window.CODEX_CATALOG = [
     tags: ["nuclear", "ODE"],
     methodologies: ["lumped-dynamics", "conservation-laws"],
     requires: ["atomic-nucleus", "ordinary-differential-equations"],
-    equations: ["eq.nuclear.exponential_decay"],
+    equations: ["eq.nuclear.exponential_decay", "eq.nuclear.half_life", "eq.nuclear.activity", "eq.nuclear.decay_chain_bateman_idea", "eq.nuclear.decay_constant_half"],
     citations: ["cite.nuclear-nrc-radioactive-decay"],
     sources: [
       { title: "U.S. Nuclear Regulatory Commission — Decay, radioactive", url: "https://www.nrc.gov/education-regulatory-research/glossary/decay-radioactive", note: "NRC glossary entry on radioactive transformation, daughter products, and half-life." },
@@ -1419,6 +1517,7 @@ window.CODEX_CATALOG = [
     tags: ["nuclear"],
     methodologies: ["nuclear-methods"],
     requires: ["si-units", "algebra-essentials"],
+    equations: ["eq.nuclear.mass_energy", "eq.nuclear.half_life", "eq.nuclear.binding_energy_per_nucleon", "eq.nuclear.mass_defect"],
     citations: ["cite.nuclear-nrc-atomic-number"],
     sources: [
       { title: "U.S. Nuclear Regulatory Commission — Atomic number", url: "https://www.nrc.gov/education-regulatory-research/glossary/atomic-number", note: "NRC glossary definition of atomic number as the proton count in an atomic nucleus." },
@@ -1434,7 +1533,7 @@ window.CODEX_CATALOG = [
     tags: ["two-phase", "boiling"],
     methodologies: ["nuclear-methods"],
     requires: ["fuel-rod-conduction", "steam-tables", "convection-intro"],
-    equations: ["eq.chemical.mass_balance", "eq.thermo.steady_energy_balance"],
+    equations: ["eq.chemical.mass_balance", "eq.thermo.steady_energy_balance", "eq.nuclear.boiling_crisis_qcrit_idea", "eq.nuclear.void_fraction", "eq.thermo.quality", "eq.nuclear.linear_power_peak"],
     citations: ["cite.mechchem-doe-two-phase", "cite.mechchem-iapws-if97", "cite.mechchem-doe-boiling"],
     sources: [
       { title: "U.S. Department of Energy Fundamentals Handbook — Two-Phase Fluid Flow", url: "https://engineeringlibrary.org/reference/two-phase-fluid-flow-doe-handbook" },
@@ -1452,6 +1551,7 @@ window.CODEX_CATALOG = [
     tags: ["civil", "overview"],
     methodologies: ["structural-mechanics", "systems-engineering"],
     requires: ["si-units", "algebra-essentials"],
+    equations: ["eq.civil.axial_stress", "eq.civil.manning", "eq.civil.equilibrium_force", "eq.civil.beam_bending", "eq.civil.beam_deflection_simple", "eq.civil.hydrostatic_force_plane", "eq.civil.rankine_active", "eq.civil.chezy", "eq.civil.mohr_coulomb", "eq.civil.buckling_euler"],
     citations: ["cite.civilmaterials.asce_civil_engineering"],
     sources: [
       { title: "About Civil Engineering | ASCE", url: "https://www.asce.org/about-civil-engineering", note: "Professional-society overview of civil engineering." },
@@ -1467,7 +1567,7 @@ window.CODEX_CATALOG = [
     tags: ["hydraulics", "water"],
     methodologies: ["transport-phenomena", "dimensional-analysis"],
     requires: ["bernoulli", "reynolds-number", "civil-engineering-overview"],
-    equations: ["eq.fluids.bernoulli", "eq.fluids.reynolds_number_pipe"],
+    equations: ["eq.fluids.bernoulli", "eq.fluids.reynolds_number_pipe", "eq.civil.manning", "eq.fluids.continuity", "eq.fluids.froude_number", "eq.env.weir_discharge", "eq.fluids.hydraulic_diameter", "eq.civil.chezy", "eq.civil.manning_n_range_idea"],
     citations: ["cite.civilmaterials.usgs_open_channel"],
     sources: [
       { title: "Basic Hydraulic Principles of Open-Channel Flow | USGS", url: "https://pubs.usgs.gov/of/1988/0707/report.pdf", note: "Technical report covering open-channel flow and resistance relations." },
@@ -1483,6 +1583,7 @@ window.CODEX_CATALOG = [
     tags: ["statics", "structures"],
     methodologies: ["structural-mechanics", "conservation-laws"],
     requires: ["algebra-essentials", "trigonometry", "civil-engineering-overview"],
+    equations: ["eq.civil.axial_stress", "eq.mech.newtons_second", "eq.civil.beam_deflection_simple", "eq.civil.equilibrium_force", "eq.civil.equilibrium_moment", "eq.civil.beam_bending", "eq.civil.truss_method_joints", "eq.mech.parallel_axis", "eq.civil.section_modulus", "eq.civil.rankine_active", "eq.math.dot_product", "eq.math.cross_product_mag", "eq.mech.virtual_work", "eq.civil.buckling_euler", "eq.civil.mohr_coulomb", "eq.mech.friction_coulomb", "eq.civil.deflection_cantilever", "eq.mech.potential_energy_grav", "eq.civil.center_of_pressure"],
     citations: ["cite.civilmaterials.openstax_statics"],
     sources: [
       { title: "University Physics Volume 1, Static Equilibrium and Elasticity | OpenStax", url: "https://openstax.org/books/university-physics-volume-1/pages/12-introduction", note: "Introductory treatment of static equilibrium and elastic response." },
@@ -1498,6 +1599,7 @@ window.CODEX_CATALOG = [
     tags: ["mechanics", "stress"],
     methodologies: ["structural-mechanics", "constitutive-relations"],
     requires: ["statics-structures", "derivatives"],
+    equations: ["eq.civil.axial_stress", "eq.civil.hookes_law_uniaxial", "eq.civil.beam_bending", "eq.civil.shear_stress_avg", "eq.civil.torsion_round", "eq.civil.beam_deflection_simple", "eq.materials.von_mises", "eq.materials.safety_factor", "eq.civil.hooke_axial", "eq.civil.mohr_circle_tau", "eq.civil.section_modulus", "eq.materials.thermal_expansion", "eq.civil.buckling_euler", "eq.materials.creep_norton", "eq.civil.deflection_cantilever", "eq.materials.thermal_stress", "eq.materials.paris_law"],
     citations: ["cite.civilmaterials.openstax_statics"],
     sources: [
       { title: "University Physics Volume 1, Static Equilibrium and Elasticity | OpenStax", url: "https://openstax.org/books/university-physics-volume-1/pages/12-introduction", note: "Introductory treatment of static equilibrium and elastic response." },
@@ -1514,7 +1616,7 @@ window.CODEX_CATALOG = [
     tags: ["controls", "overview"],
     methodologies: ["feedback-control", "lumped-dynamics"],
     requires: ["ordinary-differential-equations", "complex-numbers"],
-    equations: ["eq.controls.unity_feedback_closed_loop", "eq.controls.open_loop_l"],
+    equations: ["eq.controls.unity_feedback_closed_loop", "eq.controls.open_loop_l", "eq.controls.pid_parallel", "eq.controls.settling_time_2pct", "eq.controls.state_space", "eq.controls.lyapunov_idea", "eq.controls.nyquist_encirclements"],
     concepts: ["concept.feedback_loop"],
     citations: ["cite.wikipedia-control-theory"],
     sources: [
@@ -1532,7 +1634,7 @@ window.CODEX_CATALOG = [
     tags: ["pid", "feedback"],
     methodologies: ["feedback-control"],
     requires: ["transfer-functions"],
-    equations: ["eq.controls.pid_controller", "eq.controls.unity_feedback_closed_loop", "eq.controls.open_loop_l"],
+    equations: ["eq.controls.pid_controller", "eq.controls.unity_feedback_closed_loop", "eq.controls.open_loop_l", "eq.controls.pid_parallel", "eq.controls.settling_time_2pct", "eq.controls.overshoot", "eq.mech.damping_ratio", "eq.controls.bandwidth_approx", "eq.controls.ziegler_nichols_ku", "eq.controls.pid_isa", "eq.controls.rise_time_approx", "eq.controls.smith_predictor_idea", "eq.controls.delay_pade_1"],
     concepts: ["concept.feedback_loop"],
     citations: ["cite.wikipedia-pid", "cite.wikipedia-control-theory"],
     sources: [
@@ -1551,7 +1653,7 @@ window.CODEX_CATALOG = [
     tags: ["stability", "frequency-domain"],
     methodologies: ["feedback-control", "linear-algebra-methods"],
     requires: ["transfer-functions", "complex-numbers"],
-    equations: ["eq.controls.gain_margin", "eq.controls.open_loop_l"],
+    equations: ["eq.controls.gain_margin", "eq.controls.open_loop_l", "eq.controls.phase_margin", "eq.controls.settling_time_2pct", "eq.controls.sensitivity_fn", "eq.controls.bandwidth_approx", "eq.controls.complementary_sensitivity", "eq.elec.decibel_power", "eq.controls.lyapunov_idea", "eq.controls.root_locus_angle", "eq.controls.gain_margin_db", "eq.controls.nyquist_encirclements", "eq.controls.rise_time_approx", "eq.controls.sensitivity_peak", "eq.controls.lead_compensator", "eq.controls.lag_compensator", "eq.controls.bandwidth_crossover"],
     concepts: ["concept.feedback_loop"],
     citations: ["cite.wikipedia-gain-margin", "cite.wikipedia-control-theory"],
     sources: [
@@ -1570,7 +1672,7 @@ window.CODEX_CATALOG = [
     tags: ["laplace", "controls"],
     methodologies: ["feedback-control", "lumped-dynamics"],
     requires: ["control-systems-overview", "ordinary-differential-equations"],
-    equations: ["eq.controls.first_order_plant", "eq.controls.unity_feedback_closed_loop"],
+    equations: ["eq.controls.first_order_plant", "eq.controls.unity_feedback_closed_loop", "eq.math.laplace_definition", "eq.controls.second_order_wn", "eq.controls.settling_time_2pct", "eq.controls.overshoot", "eq.controls.bandwidth_approx", "eq.controls.sensitivity_fn", "eq.mech.damping_ratio", "eq.controls.complementary_sensitivity", "eq.controls.state_space", "eq.controls.root_locus_angle", "eq.controls.smith_predictor_idea", "eq.controls.sensitivity_peak", "eq.controls.lead_compensator", "eq.controls.lag_compensator", "eq.controls.delay_pade_1"],
     concepts: ["concept.feedback_loop"],
     citations: ["cite.wikipedia-transfer-function", "cite.wikipedia-control-theory"],
     sources: [
@@ -1588,7 +1690,7 @@ window.CODEX_CATALOG = [
     tags: ["embedded", "digital-control"],
     methodologies: ["feedback-control", "computational-workflow"],
     requires: ["pid-control", "sensors-actuators", "python-basics"],
-    equations: ["eq.controls.pid_controller", "eq.controls.first_order_plant"],
+    equations: ["eq.controls.pid_controller", "eq.controls.first_order_plant", "eq.mechatronics.motor_torque", "eq.mechatronics.pwm_duty", "eq.mechatronics.adc_resolution", "eq.controls.pid_parallel", "eq.mechatronics.encoder_resolution", "eq.mechatronics.servo_error", "eq.mechatronics.pwm_average", "eq.mechatronics.h_bridge_duty"],
     concepts: ["concept.feedback_loop"],
     citations: ["cite.mechatronics-microchip-sensor-acquisition"],
     sources: [
@@ -1605,6 +1707,7 @@ window.CODEX_CATALOG = [
     tags: ["mechatronics", "overview"],
     methodologies: ["feedback-control", "circuit-analysis", "systems-engineering"],
     requires: ["ohms-law", "control-systems-overview"],
+    equations: ["eq.mechatronics.sensor_gain", "eq.mechatronics.motor_torque", "eq.mechatronics.sensor_sensitivity", "eq.mechatronics.gear_ratio", "eq.mechatronics.servo_error", "eq.mechatronics.stepper_angle", "eq.mechatronics.pwm_average"],
     concepts: ["concept.feedback_loop"],
     citations: ["cite.mechatronics-microchip-sensor-acquisition"],
     sources: [
@@ -1621,6 +1724,7 @@ window.CODEX_CATALOG = [
     tags: ["sensors", "actuators"],
     methodologies: ["constitutive-relations", "circuit-analysis"],
     requires: ["mechatronics-overview", "ohms-law"],
+    equations: ["eq.mechatronics.sensor_gain", "eq.mechatronics.motor_torque", "eq.mechatronics.sensor_sensitivity", "eq.mechatronics.adc_resolution", "eq.mechatronics.back_emf", "eq.mechatronics.encoder_resolution", "eq.mechatronics.gear_ratio", "eq.mechatronics.stepper_angle"],
     citations: ["cite.mechatronics-microchip-sensor-acquisition"],
     sources: [
       { title: "Microchip Technology — Analog Sensor Measurement and Acquisition, AN3521", url: "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ApplicationNotes/ApplicationNotes/Analog-Sensor-Measurement-and-Acquisition-DS00003521A.pdf", note: "Microcontroller application note on analog sensor signal acquisition and conversion." },
@@ -1636,6 +1740,7 @@ window.CODEX_CATALOG = [
     tags: ["planning", "cspace"],
     methodologies: ["optimization-simulation", "computational-workflow"],
     requires: ["robot-kinematics", "robotics-overview"],
+    equations: ["eq.robotics.jacobian_velocity", "eq.robotics.path_length", "eq.robotics.forward_kinematics", "eq.robotics.inverse_kin_idea", "eq.robotics.trajectory_lerp", "eq.robotics.joint_limit", "eq.robotics.rrt_sample"],
     citations: ["cite.robotics-modern-robotics", "cite.robotics-motion-planning"],
     sources: [
       { title: "Northwestern University — Modern Robotics, Foundations of Robot Motion", url: "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/", note: "Open textbook resources on configuration, rigid-body motion, kinematics, and dynamics." },
@@ -1652,7 +1757,7 @@ window.CODEX_CATALOG = [
     tags: ["dynamics"],
     methodologies: ["lumped-dynamics", "conservation-laws"],
     requires: ["robot-kinematics", "ordinary-differential-equations"],
-    equations: ["eq.robotics.manipulator_dynamics", "eq.mech.newtons_second", "eq.mech.kinetic_energy"],
+    equations: ["eq.robotics.manipulator_dynamics", "eq.mech.newtons_second", "eq.mech.kinetic_energy", "eq.robotics.jacobian", "eq.mech.natural_frequency_mass_spring", "eq.mech.impulse_momentum", "eq.mech.angular_momentum", "eq.mech.rigid_euler", "eq.mech.coriolis", "eq.mech.virtual_work", "eq.mech.kinetic_energy_rotation", "eq.mech.friction_coulomb"],
     citations: ["cite.robotics-modern-robotics", "cite.robotics-modern-robotics-dynamics"],
     sources: [
       { title: "Northwestern University — Modern Robotics, Foundations of Robot Motion", url: "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/", note: "Open textbook resources on configuration, rigid-body motion, kinematics, and dynamics." },
@@ -1669,7 +1774,7 @@ window.CODEX_CATALOG = [
     tags: ["kinematics", "transforms"],
     methodologies: ["linear-algebra-methods"],
     requires: ["robotics-overview", "linear-algebra", "trigonometry"],
-    equations: ["eq.robotics.homogeneous_transform"],
+    equations: ["eq.robotics.homogeneous_transform", "eq.robotics.jacobian_velocity", "eq.robotics.forward_kinematics", "eq.robotics.jacobian", "eq.robotics.inverse_kin_idea", "eq.robotics.dh_transform", "eq.robotics.manipulability", "eq.robotics.joint_limit", "eq.robotics.dh_a_alpha", "eq.robotics.jacobian_singularity", "eq.robotics.ik_damped_least_squares"],
     citations: ["cite.robotics-modern-robotics"],
     sources: [
       { title: "Northwestern University — Modern Robotics, Foundations of Robot Motion", url: "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/", note: "Open textbook resources on configuration, rigid-body motion, kinematics, and dynamics." },
@@ -1685,6 +1790,7 @@ window.CODEX_CATALOG = [
     tags: ["robotics", "overview"],
     methodologies: ["feedback-control", "linear-algebra-methods"],
     requires: ["linear-algebra", "control-systems-overview"],
+    equations: ["eq.robotics.jacobian_velocity", "eq.robotics.forward_kinematics", "eq.robotics.manipulator_dynamics", "eq.robotics.workspace_volume_proxy", "eq.robotics.trajectory_lerp"],
     concepts: ["concept.feedback_loop"],
     citations: ["cite.robotics-modern-robotics", "cite.robotics-motion-planning"],
     sources: [
@@ -1702,6 +1808,7 @@ window.CODEX_CATALOG = [
     tags: ["air", "dispersion"],
     methodologies: ["transport-phenomena", "continuum-fields"],
     requires: ["environmental-engineering-overview", "fick-diffusion"],
+    equations: ["eq.env.gaussian_plume", "eq.env.gaussian_plume_centerline", "eq.env.pasquill_sigma_idea", "eq.env.gaussian_ground_max", "eq.enviro.raoult_henry_partition", "eq.enviro.plumes_rise_idea"],
     citations: ["cite.air-dispersion-epa"],
     sources: [
       { title: "US EPA — Air Quality Dispersion Modeling", url: "https://www.epa.gov/scram/air-quality-dispersion-modeling" },
@@ -1717,6 +1824,7 @@ window.CODEX_CATALOG = [
     tags: ["environmental", "overview"],
     methodologies: ["transport-phenomena", "conservation-laws"],
     requires: ["mass-balances", "si-units"],
+    equations: ["eq.env.reactor_hrt", "eq.env.hrt_cstr", "eq.env.bod_removal", "eq.env.gaussian_plume_centerline"],
     citations: ["cite.environment-epa"],
     sources: [
       { title: "US EPA — Environmental Topics", url: "https://www.epa.gov/environmental-topics" },
@@ -1732,6 +1840,7 @@ window.CODEX_CATALOG = [
     tags: ["water", "treatment"],
     methodologies: ["transport-phenomena", "conservation-laws"],
     requires: ["environmental-engineering-overview", "mass-balances"],
+    equations: ["eq.env.reactor_hrt", "eq.chemical.mass_balance", "eq.env.removal_efficiency", "eq.env.bod_removal", "eq.env.hrt_cstr", "eq.env.weir_discharge", "eq.enviro.thod_removal", "eq.enviro.adc_load", "eq.chem.henry_law", "eq.enviro.dilution_ratio", "eq.enviro.streeter_phelps_idea", "eq.enviro.settling_velocity_stokes", "eq.enviro.bod5_idea", "eq.enviro.removal_first_order_reactor"],
     citations: ["cite.water-treatment-epa"],
     sources: [
       { title: "US EPA — Municipal Wastewater", url: "https://www.epa.gov/npdes/municipal-wastewater" },
@@ -1747,6 +1856,7 @@ window.CODEX_CATALOG = [
     tags: ["energy", "overview"],
     methodologies: ["thermodynamic-cycles", "systems-engineering"],
     requires: ["first-law-thermo", "electrical-power"],
+    equations: ["eq.energy.carnot", "eq.energy.capacity_factor", "eq.energy.heat_rate", "eq.energy.battery_energy", "eq.energy.betz_limit", "eq.energy.pv_power", "eq.energy.wind_power", "eq.energy.chp_efficiency", "eq.energy.efficiency_from_heat_rate"],
     citations: ["cite.energy-eia"],
     sources: [
       { title: "EIA — Energy Explained", url: "https://www.eia.gov/energyexplained/" },
@@ -1762,6 +1872,7 @@ window.CODEX_CATALOG = [
     tags: ["grid", "power"],
     methodologies: ["circuit-analysis", "systems-engineering"],
     requires: ["energy-systems-overview", "ac-phasors"],
+    equations: ["eq.elec.electrical_power", "eq.energy.capacity_factor", "eq.energy.electrical_energy", "eq.energy.heat_rate", "eq.elec.three_phase_power", "eq.elec.power_factor", "eq.elec.transformer_ratio", "eq.energy.capacity_credit_idea", "eq.elec.power_triangle", "eq.elec.power_factor_correction", "eq.energy.storage_duration"],
     citations: ["cite.grid-eia"],
     sources: [
       { title: "EIA — Electricity Explained", url: "https://www.eia.gov/energyexplained/electricity/" },
@@ -1777,6 +1888,7 @@ window.CODEX_CATALOG = [
     tags: ["renewables", "storage"],
     methodologies: ["thermodynamic-cycles", "property-models"],
     requires: ["energy-systems-overview", "first-law-thermo"],
+    equations: ["eq.energy.capacity_factor", "eq.energy.battery_energy", "eq.energy.round_trip_efficiency", "eq.energy.carnot", "eq.energy.levelized_storage_cost", "eq.energy.betz_limit", "eq.energy.round_trip_storage", "eq.energy.pv_power", "eq.energy.wind_power", "eq.energy.carnot_cop_heat", "eq.energy.storage_duration"],
     citations: ["cite.renewables-eia"],
     sources: [
       { title: "EIA — Renewable Energy Explained", url: "https://www.eia.gov/energyexplained/renewable-sources/" },
@@ -1792,6 +1904,7 @@ window.CODEX_CATALOG = [
     tags: ["safety", "overview"],
     methodologies: ["risk-safety", "systems-engineering"],
     requires: ["si-units", "probability-statistics"],
+    equations: ["eq.safety.risk", "eq.safety.risk_matrix", "eq.safety.sil_pfd", "eq.materials.safety_factor"],
     citations: ["cite.safety-osha"],
     sources: [
       { title: "OSHA — Safety Management", url: "https://www.osha.gov/safety-management" },
@@ -1807,6 +1920,7 @@ window.CODEX_CATALOG = [
     tags: ["sil", "sis"],
     methodologies: ["risk-safety", "feedback-control"],
     requires: ["hazard-analysis-intro", "control-systems-overview"],
+    equations: ["eq.safety.sil_pfd", "eq.safety.lopa_risk_reduction", "eq.safety.hazard_rate_event", "eq.reliability.parallel_reliability", "eq.safety.sil_risk_graph_idea", "eq.safety.sil_pfd_target", "eq.safety.sil_risk_reduction_order"],
     citations: ["cite.functional-safety-iec"],
     sources: [
       { title: "IEC — Functional Safety FAQ", url: "https://www.iec.ch/functional-safety/faq" },
@@ -1822,6 +1936,7 @@ window.CODEX_CATALOG = [
     tags: ["hazop", "fmea"],
     methodologies: ["risk-safety"],
     requires: ["engineering-safety-overview"],
+    equations: ["eq.safety.risk", "eq.safety.risk_matrix", "eq.safety.lopa_risk_reduction", "eq.safety.event_tree_freq", "eq.safety.risk_priority_number", "eq.safety.far_field_overpressure_idea", "eq.safety.hazop_risk_score", "eq.safety.bowtie_barrier_fail"],
     citations: ["cite.hazard-analysis-osha"],
     sources: [
       { title: "OSHA — Process Safety Management Hazard Recognition", url: "https://www.osha.gov/process-safety-management/hazards" },
@@ -1832,14 +1947,24 @@ window.CODEX_CATALOG = [
     title: "Additive manufacturing intro",
     domain: "Manufacturing",
     status: "outline",
-    blurb: "Layered processes, design constraints, and common failure modes.",
-    body: "# Additive manufacturing intro\n\nAdditive manufacturing (AM) builds a part by adding material according to a digital geometry, usually as successive layers. It is not one process: powder-bed fusion, directed-energy deposition, material extrusion, vat photopolymerization, and binder-based processes differ in feedstock, energy source, achievable detail, and post-processing. NIST’s AM metrology work connects process settings to evolving material structure and measured properties, which is why “print it” is not a complete manufacturing specification.\n\n## Design and qualification\n\nDesign for AM starts with the function and the production route. Orientation affects supports, stair-stepping, surface finish, and directional properties; enclosed passages or lattice features may be easy to model but difficult to inspect or clean. Designers also account for minimum feature size, build-envelope limits, powder or resin removal, support removal, residual stress, and machining allowances. A qualification plan identifies critical characteristics, inspection methods, and the range of process conditions that produce acceptable parts.\n\n**Checkable example.** A bracket with a horizontal overhang may require supports in a powder-bed process. Reorienting the bracket can reduce supports, but may increase build height and put the critical tensile load across layer interfaces. Compare the two orientations against support-removal access, build time, inspection access, and the loading direction; there is no universal “best” orientation.\n\n## Limits\n\nAM does not automatically reduce cost, waste, or lead time. Feedstock reuse, machine utilization, post-processing, and qualification can dominate. Defects and properties depend on material, machine, parameter set, geometry, and build history, so data from one combination should not be transferred casually to another. Use conventional processes when they better meet cost, throughput, surface, or property requirements. For a broader process map, see [Manufacturing overview](topic.html?id=manufacturing-overview) and [Materials engineering overview](topic.html?id=materials-overview).\n",
-    tags: ["additive", "3d-printing"],
-    methodologies: ["manufacturing-process", "constitutive-relations"],
-    requires: ["manufacturing-overview"],
-    citations: ["cite.civilmaterials.nist_additive_metals"],
+    path: "articles/additive-manufacturing-intro.html",
+    blurb: "Processes, materials, DfAM, design/sim tools, medical/safety, multi-laser, gas flow, cost, and adoption.",
+    body: "# Additive manufacturing intro\n\nAdditive manufacturing (AM) builds geometry by adding material according to a digital model, usually layer by layer. It is **not one process**. Feedstock, energy source, resolution, density, surface, anisotropy, and post-processing differ by category. ISO/ASTM 52900 is the vocabulary standard that names the seven families used below. NIST’s metal-AM metrology work exists because “print it” is not a complete manufacturing specification: process settings create microstructure, which creates properties, which must be measured and controlled.\n\nThis article answers, in engineering terms: which processes exist; which materials they use and why; what minimum walls, features, thick-to-thin transitions, and powder-removal openings are typically allowed; how powder is made and controlled; what design and generative tools exist (including open source); how FEA/CFD/build simulation differ for AM; medical and powder-safety special cases; why multi-laser systems help and hurt; why chamber gas flow and spatter matter even in argon; what post-processing does; when AM wins or loses on cost; who uses it; and what is still hard.\n\n## Process families (ISO/ASTM 52900)\n\n| Category | Idea | Typical feedstocks | Typical use |\n|---|---|---|---|\n| **Powder bed fusion (PBF)** | Thermal energy fuses selected regions of a powder bed (laser LB-PBF / electron beam EB-PBF) | Metal, polymer, some ceramic powders | End-use metal parts, tooling, aerospace brackets, medical implants |\n| **Directed energy deposition (DED)** | Focused energy melts powder or wire as it is deposited | Metal powder or wire | Repair, large near-net shapes, multi-material cladding |\n| **Material extrusion (MEX)** | Material pushed through a nozzle (FDM/FFF polymers; some metal-bound filament) | Thermoplastics, filled polymers, bound metal/ceramic | Prototypes, fixtures, low-load polymer parts |\n| **Vat photopolymerization (VPP)** | Light cures liquid photopolymer in a vat (SLA/DLP/LCD) | Photopolymer resins | High-detail prototypes, molds, dental/hearing patterns |\n| **Binder jetting (BJT)** | Liquid binder joins powder; later densification/sintering | Metal, sand, ceramic powders | Sand molds/cores, some sintered metal |\n| **Material jetting (MJT)** | Droplets of material deposited | Photopolymers, wax | Multi-material prototypes, investment patterns |\n| **Sheet lamination (SHL)** | Sheets bonded/cut into layers | Paper, polymer, metal foil | Large, low-detail forms; niche metal UAM |\n\nMetal production for regulated hardware is dominated by **LB-PBF**, **EB-PBF**, and **DED** (ABS and aerospace practice). Polymers and resins dominate product-design iteration. Build rate for hatch-based metal PBF is often estimated as scan speed × hatch × layer height [eq.mfg.build_rate_am]; layer time for a slice is approximately slice area / (speed × hatch) [eq.mfg.layer_time_am]. Laser PBF process windows are commonly discussed with volumetric energy density $E=P/(v\\,h\\,t)$ [eq.mfg.am_volumetric_energy_density] — a useful grouping, not a complete physics model.\n\n## Materials by process — properties, limits, fit\n\n### Laser / electron powder-bed fusion (metals)\n\n**Common alloys:** Ti-6Al-4V, AlSi10Mg / AlSi7Mg, 316L / 17-4PH stainless, Inconel 718 / 625, CoCr, some copper alloys, tool steels (H13, Maraging).\n\n| Alloy family | Why people choose it | Main AM limits |\n|---|---|---|\n| **Ti-6Al-4V** | High specific strength; implants, aero structures | As-built martensitic microstructure needs heat treat; residual stress; expensive powder; watch interstitial O/N pickup |\n| **AlSi10Mg** | Light, good thermal conductivity, cast-like chemistry suited to PBF | Lower high-temp strength; porosity/hot tears if window is wrong; corrosion depends on temper and environment |\n| **316L / 17-4PH** | Corrosion + strength; tooling, fluid hardware | 17-4 needs precipitation harden; surface finish drives fatigue |\n| **IN718 / 625** | High-temp strength / corrosion (turbine, oil & gas) | Hard to machine after build; expensive; crack-sensitive if parameters/geometry wrong |\n| **CoCr** | Wear + biocompatibility (dental, implants) | Hard; finishing intensive |\n| **Cu alloys** | Thermal/electrical conductivity | High reflectivity/conductivity makes laser fusion hard; often needs green/blue lasers or special parameters |\n\n**Properties to expect (order-of-magnitude, after proper heat treatment / HIP where specified):** tensile strength and yield can meet or exceed wrought/cast allowables for well-qualified parameter sets, but **anisotropy**, **surface-driven fatigue**, and **defect populations** dominate real design allowables. Do not copy a datasheet from one machine/powder lot into another without a qualification bridge (NIST framing).\n\n### Directed energy deposition\n\nWire or powder Ti, Ni, steels, aluminum (harder). Excellent for **repair** and **large** features; poorer fine-feature resolution than PBF; larger melt pools → coarser microstructure unless remelted/heat-treated.\n\n### Polymers (MEX) and resins (VPP / MJT)\n\nABS, PLA, nylon, PETG, ULTEM/PEEK (high-temp MEX), fiber-filled composites; photopolymers for detail. Limits: temperature, UV aging, moisture, creep of amorphous polymers, anisotropy from roads/layers. Best for fixtures, ducts, packaging prototypes — not primary structure unless qualified engineering polymers and process controls are in place.\n\n### Binder jetting\n\nSand (foundry), ceramics, some metals after sinter/infiltration. Limits: shrinkage, density, and dimensional control through sinter; green strength. Best when you need many cavities/cores or sintered metal without a laser melt pool.\n\n## Design limits — walls, features, transitions, powder removal\n\nNumbers below are **typical OEM / service-bureau guidelines for metal LB-PBF**, not universal physics. Always confirm on the target machine, alloy, layer thickness, and parameter set [cite.am-design-guidelines-metal].\n\n### Solid (non-porous) walls and features\n\n- **Practical minimum solid wall:** about **0.4–0.8 mm** for reliable handling and post-processing; some guides quote process resolution down to **0.1–0.2 mm**, but those walls are fragile [eq.mfg.am_min_wall_guideline].\n- **Pins / posts:** about **≥ 0.5–1.0 mm** diameter; keep tall pins short or braced.\n- **Height:width aspect:** keep tall thin features under roughly **8:1** or reinforce (recoater risk).\n- **Small holes:** roughly **0.5–1 mm** can print, but expect undersize and roughness; plan to ream/drill critical holes.\n- **Horizontal round holes without supports:** often reliable up to about **5–8 mm**; larger roofs need teardrop/diamond sections or supports.\n- **Self-supporting overhangs:** aim for **≥ 45°** from horizontal [eq.mfg.am_self_support_angle]; **30–45°** may build but with poor downskin; **&lt; 30°** usually needs supports.\n- **Lettering / engraving:** strokes about **≥ 0.5 mm**, prefer vertical or up-facing faces.\n\n### Porous / lattice structures\n\n- Treat **strut diameter** like a mini-wall: practical minima often **~0.3–0.5 mm** depending on orientation and alloy; thinner struts survive the melt pool poorly and break in powder removal / HIP / finishing.\n- **Cell openness** matters more than CAD beauty: every cell needs a clear path to an escape opening. Fine foams trap powder even when nominal openings exist.\n- Porous medical lattices are qualified as a system (strut size, porosity %, orientation, cleaning, sterilization) — not as “any lattice.”\n\n### Thick-to-thin transitions\n\nRapid thickness changes concentrate residual stress and show as warpage, surface lines, or cracks where separately growing walls merge. Prefer:\n\n- gradual tapers,\n- generous fillets at junctions,\n- avoid sudden mass dumps next to thin skins,\n- support or orient so large solid volumes do not fight thin features during the recoater pass.\n\n### Powder removal openings\n\nEnclosed cavities fill with unmelted powder. Provide **escape holes ≥ ~3 mm**, preferably **~5 mm**, and **at least two** openings per closed volume so powder can flow and gas can vent [eq.mfg.am_powder_escape_diameter]. Internal channels for conformal cooling should similarly be **≥ ~3 mm** (inlet and outlet), with generous bend radii; dead-ends trap powder. Internal supports you cannot reach cannot be removed — design them out.\n\n**Checkable example.** A hollow manifold with one Ø2 mm vent will usually retain powder in corners. Redesign to two Ø5 mm ports at opposite ends, teardrop channel roofs, and no unsupported flat ceilings &gt; ~1 mm — then verify empty mass after depowdering.\n\n## How powder is made and controlled\n\nMetal AM powder is typically made by **gas atomization** (argon/nitrogen) or **plasma / electrode inert gas atomization** variants; some specialty routes exist. Melt chemistry, atomizing gas, and cooling set **particle size distribution (PSD)**, **morphology** (ideally near-spherical), **satellites**, and **internal porosity**. Post-atomization **sieving / classification** cuts the size band (common LB-PBF bands are on the order of **15–45 µm** or **15–63 µm**; DED powders are often coarser).\n\n**Essential controls** (aligned with classification practice such as ABS AM requirements):\n\n1. Material grade and chemistry (including O, N, H for Ti).\n2. Atomization process and gas / environment.\n3. Classification / sieving route.\n4. PSD and morphology.\n5. Flowability / apparent density.\n6. Intended process (LB-PBF vs EB-PBF vs DED — not interchangeable without data).\n7. **Reuse policy:** blend ratios, max reuse cycles, sieving between builds, moisture control, contamination checks.\n\nPowder is a **process input**, not a commodity SKU. Changing lot, PSD, or reuse blend can move the melt-pool window even if the alloy name is unchanged.\n\n## Surface roughness, fatigue, creep, corrosion — with numbers\n\n### Surface roughness\n\nAs-built metal PBF surfaces are rough compared with machining. Order-of-magnitude **Ra**:\n\n- Often **~5–25 µm** on better upskins / optimized faces; **~10–40+ µm** on sides and downskins; literature also reports wider bands (**~13–70 µm**) depending on alloy, orientation, and parameters [cite.nasa-am-propulsion].\n- Heat treatment alone **does not** substantially smooth the surface; partially melted particles remain. Sand blast / bead blast may drop Ra into the mid-teens µm; machining, polishing, or abrasive flow can reach **&lt; 1–2 µm** where accessible.\n- Fatigue life is often governed by **surface + near-surface defects**, not bulk UTS. Specify finishing on fatigue-critical surfaces.\n\nArithmetic roughness for a profile is defined by [eq.mfg.surface_roughness_ra]; AM adds the practical complication that Ra varies strongly by face orientation.\n\n### Creep\n\nAM Ni alloys (e.g. IN718) and high-temp Ti can be used in creep regimes **only with heat-treatment / HIP and allowables built from AM material**, not from wrought handbooks by default. Columnar grains and build-direction anisotropy can help or hurt creep depending on load direction. Treat creep as a **qualification property**, not a brochure claim.\n\n### Corrosion\n\nCorrosion resistance tracks alloy chemistry **and** surface condition / heat-treat state. As-built roughness and crevices increase local attack risk; polished or machined surfaces behave closer to wrought. For stainless and Ni alloys, verify heat tint / oxide from heat treat is acceptable or removed. Do not assume “316L printed = 316L bar” in chlorides without testing.\n\n## Post-processing\n\nTypical metal PBF chain:\n\n1. **Depowder** (vacuum, vibration, blast in controlled booths).\n2. **Stress relief** (often while still on the build plate) to cut distortion before cut-off.\n3. **Part removal / support removal** (bandsaw, wire EDM, machining, hand finishing).\n4. **Hot isostatic pressing (HIP)** when internal porosity must be closed for fatigue/pressure (order-of-magnitude HIP: roughly **100–200 MPa** argon at alloy-dependent high temperature — confirm the alloy schedule).\n5. **Solution / age / anneal** per alloy (e.g. Ti-6Al-4V anneal or HIP+heat treat; 17-4PH age; IN718 solution+age).\n6. **Surface engineering:** shot peen, tumble, abrasive blast, CNC machine critical faces, abrasive flow / slurry hone for channels, chemical mill, electropolish.\n7. **NDE / metrology:** CT for internal channels, dye penetrant, dimensional scan, tensile coupons from same build.\n\nHIP densifies and can improve fatigue; it does **not** fix wrong chemistry, severe lack-of-fusion on free surfaces, or trapped powder you never removed. Polishing improves Ra and fatigue but cannot reach sealed lattice interiors.\n\n## Cost, when to use, when not to\n\n**AM tends to win when** geometry is complex (internal channels, topology-optimized shapes, part consolidation), volumes are low-to-medium, tooling would dominate lead time/cost, or repair/DED restores expensive hardware.\n\n**AM tends to lose when** the part is simple and high volume (casting, forging, stamping, CNC from billet), tight as-printed tolerances/surfaces are required everywhere, powder + machine time + post-process + qualification exceed a conventional route, or you lack inspection access for critical internals.\n\nRough cost structure: **machine time ∝ build height and scan area**, powder cost (buy + recycle loss), labor for supports/depowder/finish, heat treat/HIP, NDE, and scrap/requalification. A topology-optimized bracket that consolidates an assembly can still be cheaper than five machined parts — or more expensive if every face needs CNC and CT.\n\n## Who uses it, who does not, and why\n\n**Heavy users:** aerospace and space (brackets, injectors, heat exchangers), medical (implants, instruments), energy / oil & gas (prototypes, some IN625/718 hardware), tooling (conformal-cooled molds), automotive motorsport and low-volume performance, defense repair (DED).\n\n**Cautious / non-users for primary structure:** high-volume automotive body/powertrain commodity parts; cost-sensitive consumer products; applications that need certified wrought allowables without an AM qualification program; shops without powder-handling, inerting, and NDE infrastructure.\n\n## Design tools — Rhino/Grasshopper, generative design, where to get them\n\nAM geometry often needs lattices, conformal channels, topology-optimized solids, and graded thickness that classical solid CAD (B-rep only) struggles with. A practical stack is CAD → generative/lattice tool → mesh/implicit export → build prep (supports, slices) → optional process simulation [concept.mfg.am_design_sim_stack].\n\n| Tool class | Examples | Strengths | Limitations | Where |\n|---|---|---|---|---|\n| **Parametric freeform + visual programming** | Rhino + Grasshopper (+ plugins: Crystallon, Intralattice, Axolotl, etc.) | Fast lattices, Voronoi, morphing skins; designers iterate visually | Not a full PLM/PDM system; manufacturability rules often manual; mesh quality downstream can explode | Commercial (Rhino); Grasshopper ships with Rhino |\n| **Implicit / engineering AM CAD** | nTopology (nTop), some OEM modules | Implicit lattices, field-driven thickness, FEA coupling, scalable cellular solids | License cost; learning curve; still need OEM build prep | Vendor websites / enterprise license |\n| **Topology / generative in mainstream CAD** | Fusion Generative Design, SolidWorks Topology, PTC Creo Generative, ANSYS Discovery / optiSLang workflows | Load-case driven mass cut; familiar CAD ecosystem | Outputs often need heavy cleanup for PBF (overhangs, powder escape, thin walls); “organic” shapes ≠ automatically printable | CAD vendor subscriptions |\n| **Build prep / nesting** | Materialise Magics, Autodesk Netfabb, OEM slicers (EOS, SLM Solutions, Renishaw, GE, etc.), PrusaSlicer / Cura (polymers) | Supports, orientation, hatch/slice, machine-specific | Magics/Netfabb are commercial; free slicers are weak for metal PBF qualification | OEM portals; Materialise/Autodesk |\n| **Open source CAD / mesh** | FreeCAD, Blender, OpenSCAD, CadQuery, gmsh | Free; scriptable; good for education and simple parts | Weak native metal-AM lattice + TO + PBF support stacks; you assemble the pipeline yourself | GitHub / project sites |\n| **Open source topology opt.** | TopOpt research codes, ToPy, some FEniCS/deal.II examples | Learn TO math; publishable workflows | Research-grade UI; AM constraints (overhang, minimum length) often missing or experimental | Academic GitHub / papers |\n\n**Limitations shared across generative tools:** optimized meshes ignore powder removal, support access, recoater collisions, anisotropy, and fatigue surface finish unless you encode those constraints. Always run a DfAM check (walls, escape holes, overhangs) after optimization — not before only.\n\n## Online communities\n\nUseful places (not endorsements): **r/3Dprinting**, **r/AdditiveManufacturing**, **r/metalprinting**; **Discord/Slack** groups around specific machines; **LinkedIn** AM professional groups; **ASTM/ISO** AM committees and Additive Manufacturing Center of Excellence materials; **SME** Additive Manufacturing Community; university AM lab forums; OEM user groups (EOS, SLM, Renishaw, Concept Laser/GE, Trumpf); medical: **ASTM F42**, implant OEM forums, regulatory workshops (FDA technical considerations for AM devices). For open tools: FreeCAD/Blender forums and GitHub discussions on CadQuery / OpenFOAM AM solvers.\n\n## Modeling in FEA and CFD — how AM differs\n\n### Structural FEA (part performance)\n\nSame continuum FEA as for machined/cast parts **after** you choose properties — but inputs differ:\n\n- **Anisotropic / orthotropic** elastic–plastic data by build orientation (or use knockdown factors from coupons).\n- **As-built surface** and near-surface defects matter for fatigue; polished FEA models over-predict life.\n- **Lattices** need either homogenized continuum models or explicit strut meshes (costly).\n- Residual stress from the build can be imported from process simulation or relaxed after stress-relief/HIP assumptions.\n\n### CFD (flow through AM parts)\n\nConformal cooling, manifolds, heat exchangers: mesh the **as-designed** channels carefully (rough walls raise ΔP). AM differs from drilled/machined channels because Ra is higher and teardrop/diamond roofs change hydraulic diameter. Use roughness-aware wall models or empirical friction factors; validate with flow bench when pressure drop is critical.\n\n### Process / “build” modeling (melt pool, stress, distortion)\n\nSeparate from product FEA:\n\n| Fidelity | What it answers | Tools (examples) |\n|---|---|---|\n| **Part-scale thermomechanics** | Distortion, residual stress, recoater crash risk, support strategy | Netfabb Simulation, Amphyon, Simufact Additive, ANSYS Additive, OEM packages |\n| **Melt-pool / multi-physics CFD** | Keyhole, spatter, plume, lack-of-fusion risk | FLOW-3D, OpenFOAM-based solvers (e.g. laserbeamFoam research toolkit) |\n| **Analytical / reduced** | Quick melt-pool size estimates | Eagar–Tsai-type models |\n\nProduct FEA asks “will the bracket survive loads?” Build simulation asks “will this orientation warp off the plate or crack during cool-down?” They are complementary; do not substitute one for the other.\n\n## Medical special considerations\n\nImplants and instruments add regulatory and biological constraints on top of DfAM:\n\n- **Patient-matched vs standard sizes** — design control, traceability of CAD → build → implant ID.\n- **Biocompatible alloys/resins** only (Ti-6Al-4V ELI, CoCr, specific polymers); powder chemistry and reuse limits are tighter.\n- **Porous osseointegration lattices** — strut size, porosity, and cleaning validation; trapped powder is a patient hazard.\n- **Cleaning / sterilization** — every internal surface must be reachable; validate residual powder and process aids.\n- **Surface** — as-built may be desired for bone ingrowth or finished for articulating/fatigue surfaces; specify intentionally.\n- **Standards / regulators** — ASTM F42 AM standards family; FDA guidance on technical considerations for AM medical devices; ISO 13485 quality systems.\n- **Post-process** — HIP/heat treat must be validated for the implant family; NDE (often CT) for critical implants.\n\n## Safety — process and powders\n\nMetal PBF is an industrial process with real hazards:\n\n- **Powder:** fine metal powders can be **flammable/combustible** (especially Al, Ti); keep inert handling, grounding, dust collection rated for metal dust, no ignition sources. Avoid uncontrolled vacuuming.\n- **Inert atmosphere:** argon (or nitrogen on some steels) chambers create **asphyxiation** risk in poorly ventilated rooms; O₂ monitors and procedures matter.\n- **Lasers / electron beams:** Class 4 laser safety, interlocks, eyewear; EB systems add vacuum and X-ray considerations per OEM.\n- **Hot parts / plates, sharp supports:** burns and cuts during breakout.\n- **Fumes / condensates:** filter changes and maintenance under OEM procedures; do not bypass gas-flow filters.\n- **Chemical post-process:** etchants, solvents, HIP high pressure/temperature — separate industrial hygiene controls.\n\nPolymer/resin AM adds VOC/isocyanate and UV-curable resin skin/eye hazards — different MSDS, same rule: follow OEM and local regs.\n\n## Multi-laser / multi-beam systems\n\n**How they help.** Several lasers scanning different regions of a large bed raise effective area rate. Idealized productivity scales toward the number of beams if work can be partitioned without interference:\n\n$$\n\\dot{V}_{\\mathrm{eff}}\\lesssim N_{\\mathrm{laser}}\\,v\\,w\\,h\n$$\n\n[eq.mfg.am_multilaser_productivity] — an upper-bound idea; real gains are lower.\n\n**How they limit / complicate.**\n\n- **Calibration:** beams must share a common coordinate and focus map or seams show as property/geometry defects.\n- **Thermal coupling:** nearby lasers heat each other’s zones → parameter maps differ from single-laser quals.\n- **Gas-flow interaction:** more melt pools → more spatter/soot load; plume from one laser can attenuate another.\n- **Software complexity:** scan-vector assignment, overlap stitching, and in-situ monitoring per beam.\n- **Qualification:** multi-laser allowables are not automatically equal to single-laser allowables.\n\n## Why gas flow and weld spatter matter (even in an argon chamber)\n\nThe chamber being full of argon only prevents bulk oxidation. It does **not** remove local process by-products:\n\n1. The melt pool ejects **spatter** (hot droplets) and a metal **vapor plume**.\n2. Condensed nanoparticles / soot can **attenuate or scatter the laser**, changing effective energy density mid-build.\n3. Spatter landing ahead of the laser can create **inclusions, lack-of-fusion, or rough upskins**.\n4. Cross-flow argon is designed to **sweep plume and spatter downstream** of the scan path into filters — direction and velocity matter relative to scan vectors.\n5. Bad flow (recirculation, dead zones, clogged filters) correlates with defect bands and “random” porosity even when $E=P/(vht)$ looks fine on paper.\n6. Multi-laser machines amplify this: plumes collide; gas system capacity becomes a first-order process parameter, not a facilities afterthought.\n\nSo argon chemistry and gas **dynamics** are both required for stable LB-PBF.\n\n## Future and open challenges\n\nActive problem areas: **wider aluminum and copper process windows**; **higher productivity** (multi-laser, larger beds) without losing quality; **in-situ monitoring** tied to accept/reject; **powder reuse economics** without property drift; **standardized allowables** across machines; **surface and fatigue** without expensive finishing; **sustainable powder supply**; **DfAM-aware generative tools** (supports, powder escape, anisotropy encoded, not bolted on); and **validated multi-physics** melt-pool/gas-flow models usable outside research labs.\n\n## Limits and links\n\nGuideline numbers move with machine, alloy, layer thickness, and parameter set. Capability should be shown with process qualification, witness coupons, and statistical process thinking ([eq.mfg.cpk_def], [Process capability](topic.html?id=process-capability)). See [Manufacturing overview](topic.html?id=manufacturing-overview) and [Materials overview](topic.html?id=materials-overview).\n",
+    tags: ["additive", "3d-printing", "dfam", "powder-bed", "generative-design"],
+    methodologies: ["manufacturing-process", "constitutive-relations", "techno-economic-analysis", "optimization-simulation", "risk-safety"],
+    requires: ["manufacturing-overview", "materials-overview"],
+    equations: ["eq.mfg.build_rate_am", "eq.mfg.layer_time_am", "eq.mfg.am_volumetric_energy_density", "eq.mfg.am_min_wall_guideline", "eq.mfg.am_powder_escape_diameter", "eq.mfg.am_self_support_angle", "eq.mfg.surface_roughness_ra", "eq.mfg.cpk_def", "eq.mfg.am_multilaser_productivity"],
+    concepts: ["concept.mfg.dfam_constraints", "concept.mfg.am_powder_control", "concept.mfg.am_design_sim_stack"],
+    citations: ["cite.iso-astm-52900", "cite.civilmaterials.nist_additive_metals", "cite.am-design-guidelines-metal", "cite.nasa-am-propulsion", "cite.abs-am-requirements", "cite.wikipedia-additive", "cite.am-design-software-survey", "cite.laserbeamfoam"],
     sources: [
+      { title: "ISO/ASTM 52900 — Additive manufacturing vocabulary", url: "https://www.iso.org/standard/74514.html", note: "Defines the seven AM process categories (PBF, DED, MEX, VPP, BJT, MJT, SHL)." },
       { title: "Additive Manufacturing of Metals | NIST", url: "https://www.nist.gov/programs-projects/additive-manufacturing-metals", note: "Materials metrology and process-structure-property measurements for metal additive manufacturing." },
+      { title: "Metal PBF design guidelines (OEM/service summaries)", url: "https://xactmetal.com/designguidelinesformetal3dprinting/", note: "Typical OEM DfAM numbers for walls, holes, powder escape, overhangs; always reconfirm on the target machine/alloy." },
+      { title: "NASA — Introduction to Additive Manufacturing for Propulsion Systems", url: "https://ntrs.nasa.gov/api/citations/20190030462/downloads/20190030462.pdf", note: "Propulsion-focused AM overview including as-built roughness, stress relief, and surface finishing options." },
+      { title: "ABS — Requirements for Additive Manufacturing", url: "https://ww2.eagle.org/content/dam/eagle/rules-and-guides/current/other/322-requirements-for-additive-manufacturing/322-additive-manufacturing-reqts-July22.pdf", note: "Metal PBF/DED classification, powder essential parameters, stress relief and HIP expectations for classified use." },
+      { title: "Wikipedia — Additive manufacturing", url: "https://en.wikipedia.org/wiki/Additive_manufacturing" },
+      { title: "Comparison of CAD software for cellular structures for AM (MDPI)", url: "https://www.mdpi.com/2076-3417/14/8/3306", note: "Compares Rhino/Grasshopper, nTop, and related cellular-structure design workflows for AM." },
+      { title: "laserbeamFoam — OpenFOAM laser–substrate toolkit", url: "https://github.com/laserbeamFoam/LaserbeamFoam", note: "Open-source multi-physics laser process modeling including multi-laser and powder-bed coupling research capabilities." },
     ],
   },
   {
@@ -1852,6 +1977,7 @@ window.CODEX_CATALOG = [
     tags: ["manufacturing", "overview"],
     methodologies: ["manufacturing-process", "systems-engineering"],
     requires: ["si-units", "algebra-essentials"],
+    equations: ["eq.mfg.mrr_turning", "eq.mfg.process_capability_cpk", "eq.mfg.tolerance_stack_rss", "eq.mfg.oee", "eq.mfg.mrr_milling", "eq.mfg.cycle_time", "eq.mfg.taylor_tool_life", "eq.mfg.feed_rate", "eq.mfg.surface_roughness_ra", "eq.mfg.scrap_cost", "eq.mfg.eoq", "eq.mfg.takt_time"],
     citations: ["cite.civilmaterials.nist_am"],
     sources: [
       { title: "Structural Metrology of Advanced Manufacturing Processes | NIST", url: "https://www.nist.gov/programs-projects/structural-metrology-advanced-manufacturing-processes", note: "Metrology of material structure as it evolves during advanced manufacturing." },
@@ -1867,6 +1993,7 @@ window.CODEX_CATALOG = [
     tags: ["quality", "spc"],
     methodologies: ["manufacturing-process", "reliability-methods"],
     requires: ["manufacturing-overview", "probability-statistics"],
+    equations: ["eq.mfg.process_capability_cpk", "eq.mfg.tolerance_stack_rss", "eq.mfg.scrap_rate", "eq.mfg.oee", "eq.mfg.cycle_time", "eq.mfg.cpk_def", "eq.automotive.ppm_def", "eq.mfg.spc_ucl"],
     citations: ["cite.civilmaterials.nist_process_capability"],
     sources: [
       { title: "Process Capability | NIST/SEMATECH Engineering Statistics Handbook", url: "https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm", note: "Defines process capability indices and discusses interpretation assumptions." },
@@ -1882,6 +2009,7 @@ window.CODEX_CATALOG = [
     tags: ["weibull", "life-data"],
     methodologies: ["reliability-methods"],
     requires: ["reliability-overview", "probability-statistics"],
+    equations: ["eq.reliability.exponential_reliability", "eq.reliability.mtbf", "eq.math.gaussian_pdf", "eq.reliability.weibull_reliability", "eq.reliability.failure_rate_weibull", "eq.reliability.bathtub_regions", "eq.reliability.weibull_cdf", "eq.reliability.mttf_exponential"],
     citations: ["cite.civilmaterials.nist_weibull"],
     sources: [
       { title: "Weibull Models | NIST/SEMATECH Engineering Statistics Handbook", url: "https://www.itl.nist.gov/div898/handbook/apr/section1/apr162.htm", note: "Weibull lifetime distribution and reliability applications." },
@@ -1897,6 +2025,7 @@ window.CODEX_CATALOG = [
     tags: ["fta", "logic"],
     methodologies: ["reliability-methods", "risk-safety"],
     requires: ["reliability-overview", "hazard-analysis-intro"],
+    equations: ["eq.reliability.availability", "eq.reliability.series_reliability", "eq.reliability.parallel_reliability", "eq.reliability.mtbf", "eq.safety.event_probability_indep", "eq.reliability.k_out_of_n"],
     citations: ["cite.civilmaterials.nasa_fault_tree"],
     sources: [
       { title: "Fault Tree Handbook with Aerospace Applications | NASA", url: "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Fault%20Tree%20Handbook_NASA.pdf", note: "NASA handbook on qualitative and quantitative fault-tree analysis." },
@@ -1912,6 +2041,7 @@ window.CODEX_CATALOG = [
     tags: ["reliability", "overview"],
     methodologies: ["reliability-methods", "risk-safety"],
     requires: ["probability-statistics"],
+    equations: ["eq.reliability.availability", "eq.reliability.mtbf", "eq.reliability.series_reliability", "eq.reliability.weibull_cdf", "eq.reliability.mttf_exponential", "eq.reliability.binomial_reliability_demo", "eq.reliability.bayesian_update_beta"],
     citations: ["cite.civilmaterials.nasa_reliability"],
     sources: [
       { title: "Reliability and Maintainability | NASA", url: "https://sma.nasa.gov/sma-disciplines/reliability-and-maintainability", note: "NASA discipline resources on reliability and maintainability." },
@@ -1927,6 +2057,7 @@ window.CODEX_CATALOG = [
     tags: ["distillation", "vle"],
     methodologies: ["transport-phenomena", "property-models"],
     requires: ["petrochemical-overview", "ideal-gas", "mass-balances"],
+    equations: ["eq.petro.raoult_law", "eq.petro.relative_volatility", "eq.petro.fenske", "eq.petro.k_value", "eq.petro.material_balance_column", "eq.petro.antoine", "eq.chem.henry_law", "eq.petro.reflux_ratio", "eq.petro.tray_efficiency", "eq.petro.rachford_rice", "eq.petro.heat_of_vaporization_balance", "eq.petro.wallace_ideal_stage", "eq.petro.mccabe_thiele_step", "eq.petro.underwood_min_reflux", "eq.petro.k_factor_wilson"],
     citations: ["cite.petroleum-eia"],
     sources: [
       { title: "EIA — Refining Crude Oil: The Refining Process", url: "https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil-the-refining-process.php" },
@@ -1942,6 +2073,7 @@ window.CODEX_CATALOG = [
     tags: ["petrochemical", "overview"],
     methodologies: ["transport-phenomena", "thermodynamic-cycles"],
     requires: ["mass-balances", "energy-balances-process"],
+    equations: ["eq.petro.relative_volatility", "eq.petro.raoult_law", "eq.petro.k_value", "eq.petro.material_balance_column", "eq.petro.reflux_ratio", "eq.chem.henry_law", "eq.petro.rachford_rice", "eq.petro.heat_of_vaporization_balance"],
     citations: ["cite.petroleum-eia"],
     sources: [
       { title: "EIA — Refining Crude Oil: The Refining Process", url: "https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil-the-refining-process.php" },
@@ -1957,6 +2089,7 @@ window.CODEX_CATALOG = [
     tags: ["process-safety"],
     methodologies: ["risk-safety", "conservation-laws"],
     requires: ["petrochemical-overview", "engineering-safety-overview"],
+    equations: ["eq.safety.risk", "eq.safety.lopa_risk_reduction", "eq.safety.sil_pfd", "eq.safety.event_tree_freq", "eq.safety.hazop_risk_score", "eq.safety.far_field_overpressure_idea", "eq.safety.lel_fraction"],
     citations: ["cite.process-safety-osha"],
     sources: [
       { title: "OSHA — Process Safety Management Overview", url: "https://www.osha.gov/process-safety-management" },
@@ -1972,7 +2105,7 @@ window.CODEX_CATALOG = [
     tags: ["cfd", "ns"],
     methodologies: ["optimization-simulation", "transport-phenomena"],
     requires: ["computational-engineering-overview", "reynolds-number"],
-    equations: ["eq.fluids.reynolds_number_pipe"],
+    equations: ["eq.fluids.reynolds_number_pipe", "eq.comp.cfl", "eq.comp.cfl_condition", "eq.comp.residual_norm", "eq.comp.upwind_idea", "eq.comp.y_plus", "eq.comp.courant_acoustic", "eq.comp.gauss_seidel", "eq.comp.amr_refinement_ratio"],
     citations: ["cite.computational-nasa-cfd-vv"],
     sources: [
       { title: "NASA NPARC Alliance — Overview of CFD Verification and Validation", url: "https://www.grc.nasa.gov/www/wind/valid/tutorial/overview.html", note: "Practical distinction between numerical verification and comparison-based validation for CFD simulations." },
@@ -1988,6 +2121,7 @@ window.CODEX_CATALOG = [
     tags: ["cfd", "fea", "overview"],
     methodologies: ["optimization-simulation", "numerical-approximation"],
     requires: ["numerical-methods", "python-basics"],
+    equations: ["eq.comp.cfl", "eq.comp.cfl_condition", "eq.comp.residual_norm", "eq.comp.element_stiffness", "eq.comp.y_plus", "eq.comp.upwind_idea", "eq.comp.amr_refinement_ratio"],
     citations: ["cite.computational-nasa-cfd-vv", "cite.computational-mit-fea"],
     sources: [
       { title: "NASA NPARC Alliance — Overview of CFD Verification and Validation", url: "https://www.grc.nasa.gov/www/wind/valid/tutorial/overview.html", note: "Practical distinction between numerical verification and comparison-based validation for CFD simulations." },
@@ -2004,6 +2138,7 @@ window.CODEX_CATALOG = [
     tags: ["fea", "mesh"],
     methodologies: ["optimization-simulation", "continuum-fields"],
     requires: ["computational-engineering-overview", "linear-algebra", "strength-of-materials"],
+    equations: ["eq.comp.residual_norm", "eq.civil.beam_bending", "eq.comp.mesh_dof", "eq.math.eigenvalue_problem", "eq.comp.condition_number", "eq.comp.element_stiffness", "eq.comp.jacobi_iteration", "eq.comp.gauss_seidel", "eq.math.svd_rank", "eq.math.green_identity_2"],
     citations: ["cite.computational-mit-fea", "cite.computational-nasa-cfd-vv"],
     sources: [
       { title: "MIT OpenCourseWare — Finite Element Analysis of Solids and Fluids I", url: "https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/", note: "Course syllabus and materials covering finite-element analysis of solids and fluids." },
@@ -2020,7 +2155,7 @@ window.CODEX_CATALOG = [
     tags: ["aerodynamics", "flight", "drag"],
     methodologies: ["continuum-fields", "dimensional-analysis", "transport-phenomena"],
     requires: ["aerospace-overview", "compressible-flow-intro", "reynolds-number"],
-    equations: ["eq.aerospace.lift_force", "eq.aerospace.drag_force", "eq.fluids.reynolds_number_pipe", "eq.fluids.mach_number"],
+    equations: ["eq.aerospace.lift_force", "eq.aerospace.drag_force", "eq.fluids.reynolds_number_pipe", "eq.fluids.mach_number", "eq.aerospace.induced_drag", "eq.aerospace.aspect_ratio", "eq.aerospace.thrust_required", "eq.aerospace.reynolds_aero", "eq.aerospace.oswald_efficiency", "eq.fluids.blasius_cf", "eq.fluids.mach_angle"],
     citations: ["cite.aerospace-nasa-four-forces", "cite.aerospace-nasa-drag-equation", "cite.aerospace-faa-pilot-handbook"],
     sources: [
       { title: "NASA Glenn — Four Forces on an Airplane", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/", note: "Introductory treatment of lift, weight, thrust, and drag." },
@@ -2038,7 +2173,7 @@ window.CODEX_CATALOG = [
     tags: ["aerospace", "overview"],
     methodologies: ["continuum-fields", "systems-engineering"],
     requires: ["reynolds-number", "first-law-thermo"],
-    equations: ["eq.aerospace.lift_force", "eq.aerospace.rocket_thrust"],
+    equations: ["eq.aerospace.lift_force", "eq.aerospace.rocket_thrust", "eq.aerospace.dynamic_pressure", "eq.aerospace.isp", "eq.aerospace.stall_speed"],
     citations: ["cite.aerospace-nasa-four-forces", "cite.aerospace-nasa-thrust"],
     sources: [
       { title: "NASA Glenn — Four Forces on an Airplane", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/", note: "Introductory treatment of lift, weight, thrust, and drag." },
@@ -2055,7 +2190,7 @@ window.CODEX_CATALOG = [
     tags: ["aircraft", "performance", "flight"],
     methodologies: ["conservation-laws", "dimensional-analysis", "optimization-simulation"],
     requires: ["aerospace-overview", "flight-mechanics-intro", "aerodynamics-fundamentals"],
-    equations: ["eq.aerospace.lift_force", "eq.aerospace.drag_force", "eq.aerospace.rocket_thrust", "eq.mech.newtons_second"],
+    equations: ["eq.aerospace.lift_force", "eq.aerospace.drag_force", "eq.aerospace.rocket_thrust", "eq.mech.newtons_second", "eq.aerospace.thrust_required", "eq.aerospace.endurance_prop", "eq.aerospace.aspect_ratio", "eq.aerospace.induced_drag", "eq.aerospace.ceiling_service", "eq.aerospace.reynolds_aero", "eq.aerospace.oswald_efficiency", "eq.aerospace.prop_efficiency", "eq.aerospace.glide_speed_min_sink"],
     citations: ["cite.aerospace-faa-pilot-handbook", "cite.aerospace-nasa-four-forces", "cite.aerospace-nasa-drag-equation"],
     sources: [
       { title: "FAA — Pilot’s Handbook of Aeronautical Knowledge", url: "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak", note: "FAA handbook with chapters on aerodynamics of flight, flight controls, aircraft performance, and weight and balance." },
@@ -2073,7 +2208,7 @@ window.CODEX_CATALOG = [
     tags: ["aircraft", "stability", "control"],
     methodologies: ["feedback-control", "structural-mechanics", "systems-engineering"],
     requires: ["aerospace-overview", "flight-mechanics-intro", "aerodynamics-fundamentals"],
-    equations: ["eq.mech.newtons_second", "eq.aerospace.lift_force"],
+    equations: ["eq.mech.newtons_second", "eq.aerospace.lift_force", "eq.aerospace.static_margin", "eq.aerospace.load_factor", "eq.aerospace.turn_rate", "eq.mech.rigid_euler", "eq.aerospace.lift_curve_slope", "eq.aerospace.dynamic_stability_idea"],
     citations: ["cite.aerospace-faa-pilot-handbook", "cite.aerospace-nasa-four-forces"],
     sources: [
       { title: "FAA — Pilot’s Handbook of Aeronautical Knowledge", url: "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak", note: "FAA handbook with chapters on aerodynamics of flight, flight controls, aircraft performance, and weight and balance." },
@@ -2109,7 +2244,7 @@ window.CODEX_CATALOG = [
     tags: ["flight", "aero"],
     methodologies: ["dimensional-analysis", "conservation-laws"],
     requires: ["aerospace-overview", "bernoulli", "dimensional-analysis"],
-    equations: ["eq.aerospace.lift_force", "eq.fluids.reynolds_number_pipe"],
+    equations: ["eq.aerospace.lift_force", "eq.fluids.reynolds_number_pipe", "eq.aerospace.dynamic_pressure", "eq.aerospace.lift_coefficient", "eq.aerospace.drag_coefficient", "eq.aerospace.load_factor", "eq.aerospace.turn_rate", "eq.aerospace.static_margin", "eq.aerospace.stall_speed", "eq.aerospace.range_breguet", "eq.aerospace.glide_ratio", "eq.aerospace.ceiling_roc", "eq.mech.angular_momentum", "eq.aerospace.lift_curve_slope", "eq.aerospace.induced_drag", "eq.aerospace.thrust_required", "eq.aerospace.glide_speed_min_sink"],
     citations: ["cite.aerospace-nasa-four-forces"],
     sources: [
       { title: "NASA Glenn — Four Forces on an Airplane", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/", note: "Introductory treatment of lift, weight, thrust, and drag." },
@@ -2125,7 +2260,7 @@ window.CODEX_CATALOG = [
     tags: ["propulsion", "nozzle"],
     methodologies: ["thermodynamic-cycles", "conservation-laws"],
     requires: ["aerospace-overview", "ideal-gas"],
-    equations: ["eq.aerospace.rocket_thrust", "eq.thermo.ideal_gas"],
+    equations: ["eq.aerospace.rocket_thrust", "eq.thermo.ideal_gas", "eq.aerospace.rocket_equation", "eq.aerospace.isp", "eq.aerospace.range_breguet", "eq.aerospace.ceiling_roc", "eq.aerospace.thrust_required", "eq.aerospace.endurance_prop", "eq.aerospace.prop_efficiency"],
     citations: ["cite.aerospace-nasa-thrust", "cite.aerospace-nasa-four-forces"],
     sources: [
       { title: "NASA Glenn — Rocket Thrust Equation", url: "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust-equation/", note: "Control-volume explanation of rocket thrust and nozzle exit conditions." },
@@ -2142,6 +2277,7 @@ window.CODEX_CATALOG = [
     tags: ["materials", "overview"],
     methodologies: ["constitutive-relations", "property-models"],
     requires: ["si-units", "continuum-and-properties"],
+    equations: ["eq.materials.young_modulus", "eq.materials.hardness_proxy", "eq.materials.poisson_ratio", "eq.materials.shear_modulus", "eq.materials.hardness_brinell", "eq.materials.thermal_expansion", "eq.materials.conductivity_wiedemann", "eq.materials.diffusivity_arrhenius", "eq.materials.hardness_vickers", "eq.materials.thermal_stress", "eq.materials.hardness_rockwell_idea"],
     citations: ["cite.civilmaterials.nist_materials_design"],
     sources: [
       { title: "Materials Design Toolkit | NIST", url: "https://www.nist.gov/programs-projects/materials-design-toolkit", note: "Materials design framework integrating models, experiments, and data." },
@@ -2157,6 +2293,7 @@ window.CODEX_CATALOG = [
     tags: ["selection", "design"],
     methodologies: ["constitutive-relations", "optimization-simulation"],
     requires: ["materials-overview", "stress-strain-curves"],
+    equations: ["eq.materials.safety_factor", "eq.materials.young_modulus", "eq.materials.shear_modulus", "eq.materials.von_mises", "eq.materials.fatigue_basquin", "eq.materials.rule_of_mixtures_e", "eq.materials.conductivity_wiedemann", "eq.materials.diffusivity_arrhenius", "eq.materials.creep_norton", "eq.materials.rule_mixtures_density", "eq.materials.paris_law"],
     citations: ["cite.civilmaterials.nist_materials_design"],
     sources: [
       { title: "Materials Design Toolkit | NIST", url: "https://www.nist.gov/programs-projects/materials-design-toolkit", note: "Materials design framework integrating models, experiments, and data." },
@@ -2172,6 +2309,7 @@ window.CODEX_CATALOG = [
     tags: ["mechanics", "testing"],
     methodologies: ["constitutive-relations", "structural-mechanics"],
     requires: ["materials-overview", "strength-of-materials"],
+    equations: ["eq.materials.young_modulus", "eq.civil.hookes_law_uniaxial", "eq.materials.true_stress", "eq.materials.true_strain", "eq.materials.poisson_ratio", "eq.materials.von_mises", "eq.materials.hardness_vickers"],
     citations: ["cite.civilmaterials.nist_materials_design"],
     sources: [
       { title: "Materials Design Toolkit | NIST", url: "https://www.nist.gov/programs-projects/materials-design-toolkit", note: "Materials design framework integrating models, experiments, and data." },
@@ -2187,6 +2325,7 @@ window.CODEX_CATALOG = [
     tags: ["requirements", "interfaces"],
     methodologies: ["systems-engineering"],
     requires: ["systems-engineering-overview"],
+    equations: ["eq.systems.npv_sum", "eq.systems.requirement_trace", "eq.systems.interface_count", "eq.systems.interface_n2", "eq.systems.requirement_volatility_count"],
     citations: ["cite.requirements-nasa"],
     sources: [
       { title: "NASA — Systems Engineering Handbook, System Design Processes", url: "https://www.nasa.gov/reference/4-0-system-design-processes/" },
@@ -2202,6 +2341,7 @@ window.CODEX_CATALOG = [
     tags: ["systems", "overview"],
     methodologies: ["systems-engineering"],
     requires: ["si-units"],
+    equations: ["eq.systems.npv_sum", "eq.systems.earned_value_cpi", "eq.systems.requirement_trace", "eq.systems.vv_pass_rate", "eq.systems.interface_count", "eq.systems.spi", "eq.systems.estimate_at_completion", "eq.systems.earned_schedule_idea"],
     citations: ["cite.requirements-nasa"],
     sources: [
       { title: "NASA — Systems Engineering Handbook, System Design Processes", url: "https://www.nasa.gov/reference/4-0-system-design-processes/" },
@@ -2217,6 +2357,7 @@ window.CODEX_CATALOG = [
     tags: ["vv", "testing"],
     methodologies: ["systems-engineering", "computational-workflow"],
     requires: ["requirements-interfaces", "testing-numerical-code"],
+    equations: ["eq.comp.residual_norm", "eq.systems.vv_pass_rate", "eq.systems.requirement_trace", "eq.systems.test_escape_rate", "eq.systems.mttr_def", "eq.systems.coverage_matrix", "eq.systems.defect_density"],
     citations: ["cite.requirements-nasa"],
     sources: [
       { title: "NASA — Systems Engineering Handbook, System Design Processes", url: "https://www.nasa.gov/reference/4-0-system-design-processes/" },
@@ -2232,6 +2373,7 @@ window.CODEX_CATALOG = [
     tags: ["biomaterials", "materials", "medical-devices"],
     methodologies: ["constitutive-relations", "structural-mechanics", "manufacturing-process", "risk-safety", "reliability-methods"],
     requires: ["si-units", "algebra-essentials"],
+    equations: ["eq.biomed.compliance", "eq.materials.young_modulus", "eq.biomed.hooke_soft_tissue", "eq.materials.rule_of_mixtures_e", "eq.materials.rule_mixtures_density"],
     citations: ["cite.biomedical.nibib-biomaterials", "cite.biomedical.fda-biocompatibility"],
     sources: [
       { title: "National Institute of Biomedical Imaging and Bioengineering — Biomaterial Technologies", url: "https://www.nibib.nih.gov/science-education/science-topics/biomaterial-technologies", note: "NIH/NIBIB overview of biomaterials, device applications, tissue interactions, and material-property considerations." },
@@ -2248,7 +2390,7 @@ window.CODEX_CATALOG = [
     tags: ["biomechanics", "mechanics", "tissues"],
     methodologies: ["structural-mechanics", "conservation-laws", "continuum-fields"],
     requires: ["si-units", "algebra-essentials"],
-    equations: ["eq.mech.newtons_second"],
+    equations: ["eq.mech.newtons_second", "eq.biomed.hooke_soft_tissue", "eq.biomed.wall_shear", "eq.biomed.young_laplace", "eq.biomed.strain_gauge", "eq.biomed.allometric_idea"],
     citations: ["cite.biomedical.biomechanics-ncbi"],
     sources: [
       { title: "National Research Council — Musculoskeletal Disorders and the Workplace: Biomechanics", url: "https://www.ncbi.nlm.nih.gov/books/NBK222434", note: "National Academies/NCBI Bookshelf reference discussing biomechanical analysis of human movement and loading; URL surfaced in NCBI search, direct access was blocked by a browser verification page during checking." },
@@ -2264,6 +2406,7 @@ window.CODEX_CATALOG = [
     tags: ["biomedical-engineering", "systems", "safety"],
     methodologies: ["systems-engineering", "risk-safety", "computational-workflow"],
     requires: ["si-units", "algebra-essentials"],
+    equations: ["eq.biomed.poiseuille_flow", "eq.biomed.compliance", "eq.biomed.hooke_soft_tissue", "eq.biomed.allometric_idea", "eq.biomed.young_laplace"],
     citations: ["cite.biomedical.nibib-engineering", "cite.biomedical.nibib-device-technologies"],
     sources: [
       { title: "National Institute of Biomedical Imaging and Bioengineering — Instrumentation Development and Engineering Application Solutions", url: "https://www.nibib.nih.gov/labs-at-nibib/ideas-lab", note: "NIH/NIBIB overview of interdisciplinary biomedical engineering expertise, instrumentation development, software, fabrication, and validation." },
@@ -2280,7 +2423,7 @@ window.CODEX_CATALOG = [
     tags: ["instrumentation", "sensors", "measurement"],
     methodologies: ["circuit-analysis", "constitutive-relations", "computational-workflow", "risk-safety"],
     requires: ["si-units", "algebra-essentials"],
-    equations: ["eq.elec.ohms_law", "eq.elec.impedance", "eq.elec.charge_current"],
+    equations: ["eq.elec.ohms_law", "eq.elec.impedance", "eq.elec.charge_current", "eq.biomed.snr", "eq.biomed.nyquist_rate", "eq.mechatronics.adc_resolution", "eq.biomed.ekg_period", "eq.biomed.strain_gauge", "eq.elec.wheatstone", "eq.biomed.ohm_law_biopac"],
     citations: ["cite.biomedical.nibib-engineering", "cite.biomedical.nibib-device-technologies"],
     sources: [
       { title: "National Institute of Biomedical Imaging and Bioengineering — Instrumentation Development and Engineering Application Solutions", url: "https://www.nibib.nih.gov/labs-at-nibib/ideas-lab", note: "NIH/NIBIB overview of interdisciplinary biomedical engineering expertise, instrumentation development, software, fabrication, and validation." },
@@ -2297,7 +2440,7 @@ window.CODEX_CATALOG = [
     tags: ["physiology", "fluid-mechanics", "hemodynamics"],
     methodologies: ["continuum-fields", "conservation-laws", "transport-phenomena", "dimensional-analysis"],
     requires: ["si-units", "algebra-essentials"],
-    equations: ["eq.fluids.continuity", "eq.fluids.laminar_friction", "eq.fluids.reynolds_number_pipe"],
+    equations: ["eq.fluids.continuity", "eq.fluids.laminar_friction", "eq.fluids.reynolds_number_pipe", "eq.biomed.poiseuille_flow", "eq.biomed.wall_shear", "eq.biomed.compliance", "eq.biomed.ohm_hemodynamic", "eq.fluids.stokes_drag", "eq.biomed.poiseuille_resistance", "eq.biomed.young_laplace", "eq.biomed.reynolds_vascular", "eq.biomed.fick_principle", "eq.biomed.ejection_fraction"],
     citations: ["cite.biomedical.physiological-flow"],
     sources: [
       { title: "National Institute of Biomedical Imaging and Bioengineering — Computational Modeling", url: "https://www.nibib.nih.gov/science-education/science-topics/computational-modeling", note: "NIH/NIBIB resource on computational models used to understand biological systems; physiological flow discussion applies general conservation and continuum mechanics to an idealized context." },
@@ -2313,6 +2456,7 @@ window.CODEX_CATALOG = [
     tags: ["automotive", "vehicles", "lifecycle", "mobility"],
     methodologies: ["systems-engineering", "manufacturing-process", "reliability-methods", "risk-safety", "optimization-simulation"],
     requires: ["si-units", "systems-engineering-overview", "requirements-interfaces"],
+    equations: ["eq.automotive.brake_power", "eq.automotive.tractive_force", "eq.automotive.grade_resistance", "eq.auto.brake_distance", "eq.automotive.powertrain_efficiency"],
     citations: ["cite.automotive.nhtsa-fmvss"],
     sources: [
       { title: "NHTSA — Federal Motor Vehicle Safety Standards", url: "https://www.nhtsa.gov/laws-regulations/fmvss", note: "U.S. federal agency overview of motor-vehicle safety regulation, FMVSS, and related authorities; standards and applicability depend on vehicle class and jurisdiction." },
@@ -2328,6 +2472,7 @@ window.CODEX_CATALOG = [
     tags: ["automotive-manufacturing", "supplier-quality", "production-traceability"],
     methodologies: ["systems-engineering", "manufacturing-process", "reliability-methods", "risk-safety"],
     requires: ["automotive-engineering-overview", "vehicle-requirements-architecture", "manufacturing-overview", "process-capability", "materials-overview"],
+    equations: ["eq.automotive.defect_ppm", "eq.mfg.process_capability_cpk", "eq.mfg.scrap_rate", "eq.mfg.cpk_def", "eq.automotive.ppm_def"],
     citations: ["cite.automotive.manufacturing-nist-traceability"],
     sources: [
       { title: "Supply Chain Traceability Principles: A Manufacturing Meta-Framework | NIST", url: "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8536.pdf", note: "NIST framework for manufacturing supply-chain traceability and linking records across organizations and lifecycle stages." },
@@ -2343,7 +2488,7 @@ window.CODEX_CATALOG = [
     tags: ["automotive-powertrain", "hybrid-electric", "energy-flow"],
     methodologies: ["thermodynamic-cycles", "conservation-laws", "circuit-analysis", "optimization-simulation"],
     requires: ["automotive-engineering-overview", "vehicle-requirements-architecture", "first-law-thermo", "electrical-power"],
-    equations: ["eq.thermo.steady_energy_balance", "eq.elec.electrical_power", "eq.mech.newtons_second"],
+    equations: ["eq.thermo.steady_energy_balance", "eq.elec.electrical_power", "eq.mech.newtons_second", "eq.automotive.tractive_force", "eq.automotive.rolling_resistance", "eq.auto.engine_torque", "eq.automotive.powertrain_efficiency", "eq.automotive.gradeability", "eq.automotive.regen_fraction", "eq.automotive.engine_bmep"],
     citations: ["cite.automotive.design-afdc-hybrid", "cite.automotive.design-nhtsa-ev", "cite.automotive.nhtsa-fmvss"],
     sources: [
       { title: "U.S. Department of Energy Alternative Fuels Data Center — How Do Hybrid Electric Cars Work?", url: "https://afdc.energy.gov/vehicles/how-do-hybrid-electric-cars-work", note: "Describes hybrid powertrain components, energy storage, operating modes, and regenerative braking." },
@@ -2361,6 +2506,7 @@ window.CODEX_CATALOG = [
     tags: ["automotive-circularity", "vehicle-recycling", "material-recovery"],
     methodologies: ["systems-engineering", "manufacturing-process", "conservation-laws", "optimization-simulation"],
     requires: ["automotive-engineering-overview", "vehicle-operation-maintenance", "manufacturing-overview", "materials-overview"],
+    equations: ["eq.automotive.recycle_rate", "eq.automotive.recycle_mass_balance", "eq.automotive.material_recovery", "eq.automotive.ppm_def"],
     citations: ["cite.automotive.lifecycle-epa-vehicles", "cite.automotive.lifecycle-epa-batteries"],
     sources: [
       { title: "EPA — Processing End-of-Life Vehicles: A Guide for Environmental Protection, Safety and Profit", url: "https://www.epa.gov/international-cooperation/processing-end-life-vehicles-guide-environmental-protection-safety-and", note: "EPA guide for environmentally sound management of end-of-life vehicle dismantling and scrapping, with focus on potentially hazardous materials and context for the U.S.-Mexico border region." },
@@ -2377,7 +2523,7 @@ window.CODEX_CATALOG = [
     tags: ["vehicle-dynamics", "chassis", "tires"],
     methodologies: ["conservation-laws", "structural-mechanics", "feedback-control", "optimization-simulation"],
     requires: ["automotive-engineering-overview", "vehicle-requirements-architecture", "automotive-powertrain-systems"],
-    equations: ["eq.mech.newtons_second", "eq.aerospace.drag_force"],
+    equations: ["eq.mech.newtons_second", "eq.aerospace.drag_force", "eq.automotive.tractive_force", "eq.automotive.grade_resistance", "eq.automotive.rolling_resistance", "eq.mech.natural_frequency_mass_spring", "eq.mech.impulse_momentum", "eq.mech.centripetal_accel", "eq.mech.power_force_velocity", "eq.auto.brake_distance", "eq.auto.cornering_stiffness", "eq.auto.ackermann", "eq.automotive.wheel_slip", "eq.automotive.drag_road_load", "eq.mech.friction_coulomb", "eq.automotive.gradeability"],
     citations: ["cite.automotive.design-nhtsa-tires", "cite.automotive.nhtsa-fmvss"],
     sources: [
       { title: "NHTSA — Tires", url: "https://www.nhtsa.gov/vehicle-safety/tires", note: "Official tire safety guidance covering tire condition, inflation, loading, and maintenance." },
@@ -2394,6 +2540,7 @@ window.CODEX_CATALOG = [
     tags: ["automotive-service", "vehicle-diagnostics", "field-reliability"],
     methodologies: ["reliability-methods", "risk-safety", "systems-engineering"],
     requires: ["automotive-engineering-overview", "vehicle-validation-testing", "reliability-overview"],
+    equations: ["eq.automotive.brake_power", "eq.automotive.fuel_economy", "eq.automotive.rolling_resistance", "eq.automotive.grade_resistance", "eq.auto.brake_distance"],
     citations: ["cite.automotive.lifecycle-nhtsa-recalls"],
     sources: [
       { title: "NHTSA — Check for Recalls: Vehicle, Car Seat, Tire, Equipment", url: "https://www.nhtsa.gov/recalls", note: "Official NHTSA recall search for vehicles and other regulated products; use vehicle-specific information to determine whether an open recall applies and follow the provided safety action guidance." },
@@ -2409,6 +2556,7 @@ window.CODEX_CATALOG = [
     tags: ["vehicle-requirements", "automotive-architecture", "interfaces"],
     methodologies: ["systems-engineering", "risk-safety", "optimization-simulation"],
     requires: ["automotive-engineering-overview", "systems-engineering-overview", "requirements-interfaces", "verification-validation"],
+    equations: ["eq.automotive.requirement_coverage", "eq.systems.req_volatility", "eq.systems.requirement_trace", "eq.systems.test_escape_rate", "eq.systems.requirement_volatility_count"],
     citations: ["cite.requirements-nasa", "cite.automotive.nhtsa-fmvss"],
     sources: [
       { title: "NASA — Systems Engineering Handbook, System Design Processes", url: "https://www.nasa.gov/reference/4-0-system-design-processes/" },
@@ -2425,12 +2573,181 @@ window.CODEX_CATALOG = [
     tags: ["automotive-validation", "vehicle-test-engineering", "system-verification"],
     methodologies: ["systems-engineering", "risk-safety", "reliability-methods", "computational-workflow", "feedback-control"],
     requires: ["automotive-engineering-overview", "automotive-manufacturing-quality", "verification-validation", "functional-safety-intro", "requirements-interfaces"],
+    equations: ["eq.automotive.requirement_coverage", "eq.coding.relative_error", "eq.automotive.test_coverage_cases", "eq.systems.vv_pass_rate", "eq.systems.test_escape_rate"],
     citations: ["cite.automotive.nhtsa-fmvss", "cite.automotive.manufacturing-nhtsa-ncap", "cite.automotive.manufacturing-epa-tests", "cite.automotive.manufacturing-epa-compliance-testing"],
     sources: [
       { title: "NHTSA — Federal Motor Vehicle Safety Standards", url: "https://www.nhtsa.gov/laws-regulations/fmvss", note: "U.S. federal agency overview of motor-vehicle safety regulation, FMVSS, and related authorities; standards and applicability depend on vehicle class and jurisdiction." },
       { title: "Resources Related to NHTSA's New Car Assessment Program | NHTSA", url: "https://www.nhtsa.gov/ratings/resources-related-nhtsas-new-car-assessment-program", note: "NHTSA overview of NCAP consumer safety ratings and associated vehicle safety testing; distinct from FMVSS requirements." },
       { title: "Vehicle Testing Regulations | US EPA", url: "https://www.epa.gov/vehicle-and-fuel-emissions-testing/vehicle-testing-regulations", note: "EPA entry point to vehicle test procedures and regulations by vehicle category." },
       { title: "Vehicle Certification and Compliance Testing | US EPA", url: "https://www.epa.gov/vehicle-and-fuel-emissions-testing/vehicle-certification-and-compliance-testing", note: "EPA description of vehicle emissions certification and compliance testing conducted at NVFEL." },
+    ],
+  },
+  {
+    id: "data-center-agricultural-heat-use",
+    title: "Agricultural uses for data-center waste heat",
+    domain: "Data Centers",
+    status: "outline",
+    blurb: "Evaluate greenhouse, aquaculture, and agricultural process loads as candidate heat sinks with realistic temperature, timing, quality, and operational constraints.",
+    body: "# Agricultural uses for data-center waste heat\n\nGreenhouses, recirculating aquaculture, and some agricultural processing operations can be candidate sinks for low-grade heat, but their usefulness depends on local production, climate, water, temperature, schedule, and economics. They are not guaranteed outlets for a data center's continuous heat. Agricultural operations have crop- or species-specific environmental requirements and their own maintenance and biosecurity obligations; co-location and heat integration must support those requirements rather than assume a general heating demand. Penn State Extension discusses greenhouse production and energy management (`cite.datacenter.heatreuse-pennstate-greenhouse`), while USDA's aquaculture feasibility material describes the need to manage water temperature for production (`cite.datacenter.heatreuse-usda-aquaculture`).\n\n## Match candidate loads to the source\n\nBegin with [data-center waste-heat characterization](topic.html?id=data-center-waste-heat-characterization): record source temperature and flow, available duty, operating schedule, fluid quality, and recoverable share. For each farm or processor, establish required temperatures, thermal load profile, delivery medium, return temperature, operating hours, and tolerance for interruption. Compare hourly and seasonal heat supply with actual demand, including periods of low crop heating demand, harvest or fallow schedules, water-system cleaning, and data-center maintenance. A heat pump may be needed to reach a useful temperature; its lift and electrical demand belong in the balance, not outside the heat-reuse claim. Apply [heat-exchanger](topic.html?id=heat-exchangers-lmtd) and [effectiveness–NTU](topic.html?id=effectiveness-ntu) analysis to the physical interface.\n\nGreenhouse air heating, root-zone heating, hot-water loops, or thermal storage may require different temperatures and distribution layouts. Crop needs vary with crop, growth stage, light, humidity, ventilation, and local climate; heat availability cannot substitute for lighting, ventilation, or environmental controls. Aquaculture targets depend on species and production system, and water quality and circulation must remain controlled. Process heat may fit washing, drying, or other operations only where process requirements and seasonal throughput align. Do not treat greenhouse, aquaculture, and process heat as interchangeable loads.\n\n## Physical integration and farm operations\n\nAssess distance, piping route, insulation, pump energy, distribution losses, metering, land access, easements, and space for exchangers, heat pumps, storage, and backup equipment. Determine water availability and quality, discharge restrictions, and whether the proposed transfer uses a clean secondary loop. Keep data-center coolant isolated from agricultural air, soil, irrigation, and production water unless a separately approved design establishes safe boundaries. Consider moisture and condensation in greenhouse environments, corrosion and fouling, water treatment, leaks, cross-contamination, and cleaning access. Aquaculture interfaces require particular attention to preventing chemicals or incompatible water from entering stocked tanks.\n\nFarm operations cannot be subordinated to data-center dispatch. Define service temperatures, flow, seasonal schedule, curtailment, outage notification, backup heat, emergency response, operator responsibilities, and maintenance windows with the producer. Ensure any interruption preserves crop, livestock, and water-system welfare requirements and does not compromise IT cooling; provide independent backup and heat-rejection bypass as appropriate. Requirements vary by crop, species, facility, and applicable food, animal-health, water, and environmental rules.\n\n## Evaluate as a whole system\n\nThe potential sink may be constrained by available greenhouse area, land price and zoning, water supply, labor, growing-season economics, farm infrastructure, and market access—not just thermal duty. A viable partnership needs an independent agricultural business case and a long-lived arrangement for investment, ownership, maintenance, metering, liability, and exit conditions. Measure delivered heat, backup use, and auxiliary electricity and compare against the farm's realistic baseline. State uncertainty in demand, weather, production, and energy prices; avoid assuming all data-center heat is recoverable or that heat alone makes a new agricultural enterprise viable. Compare this option with [district heating](topic.html?id=data-center-district-heating) and [heat-to-power generation](topic.html?id=data-center-waste-heat-power-generation) using the same system boundary. The DOE/FEMP data-center guide provides context for source-side heat-reuse design (`cite.datacenter.doe-design-guide`).",
+    tags: ["data-centers", "agriculture", "greenhouse", "aquaculture", "waste-heat"],
+    methodologies: ["transport-phenomena", "conservation-laws", "systems-engineering", "reliability-methods", "optimization-simulation"],
+    requires: ["first-law-thermo", "heat-exchangers-lmtd", "effectiveness-ntu", "energy-systems-overview", "requirements-interfaces", "reliability-overview"],
+    equations: ["eq.datacenter.heat_recovery_fraction", "eq.datacenter.exergy_heat", "eq.datacenter.ite_load", "eq.datacenter.reuse_temp"],
+    citations: ["cite.datacenter.doe-design-guide", "cite.datacenter.heatreuse-pennstate-greenhouse", "cite.datacenter.heatreuse-usda-aquaculture"],
+    sources: [
+      { title: "DOE/FEMP and NREL — Best Practices Guide for Energy-Efficient Data Center Design", url: "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf", note: "Revised July 2024 guide covering IT loads, environmental limits, air and liquid cooling, controls, heat reuse, and energy, water, and carbon metrics." },
+      { title: "Penn State Extension — Greenhouse energy and production", url: "https://extension.psu.edu/greenhouse-production", note: "Extension guidance on greenhouse production/energy management context for heat-reuse screening." },
+      { title: "USDA — Aquaculture resources", url: "https://www.usda.gov/topics/farming/aquaculture", note: "Species/system temperature and production constraints relevant to heat-sink screening." },
+    ],
+  },
+  {
+    id: "data-center-waste-heat-characterization",
+    title: "Characterizing data-center waste heat",
+    domain: "Data Centers",
+    status: "outline",
+    blurb: "Bound the recoverable heat resource by temperature, duty, flow, quality, timing, distance, and the needs of a real sink.",
+    body: "# Characterizing data-center waste heat\n\nA data center rejects heat as a consequence of converting electrical power into computation and facility services, but facility heat rejection is not automatically a usable thermal resource. Recoverable heat depends on the temperature and stability of the source, heat-transfer interfaces, practical delivery conditions, and a nearby demand that can accept it. The DOE/FEMP design guide discusses waste-heat reuse and the value of higher cooling-loop temperatures (`cite.datacenter.doe-design-guide`); project characterization must turn that general opportunity into measured, time-resolved source and sink conditions.\n\n## Define the source at its interfaces\n\nInventory the heat-rejection streams separately: server air or liquid outlet, cooling-loop water, heat-rejection equipment, and any intermediate exchangers. For each stream measure or establish its supply and return temperatures, mass or volumetric flow, pressure, heat capacity or composition, and hourly/seasonal duty over representative operating conditions. Use energy balances and measured flow-temperature differences rather than assuming that electrical input equals continuously recoverable heat. Identify source variation with IT load, control sequence, maintenance, ambient weather, and operating mode; record data coverage and uncertainty.\n\nAssess quality as well as quantity. Determine whether the source is clean water, treated fluid, air, or another medium, and account for fouling, corrosion, leakage consequences, filtration, water chemistry, and any contamination risk across the proposed boundary. A heat exchanger can preserve fluid separation while introducing thermal resistance, pressure drop, controls, maintenance, and an additional failure interface. The methods in [heat exchangers and LMTD](topic.html?id=heat-exchangers-lmtd) and [effectiveness–NTU](topic.html?id=effectiveness-ntu) help compare approaches and effectiveness without confusing exchanger capacity with annual useful heat.\n\n## Bound deliverability against a real demand\n\nFor every candidate sink, specify required delivery temperature, flow, pressure, duration, ramping, return temperature, and permissible interruption. Compare source and sink temperatures using exchanger approach temperatures and account for the temperature lift required by a heat pump; lift changes both achievable delivery and compressor work. Then include piping distance, route, elevation, insulation, pumping, thermal losses, crossing rights, connection capacity, and the cost and ownership of infrastructure. A low-temperature source may need upgrading, while a nominally adequate peak duty may be unusable if it does not coincide with demand.\n\nConstruct an hourly or finer time series for available source duty and sink demand, including seasonal schedules, planned outages, maintenance windows, and credible future changes. Distinguish heat captured, heat delivered, and heat actually displaced at the receiving system. Report recoverable fraction only relative to explicit temperature, time, network, and reliability boundaries; do not assume all facility heat can be delivered. Include backup or bypass arrangements so computing cooling remains protected when the heat user, network, or recovery equipment is unavailable. See [data-center district heating](topic.html?id=data-center-district-heating), [agricultural heat use](topic.html?id=data-center-agricultural-heat-use), and [low-grade heat power generation](topic.html?id=data-center-waste-heat-power-generation) for different sink constraints.\n\n## Evidence and system boundary\n\nMeter thermal flow and temperatures on both sides of the recovery boundary, plus electricity used by pumps, fans, controls, and heat pumps. Reconcile these data with facility and receiving-system energy meters; state the baseline, reporting interval, sensor uncertainty, and treatment of backup heat. Carbon and cost comparisons must use the displaced marginal heat source, electricity mix and timing, distribution losses, and the selected accounting boundary. Heat-reuse decisions belong within [energy systems analysis](topic.html?id=energy-systems-overview), interface definition, and reliability planning—not as a standalone equipment efficiency claim.",
+    tags: ["data-centers", "waste-heat", "thermal-energy", "heat-recovery"],
+    methodologies: ["transport-phenomena", "conservation-laws", "systems-engineering", "reliability-methods", "optimization-simulation"],
+    requires: ["first-law-thermo", "heat-exchangers-lmtd", "effectiveness-ntu", "energy-systems-overview", "requirements-interfaces", "reliability-overview"],
+    equations: ["eq.datacenter.heat_recovery_fraction", "eq.datacenter.cooling_load", "eq.datacenter.ite_load", "eq.datacenter.cooling_degree", "eq.datacenter.whue"],
+    citations: ["cite.datacenter.doe-design-guide"],
+    sources: [
+      { title: "DOE/FEMP and NREL — Best Practices Guide for Energy-Efficient Data Center Design", url: "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf", note: "Revised July 2024 guide covering IT loads, environmental limits, air and liquid cooling, controls, heat reuse, and energy, water, and carbon metrics." },
+    ],
+  },
+  {
+    id: "data-center-cooling-design",
+    title: "Data-center cooling system design",
+    domain: "Data Centers",
+    status: "outline",
+    blurb: "Frame reliable data-center cooling choices around environmental requirements, load profiles, heat rejection, control, and opportunities for useful heat recovery.",
+    body: "# Data-center cooling system design\n\nCooling is an integrated facility subsystem: it must maintain equipment conditions while meeting availability, maintainability, energy, water, safety, and environmental objectives. The [DOE Best Practices Guide for Energy-Efficient Data Center Design] (`cite.datacenter.doe-design-guide`) discusses design practices and refers to ASHRAE environmental guidance. Treat that environmental envelope as a requirement source to consult for the applicable equipment and operating class; do not substitute generic or invented temperature and humidity limits. This is a pathway for engineering decisions, not a site-specific design. Start with [thermal loads and metrics](topic.html?id=data-center-thermal-loads-and-metrics), and connect opportunities to the [cooling and heat reuse pathway](topic.html?id=data-center-cooling-heat-reuse).\n\n## Requirements, architecture, and capacity\n\nTranslate allowable IT inlet conditions, environmental conditions, availability targets, maintenance modes, growth scenarios, and water or carbon constraints into verifiable requirements and interfaces. Compare air-cooled arrangements with liquid cooling, including direct-to-chip, based on rack heat flux, equipment compatibility, facility distribution, leak management, service access, and temperature quality needed downstream. Hot- and cold-aisle containment can reduce mixing and improve separation of supply and return streams, but effectiveness depends on sealing, airflow management, and operating practice.\n\nSize for present and credible future loads, including peak conditions, load ramps, redundancy after a failure or during maintenance, and efficient control at part load. Check both installed capacity and the capacity actually available in each operating configuration. Air-side or water-side economizers can use favorable ambient conditions to reduce mechanical cooling, subject to climate, filtration, moisture, water, and control constraints. Heat rejection may use cooling towers, which rely on evaporative water use, or dry heat rejection, which avoids that evaporation but faces ambient-temperature and equipment-size tradeoffs. Thermal storage can shift cooling production and help manage peaks, but adds storage, charging, discharging, and control requirements. Apply [heat exchanger analysis](topic.html?id=heat-exchangers-lmtd) and [effectiveness-NTU methods](topic.html?id=effectiveness-ntu) to evaluate heat-transfer interfaces and operating ranges.\n\n## Control, monitoring, and reuse interface\n\nControls coordinate air or coolant flow, supply temperatures, equipment staging, economizer transitions, storage dispatch, alarms, and failover. Define safe fallback states and ensure sensor placement and control authority cover relevant zones and branches. Monitor IT and facility power, temperatures, humidity where relevant, flow, pressure, valve and fan/pump status, water use, and alarms at intervals that reveal transients as well as annual trends. Verification should demonstrate required environmental conditions under representative peak, part-load, maintenance, and failure scenarios; operating evidence should update assumptions about real profiles and uncertainty.\n\nCooling return-stream temperature is an important heat-reuse interface: a warmer usable return can improve the feasibility of downstream heat recovery, but is constrained by IT equipment limits, heat-exchanger approach, flow, seasonal conditions, and the receiving heat user's demand and temperature. Assess the full coupled system rather than optimizing cooling efficiency alone. DOE guidance (`cite.datacenter.doe-design-guide`) provides a design reference; site-specific engineering must resolve environmental requirements, reliability, water availability, energy boundaries, and reuse economics.\n",
+    tags: ["data-centers", "cooling", "thermal-management", "heat-reuse"],
+    methodologies: ["conservation-laws", "transport-phenomena", "systems-engineering", "reliability-methods", "risk-safety", "optimization-simulation"],
+    requires: ["si-units", "first-law-thermo", "heat-exchangers-lmtd", "effectiveness-ntu", "requirements-interfaces", "reliability-overview", "systems-engineering-overview", "verification-validation"],
+    equations: ["eq.datacenter.cooling_load", "eq.datacenter.cop_cooling", "eq.datacenter.pue", "eq.datacenter.cooling_degree", "eq.datacenter.wue", "eq.datacenter.delta_t_aisle", "eq.datacenter.cooling_degree_days_idea", "eq.datacenter.cooling_tower_approach"],
+    citations: ["cite.datacenter.doe-design-guide"],
+    sources: [
+      { title: "DOE/FEMP and NREL — Best Practices Guide for Energy-Efficient Data Center Design", url: "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf", note: "Revised July 2024 guide covering IT loads, environmental limits, air and liquid cooling, controls, heat reuse, and energy, water, and carbon metrics." },
+    ],
+  },
+  {
+    id: "data-center-cooling-heat-reuse",
+    title: "Data-center cooling, heat reuse, and investment pathway",
+    domain: "Data Centers",
+    status: "outline",
+    blurb: "Plan reliable data-center cooling, match recoverable heat to useful sinks, and compare life-cycle value and delivery risks.",
+    body: "# Data-center cooling, heat reuse, and investment pathway\n\nA data-center thermal system must first protect computing equipment under normal, peak, part-load, and failure conditions. Heat reuse is a second design objective: it can improve total resource use only when a real, compatible, dependable sink exists and the recovery system does not compromise facility cooling or resilience. This path connects those engineering decisions to life-cycle economics and a decision-ready investment case.\n\n## Define the facility and thermal problem\n\nStart with the IT load and growth profile; climate and site conditions; availability, redundancy, and maintainability targets; equipment thermal limits; electrical and water constraints; and the cooling architecture. Map measured power, temperatures, flow, controls, and operating schedules before claiming an energy or heat-reuse opportunity. [Data-center thermal loads and metrics](topic.html?id=data-center-thermal-loads-and-metrics) distinguishes facility and IT energy boundaries and performance measures. [Data-center cooling design](topic.html?id=data-center-cooling-design) compares air/liquid approaches, heat rejection, free cooling, controls, and operational safeguards. DOE/FEMP and NREL frame efficiency, heat reuse, and water/carbon performance as connected but distinct priorities (`cite.datacenter.doe-design-guide`).\n\n## Match heat sources to actual sinks\n\nCharacterize the temperature, duty, availability, and quality of heat at the point where a recovery system can access it; then test each candidate sink for temperature compatibility, distance, demand profile, ownership, and backup. [Waste-heat characterization](topic.html?id=data-center-waste-heat-characterization) provides the common screening basis. Candidate routes include [power generation](topic.html?id=data-center-waste-heat-power-generation), [district heating](topic.html?id=data-center-district-heating), and [agricultural heat use](topic.html?id=data-center-agricultural-heat-use). Direct exchange, heat pumps, and power cycles are not interchangeable: temperature lift, parasitic electricity, conversion losses, network costs, water needs, and seasonal utilization can change the ranking.\n\n## Compare options and make the case\n\nFor each viable architecture, compare an explicit baseline against incremental capital, energy, water, maintenance, replacement, staffing, interconnection, and end-of-life costs over a consistent analysis period. [Techno-economic analysis](topic.html?id=data-center-techno-economic-analysis) organizes the cost model and uncertainty; [option optimization](topic.html?id=data-center-option-optimization) makes reliability, capacity, resource, and sink constraints explicit; and the [investment case](topic.html?id=data-center-investment-case) packages evidence, contracts, risks, milestones, and sensitivities for a decision-maker. NIST Handbook 135 supplies a life-cycle costing framework (`cite.datacenter.nist-lcc`).\n\n## Site-specific design is still required\n\nThis learning path does not select a best option or estimate actual project cost, maintenance, returns, or schedule. Those require site load and temperature profiles, local weather, utility tariffs and carbon factors, water constraints, equipment quotations, maintenance plans, a heat-offtake partner, applicable permits, and financing assumptions. Preserve cooling reliability if the reuse customer or heat-recovery equipment is unavailable; define safe bypass and heat rejection for that case. Treat estimates as ranges with traceable inputs and review gates, not promised investor returns.\n",
+    tags: ["data centers", "cooling", "heat recovery", "energy systems", "investment"],
+    methodologies: ["systems-engineering", "conservation-laws", "transport-phenomena", "techno-economic-analysis", "optimization-simulation", "reliability-methods", "risk-safety"],
+    requires: ["si-units", "first-law-thermo", "heat-exchangers-lmtd", "systems-engineering-overview", "requirements-interfaces", "reliability-overview"],
+    equations: ["eq.datacenter.cop_cooling", "eq.datacenter.pue", "eq.datacenter.cooling_degree", "eq.datacenter.reuse_temp"],
+    citations: ["cite.datacenter.doe-design-guide", "cite.datacenter.nist-lcc"],
+    sources: [
+      { title: "DOE/FEMP and NREL — Best Practices Guide for Energy-Efficient Data Center Design", url: "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf", note: "Revised July 2024 guide covering IT loads, environmental limits, air and liquid cooling, controls, heat reuse, and energy, water, and carbon metrics." },
+      { title: "NIST Handbook 135 — Life Cycle Costing Manual for the Federal Energy Management Program", url: "https://doi.org/10.6028/NIST.HB.135e2022-upd1", note: "Joshua D. Kneifel and David Webb, 2022. Federal life-cycle cost analysis guidance for energy and water conservation projects." },
+    ],
+  },
+  {
+    id: "data-center-district-heating",
+    title: "Data-center heat for district heating",
+    domain: "Data Centers",
+    status: "outline",
+    blurb: "Assess direct exchange or heat-pump delivery of data-center heat to a district network, including network fit, seasonality, contracts, and reliability.",
+    body: "# Data-center heat for district heating\n\nDistrict heating can aggregate buildings with space-heating or hot-water loads through a shared thermal network. Data-center reject heat may contribute directly when its temperature and flow satisfy the network and interface requirements, or be upgraded with a heat pump. A central plant, insulated distribution pipes, and customer connections form an integrated service, not simply an exchanger project (`cite.datacenter.heatreuse-doe-district-energy`). The DOE/FEMP data-center guide identifies waste-heat reuse as a design opportunity, while emphasizing the role of cooling temperatures (`cite.datacenter.doe-design-guide`).\n\n## Direct exchange or heat-pump upgrade\n\nCompare source outlet temperatures and flows with network supply and return temperatures across the year. Direct heat exchange is feasible only when the source can deliver the required network-side temperature after exchanger approach and distribution losses; in some networks it may preheat return water while another plant supplies the final temperature rise. A heat pump can raise source heat to a higher network supply level, but its electrical input, operating envelope, refrigerant and equipment constraints, and part-load behavior affect delivered heat and net system value. See [heat exchangers and LMTD](topic.html?id=heat-exchangers-lmtd), [effectiveness–NTU](topic.html?id=effectiveness-ntu), and [industrial heat pumps](topic.html?id=industrial-heat-pumps-steam-fuel-savings). Neither path should be selected from a single nominal temperature or nameplate duty.\n\n## Network fit and temporal match\n\nCharacterize the source as described in [data-center waste-heat characterization](topic.html?id=data-center-waste-heat-characterization). Compare hourly and seasonal heat availability with the district network's demand, supply/return profile, and existing plant dispatch. Space-heating demand commonly varies with outdoor conditions and may be lowest when cooling loads or data-center operation differ; domestic hot water or other loads may provide a more stable sink, but must be measured. Storage can shift heat in time only within its temperature, capacity, loss, and cost limits. Quantify actual heat delivered to customers and displaced fuel or generation, including network losses and backup operation.\n\nA technically suitable source is of limited value if a network is absent or too distant. Assess route length, pipe size, temperature class, pumping, crossings, land access, connection rights, easements, construction disruption, losses, and likely new users. Identify who funds, owns, operates, maintains, and replaces the exchanger, heat pump, pipes, meters, and controls. The relevant system boundary may span a data-center property, municipal or private utility, and multiple customer buildings; establish requirements and responsibilities at every interface.\n\n## Service, permits, and accountability\n\nThe data center's cooling service remains primary. Contractual terms should establish minimum and maximum temperature and flow, delivery schedule, metering and settlement, planned maintenance, outage notice, curtailment rights, backup heat, and consequences when either party is unavailable. Provide fail-safe isolation and a bypass or alternate rejection path so a district-side outage does not threaten IT cooling. Determine utility interconnection, building, environmental, water, pressure-system, and right-of-way approvals applicable to the location; requirements depend on jurisdiction and project configuration.\n\nMeasure delivered thermal energy and the electricity used by pumps and heat pumps, retain time-aligned source and customer data, and report the baseline and uncertainty. Evaluate cost and emissions using the displaced marginal heat source, electricity timing and carbon intensity, network losses, and the operational counterfactual. District heating is one possible destination among alternatives such as [agricultural heat use](topic.html?id=data-center-agricultural-heat-use) or [heat-to-power generation](topic.html?id=data-center-waste-heat-power-generation); compare them consistently and do not claim that all rejected facility heat can be sold or used.",
+    tags: ["data-centers", "district-heating", "waste-heat", "heat-pumps"],
+    methodologies: ["transport-phenomena", "conservation-laws", "systems-engineering", "reliability-methods", "optimization-simulation"],
+    requires: ["first-law-thermo", "heat-exchangers-lmtd", "effectiveness-ntu", "energy-systems-overview", "requirements-interfaces", "reliability-overview"],
+    equations: ["eq.datacenter.heat_recovery_fraction", "eq.datacenter.exergy_heat", "eq.datacenter.cop_heat_pump", "eq.datacenter.whue"],
+    citations: ["cite.datacenter.doe-design-guide", "cite.datacenter.doe-heatpump-guide", "cite.datacenter.heatreuse-doe-district-energy"],
+    sources: [
+      { title: "DOE/FEMP and NREL — Best Practices Guide for Energy-Efficient Data Center Design", url: "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf", note: "Revised July 2024 guide covering IT loads, environmental limits, air and liquid cooling, controls, heat reuse, and energy, water, and carbon metrics." },
+      { title: "U.S. Department of Energy — Industrial Heat Pumps for Steam and Fuel Savings", url: "https://www.energy.gov/sites/default/files/2014/05/f15/heatpump.pdf", note: "DOE technical brief defining heat-pump COP and discussing source/sink temperature lift, operating costs, maintenance, and project evaluation." },
+      { title: "DOE — District energy / thermal networks context", url: "https://www.energy.gov/eere/amo/articles/district-energy", note: "District thermal network framing for data-center heat export screening." },
+    ],
+  },
+  {
+    id: "data-center-investment-case",
+    title: "Data-center investment case",
+    domain: "Data Centers",
+    status: "outline",
+    blurb: "Assemble a decision-ready, evidence-based case for phased data-center infrastructure investment.",
+    body: "# Data-center investment case\n\nAn investment case asks whether a defined project should proceed, what must be true for it to succeed, and what evidence is required before committing capital. It is not a forecast detached from engineering: demand, capacity, availability, energy and thermal performance, interfaces, permits, and delivery risks determine the cash flows. NIST Handbook 135 (`cite.datacenter.nist-lcc`) provides a lifecycle-costing framework; DOE's [Best Practices Guide for Energy-Efficient Data Center Design] (`cite.datacenter.doe-design-guide`) provides facility design context. This outline is a decision pathway, not a site-specific proposal or a claim of actual IRR, ROI, savings, or project viability. Link the [techno-economic analysis](topic.html?id=data-center-techno-economic-analysis), [option optimization](topic.html?id=data-center-option-optimization), and [data-center cooling and heat reuse pathway](topic.html?id=data-center-cooling-heat-reuse).\n\n## Establish the commercial and service proposition\n\nDescribe the intended customer, computing service, capacity and ramp profile, location constraints, and evidence for demand. Identify offtake arrangements, contract duration and terms, service-level commitments, price or revenue mechanisms, credit and counterparty exposure, and any mismatch between contract obligations and physical capacity or availability. Treat uncontracted demand, renewals, utilization, and price as assumptions with explicit scenarios, not guaranteed revenue. State who owns and operates each asset and who bears construction, energy, water, performance, and outage risk.\n\nPresent the baseline and alternatives on comparable service and lifecycle boundaries. Explain why the preferred option is feasible and preferable under the decision criteria, including reliability, thermal envelope, energy, water, carbon, capacity, land, interconnection, and any heat-reuse sink demand. Include options to defer, stage, resize, or not proceed. Show the trade-offs and constraints, rather than relying on one efficiency or financial metric; the [option optimization](topic.html?id=data-center-option-optimization) topic describes Pareto and sensitivity analysis.\n\n## Show capital, operations, and cash-flow basis\n\nProvide a phased capital schedule linked to scope, design maturity, procurement, construction, commissioning, contingency basis, and expected payment timing. State exclusions and cost-estimate provenance. Include operating costs and resources: energy, water, maintenance, replacement, staffing and specialist support, insurance or other relevant obligations, and end-of-life costs or residual value where substantiated. Define operating responsibility, staffing coverage, training, spares, maintenance access, and supplier support in relation to the service and reliability commitments.\n\nPresent project cash flows with transparent timing, currency and price basis, financing and tax treatment if included, discount rate, study period, and explicit assumptions for utilization, demand, energy prices, construction schedule, replacement, and contract performance. Provide base and downside/upside scenarios and sensitivities that identify decision drivers, not just a headline result. Do not assert an actual IRR, ROI, savings, or cost benchmark without traceable site-specific inputs and reviewable calculations. Keep non-monetized impacts such as water availability, carbon exposure, land, and local constraints visible in the decision record. See [data-center techno-economic analysis](topic.html?id=data-center-techno-economic-analysis) for lifecycle boundary and estimate provenance.\n\n## Risks, gates, and evidence\n\nTrack permitting and environmental review, utility capacity and interconnection, grid upgrade scope and schedule, local water and discharge conditions, construction logistics, equipment lead times, skilled labor, commissioning, operational reliability, cybersecurity or control interfaces where relevant, and local-partner responsibilities. Assign each risk an owner, evidence basis, trigger, mitigation, residual exposure, and decision consequence. Separate known commitments from assumptions awaiting confirmation; avoid treating utility discussions, preliminary permits, or partner interest as approvals or guarantees.\n\nUse staged decision gates for feasibility, design, execution, and operations. Feasibility should establish demand evidence, site and utility screening, major constraints, credible alternatives, and an initial lifecycle model. Design gates should mature requirements, interfaces, hazard and reliability analyses, estimate basis, permits, contracts, and verification plans. Execution gates should control scope, schedule, procurement, construction quality, commissioning acceptance, and contingency use. Operations gates should verify service, energy and water metering, performance, maintenance readiness, incident response, and ongoing contract and compliance obligations. At each gate, identify the required evidence, independent review, unresolved exceptions, and authority to stop, proceed, or re-scope. Apply [verification and validation](topic.html?id=verification-validation), [reliability engineering](topic.html?id=reliability-overview), [engineering safety](topic.html?id=engineering-safety-overview), and [systems engineering](topic.html?id=systems-engineering-overview) across the lifecycle.\n",
+    tags: ["data-centers", "investment-case", "project-development", "risk"],
+    methodologies: ["systems-engineering", "optimization-simulation", "risk-safety", "reliability-methods", "conservation-laws"],
+    requires: ["si-units", "systems-engineering-overview", "requirements-interfaces", "reliability-overview", "probability-statistics", "verification-validation"],
+    equations: ["eq.systems.npv_sum", "eq.datacenter.pue", "eq.energy.capacity_factor", "eq.systems.spi", "eq.systems.estimate_at_completion", "eq.datacenter.cuf", "eq.systems.roi", "eq.datacenter.capex_per_mw", "eq.datacenter.tier_availability_idea", "eq.systems.earned_schedule_idea"],
+    citations: ["cite.datacenter.nist-lcc", "cite.datacenter.doe-design-guide"],
+    sources: [
+      { title: "NIST Handbook 135 — Life Cycle Costing Manual for the Federal Energy Management Program", url: "https://doi.org/10.6028/NIST.HB.135e2022-upd1", note: "Joshua D. Kneifel and David Webb, 2022. Federal life-cycle cost analysis guidance for energy and water conservation projects." },
+      { title: "DOE/FEMP and NREL — Best Practices Guide for Energy-Efficient Data Center Design", url: "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf", note: "Revised July 2024 guide covering IT loads, environmental limits, air and liquid cooling, controls, heat reuse, and energy, water, and carbon metrics." },
+    ],
+  },
+  {
+    id: "data-center-option-optimization",
+    title: "Data-center option optimization",
+    domain: "Data Centers",
+    status: "outline",
+    blurb: "Structure constrained, multiobjective comparisons of data-center infrastructure options under uncertainty.",
+    body: "# Data-center option optimization\n\nOptimization makes trade-offs explicit; it does not remove engineering judgment or uncertainty. Define a common service basis, system boundary, decision variables, objective measures, and hard constraints before comparing candidate architectures. The DOE [Best Practices Guide for Energy-Efficient Data Center Design] (`cite.datacenter.doe-design-guide`) informs facility-energy and thermal considerations, while NIST Handbook 135 (`cite.datacenter.nist-lcc`) informs lifecycle-cost comparisons. The model should represent a pathway for investigation, not a site-specific design. Connect it to [data-center techno-economic analysis](topic.html?id=data-center-techno-economic-analysis), the [data-center investment case](topic.html?id=data-center-investment-case), [thermal loads and metrics](topic.html?id=data-center-thermal-loads-and-metrics), and the [cooling and heat reuse pathway](topic.html?id=data-center-cooling-heat-reuse).\n\n## Formulate objectives and constraints\n\nPossible objectives include lifecycle cost, energy use, operational carbon, water consumption, land footprint, implementation time, and service resilience. These can conflict; preserve separate measures when weights would conceal an important preference or burden. Define each metric's boundary, time basis, functional unit, and whether it is minimized, maximized, or treated as a threshold. For economic measures, state the baseline, discount basis, and study period; see [techno-economic analysis](topic.html?id=data-center-techno-economic-analysis).\n\nModel feasible choices against requirements and interfaces. Constraints can include reliability and availability targets, maintainable capacity during planned or forced outages, the IT equipment's allowable thermal envelope, power and cooling capacity, water availability and discharge limits, emissions or carbon commitments, site/buildout limits, utility interconnection and grid-service conditions, and actual heat-sink demand, temperature, timing, and distance for any reuse option. Represent ramp-up, part-load operation, redundancy, and dependencies rather than relying only on nameplate ratings. Trace each constraint to its evidence and owner through [requirements and interfaces](topic.html?id=requirements-interfaces), and use [reliability engineering](topic.html?id=reliability-overview) and [engineering safety](topic.html?id=engineering-safety-overview) for risks that should not be traded away as ordinary cost.\n\n## Compare the feasible set\n\nA single weighted score depends on scaling and preference weights. When decision-makers have not established defensible weights, identify the Pareto set: options for which no objective can improve without worsening another. Show dominated options and the reasons they fail feasibility separately. For a selected candidate, show its position relative to alternatives and baseline, including constraint margins and the assumptions that determine the comparison. Avoid ranking designs on a proxy such as PUE alone when service level, water, carbon, availability, or useful heat delivery differs.\n\nUse sensitivity analysis to identify which assumptions move the feasible boundary or alter the Pareto ranking. Explore uncertainty in demand, weather, performance curves, tariffs, carbon intensity, water availability, construction timing, equipment life, and sink demand. Where justified by evidence, use scenario, stochastic, or robust methods to test performance across plausible futures; state how scenarios were constructed and what risks remain outside them. Do not present a precisely optimized point as uniquely best when model inputs and preferences are uncertain.\n\n## Verify the model before using its results\n\nCheck units, boundaries, conservation balances, limiting cases, constraint implementation, and numerical behavior. Compare key inputs and outputs with measured data, supplier information, or independent calculations as available, and test the model against conditions outside the calibration point. Distinguish model verification (implemented equations and constraints are correct) from validation (the model represents the intended system sufficiently for this decision); document known omissions. See [verification and validation](topic.html?id=verification-validation), [conservation laws](topic.html?id=first-law-thermo), and [systems engineering](topic.html?id=systems-engineering-overview). Carry the remaining uncertainty, margins, and evidence gaps into the [investment case](topic.html?id=data-center-investment-case), rather than hiding them in a point estimate.\n",
+    tags: ["data-centers", "optimization", "trade-studies", "uncertainty"],
+    methodologies: ["systems-engineering", "optimization-simulation", "risk-safety", "reliability-methods", "conservation-laws"],
+    requires: ["si-units", "systems-engineering-overview", "requirements-interfaces", "reliability-overview", "probability-statistics", "verification-validation"],
+    equations: ["eq.datacenter.lcoe_simple", "eq.systems.npv_sum", "eq.energy.levelized_storage_cost", "eq.datacenter.pue_category", "eq.datacenter.capex_per_mw"],
+    citations: ["cite.datacenter.doe-design-guide", "cite.datacenter.nist-lcc"],
+    sources: [
+      { title: "DOE/FEMP and NREL — Best Practices Guide for Energy-Efficient Data Center Design", url: "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf", note: "Revised July 2024 guide covering IT loads, environmental limits, air and liquid cooling, controls, heat reuse, and energy, water, and carbon metrics." },
+      { title: "NIST Handbook 135 — Life Cycle Costing Manual for the Federal Energy Management Program", url: "https://doi.org/10.6028/NIST.HB.135e2022-upd1", note: "Joshua D. Kneifel and David Webb, 2022. Federal life-cycle cost analysis guidance for energy and water conservation projects." },
+    ],
+  },
+  {
+    id: "data-center-techno-economic-analysis",
+    title: "Data-center techno-economic analysis",
+    domain: "Data Centers",
+    status: "outline",
+    blurb: "Compare data-center infrastructure pathways on a consistent lifecycle, service, and uncertainty basis.",
+    body: "# Data-center techno-economic analysis\n\nA techno-economic analysis compares ways to deliver the same defined computing and facility service over a stated study period. Establish the baseline (existing or reference configuration) and alternatives, their scope, operating conditions, capacity and reliability requirements, and analysis boundary before estimating costs or benefits. DOE's [Best Practices Guide for Energy-Efficient Data Center Design] (`cite.datacenter.doe-design-guide`) supplies engineering context for energy, cooling, and measurement; NIST Handbook 135 (`cite.datacenter.nist-lcc`) provides a life-cycle cost framework. This is a decision method, not a site-specific estimate or a claim that any option is universally least-cost. Connect the analysis to [data-center thermal loads and metrics](topic.html?id=data-center-thermal-loads-and-metrics), [option optimization](topic.html?id=data-center-option-optimization), the [investment case](topic.html?id=data-center-investment-case), and the [data-center cooling and heat reuse pathway](topic.html?id=data-center-cooling-heat-reuse).\n\n## Define the comparison and cost boundary\n\nState the baseline and alternatives in a common functional unit, such as providing specified IT capacity and availability across the same operating profile and period. Keep scope consistent: identify included facility systems, shared assets, project boundary, phasing, and which costs are incremental relative to the baseline. Describe the design maturity and source, date, basis, inclusions, exclusions, and confidence of each estimate; distinguish quoted or measured data from engineering estimates and assumptions. Do not imply precision beyond the evidence.\n\nBuild lifecycle cash flows from explicit components: incremental capital expenditure and its schedule; energy operating expenditure using time-varying load, tariffs, and stated boundary; maintenance and service; major replacement and refurbishment; and relevant water, carbon, land, and interconnection costs or constraints. Include residual value where supportable and decommissioning or restoration obligations where applicable. Avoid double counting (for example, a replacement allowance embedded in both annual maintenance and a separate renewal item) and identify costs borne by different parties. If an impact cannot be credibly monetized, report its physical measure or constraint separately rather than assigning an invented price.\n\n## Discounted lifecycle comparison\n\nSet the study period, currency and price basis, discount rate, and whether cash flows are nominal or real, consistent with the decision and the applicable accounting or policy basis. Document timing conventions, tax and financing treatment if included, and treatment of assets whose useful life does not match the study period. Life-cycle cost (LCC) is the present value of the defined relevant costs; net present value (NPV) compares discounted incremental benefits and costs relative to the stated baseline. State sign conventions and perspective so another reviewer can reproduce the comparison. Report the underlying cash-flow schedule as well as summary metrics; a single ratio or payback time does not replace the lifecycle comparison.\n\n## Scenarios, uncertainty, and review\n\nEvaluate coherent scenarios for factors that can change the ranking: IT demand and utilization, commissioning and ramp-up, energy prices and emissions, water availability or charges, equipment performance and degradation, replacement timing, construction schedule, financing assumptions, and useful service life. Test one-way sensitivities to explain drivers and joint scenarios or probabilistic methods when evidence supports them. Show ranges or distributions and their provenance, not false precision; separate uncertainty in inputs from model structure and future variability. Do not report numerical savings, costs, or returns without traceable project-specific inputs.\n\nRelate estimate maturity to available design definition and evidence; record estimate class or maturity convention only when its governing definition is stated. Keep assumptions, source documents, calculation versions, data lineage, and exclusions in a reviewable basis. Validate energy and cost calculations against measured or independently checked quantities where possible, and verify modeled savings against the same boundary and service level as the baseline. For detail on decision objectives and feasibility, see [data-center option optimization](topic.html?id=data-center-option-optimization); translate the selected, risk-qualified alternative into evidence and funding gates in the [data-center investment case](topic.html?id=data-center-investment-case). Apply [verification and validation](topic.html?id=verification-validation), [reliability engineering](topic.html?id=reliability-overview), and [engineering safety](topic.html?id=engineering-safety-overview) alongside the cost model.\n",
+    tags: ["data-centers", "techno-economic-analysis", "lifecycle-cost", "uncertainty"],
+    methodologies: ["systems-engineering", "optimization-simulation", "reliability-methods", "conservation-laws"],
+    requires: ["si-units", "energy-systems-overview", "first-law-thermo", "systems-engineering-overview", "requirements-interfaces", "probability-statistics"],
+    equations: ["eq.systems.npv_sum", "eq.datacenter.pue", "eq.energy.levelized_storage_cost", "eq.systems.estimate_at_completion"],
+    citations: ["cite.datacenter.nist-lcc", "cite.datacenter.doe-design-guide"],
+    sources: [
+      { title: "NIST Handbook 135 — Life Cycle Costing Manual for the Federal Energy Management Program", url: "https://doi.org/10.6028/NIST.HB.135e2022-upd1", note: "Joshua D. Kneifel and David Webb, 2022. Federal life-cycle cost analysis guidance for energy and water conservation projects." },
+      { title: "DOE/FEMP and NREL — Best Practices Guide for Energy-Efficient Data Center Design", url: "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf", note: "Revised July 2024 guide covering IT loads, environmental limits, air and liquid cooling, controls, heat reuse, and energy, water, and carbon metrics." },
+    ],
+  },
+  {
+    id: "data-center-thermal-loads-and-metrics",
+    title: "Data-center thermal loads and efficiency metrics",
+    domain: "Data Centers",
+    status: "outline",
+    blurb: "Establish energy and heat-load boundaries, characterize operating profiles, and interpret facility efficiency metrics without confusing their scopes.",
+    body: "# Data-center thermal loads and metrics\n\nThermal and energy accounting begins by stating the boundary: IT equipment, supporting electrical distribution, cooling plant, and any other facility loads may be counted differently in different analyses. DOE's [Best Practices Guide for Energy-Efficient Data Center Design] (`cite.datacenter.doe-design-guide`) provides design context for measurement, efficiency, and thermal management. This pathway frames decisions rather than prescribing a site-specific design; see [data-center cooling design](topic.html?id=data-center-cooling-design) and the [data-center cooling and heat reuse pathway](topic.html?id=data-center-cooling-heat-reuse).\n\n## From electrical load to heat duty\n\nAs a first-order steady-state approximation, nearly all electrical power consumed by IT equipment within a defined room boundary ultimately appears as heat that must be removed from that boundary. This assumes the IT load is operating in steady state, energy storage is not accumulating, and exported work or energy crossing the boundary is negligible. Actual cooling duty also depends on non-IT heat gains, air and liquid flows across boundaries, transient storage, and where heat is rejected. Apply [energy balances](topic.html?id=energy-balances-process) and [thermodynamics](topic.html?id=first-law-thermo) with explicit control volumes and consistent units rather than equating an annual facility energy total directly with instantaneous cooling capacity.\n\nCharacterize load by time-resolved IT power, occupancy or workload, environmental conditions, and facility auxiliaries. Peak duty, typical duty, ramps, seasonal conditions, and low-load operation all matter. Size and stage equipment against current and credible future demand while checking peak capacity, redundancy during component outages, and stable efficient operation at part load. Redundancy is a reliability requirement as well as a capacity margin; avoid treating nameplate aggregation as guaranteed usable capacity. Measurement uncertainty and coincident load assumptions should be visible in the design basis.\n\n## Metrics require explicit boundaries\n\nPower usage effectiveness (PUE) is total data-center energy divided by IT-equipment energy over the same interval and boundary. It is a ratio of energy, not a direct measure of useful computing output, and its value depends on load, climate, and what facility components are included. Energy reuse effectiveness (ERE) accounts for useful energy reuse in relation to facility energy, while energy reuse factor (ERF) describes the fraction of facility energy reused; neither should be interchanged with PUE or interpreted without its stated accounting convention. Water usage effectiveness (WUE) relates water use to IT energy, and carbon usage effectiveness (CUE) relates carbon emissions to IT energy; water and carbon results depend on their own sourcing, time, and accounting boundaries. Report definitions, included loads, locations, and periods alongside each metric.\n\nUse metered, synchronized annualized data to compare operation: include IT and facility energy, relevant water flows, and emissions factors or carbon data as applicable. Preserve interval-level profiles and disclose missing data, estimation methods, weather normalization, and uncertainty; annual totals alone can conceal peaks, seasonal effects, and part-load inefficiency. The DOE guide (`cite.datacenter.doe-design-guide`) is a source for design and measurement considerations, not a guarantee that a metric represents service quality or site-specific environmental impact. These load and metric boundaries inform [cooling-system selection](topic.html?id=data-center-cooling-design) and heat-reuse opportunities in the [pathway hub](topic.html?id=data-center-cooling-heat-reuse).\n",
+    tags: ["data-centers", "thermal-loads", "energy-efficiency", "metrics"],
+    methodologies: ["conservation-laws", "systems-engineering", "optimization-simulation"],
+    requires: ["si-units", "first-law-thermo", "energy-balances-process", "systems-engineering-overview", "requirements-interfaces"],
+    equations: ["eq.datacenter.pue", "eq.datacenter.cooling_load", "eq.datacenter.ite_load", "eq.datacenter.cuf", "eq.datacenter.pue_category"],
+    citations: ["cite.datacenter.doe-design-guide"],
+    sources: [
+      { title: "DOE/FEMP and NREL — Best Practices Guide for Energy-Efficient Data Center Design", url: "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf", note: "Revised July 2024 guide covering IT loads, environmental limits, air and liquid cooling, controls, heat reuse, and energy, water, and carbon metrics." },
+    ],
+  },
+  {
+    id: "data-center-waste-heat-power-generation",
+    title: "Power generation from data-center waste heat",
+    domain: "Data Centers",
+    status: "outline",
+    blurb: "Evaluate whether low-temperature data-center heat can justify a Rankine-family power cycle after thermodynamic limits, parasitics, and competing heat uses.",
+    body: "# Power generation from data-center waste heat\n\nA thermodynamic cycle may convert some data-center reject heat into electricity, but the mere presence of a large heat flow does not imply a large or economical electric output. The source is often low-temperature, so the available thermal exergy—the capacity to produce useful work relative to the environment—is much smaller than its heat quantity. Analyze a proposed organic Rankine cycle (ORC) or another Rankine-family arrangement as a complete system at its actual source and sink conditions, rather than treating a cycle diagram as a performance guarantee. The DOE/FEMP guide describes data-center heat reuse opportunities and the importance of cooling temperatures (`cite.datacenter.doe-design-guide`).\n\n## Thermodynamic and cycle constraints\n\nEstablish source temperature, flow, duty, and operating profile using [data-center waste-heat characterization](topic.html?id=data-center-waste-heat-characterization). The cycle must reject heat to a sufficiently cool sink while accepting heat through an exchanger with finite temperature approaches. A low source-to-sink temperature difference limits ideal work potential; real-cycle irreversibilities, heat-exchanger pinch constraints, working-fluid selection, and part-load operation further reduce net generation. [Rankine cycle fundamentals](topic.html?id=rankine-cycle) and [first-law thermodynamics](topic.html?id=first-law-thermo) frame the energy and work balances, but detailed design requires cycle-specific property data and qualified engineering analysis.\n\nModel gross generator output and subtract every parasitic: source-side and sink-side pumps or fans, working-fluid pump, cooling equipment, controls, and any added cooling-system load. Evaluate net power across realistic source temperatures, ambient conditions, load variation, startup/shutdown, and maintenance. The heat source is coupled to data-center cooling; changes to cooling-water temperatures or pressure drop must not compromise IT thermal limits, availability, or maintainability. Meter source and sink heat, generator output, parasitic electric loads, and bypassed heat to make performance verifiable.\n\n## Compare against direct heat and heat pumps\n\nBefore selecting a power cycle, compare the same heat stream with direct use and heat-pump upgrading. If a nearby user needs heat at a compatible temperature, direct exchange may avoid conversion losses; a heat pump may raise delivery temperature, consuming electricity while moving additional ambient/source heat. The DOE guide on industrial heat pumps describes applications and design considerations for heat upgrading (`cite.datacenter.doe-heatpump-guide`). Potential sinks include [district heating](topic.html?id=data-center-district-heating) and [greenhouse, aquaculture, or process heat](topic.html?id=data-center-agricultural-heat-use). Compare alternatives on useful service delivered, net electricity, availability, distribution loss, carbon intensity, and lifecycle cost under a shared boundary; avoid double-counting heat as both exported and converted to electricity.\n\n## Dispatch, economics, and reliability\n\nA credible economic assessment needs installed and replacement costs, interconnection and permitting, working-fluid handling, maintenance, expected availability, energy prices, tariffs, incentives, and the value of electricity at the time it is produced. It also needs an explicit counterfactual: what cooling system would otherwise reject the heat, what electricity or fuel is displaced, and what destination receives the heat. Low capacity factor, small temperature lift, long-distance transfer, and substantial parasitics may defeat apparent gross-output potential; quantify these uncertainties rather than asserting generic savings.\n\nDefine dispatch and isolation so heat recovery can be bypassed without interrupting cooling. Identify failure modes and responsibilities across the data-center operator, cycle owner, utility, and heat user; specify shutdown coordination, backup service, emergency response, and evidence required for safe restart. Evaluate staged or variable operation against stable thermal and electrical operation, and preserve the facility's primary reliability requirements. [Energy systems analysis](topic.html?id=energy-systems-overview) and [reliability engineering](topic.html?id=reliability-overview) provide the wider system context.",
+    tags: ["data-centers", "waste-heat", "power-generation", "thermodynamic-cycles"],
+    methodologies: ["thermodynamic-cycles", "conservation-laws", "systems-engineering", "reliability-methods", "optimization-simulation"],
+    requires: ["first-law-thermo", "rankine-cycle", "energy-systems-overview", "requirements-interfaces", "reliability-overview"],
+    equations: ["eq.datacenter.orc_efficiency", "eq.energy.carnot", "eq.datacenter.exergy_heat", "eq.energy.exergy_heat"],
+    citations: ["cite.datacenter.doe-design-guide"],
+    sources: [
+      { title: "DOE/FEMP and NREL — Best Practices Guide for Energy-Efficient Data Center Design", url: "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf", note: "Revised July 2024 guide covering IT loads, environmental limits, air and liquid cooling, controls, heat reuse, and energy, water, and carbon metrics." },
     ],
   },
 ];
@@ -2456,12 +2773,129 @@ window.CODEX = {
 };
 
 window.CODEX_EQUATIONS = {
+  "eq.aerospace.aspect_ratio": {
+    "id": "eq.aerospace.aspect_ratio",
+    "name": "Wing aspect ratio",
+    "latex": "\\mathrm{AR}=\\frac{b^{2}}{S}",
+    "domain": "Aerospace",
+    "blurb": "Span squared over wing area.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.ceiling_roc": {
+    "id": "eq.aerospace.ceiling_roc",
+    "name": "Rate of climb",
+    "latex": "\\mathrm{ROC}=\\frac{P_{\\mathrm{avail}}-P_{\\mathrm{req}}}{W}",
+    "domain": "Aerospace",
+    "blurb": "Excess power over weight.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.ceiling_service": {
+    "id": "eq.aerospace.ceiling_service",
+    "name": "Service ceiling ROC criterion",
+    "latex": "\\mathrm{ROC}_{\\mathrm{min}}\\approx 100\\,\\mathrm{ft/min}",
+    "domain": "Aerospace",
+    "blurb": "Conventional service-ceiling climb-rate threshold (imperial definition).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.drag_coefficient": {
+    "id": "eq.aerospace.drag_coefficient",
+    "name": "Drag coefficient",
+    "latex": "C_D=\\frac{D}{q S}",
+    "domain": "Aerospace",
+    "blurb": "Nondimensional drag.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.aerospace.drag_force": {
     "id": "eq.aerospace.drag_force",
     "name": "Aerodynamic drag force",
     "latex": "D = \\frac{1}{2}\\rho V^2 S C_D",
     "domain": "Aerospace",
     "blurb": "Drag scales with dynamic pressure, a declared reference area, and a condition-dependent drag coefficient.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.dynamic_pressure": {
+    "id": "eq.aerospace.dynamic_pressure",
+    "name": "Dynamic pressure",
+    "latex": "q=\\frac{1}{2}\\rho V^{2}",
+    "domain": "Aerospace",
+    "blurb": "Incompressible dynamic pressure used in aero coefficients.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.dynamic_stability_idea": {
+    "id": "eq.aerospace.dynamic_stability_idea",
+    "name": "Short-period natural frequency idea",
+    "latex": "\\omega_{sp}\\propto V\\sqrt{\\frac{\\rho S \\bar{c} C_{m\\alpha}}{2 I_y}}",
+    "domain": "Aerospace",
+    "blurb": "Short-period frequency scales with speed and pitching stiffness.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.endurance_prop": {
+    "id": "eq.aerospace.endurance_prop",
+    "name": "Prop endurance idea",
+    "latex": "E\\propto\\frac{\\eta_p}{c}\\frac{C_L^{3/2}}{C_D}\\sqrt{\\rho S}\\,\\frac{1}{W^{1/2}}",
+    "domain": "Aerospace",
+    "blurb": "Propeller airplane endurance scales with aerodynamic efficiency and weight.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.glide_ratio": {
+    "id": "eq.aerospace.glide_ratio",
+    "name": "Glide ratio",
+    "latex": "\\frac{L}{D}=\\frac{1}{\\tan\\gamma}",
+    "domain": "Aerospace",
+    "blurb": "Steady glide L/D from flight-path angle γ.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.glide_speed_min_sink": {
+    "id": "eq.aerospace.glide_speed_min_sink",
+    "name": "Min-sink speed idea",
+    "latex": "V_{\\mathrm{ms}}\\propto\\sqrt{W/(\\rho S)}",
+    "domain": "Aerospace",
+    "blurb": "Minimum-sink speed scales with wing loading.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.induced_drag": {
+    "id": "eq.aerospace.induced_drag",
+    "name": "Induced drag coefficient",
+    "latex": "C_{D_i}=\\frac{C_L^{2}}{\\pi\\,e\\,\\mathrm{AR}}",
+    "domain": "Aerospace",
+    "blurb": "Induced drag from lift and aspect ratio.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.isp": {
+    "id": "eq.aerospace.isp",
+    "name": "Specific impulse",
+    "latex": "I_{\\mathrm{sp}}=\\frac{F}{\\dot{m}g_0}",
+    "domain": "Aerospace",
+    "blurb": "Thrust per unit weight-flow of propellant.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.lift_coefficient": {
+    "id": "eq.aerospace.lift_coefficient",
+    "name": "Lift coefficient",
+    "latex": "C_L=\\frac{L}{q S}",
+    "domain": "Aerospace",
+    "blurb": "Nondimensional lift.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.lift_curve_slope": {
+    "id": "eq.aerospace.lift_curve_slope",
+    "name": "Thin-airfoil lift slope",
+    "latex": "C_{L\\alpha}=2\\pi",
+    "domain": "Aerospace",
+    "blurb": "Ideal 2D thin-airfoil lift-curve slope per radian.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2474,12 +2908,93 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.aerospace.load_factor": {
+    "id": "eq.aerospace.load_factor",
+    "name": "Load factor",
+    "latex": "n=\\frac{L}{W}",
+    "domain": "Aerospace",
+    "blurb": "Lift divided by weight.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.oswald_efficiency": {
+    "id": "eq.aerospace.oswald_efficiency",
+    "name": "Oswald efficiency factor",
+    "latex": "e=\\frac{1}{1+\\delta}",
+    "domain": "Aerospace",
+    "blurb": "Span efficiency accounting for nonelliptic loading via δ.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.prop_efficiency": {
+    "id": "eq.aerospace.prop_efficiency",
+    "name": "Propulsive efficiency (jet)",
+    "latex": "\\eta_p=\\frac{2}{1+V_j/V}",
+    "domain": "Aerospace",
+    "blurb": "Ideal propulsive efficiency from flight and jet speeds.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.range_breguet": {
+    "id": "eq.aerospace.range_breguet",
+    "name": "Breguet range (jet form)",
+    "latex": "R=\\frac{V}{c}\\frac{L}{D}\\ln\\frac{W_i}{W_f}",
+    "domain": "Aerospace",
+    "blurb": "Cruise range estimate for a jet with constant L/D.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.reynolds_aero": {
+    "id": "eq.aerospace.reynolds_aero",
+    "name": "Chord Reynolds number",
+    "latex": "\\mathrm{Re}_c=\\frac{\\rho V c}{\\mu}",
+    "domain": "Aerospace",
+    "blurb": "Reynolds number based on chord length.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.rocket_equation": {
+    "id": "eq.aerospace.rocket_equation",
+    "name": "Tsiolkovsky rocket equation",
+    "latex": "\\Delta v=v_e\\ln\\frac{m_0}{m_f}",
+    "domain": "Aerospace",
+    "blurb": "Ideal Δv for exhaust speed ve with no external forces.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.aerospace.rocket_thrust": {
     "id": "eq.aerospace.rocket_thrust",
     "name": "Rocket thrust with exit-pressure correction",
     "latex": "F = \\dot{m} V_e + (p_e - p_a) A_e",
     "domain": "Aerospace",
     "blurb": "One-dimensional steady control-volume expression for thrust from exhaust momentum and exit-to-ambient pressure difference.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.stall_speed": {
+    "id": "eq.aerospace.stall_speed",
+    "name": "Stall speed",
+    "latex": "V_s=\\sqrt{\\frac{2W}{\\rho S C_{L,\\max}}}",
+    "domain": "Aerospace",
+    "blurb": "Minimum steady level-flight speed at CLmax.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.static_margin": {
+    "id": "eq.aerospace.static_margin",
+    "name": "Static margin",
+    "latex": "K_n=\\frac{x_{\\mathrm{np}}-x_{\\mathrm{cg}}}{\\bar{c}}",
+    "domain": "Aerospace",
+    "blurb": "Nondimensional distance between neutral point and CG.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.aerospace.thrust_required": {
+    "id": "eq.aerospace.thrust_required",
+    "name": "Thrust required (level)",
+    "latex": "T_R=D=\\frac{1}{2}\\rho V^{2}S C_D",
+    "domain": "Aerospace",
+    "blurb": "Level-flight thrust equals drag.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2528,6 +3043,440 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.aerospace.turn_rate": {
+    "id": "eq.aerospace.turn_rate",
+    "name": "Coordinated turn rate",
+    "latex": "\\dot{\\psi}=\\frac{g}{V}\\tan\\phi",
+    "domain": "Aerospace",
+    "blurb": "Heading rate in a level coordinated turn.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.auto.ackermann": {
+    "id": "eq.auto.ackermann",
+    "name": "Ackermann steering idea",
+    "latex": "\\cot\\delta_o-\\cot\\delta_i=\\frac{w}{l}",
+    "domain": "Automotive",
+    "blurb": "Outer/inner steer angles related by track and wheelbase.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.auto.brake_distance": {
+    "id": "eq.auto.brake_distance",
+    "name": "Braking distance (const decel)",
+    "latex": "s=\\frac{v^{2}}{2a}",
+    "domain": "Automotive",
+    "blurb": "Stopping distance from speed with constant deceleration.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.auto.cornering_stiffness": {
+    "id": "eq.auto.cornering_stiffness",
+    "name": "Cornering force linear tire",
+    "latex": "F_y=-C_{\\alpha}\\alpha",
+    "domain": "Automotive",
+    "blurb": "Lateral force proportional to slip angle in the linear tire regime.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.auto.engine_torque": {
+    "id": "eq.auto.engine_torque",
+    "name": "Engine brake torque",
+    "latex": "T=\\frac{P}{\\omega}",
+    "domain": "Automotive",
+    "blurb": "Torque from brake power and angular speed.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.brake_power": {
+    "id": "eq.automotive.brake_power",
+    "name": "Brake power",
+    "latex": "P=\\tau\\omega",
+    "domain": "Automotive",
+    "blurb": "Shaft power from torque and angular speed.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.defect_ppm": {
+    "id": "eq.automotive.defect_ppm",
+    "name": "Defects per million",
+    "latex": "\\mathrm{PPM}=\\frac{N_{\\mathrm{defects}}}{N_{\\mathrm{units}}}\\times 10^{6}",
+    "domain": "Automotive",
+    "blurb": "Defect intensity metric.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.drag_road_load": {
+    "id": "eq.automotive.drag_road_load",
+    "name": "Aerodynamic road load",
+    "latex": "F_a=\\tfrac{1}{2}\\rho C_d A V^{2}",
+    "domain": "Automotive",
+    "blurb": "Aerodynamic drag force on a vehicle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.engine_bmep": {
+    "id": "eq.automotive.engine_bmep",
+    "name": "Brake mean effective pressure",
+    "latex": "\\mathrm{BMEP}=\\frac{W_b}{V_d}",
+    "domain": "Automotive",
+    "blurb": "Brake work per cycle over displaced volume.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.fuel_economy": {
+    "id": "eq.automotive.fuel_economy",
+    "name": "Fuel consumption rate",
+    "latex": "\\dot{m}_{f}=\\frac{P}{\\eta\\,LHV}",
+    "domain": "Automotive",
+    "blurb": "Fuel mass flow from brake power, efficiency, and fuel heating value.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.grade_resistance": {
+    "id": "eq.automotive.grade_resistance",
+    "name": "Grade resistance",
+    "latex": "F_g=mg\\sin\\theta",
+    "domain": "Automotive",
+    "blurb": "Longitudinal gravity component on a grade.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.gradeability": {
+    "id": "eq.automotive.gradeability",
+    "name": "Gradeability force balance",
+    "latex": "F_t\\ge F_r+F_g+F_a",
+    "domain": "Automotive",
+    "blurb": "Tractive force must overcome rolling, grade, and aero loads.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.material_recovery": {
+    "id": "eq.automotive.material_recovery",
+    "name": "Material recovery rate",
+    "latex": "\\eta_{\\mathrm{MR}}=\\frac{m_{\\mathrm{recovered}}}{m_{\\mathrm{EOL}}}",
+    "domain": "Automotive",
+    "blurb": "Recovered material mass over end-of-life vehicle mass.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.powertrain_efficiency": {
+    "id": "eq.automotive.powertrain_efficiency",
+    "name": "Powertrain efficiency",
+    "latex": "\\eta_{pt}=\\frac{P_{\\mathrm{wheel}}}{P_{\\mathrm{engine}}}",
+    "domain": "Automotive",
+    "blurb": "Wheel power over engine/output power.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.ppm_def": {
+    "id": "eq.automotive.ppm_def",
+    "name": "Defects per million",
+    "latex": "\\mathrm{PPM}=10^{6}\\frac{D}{N}",
+    "domain": "Automotive",
+    "blurb": "Defect count per million opportunities/units.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.recycle_mass_balance": {
+    "id": "eq.automotive.recycle_mass_balance",
+    "name": "Recycled mass fraction",
+    "latex": "r=\\frac{m_{\\mathrm{recycled}}}{m_{\\mathrm{total}}}",
+    "domain": "Automotive",
+    "blurb": "Recycled mass over total end-of-life mass.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.recycle_rate": {
+    "id": "eq.automotive.recycle_rate",
+    "name": "Recycling rate",
+    "latex": "r=\\frac{m_{\\mathrm{recycled}}}{m_{\\mathrm{available}}}",
+    "domain": "Automotive",
+    "blurb": "Mass recycled over mass available at end of life.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.regen_fraction": {
+    "id": "eq.automotive.regen_fraction",
+    "name": "Regen energy fraction",
+    "latex": "f_{\\mathrm{regen}}=\\frac{E_{\\mathrm{regen}}}{E_{\\mathrm{brake}}}",
+    "domain": "Automotive",
+    "blurb": "Recovered braking energy over total braking energy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.requirement_coverage": {
+    "id": "eq.automotive.requirement_coverage",
+    "name": "Requirements coverage ratio",
+    "latex": "c=\\frac{N_{\\mathrm{verified}}}{N_{\\mathrm{requirements}}}",
+    "domain": "Automotive",
+    "blurb": "Fraction of requirements with verification evidence.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.rolling_resistance": {
+    "id": "eq.automotive.rolling_resistance",
+    "name": "Rolling resistance",
+    "latex": "F_r=C_r mg\\cos\\theta",
+    "domain": "Automotive",
+    "blurb": "Approximate rolling resistance on a grade.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.test_coverage_cases": {
+    "id": "eq.automotive.test_coverage_cases",
+    "name": "Test-case coverage",
+    "latex": "C_{\\mathrm{test}}=\\frac{N_{\\mathrm{executed}}}{N_{\\mathrm{planned}}}",
+    "domain": "Automotive",
+    "blurb": "Executed validation cases over planned cases.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.tractive_force": {
+    "id": "eq.automotive.tractive_force",
+    "name": "Tractive force at wheels",
+    "latex": "F_t=\\frac{T_w}{r_w}",
+    "domain": "Automotive",
+    "blurb": "Wheel torque divided by effective rolling radius.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.automotive.wheel_slip": {
+    "id": "eq.automotive.wheel_slip",
+    "name": "Longitudinal slip ratio",
+    "latex": "\\kappa=\\frac{r\\omega-V_x}{V_x}",
+    "domain": "Automotive",
+    "blurb": "Wheel slip from rotational and longitudinal speeds.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.allometric_idea": {
+    "id": "eq.biomed.allometric_idea",
+    "name": "Allometric scaling",
+    "latex": "Y=a M^{b}",
+    "domain": "Biomedical",
+    "blurb": "Power-law scaling of physiologic quantity Y with body mass.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.compliance": {
+    "id": "eq.biomed.compliance",
+    "name": "Linear compliance",
+    "latex": "C=\\frac{\\Delta V}{\\Delta p}",
+    "domain": "Biomedical",
+    "blurb": "Volume change per pressure change (vessels, chambers).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.ejection_fraction": {
+    "id": "eq.biomed.ejection_fraction",
+    "name": "Ejection fraction",
+    "latex": "\\mathrm{EF}=\\frac{\\mathrm{EDV}-\\mathrm{ESV}}{\\mathrm{EDV}}",
+    "domain": "Biomedical",
+    "blurb": "Stroke volume over end-diastolic volume.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.ekg_period": {
+    "id": "eq.biomed.ekg_period",
+    "name": "Heart period from rate",
+    "latex": "T=\\frac{60}{\\mathrm{BPM}}",
+    "domain": "Biomedical",
+    "blurb": "Mean cardiac period from beats per minute.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.fick_principle": {
+    "id": "eq.biomed.fick_principle",
+    "name": "Fick cardiac output",
+    "latex": "\\mathrm{CO}=\\frac{\\dot{V}O_2}{C_a-C_v}",
+    "domain": "Biomedical",
+    "blurb": "Cardiac output from oxygen uptake and AV difference.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.hooke_soft_tissue": {
+    "id": "eq.biomed.hooke_soft_tissue",
+    "name": "Linear elastic tissue approx",
+    "latex": "\\sigma=E\\,\\varepsilon",
+    "domain": "Biomedical",
+    "blurb": "Small-strain Hooke model used as a first tissue/implant approximation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.nyquist_rate": {
+    "id": "eq.biomed.nyquist_rate",
+    "name": "Nyquist sampling rate",
+    "latex": "f_s>2f_{\\max}",
+    "domain": "Biomedical",
+    "blurb": "Minimum sampling rate to avoid aliasing of band-limited signals.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.ohm_hemodynamic": {
+    "id": "eq.biomed.ohm_hemodynamic",
+    "name": "Hemodynamic resistance",
+    "latex": "R=\\frac{\\Delta P}{Q}",
+    "domain": "Biomedical",
+    "blurb": "Vascular resistance as pressure drop over flow.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.ohm_law_biopac": {
+    "id": "eq.biomed.ohm_law_biopac",
+    "name": "Tissue impedance magnitude",
+    "latex": "|Z|=\\frac{V}{I}",
+    "domain": "Biomedical",
+    "blurb": "Magnitude impedance from voltage and current amplitudes.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.poiseuille_flow": {
+    "id": "eq.biomed.poiseuille_flow",
+    "name": "Hagen–Poiseuille flow",
+    "latex": "Q=\\frac{\\pi r^{4}\\Delta p}{8\\mu L}",
+    "domain": "Biomedical",
+    "blurb": "Laminar flow rate in a straight circular tube.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "hagen_poiseuille_flow"
+    ]
+  },
+  "eq.biomed.poiseuille_resistance": {
+    "id": "eq.biomed.poiseuille_resistance",
+    "name": "Poiseuille resistance",
+    "latex": "R=\\frac{8\\mu L}{\\pi r^{4}}",
+    "domain": "Biomedical",
+    "blurb": "Hydraulic resistance of a rigid circular tube.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.reynolds_vascular": {
+    "id": "eq.biomed.reynolds_vascular",
+    "name": "Vascular Reynolds number",
+    "latex": "\\mathrm{Re}=\\frac{\\rho V D}{\\mu}",
+    "domain": "Biomedical",
+    "blurb": "Inertia/viscous ratio in a vessel of diameter D.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.snr": {
+    "id": "eq.biomed.snr",
+    "name": "Signal-to-noise ratio",
+    "latex": "\\mathrm{SNR}=\\frac{P_{\\mathrm{signal}}}{P_{\\mathrm{noise}}}",
+    "domain": "Biomedical",
+    "blurb": "Power SNR for instrumentation channels.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.strain_gauge": {
+    "id": "eq.biomed.strain_gauge",
+    "name": "Strain-gauge factor",
+    "latex": "GF=\\frac{\\Delta R/R}{\\varepsilon}",
+    "domain": "Biomedical",
+    "blurb": "Fractional resistance change per strain.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.wall_shear": {
+    "id": "eq.biomed.wall_shear",
+    "name": "Pipe wall shear (Poiseuille)",
+    "latex": "\\tau_w=\\frac{4\\mu Q}{\\pi r^{3}}",
+    "domain": "Biomedical",
+    "blurb": "Wall shear stress for laminar circular-tube flow.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.biomed.young_laplace": {
+    "id": "eq.biomed.young_laplace",
+    "name": "Young–Laplace pressure",
+    "latex": "\\Delta P=\\sigma\\left(\\frac{1}{R_1}+\\frac{1}{R_2}\\right)",
+    "domain": "Biomedical",
+    "blurb": "Pressure jump across a curved interface.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.arrhenius": {
+    "id": "eq.chem.arrhenius",
+    "name": "Arrhenius rate constant",
+    "latex": "k=A e^{-E_a/(RT)}",
+    "domain": "Chemical",
+    "blurb": "Temperature dependence of a kinetic rate constant.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.cstr_design": {
+    "id": "eq.chem.cstr_design",
+    "name": "CSTR design equation",
+    "latex": "V=\\frac{F_{A0}X}{-r_A}",
+    "domain": "Chemical",
+    "blurb": "Isothermal CSTR volume for conversion X.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.damkohler": {
+    "id": "eq.chem.damkohler",
+    "name": "Damköhler number",
+    "latex": "\\mathrm{Da}=\\frac{\\tau}{\\tau_{\\mathrm{rxn}}}",
+    "domain": "Chemical",
+    "blurb": "Residence time relative to reaction time.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.effectiveness_factor": {
+    "id": "eq.chem.effectiveness_factor",
+    "name": "Catalyst effectiveness factor",
+    "latex": "\\eta=\\frac{r_{\\mathrm{obs}}}{r_{\\mathrm{surface}}}",
+    "domain": "Chemical",
+    "blurb": "Observed rate over intrinsic surface rate.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.equilibrium_const": {
+    "id": "eq.chem.equilibrium_const",
+    "name": "Concentration equilibrium constant",
+    "latex": "K_c=\\prod_i C_i^{\\nu_i}",
+    "domain": "Chemical",
+    "blurb": "Equilibrium constant from stoichiometric powers of concentrations.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.ergun": {
+    "id": "eq.chem.ergun",
+    "name": "Ergun packed-bed pressure drop",
+    "latex": "\\frac{\\Delta p}{L}=150\\frac{\\mu(1-\\varepsilon)^{2}}{\\varepsilon^{3}d_p^{2}}V+1.75\\frac{\\rho(1-\\varepsilon)}{\\varepsilon^{3}d_p}V^{2}",
+    "domain": "Chemical",
+    "blurb": "Viscous+inertial pressure drop through a packed bed.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.henry_law": {
+    "id": "eq.chem.henry_law",
+    "name": "Henry's law",
+    "latex": "p_i=H x_i",
+    "domain": "Chemical",
+    "blurb": "Partial pressure proportional to liquid mole fraction (dilute).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.limiting_reagent": {
+    "id": "eq.chem.limiting_reagent",
+    "name": "Limiting reagent fraction",
+    "latex": "X_{\\mathrm{lim}}=\\min_i\\frac{n_{i0}}{\\nu_i}",
+    "domain": "Chemical",
+    "blurb": "Extent ceiling set by the scarcest reactant (per stoich).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.mass_balance_open": {
+    "id": "eq.chem.mass_balance_open",
+    "name": "Species mole balance",
+    "latex": "\\frac{dn_i}{dt}=\\dot{n}_{i,\\mathrm{in}}-\\dot{n}_{i,\\mathrm{out}}+G_i",
+    "domain": "Chemical",
+    "blurb": "Accumulation = in − out + generation for species i.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.chem.percent_yield": {
     "id": "eq.chem.percent_yield",
     "name": "Percent reaction yield",
@@ -2537,12 +3486,93 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.chem.pfr_design": {
+    "id": "eq.chem.pfr_design",
+    "name": "PFR design equation",
+    "latex": "V=F_{A0}\\int_{0}^{X}\\frac{dX}{-r_A}",
+    "domain": "Chemical",
+    "blurb": "Plug-flow volume integral for conversion X.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.rate_law_power": {
+    "id": "eq.chem.rate_law_power",
+    "name": "Power-law rate",
+    "latex": "r=k C_A^{\\alpha}C_B^{\\beta}",
+    "domain": "Chemical",
+    "blurb": "Empirical power-law kinetics in concentrations.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.chem.reaction_extent": {
     "id": "eq.chem.reaction_extent",
     "name": "Species amount from reaction extent",
     "latex": "n_i = n_{i,0} + \\nu_i \\xi",
     "domain": "Chemical",
     "blurb": "Relates species amounts to a balanced reaction's signed stoichiometric coefficients and reaction extent.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.residence_time_pfr": {
+    "id": "eq.chem.residence_time_pfr",
+    "name": "PFR space time",
+    "latex": "\\tau=\\frac{V}{v_0}",
+    "domain": "Chemical",
+    "blurb": "Reactor volume over inlet volumetric flow.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.schmidt": {
+    "id": "eq.chem.schmidt",
+    "name": "Schmidt number",
+    "latex": "\\mathrm{Sc}=\\frac{\\nu}{D_{AB}}",
+    "domain": "Chemical",
+    "blurb": "Momentum vs mass diffusivity.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.sherwood": {
+    "id": "eq.chem.sherwood",
+    "name": "Sherwood number",
+    "latex": "\\mathrm{Sh}=\\frac{k_c L}{D_{AB}}",
+    "domain": "Chemical",
+    "blurb": "Convective mass-transfer coefficient dimensionless group.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.stoich_extent": {
+    "id": "eq.chem.stoich_extent",
+    "name": "Reaction extent",
+    "latex": "n_i=n_{i0}+\\nu_i\\xi",
+    "domain": "Chemical",
+    "blurb": "Moles of species i from extent of reaction ξ.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.stoich_mass": {
+    "id": "eq.chem.stoich_mass",
+    "name": "Mass from moles",
+    "latex": "m=n M",
+    "domain": "Chemical",
+    "blurb": "Mass equals moles times molar mass.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.thiele_modulus": {
+    "id": "eq.chem.thiele_modulus",
+    "name": "Thiele modulus",
+    "latex": "\\phi=L\\sqrt{\\frac{k}{D_{\\mathrm{eff}}}}",
+    "domain": "Chemical",
+    "blurb": "Reaction vs diffusion rate inside a catalyst particle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.chem.weisz_prater": {
+    "id": "eq.chem.weisz_prater",
+    "name": "Weisz–Prater criterion idea",
+    "latex": "C_{\\mathrm{WP}}=\\eta\\phi^{2}=\\frac{r_{\\mathrm{obs}}L^{2}}{D_{\\mathrm{eff}}C_s}",
+    "domain": "Chemical",
+    "blurb": "Observable modulus indicating diffusion limitation.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2573,6 +3603,600 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.civil.axial_stress": {
+    "id": "eq.civil.axial_stress",
+    "name": "Axial stress",
+    "latex": "\\sigma=\\frac{P}{A}",
+    "domain": "Civil",
+    "blurb": "Average normal stress under axial load.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.beam_bending": {
+    "id": "eq.civil.beam_bending",
+    "name": "Elastic flexure formula",
+    "latex": "\\sigma=\\frac{M y}{I}",
+    "domain": "Civil",
+    "blurb": "Bending stress from moment and section modulus geometry.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.beam_deflection_simple": {
+    "id": "eq.civil.beam_deflection_simple",
+    "name": "Simple beam midspan deflection",
+    "latex": "\\delta=\\frac{PL^{3}}{48EI}",
+    "domain": "Civil",
+    "blurb": "Center deflection of a simply supported beam with midspan point load.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.buckling_euler": {
+    "id": "eq.civil.buckling_euler",
+    "name": "Euler buckling load",
+    "latex": "P_{cr}=\\frac{\\pi^{2}EI}{(KL)^{2}}",
+    "domain": "Civil",
+    "blurb": "Critical load for an ideal slender column.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.center_of_pressure": {
+    "id": "eq.civil.center_of_pressure",
+    "name": "Center of pressure depth",
+    "latex": "y_{\\mathrm{cp}}=y_c+\\frac{I_c}{y_c A}",
+    "domain": "Civil",
+    "blurb": "Center-of-pressure shift from centroid for a plane area.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.chezy": {
+    "id": "eq.civil.chezy",
+    "name": "Chézy discharge",
+    "latex": "V=C\\sqrt{R_h S}",
+    "domain": "Civil",
+    "blurb": "Uniform-flow velocity via Chézy C.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.deflection_cantilever": {
+    "id": "eq.civil.deflection_cantilever",
+    "name": "Cantilever tip deflection",
+    "latex": "\\delta=\\frac{PL^{3}}{3EI}",
+    "domain": "Civil",
+    "blurb": "Tip deflection of a cantilever with end point load.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.equilibrium_force": {
+    "id": "eq.civil.equilibrium_force",
+    "name": "Static force equilibrium",
+    "latex": "\\sum\\mathbf{F}=0",
+    "domain": "Civil",
+    "blurb": "Net force vanishes for a static particle/body.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.equilibrium_moment": {
+    "id": "eq.civil.equilibrium_moment",
+    "name": "Static moment equilibrium",
+    "latex": "\\sum\\mathbf{M}=0",
+    "domain": "Civil",
+    "blurb": "Net moment vanishes in static equilibrium.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.hooke_axial": {
+    "id": "eq.civil.hooke_axial",
+    "name": "Axial deformation",
+    "latex": "\\delta=\\frac{PL}{AE}",
+    "domain": "Civil",
+    "blurb": "Axial elongation of a prismatic bar.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.hookes_law_uniaxial": {
+    "id": "eq.civil.hookes_law_uniaxial",
+    "name": "Hooke's law (uniaxial)",
+    "latex": "\\sigma=E\\varepsilon",
+    "domain": "Civil",
+    "blurb": "Linear elastic uniaxial constitutive law.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.hydrostatic_force_plane": {
+    "id": "eq.civil.hydrostatic_force_plane",
+    "name": "Hydrostatic force on plane area",
+    "latex": "F=p_c A=\\rho g h_c A",
+    "domain": "Civil",
+    "blurb": "Resultant force through the center-of-pressure path on a plane surface.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.manning": {
+    "id": "eq.civil.manning",
+    "name": "Manning uniform-flow formula",
+    "latex": "V=\\frac{1}{n}R_{h}^{2/3}S_{0}^{1/2}",
+    "domain": "Civil",
+    "blurb": "Empirical open-channel velocity for uniform flow (SI n).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.manning_n_range_idea": {
+    "id": "eq.civil.manning_n_range_idea",
+    "name": "Manning n order",
+    "latex": "n\\sim 0.01\\text{–}0.05",
+    "domain": "Civil",
+    "blurb": "Typical open-channel roughness coefficient order of magnitude.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.mohr_circle_tau": {
+    "id": "eq.civil.mohr_circle_tau",
+    "name": "Max shear (plane stress)",
+    "latex": "\\tau_{\\max}=\\sqrt{\\left(\\frac{\\sigma_x-\\sigma_y}{2}\\right)^{2}+\\tau_{xy}^{2}}",
+    "domain": "Civil",
+    "blurb": "In-plane maximum shear from Mohr's circle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.mohr_coulomb": {
+    "id": "eq.civil.mohr_coulomb",
+    "name": "Mohr–Coulomb failure",
+    "latex": "\\tau=c+\\sigma\\tan\\phi",
+    "domain": "Civil",
+    "blurb": "Shear strength with cohesion and friction.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.rankine_active": {
+    "id": "eq.civil.rankine_active",
+    "name": "Rankine active earth pressure",
+    "latex": "K_a=\\frac{1-\\sin\\phi}{1+\\sin\\phi}",
+    "domain": "Civil",
+    "blurb": "Active earth-pressure coefficient for a horizontal backfill.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.section_modulus": {
+    "id": "eq.civil.section_modulus",
+    "name": "Elastic section modulus",
+    "latex": "S=\\frac{I}{c}",
+    "domain": "Civil",
+    "blurb": "Second moment divided by extreme-fiber distance.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.shear_stress_avg": {
+    "id": "eq.civil.shear_stress_avg",
+    "name": "Average shear stress",
+    "latex": "\\tau=\\frac{V}{A}",
+    "domain": "Civil",
+    "blurb": "Average shear on a section.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.torsion_round": {
+    "id": "eq.civil.torsion_round",
+    "name": "Round-shaft torsion stress",
+    "latex": "\\tau=\\frac{T r}{J}",
+    "domain": "Civil",
+    "blurb": "Shear stress in elastic circular shaft torsion.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.civil.truss_method_joints": {
+    "id": "eq.civil.truss_method_joints",
+    "name": "Joint equilibrium (2D)",
+    "latex": "\\sum F_x=0,\\quad\\sum F_y=0",
+    "domain": "Civil",
+    "blurb": "Planar joint force equilibrium used in method of joints.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.astype_bytes": {
+    "id": "eq.coding.astype_bytes",
+    "name": "Array byte size",
+    "latex": "B=N\\cdot s",
+    "domain": "Coding",
+    "blurb": "Bytes = elements times bytes per element.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.big_o_hash": {
+    "id": "eq.coding.big_o_hash",
+    "name": "Average hash lookup",
+    "latex": "T_{\\mathrm{lookup}}=O(1+\\alpha)",
+    "domain": "Coding",
+    "blurb": "Average lookup cost grows with load factor α.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.big_o_sort": {
+    "id": "eq.coding.big_o_sort",
+    "name": "Comparison sort lower bound idea",
+    "latex": "T(n)=\\Omega(n\\log n)",
+    "domain": "Coding",
+    "blurb": "Information-theoretic lower bound class for comparison sorting.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.broadcast_shape": {
+    "id": "eq.coding.broadcast_shape",
+    "name": "Array size product",
+    "latex": "N=\\prod_i n_i",
+    "domain": "Coding",
+    "blurb": "Total elements as product of dimension lengths.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.cache_hit_rate": {
+    "id": "eq.coding.cache_hit_rate",
+    "name": "Cache hit rate",
+    "latex": "h=\\frac{N_{\\mathrm{hit}}}{N_{\\mathrm{hit}}+N_{\\mathrm{miss}}}",
+    "domain": "Coding",
+    "blurb": "Hits over total lookups.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.complexity_loop": {
+    "id": "eq.coding.complexity_loop",
+    "name": "Nested loop complexity",
+    "latex": "T(n)=\\Theta(n^{2})",
+    "domain": "Coding",
+    "blurb": "Two nested linear loops over n.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.complexity_matmul": {
+    "id": "eq.coding.complexity_matmul",
+    "name": "Naive matmul complexity",
+    "latex": "T(n)=\\Theta(n^{3})",
+    "domain": "Coding",
+    "blurb": "Classical triple-loop multiply cost for n×n matrices.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.floating_ulp": {
+    "id": "eq.coding.floating_ulp",
+    "name": "Unit in the last place idea",
+    "latex": "\\mathrm{ulp}(x)=2^{e-p+1}",
+    "domain": "Coding",
+    "blurb": "Spacing of floating values around x with exponent e and precision p.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.git_churn": {
+    "id": "eq.coding.git_churn",
+    "name": "Code churn rate",
+    "latex": "\\chi=\\frac{LoC_{\\mathrm{added}}+LoC_{\\mathrm{deleted}}}{\\Delta t}",
+    "domain": "Coding",
+    "blurb": "Lines touched per unit time.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.git_diff_stat": {
+    "id": "eq.coding.git_diff_stat",
+    "name": "Net line delta",
+    "latex": "\\Delta=\\mathrm{ins}-\\mathrm{del}",
+    "domain": "Coding",
+    "blurb": "Net lines changed in a diff.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.hash_load_factor": {
+    "id": "eq.coding.hash_load_factor",
+    "name": "Hash table load factor",
+    "latex": "\\alpha=\\frac{n}{m}",
+    "domain": "Coding",
+    "blurb": "Entries over buckets; drives collision behavior.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.json_bytes": {
+    "id": "eq.coding.json_bytes",
+    "name": "UTF-8 byte length proxy",
+    "latex": "B\\approx N_{\\mathrm{chars}}",
+    "domain": "Coding",
+    "blurb": "ASCII-heavy JSON size roughly tracks character count.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.json_schema_size": {
+    "id": "eq.coding.json_schema_size",
+    "name": "Schema field count proxy",
+    "latex": "N_{\\mathrm{fields}}=|\\{k:k\\in\\mathrm{schema}\\}|",
+    "domain": "Coding",
+    "blurb": "Count of top-level schema keys as a complexity proxy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.machine_epsilon_idea": {
+    "id": "eq.coding.machine_epsilon_idea",
+    "name": "Unit roundoff (machine epsilon idea)",
+    "latex": "1+\\varepsilon\\neq 1\\quad(\\varepsilon\\approx\\varepsilon_{\\mathrm{mach}})",
+    "domain": "Coding",
+    "blurb": "Smallest ε-scale where floating addition to 1 changes the value.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.newton_raphson": {
+    "id": "eq.coding.newton_raphson",
+    "name": "Newton–Raphson update",
+    "latex": "x_{k+1}=x_k-\\frac{f(x_k)}{f'(x_k)}",
+    "domain": "Coding",
+    "blurb": "Local root iteration using value and derivative.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.notebook_cell_count": {
+    "id": "eq.coding.notebook_cell_count",
+    "name": "Notebook cell count",
+    "latex": "N_{\\mathrm{cells}}=N_{\\mathrm{code}}+N_{\\mathrm{md}}",
+    "domain": "Coding",
+    "blurb": "Total cells as code plus markdown.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.pint_dimensionality": {
+    "id": "eq.coding.pint_dimensionality",
+    "name": "Dimensional homogeneity check",
+    "latex": "[L]=[R]",
+    "domain": "Coding",
+    "blurb": "Left and right sides must share dimensions.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.plot_dpi": {
+    "id": "eq.coding.plot_dpi",
+    "name": "Pixel count from DPI",
+    "latex": "N_x=w_{\\mathrm{in}}\\cdot\\mathrm{DPI}",
+    "domain": "Coding",
+    "blurb": "Horizontal pixels from width in inches and DPI.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.regex_backtrack_idea": {
+    "id": "eq.coding.regex_backtrack_idea",
+    "name": "String scan complexity",
+    "latex": "T(n,m)=O(nm)",
+    "domain": "Coding",
+    "blurb": "Naive substring search cost for text n and pattern m.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.relative_error": {
+    "id": "eq.coding.relative_error",
+    "name": "Relative error",
+    "latex": "e_{\\mathrm{rel}}=\\frac{\\lvert x-\\hat{x}\\rvert}{\\lvert x\\rvert}",
+    "domain": "Coding",
+    "blurb": "Relative discrepancy vs a reference value.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.rmse": {
+    "id": "eq.coding.rmse",
+    "name": "Root-mean-square error",
+    "latex": "\\mathrm{RMSE}=\\sqrt{\\frac{1}{n}\\sum_{i=1}^{n}(y_i-\\hat{y}_i)^{2}}",
+    "domain": "Coding",
+    "blurb": "RMS prediction/error metric.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.sympy_subs_count": {
+    "id": "eq.coding.sympy_subs_count",
+    "name": "Expression node count proxy",
+    "latex": "C=\\mathrm{count\\_ops}(expr)",
+    "domain": "Coding",
+    "blurb": "Operation-count complexity of a symbolic expression.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.test_suite_duration": {
+    "id": "eq.coding.test_suite_duration",
+    "name": "Test suite duration",
+    "latex": "T=\\sum_i t_i",
+    "domain": "Coding",
+    "blurb": "Suite wall time as sum of test durations (serial).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.trapezoid_rule": {
+    "id": "eq.coding.trapezoid_rule",
+    "name": "Trapezoidal rule",
+    "latex": "\\int_a^b f\\approx\\frac{h}{2}\\big(f(a)+2\\sum f(x_i)+f(b)\\big)",
+    "domain": "Coding",
+    "blurb": "Composite trapezoidal quadrature.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.unit_conversion": {
+    "id": "eq.coding.unit_conversion",
+    "name": "Linear unit conversion",
+    "latex": "x_{\\mathrm{SI}}=x\\cdot f",
+    "domain": "Coding",
+    "blurb": "Quantity times a conversion factor into SI.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.coding.unit_test_pass_rate": {
+    "id": "eq.coding.unit_test_pass_rate",
+    "name": "Unit-test pass rate",
+    "latex": "P=\\frac{N_{\\mathrm{pass}}}{N_{\\mathrm{tests}}}",
+    "domain": "Coding",
+    "blurb": "Passed tests over total tests.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.amr_refinement_ratio": {
+    "id": "eq.comp.amr_refinement_ratio",
+    "name": "Mesh refinement ratio",
+    "latex": "r=\\frac{h_{\\mathrm{coarse}}}{h_{\\mathrm{fine}}}",
+    "domain": "Computational",
+    "blurb": "Grid spacing ratio between successive meshes.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.cfl": {
+    "id": "eq.comp.cfl",
+    "name": "CFL number",
+    "latex": "\\mathrm{CFL}=\\frac{u\\Delta t}{\\Delta x}",
+    "domain": "Computational",
+    "blurb": "Courant–Friedrichs–Lewy stability parameter for hyperbolic schemes.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.cfl_condition": {
+    "id": "eq.comp.cfl_condition",
+    "name": "CFL stability condition",
+    "latex": "C=\\frac{u\\Delta t}{\\Delta x}\\le C_{\\max}",
+    "domain": "Computational",
+    "blurb": "Courant number must stay below a scheme-dependent limit.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.condition_number": {
+    "id": "eq.comp.condition_number",
+    "name": "Matrix condition number",
+    "latex": "\\kappa(A)=\\|A\\|\\|A^{-1}\\|",
+    "domain": "Computational",
+    "blurb": "Sensitivity of linear solves to perturbations.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.courant_acoustic": {
+    "id": "eq.comp.courant_acoustic",
+    "name": "Acoustic CFL",
+    "latex": "C=\\frac{(u+c)\\Delta t}{\\Delta x}",
+    "domain": "Computational",
+    "blurb": "Courant number using flow plus sound speed.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.element_stiffness": {
+    "id": "eq.comp.element_stiffness",
+    "name": "Linear spring FEA analogy",
+    "latex": "\\{f\\}=[k]\\{u\\}",
+    "domain": "Computational",
+    "blurb": "Element force–displacement relation in discrete structural FEA.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.explicit_euler": {
+    "id": "eq.comp.explicit_euler",
+    "name": "Explicit Euler step",
+    "latex": "y_{n+1}=y_n+h f(t_n,y_n)",
+    "domain": "Computational",
+    "blurb": "Forward Euler ODE integrator.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.finite_difference_1st": {
+    "id": "eq.comp.finite_difference_1st",
+    "name": "Forward difference",
+    "latex": "f'(x)\\approx\\frac{f(x+h)-f(x)}{h}",
+    "domain": "Computational",
+    "blurb": "First-order forward finite difference.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.gauss_seidel": {
+    "id": "eq.comp.gauss_seidel",
+    "name": "Gauss–Seidel update",
+    "latex": "x_i^{(k+1)}=\\frac{1}{a_{ii}}\\Big(b_i-\\sum_{j<i}a_{ij}x_j^{(k+1)}-\\sum_{j>i}a_{ij}x_j^{(k)}\\Big)",
+    "domain": "Computational",
+    "blurb": "Gauss–Seidel uses newest available components.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.jacobi_iteration": {
+    "id": "eq.comp.jacobi_iteration",
+    "name": "Jacobi update",
+    "latex": "x_i^{(k+1)}=\\frac{1}{a_{ii}}\\Big(b_i-\\sum_{j\\neq i}a_{ij}x_j^{(k)}\\Big)",
+    "domain": "Computational",
+    "blurb": "Jacobi iterative linear solve update.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.mesh_dof": {
+    "id": "eq.comp.mesh_dof",
+    "name": "Mesh degrees of freedom proxy",
+    "latex": "N_{\\mathrm{dof}}\\propto N_{\\mathrm{elem}}\\cdot n_{\\mathrm{node}}",
+    "domain": "Computational",
+    "blurb": "DOF scale with elements and nodes-per-element.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.residual_norm": {
+    "id": "eq.comp.residual_norm",
+    "name": "Iterative residual norm",
+    "latex": "r_{k}=\\lVert \\mathbf{b}-A\\mathbf{x}_{k}\\rVert",
+    "domain": "Computational",
+    "blurb": "Linear residual used to monitor iterative solvers.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.richardson_extrap": {
+    "id": "eq.comp.richardson_extrap",
+    "name": "Richardson extrapolation idea",
+    "latex": "f^{*}=\\frac{r^{p}f_h-f_{rh}}{r^{p}-1}",
+    "domain": "Computational",
+    "blurb": "Combine coarse/fine estimates assuming order-p convergence.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.upwind_idea": {
+    "id": "eq.comp.upwind_idea",
+    "name": "First-order upwind flux",
+    "latex": "F_{i+1/2}=u^{+}phi_i+u^{-}phi_{i+1}",
+    "domain": "Computational",
+    "blurb": "Upwind face flux using flow-direction switching.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.comp.y_plus": {
+    "id": "eq.comp.y_plus",
+    "name": "Wall y+",
+    "latex": "y^{+}=\\frac{u_{\\tau}y}{\\nu}",
+    "domain": "Computational",
+    "blurb": "Dimensionless wall distance for turbulence near-wall resolution.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.bandwidth_approx": {
+    "id": "eq.controls.bandwidth_approx",
+    "name": "Closed-loop bandwidth proxy",
+    "latex": "\\omega_b\\approx\\omega_n\\sqrt{1-2\\zeta^{2}+\\sqrt{2-4\\zeta^{2}+4\\zeta^{4}}}",
+    "domain": "Controls",
+    "blurb": "Approximate −3 dB bandwidth for a second-order prototype.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.bandwidth_crossover": {
+    "id": "eq.controls.bandwidth_crossover",
+    "name": "Gain-crossover bandwidth proxy",
+    "latex": "\\omega_c:\\ |L(j\\omega_c)|=1",
+    "domain": "Controls",
+    "blurb": "Gain-crossover frequency where |L|=1.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.complementary_sensitivity": {
+    "id": "eq.controls.complementary_sensitivity",
+    "name": "Complementary sensitivity",
+    "latex": "T=\\frac{L}{1+L}",
+    "domain": "Controls",
+    "blurb": "Complementary sensitivity; T+S=1 for unity feedback.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.delay_pade_1": {
+    "id": "eq.controls.delay_pade_1",
+    "name": "First-order Pade delay",
+    "latex": "e^{-Ts}\\approx\\frac{1-Ts/2}{1+Ts/2}",
+    "domain": "Controls",
+    "blurb": "First-order Padé approximation of a pure delay.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.controls.first_order_plant": {
     "id": "eq.controls.first_order_plant",
     "name": "First-order linear plant",
@@ -2591,12 +4215,75 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.controls.gain_margin_db": {
+    "id": "eq.controls.gain_margin_db",
+    "name": "Gain margin (dB)",
+    "latex": "\\mathrm{GM}_{\\mathrm{dB}}=20\\log_{10}\\frac{1}{|L(j\\omega_{\\mathrm{pc}})|}",
+    "domain": "Controls",
+    "blurb": "Gain margin from loop gain at phase crossover.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.lag_compensator": {
+    "id": "eq.controls.lag_compensator",
+    "name": "Lag compensator",
+    "latex": "C(s)=K\\frac{\\tau s+1}{\\beta\\tau s+1},\\quad \\beta>1",
+    "domain": "Controls",
+    "blurb": "Phase-lag network form.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.lead_compensator": {
+    "id": "eq.controls.lead_compensator",
+    "name": "Lead compensator",
+    "latex": "C(s)=K\\frac{\\tau s+1}{\\alpha\\tau s+1},\\quad 0<\\alpha<1",
+    "domain": "Controls",
+    "blurb": "Phase-lead network form.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.lyapunov_idea": {
+    "id": "eq.controls.lyapunov_idea",
+    "name": "Quadratic Lyapunov candidate",
+    "latex": "V(x)=x^{T}Px,\\quad P=P^{T}>0",
+    "domain": "Controls",
+    "blurb": "Common positive-definite Lyapunov function candidate.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.nyquist_encirclements": {
+    "id": "eq.controls.nyquist_encirclements",
+    "name": "Nyquist stability idea",
+    "latex": "Z=N+P",
+    "domain": "Controls",
+    "blurb": "Closed-loop RHP zeros from encirclements N and open-loop RHP poles P.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.controls.open_loop_l": {
     "id": "eq.controls.open_loop_l",
     "name": "Open-loop transfer function",
     "latex": "L(s) = C(s) G(s)",
     "domain": "Controls",
     "blurb": "Loop transfer L = CG used for Nyquist, Bode, and margin analysis under unity feedback.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.overshoot": {
+    "id": "eq.controls.overshoot",
+    "name": "Percent overshoot",
+    "latex": "\\%OS=100\\exp\\!\\left(\\frac{-\\zeta\\pi}{\\sqrt{1-\\zeta^{2}}}\\right)",
+    "domain": "Controls",
+    "blurb": "Step overshoot for an underdamped second-order system.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.phase_margin": {
+    "id": "eq.controls.phase_margin",
+    "name": "Phase margin",
+    "latex": "\\mathrm{PM}=\\angle L(j\\omega_{\\mathrm{gc}})+180^{\\circ}",
+    "domain": "Controls",
+    "blurb": "Phase distance above −180° at gain crossover.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2609,12 +4296,309 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.controls.pid_isa": {
+    "id": "eq.controls.pid_isa",
+    "name": "ISA PID form",
+    "latex": "u=K_c\\Big(e+\\frac{1}{\\tau_I}\\int e\\,dt+\\tau_D\\dot{e}\\Big)",
+    "domain": "Controls",
+    "blurb": "Dependent/ISA PID parameterization.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.pid_parallel": {
+    "id": "eq.controls.pid_parallel",
+    "name": "Parallel PID law",
+    "latex": "u=K_p e+K_i\\int e\\,dt+K_d\\dot{e}",
+    "domain": "Controls",
+    "blurb": "Ideal parallel-form PID control signal.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.rise_time_approx": {
+    "id": "eq.controls.rise_time_approx",
+    "name": "10–90% rise time approx",
+    "latex": "t_r\\approx\\frac{1.8}{\\omega_n}",
+    "domain": "Controls",
+    "blurb": "Approximate rise time for an underdamped second-order step.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.root_locus_angle": {
+    "id": "eq.controls.root_locus_angle",
+    "name": "Root-locus angle condition",
+    "latex": "\\angle L(s)=(2k+1)180^{\\circ}",
+    "domain": "Controls",
+    "blurb": "Points on the locus satisfy odd multiples of 180° for positive K.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.second_order_wn": {
+    "id": "eq.controls.second_order_wn",
+    "name": "Second-order natural frequency form",
+    "latex": "G(s)=\\frac{\\omega_n^{2}}{s^{2}+2\\zeta\\omega_n s+\\omega_n^{2}}",
+    "domain": "Controls",
+    "blurb": "Canonical underdamped second-order prototype.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.sensitivity_fn": {
+    "id": "eq.controls.sensitivity_fn",
+    "name": "Sensitivity function",
+    "latex": "S=\\frac{1}{1+L}",
+    "domain": "Controls",
+    "blurb": "Output sensitivity to disturbances given loop gain L.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.sensitivity_peak": {
+    "id": "eq.controls.sensitivity_peak",
+    "name": "Ms peak sensitivity",
+    "latex": "M_s=\\|S\\|_{\\infty}",
+    "domain": "Controls",
+    "blurb": "Peak magnitude of the sensitivity function.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.settling_time_2pct": {
+    "id": "eq.controls.settling_time_2pct",
+    "name": "2% settling time (approx)",
+    "latex": "t_s\\approx\\frac{4}{\\zeta\\omega_n}",
+    "domain": "Controls",
+    "blurb": "Approximate 2% settling time for a second-order system.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.smith_predictor_idea": {
+    "id": "eq.controls.smith_predictor_idea",
+    "name": "Delay compensation idea",
+    "latex": "G_p(s)=G_0(s)e^{-Ts}",
+    "domain": "Controls",
+    "blurb": "Plant factored into delay-free dynamics and pure delay.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.state_space": {
+    "id": "eq.controls.state_space",
+    "name": "Linear state-space model",
+    "latex": "\\dot{x}=Ax+Bu,\\quad y=Cx+Du",
+    "domain": "Controls",
+    "blurb": "LTI state, input, and output equations.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.controls.unity_feedback_closed_loop": {
     "id": "eq.controls.unity_feedback_closed_loop",
     "name": "Unity-feedback closed-loop map",
     "latex": "T(s) = \\frac{C(s) G(s)}{1 + C(s) G(s)}",
     "domain": "Controls",
     "blurb": "Closed-loop transfer from reference to output for plant G and controller C under unity negative feedback.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.controls.ziegler_nichols_ku": {
+    "id": "eq.controls.ziegler_nichols_ku",
+    "name": "Ziegler–Nichols Ku idea",
+    "latex": "K_u=\\text{ultimate gain at }P_u",
+    "domain": "Controls",
+    "blurb": "Ultimate gain at sustained oscillation period Pu for Z–N tuning.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.capex_per_mw": {
+    "id": "eq.datacenter.capex_per_mw",
+    "name": "CapEx intensity",
+    "latex": "i_{\\mathrm{cap}}=\\frac{\\mathrm{CapEx}}{P_{\\mathrm{IT}}}",
+    "domain": "Data Centers",
+    "blurb": "Capital cost per unit IT power.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.cooling_degree": {
+    "id": "eq.datacenter.cooling_degree",
+    "name": "Simple cooling load from ΔT",
+    "latex": "\\dot{Q}=\\dot{m}c_p\\Delta T",
+    "domain": "Data Centers",
+    "blurb": "Sensible heat removal from coolant mass flow and temperature rise.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.cooling_degree_days_idea": {
+    "id": "eq.datacenter.cooling_degree_days_idea",
+    "name": "Cooling load degree proxy",
+    "latex": "CDD=\\int\\max(T-T_{\\mathrm{base}},0)\\,dt",
+    "domain": "Data Centers",
+    "blurb": "Cooling degree-days style integral above a base temperature.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.cooling_load": {
+    "id": "eq.datacenter.cooling_load",
+    "name": "IT heat load",
+    "latex": "Q_{\\mathrm{IT}}\\approx P_{\\mathrm{IT}}",
+    "domain": "Data Centers",
+    "blurb": "Nearly all IT electric power becomes heat to be removed.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.cooling_tower_approach": {
+    "id": "eq.datacenter.cooling_tower_approach",
+    "name": "Cooling tower approach",
+    "latex": "\\Delta T_{\\mathrm{app}}=T_{\\mathrm{cws}}-T_{\\mathrm{wb}}",
+    "domain": "Data Centers",
+    "blurb": "Cold-water supply minus ambient wet bulb.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.cop_cooling": {
+    "id": "eq.datacenter.cop_cooling",
+    "name": "Cooling COP",
+    "latex": "\\mathrm{COP}=\\frac{Q_{\\mathrm{cold}}}{W_{\\mathrm{in}}}",
+    "domain": "Data Centers",
+    "blurb": "Cooling effect per electric work input.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.cop_heat_pump": {
+    "id": "eq.datacenter.cop_heat_pump",
+    "name": "Heat-pump COP (heating)",
+    "latex": "\\mathrm{COP}_H=\\frac{Q_H}{W}",
+    "domain": "Data Centers",
+    "blurb": "Useful heat delivered per work input.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.cuf": {
+    "id": "eq.datacenter.cuf",
+    "name": "Capacity utilization factor",
+    "latex": "\\mathrm{CUF}=\\frac{P_{\\mathrm{avg}}}{P_{\\mathrm{rated}}}",
+    "domain": "Data Centers",
+    "blurb": "Average IT/facility load over rated capacity.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.delta_t_aisle": {
+    "id": "eq.datacenter.delta_t_aisle",
+    "name": "Aisle air ΔT",
+    "latex": "\\Delta T=\\frac{P_{\\mathrm{IT}}}{\\dot{m}c_p}",
+    "domain": "Data Centers",
+    "blurb": "Air temperature rise from IT heat and coolant mass flow.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.exergy_heat": {
+    "id": "eq.datacenter.exergy_heat",
+    "name": "Carnot factor for waste heat",
+    "latex": "\\eta_{\\mathrm{C}}=1-\\frac{T_0}{T_h}",
+    "domain": "Data Centers",
+    "blurb": "Ideal work potential fraction of heat at T_h relative to ambient T_0.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.heat_recovery_fraction": {
+    "id": "eq.datacenter.heat_recovery_fraction",
+    "name": "Heat recovery fraction",
+    "latex": "f_{\\mathrm{rec}}=\\frac{Q_{\\mathrm{recovered}}}{Q_{\\mathrm{rejected}}}",
+    "domain": "Data Centers",
+    "blurb": "Share of rejected heat captured for reuse.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.ite_load": {
+    "id": "eq.datacenter.ite_load",
+    "name": "IT equipment load",
+    "latex": "P_{\\mathrm{IT}}=\\sum_i P_i",
+    "domain": "Data Centers",
+    "blurb": "Sum of rack/IT power draws in the metered boundary.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.lcoe_simple": {
+    "id": "eq.datacenter.lcoe_simple",
+    "name": "Simple levelized cost proxy",
+    "latex": "\\mathrm{LCOE}\\approx\\frac{\\sum_t (I_t+O_t)/(1+r)^t}{\\sum_t E_t/(1+r)^t}",
+    "domain": "Data Centers",
+    "blurb": "Discounted cost over discounted energy — screening form.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.orc_efficiency": {
+    "id": "eq.datacenter.orc_efficiency",
+    "name": "Heat-engine thermal efficiency",
+    "latex": "\\eta=\\frac{W_{\\mathrm{net}}}{Q_{\\mathrm{in}}}",
+    "domain": "Data Centers",
+    "blurb": "Net work over heat input for a waste-heat power cycle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.pue": {
+    "id": "eq.datacenter.pue",
+    "name": "Data-center power usage effectiveness",
+    "latex": "\\mathrm{PUE}=\\frac{E_{\\mathrm{facility}}}{E_{\\mathrm{IT}}}",
+    "domain": "Data Centers",
+    "blurb": "Ratio of total facility energy to IT equipment energy over the same measurement boundary and period.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.pue_category": {
+    "id": "eq.datacenter.pue_category",
+    "name": "IT fraction from PUE",
+    "latex": "f_{\\mathrm{IT}}=\\frac{1}{\\mathrm{PUE}}",
+    "domain": "Data Centers",
+    "blurb": "IT power share of facility power.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.reuse_temp": {
+    "id": "eq.datacenter.reuse_temp",
+    "name": "Waste-heat supply temperature",
+    "latex": "T_{\\mathrm{supply}}=T_{\\mathrm{reject}}-\\Delta T_{\\mathrm{hx}}",
+    "domain": "Data Centers",
+    "blurb": "Us-user supply temperature after heat-exchanger approach drop.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.tier_availability_idea": {
+    "id": "eq.datacenter.tier_availability_idea",
+    "name": "Nines availability",
+    "latex": "A=1-10^{-n}",
+    "domain": "Data Centers",
+    "blurb": "Availability corresponding to n nines (approx).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.whue": {
+    "id": "eq.datacenter.whue",
+    "name": "Waste-heat utilization effectiveness idea",
+    "latex": "\\mathrm{WHUE}=\\frac{Q_{\\mathrm{reused}}}{Q_{\\mathrm{reject}}}",
+    "domain": "Data Centers",
+    "blurb": "Reused reject heat over total reject heat.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.datacenter.wue": {
+    "id": "eq.datacenter.wue",
+    "name": "Water usage effectiveness",
+    "latex": "\\mathrm{WUE}=\\frac{V_{\\mathrm{water}}}{E_{\\mathrm{IT}}}",
+    "domain": "Data Centers",
+    "blurb": "Site water use per IT energy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.ampere_law_idea": {
+    "id": "eq.elec.ampere_law_idea",
+    "name": "Ampère circuital idea",
+    "latex": "\\oint\\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 I_{\\mathrm{enc}}",
+    "domain": "Electrical",
+    "blurb": "Magnetomotive relation of B around a current (magnetostatics).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.capacitance_def": {
+    "id": "eq.elec.capacitance_def",
+    "name": "Capacitance definition",
+    "latex": "C=\\frac{Q}{V}",
+    "domain": "Electrical",
+    "blurb": "Charge stored per volt.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2636,12 +4620,75 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.elec.conductance": {
+    "id": "eq.elec.conductance",
+    "name": "Conductance",
+    "latex": "G=\\frac{1}{R}=\\frac{I}{V}",
+    "domain": "Electrical",
+    "blurb": "Reciprocal of resistance; current per volt.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.current_density": {
+    "id": "eq.elec.current_density",
+    "name": "Current density",
+    "latex": "J=\\frac{I}{A}",
+    "domain": "Electrical",
+    "blurb": "Current per unit cross-sectional area.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.decibel_power": {
+    "id": "eq.elec.decibel_power",
+    "name": "Power decibel",
+    "latex": "G_{\\mathrm{dB}}=10\\log_{10}\\frac{P}{P_0}",
+    "domain": "Electrical",
+    "blurb": "Power gain/level in decibels.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.elec.electrical_power": {
     "id": "eq.elec.electrical_power",
     "name": "Instantaneous electrical power",
     "latex": "p = vi",
     "domain": "Electrical",
     "blurb": "Under the passive sign convention, voltage-current product is power absorbed by a circuit element.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.energy_capacitor": {
+    "id": "eq.elec.energy_capacitor",
+    "name": "Capacitor stored energy",
+    "latex": "E=\\frac{1}{2} C V^{2}",
+    "domain": "Electrical",
+    "blurb": "Electrostatic energy on a capacitor.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.energy_inductor": {
+    "id": "eq.elec.energy_inductor",
+    "name": "Inductor stored energy",
+    "latex": "E=\\frac{1}{2} L I^{2}",
+    "domain": "Electrical",
+    "blurb": "Magnetic energy in a linear inductor.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.faraday_emf": {
+    "id": "eq.elec.faraday_emf",
+    "name": "Faraday induced EMF",
+    "latex": "\\mathcal{E}=-\\frac{d\\Phi_B}{dt}",
+    "domain": "Electrical",
+    "blurb": "Induced EMF equals negative rate of change of magnetic flux.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.faraday_loop_flux": {
+    "id": "eq.elec.faraday_loop_flux",
+    "name": "Flux linkage EMF",
+    "latex": "\\mathcal{E}=-N\\frac{d\\Phi}{dt}",
+    "domain": "Electrical",
+    "blurb": "N-turn coil EMF from flux change.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2672,6 +4719,15 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.elec.joule_heating": {
+    "id": "eq.elec.joule_heating",
+    "name": "Joule heating",
+    "latex": "P=I^{2}R",
+    "domain": "Electrical",
+    "blurb": "Resistive dissipation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.elec.kcl": {
     "id": "eq.elec.kcl",
     "name": "Kirchhoff current law",
@@ -2690,6 +4746,60 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.elec.kvl_impedance": {
+    "id": "eq.elec.kvl_impedance",
+    "name": "Phasor KVL",
+    "latex": "\\sum_k \\mathbf{V}_k=0",
+    "domain": "Electrical",
+    "blurb": "Phasor voltages around a loop sum to zero.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.magnetic_flux": {
+    "id": "eq.elec.magnetic_flux",
+    "name": "Magnetic flux",
+    "latex": "\\Phi_B=\\int\\mathbf{B}\\cdot d\\mathbf{A}",
+    "domain": "Electrical",
+    "blurb": "Flux of B through a surface.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.maxwell_ampere_diff": {
+    "id": "eq.elec.maxwell_ampere_diff",
+    "name": "Ampère–Maxwell law",
+    "latex": "\\nabla\\times\\mathbf{B}=\\mu_0\\mathbf{J}+\\mu_0\\varepsilon_0\\frac{\\partial\\mathbf{E}}{\\partial t}",
+    "domain": "Electrical",
+    "blurb": "Differential Ampère law with displacement current.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.maxwell_faraday_diff": {
+    "id": "eq.elec.maxwell_faraday_diff",
+    "name": "Faraday–Maxwell (differential)",
+    "latex": "\\nabla\\times\\mathbf{E}=-\\frac{\\partial\\mathbf{B}}{\\partial t}",
+    "domain": "Electrical",
+    "blurb": "Differential form of Faraday's law.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.mutual_inductance": {
+    "id": "eq.elec.mutual_inductance",
+    "name": "Mutual inductance EMF",
+    "latex": "\\mathcal{E}_2=-M\\frac{di_1}{dt}",
+    "domain": "Electrical",
+    "blurb": "Induced EMF in circuit 2 from changing current in circuit 1.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.norton_current": {
+    "id": "eq.elec.norton_current",
+    "name": "Norton equivalent current",
+    "latex": "I_N=\\frac{V_{Th}}{R_{Th}}",
+    "domain": "Electrical",
+    "blurb": "Norton current from Thévenin pair.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.elec.ohms_law": {
     "id": "eq.elec.ohms_law",
     "name": "Ohm’s law",
@@ -2699,12 +4809,525 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "canonical",
     "harness_tools": []
   },
+  "eq.elec.parallel_resistors": {
+    "id": "eq.elec.parallel_resistors",
+    "name": "Parallel resistances",
+    "latex": "\\frac{1}{R_{\\mathrm{eq}}}=\\sum_i\\frac{1}{R_i}",
+    "domain": "Electrical",
+    "blurb": "Equivalent resistance of parallel resistors.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.power_factor": {
+    "id": "eq.elec.power_factor",
+    "name": "Power factor",
+    "latex": "\\mathrm{pf}=\\cos\\phi=\\frac{P}{S}",
+    "domain": "Electrical",
+    "blurb": "Real power over apparent power.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.power_factor_correction": {
+    "id": "eq.elec.power_factor_correction",
+    "name": "PFC capacitor reactive power",
+    "latex": "Q_c=P(\\tan\\phi_1-\\tan\\phi_2)",
+    "domain": "Electrical",
+    "blurb": "Capacitor vars to shift power-factor angle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.power_triangle": {
+    "id": "eq.elec.power_triangle",
+    "name": "Apparent power",
+    "latex": "S=\\sqrt{P^{2}+Q^{2}}",
+    "domain": "Electrical",
+    "blurb": "Apparent power from real and reactive power.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.rc_step_voltage": {
+    "id": "eq.elec.rc_step_voltage",
+    "name": "RC charging voltage",
+    "latex": "v(t)=V(1-e^{-t/(RC)})",
+    "domain": "Electrical",
+    "blurb": "Series RC capacitor voltage toward step V.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.reactance_c": {
+    "id": "eq.elec.reactance_c",
+    "name": "Capacitive reactance",
+    "latex": "X_C=\\frac{1}{\\omega C}",
+    "domain": "Electrical",
+    "blurb": "Magnitude of capacitor reactance at angular frequency ω.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.reactance_l": {
+    "id": "eq.elec.reactance_l",
+    "name": "Inductive reactance",
+    "latex": "X_L=\\omega L",
+    "domain": "Electrical",
+    "blurb": "Inductor reactance at angular frequency ω.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.resistivity": {
+    "id": "eq.elec.resistivity",
+    "name": "Resistance from resistivity",
+    "latex": "R=\\rho\\frac{L}{A}",
+    "domain": "Electrical",
+    "blurb": "Ohmic resistance of a uniform conductor.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.elec.resistor_combinations": {
     "id": "eq.elec.resistor_combinations",
     "name": "Series and parallel equivalent resistance",
     "latex": "R_{\\mathrm{series}}=\\sum_k R_k,\\quad \\frac{1}{R_{\\mathrm{parallel}}}=\\sum_k\\frac{1}{R_k}",
     "domain": "Electrical",
     "blurb": "Equivalent resistance of ideal resistors in series or parallel.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.resonant_lc": {
+    "id": "eq.elec.resonant_lc",
+    "name": "LC resonance frequency",
+    "latex": "\\omega_0=\\frac{1}{\\sqrt{L C}}",
+    "domain": "Electrical",
+    "blurb": "Natural angular frequency of an ideal LC tank.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.rl_current": {
+    "id": "eq.elec.rl_current",
+    "name": "RL rising current",
+    "latex": "i(t)=\\frac{V}{R}(1-e^{-(R/L)t})",
+    "domain": "Electrical",
+    "blurb": "Series RL current toward V/R after a step.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.rlc_impedance": {
+    "id": "eq.elec.rlc_impedance",
+    "name": "Series RLC impedance",
+    "latex": "Z=R+j\\omega L+\\frac{1}{j\\omega C}",
+    "domain": "Electrical",
+    "blurb": "Complex impedance of series R, L, and C.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.rms_sine": {
+    "id": "eq.elec.rms_sine",
+    "name": "RMS of sinusoid",
+    "latex": "V_{\\mathrm{rms}}=\\frac{V_p}{\\sqrt{2}}",
+    "domain": "Electrical",
+    "blurb": "RMS of a pure sine with peak Vp.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.series_resistors": {
+    "id": "eq.elec.series_resistors",
+    "name": "Series resistances",
+    "latex": "R_{\\mathrm{eq}}=\\sum_i R_i",
+    "domain": "Electrical",
+    "blurb": "Equivalent resistance of series resistors.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.skin_depth": {
+    "id": "eq.elec.skin_depth",
+    "name": "Electromagnetic skin depth",
+    "latex": "\\delta=\\sqrt{\\frac{2\\rho}{\\omega\\mu}}",
+    "domain": "Electrical",
+    "blurb": "1/e field penetration depth in a good conductor.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.skin_resistance": {
+    "id": "eq.elec.skin_resistance",
+    "name": "AC resistance skin factor idea",
+    "latex": "R_{\\mathrm{ac}}\\approx R_{\\mathrm{dc}}\\frac{a}{2\\delta}",
+    "domain": "Electrical",
+    "blurb": "High-frequency resistance rise when radius ≫ skin depth.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.thevenin_voltage": {
+    "id": "eq.elec.thevenin_voltage",
+    "name": "Thévenin open-circuit voltage",
+    "latex": "V_{Th}=V_{\\mathrm{oc}}",
+    "domain": "Electrical",
+    "blurb": "Thévenin voltage equals port open-circuit voltage.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.three_phase_power": {
+    "id": "eq.elec.three_phase_power",
+    "name": "Three-phase active power",
+    "latex": "P=\\sqrt{3}\\,V_L I_L\\cos\\phi",
+    "domain": "Electrical",
+    "blurb": "Balanced three-phase real power from line quantities.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.transformer_current": {
+    "id": "eq.elec.transformer_current",
+    "name": "Ideal transformer current ratio",
+    "latex": "\\frac{I_p}{I_s}=\\frac{N_s}{N_p}",
+    "domain": "Electrical",
+    "blurb": "Ideal ampere-turn balance (inverse turns ratio).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.transformer_ratio": {
+    "id": "eq.elec.transformer_ratio",
+    "name": "Ideal transformer ratio",
+    "latex": "\\frac{V_p}{V_s}=\\frac{N_p}{N_s}",
+    "domain": "Electrical",
+    "blurb": "Primary/secondary voltage equals turns ratio.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.elec.wheatstone": {
+    "id": "eq.elec.wheatstone",
+    "name": "Wheatstone bridge balance",
+    "latex": "\\frac{R_1}{R_2}=\\frac{R_3}{R_4}",
+    "domain": "Electrical",
+    "blurb": "Null-balance condition of a Wheatstone bridge.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.battery_energy": {
+    "id": "eq.energy.battery_energy",
+    "name": "Battery stored energy",
+    "latex": "E = V_{\\mathrm{nom}} Q",
+    "domain": "Energy",
+    "blurb": "Nominal energy from voltage and charge capacity.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.betz_limit": {
+    "id": "eq.energy.betz_limit",
+    "name": "Betz wind limit",
+    "latex": "C_{P,\\max}=\\frac{16}{27}",
+    "domain": "Energy",
+    "blurb": "Ideal maximum power coefficient for a wind actuator disk.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.capacity_credit_idea": {
+    "id": "eq.energy.capacity_credit_idea",
+    "name": "Capacity credit proxy",
+    "latex": "\\mathrm{CC}=\\frac{P_{\\mathrm{firm}}}{P_{\\mathrm{rated}}}",
+    "domain": "Energy",
+    "blurb": "Firm capacity contribution over nameplate rating.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.capacity_factor": {
+    "id": "eq.energy.capacity_factor",
+    "name": "Capacity factor",
+    "latex": "\\mathrm{CF}=\\frac{E_{\\mathrm{actual}}}{P_{\\mathrm{rated}}\\,t}",
+    "domain": "Energy",
+    "blurb": "Actual energy over rated full-power energy in period t.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.carnot": {
+    "id": "eq.energy.carnot",
+    "name": "Carnot efficiency",
+    "latex": "\\eta_{\\mathrm{C}}=1-\\frac{T_{C}}{T_{H}}",
+    "domain": "Energy",
+    "blurb": "Upper bound for a heat engine between two reservoirs.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.carnot_cop_heat": {
+    "id": "eq.energy.carnot_cop_heat",
+    "name": "Carnot heating COP",
+    "latex": "\\mathrm{COP}_{H,C}=\\frac{T_H}{T_H-T_C}",
+    "domain": "Energy",
+    "blurb": "Ideal heat-pump COP between reservoirs.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.chp_efficiency": {
+    "id": "eq.energy.chp_efficiency",
+    "name": "CHP overall efficiency",
+    "latex": "\\eta_{\\mathrm{CHP}}=\\frac{W+Q_{\\mathrm{use}}}{Q_{\\mathrm{fuel}}}",
+    "domain": "Energy",
+    "blurb": "Useful work plus heat over fuel energy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.efficiency_from_heat_rate": {
+    "id": "eq.energy.efficiency_from_heat_rate",
+    "name": "Efficiency from heat rate",
+    "latex": "\\eta=\\frac{1}{\\mathrm{HR}}",
+    "domain": "Energy",
+    "blurb": "Thermal efficiency as reciprocal of heat rate (consistent units).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.electrical_energy": {
+    "id": "eq.energy.electrical_energy",
+    "name": "Electrical energy from power",
+    "latex": "E=\\int P\\,dt",
+    "domain": "Energy",
+    "blurb": "Energy as time-integral of power.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.exergy_heat": {
+    "id": "eq.energy.exergy_heat",
+    "name": "Heat exergy (Carnot factor)",
+    "latex": "Ex_Q=Q\\left(1-\\frac{T_0}{T}\\right)",
+    "domain": "Energy",
+    "blurb": "Work potential of heat Q at temperature T vs ambient T0.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.heat_rate": {
+    "id": "eq.energy.heat_rate",
+    "name": "Heat rate",
+    "latex": "\\mathrm{HR}=\\frac{\\dot{Q}_{\\mathrm{in}}}{P_{\\mathrm{net}}}",
+    "domain": "Energy",
+    "blurb": "Thermal input per unit net electrical output.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.isothermal_compress_work": {
+    "id": "eq.energy.isothermal_compress_work",
+    "name": "Isothermal ideal-gas work",
+    "latex": "W=nRT\\ln\\frac{V_2}{V_1}",
+    "domain": "Energy",
+    "blurb": "Reversible isothermal compression/expansion work.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.levelized_storage_cost": {
+    "id": "eq.energy.levelized_storage_cost",
+    "name": "Simple storage LCOS idea",
+    "latex": "\\mathrm{LCOS}=\\frac{C_{\\mathrm{cap}}+C_{\\mathrm{om}}}{E_{\\mathrm{throughput}}}",
+    "domain": "Energy",
+    "blurb": "Cost per unit energy cycled through storage.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.pv_power": {
+    "id": "eq.energy.pv_power",
+    "name": "PV array power",
+    "latex": "P=\\eta\\,G\\,A",
+    "domain": "Energy",
+    "blurb": "Electrical power from efficiency, irradiance, and area.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.round_trip_efficiency": {
+    "id": "eq.energy.round_trip_efficiency",
+    "name": "Storage round-trip efficiency",
+    "latex": "\\eta_{\\mathrm{RT}}=\\frac{E_{\\mathrm{out}}}{E_{\\mathrm{in}}}",
+    "domain": "Energy",
+    "blurb": "AC–AC or defined-boundary storage efficiency.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.round_trip_storage": {
+    "id": "eq.energy.round_trip_storage",
+    "name": "Storage round-trip (energies)",
+    "latex": "\\eta_{RT}=\\frac{E_{\\mathrm{discharge}}}{E_{\\mathrm{charge}}}",
+    "domain": "Energy",
+    "blurb": "Discharged energy over charged energy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.storage_duration": {
+    "id": "eq.energy.storage_duration",
+    "name": "Storage duration",
+    "latex": "t_{\\mathrm{dur}}=\\frac{E_{\\mathrm{cap}}}{P_{\\mathrm{rated}}}",
+    "domain": "Energy",
+    "blurb": "Energy capacity over rated power.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.energy.wind_power": {
+    "id": "eq.energy.wind_power",
+    "name": "Wind power through area",
+    "latex": "P=\\tfrac{1}{2}\\rho A V^{3}",
+    "domain": "Energy",
+    "blurb": "Kinetic power in a wind stream of area A.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.env.bod_removal": {
+    "id": "eq.env.bod_removal",
+    "name": "BOD removal fraction",
+    "latex": "\\eta_{\\mathrm{BOD}}=1-\\frac{C_{\\mathrm{out}}}{C_{\\mathrm{in}}}",
+    "domain": "Environmental",
+    "blurb": "Fractional biochemical oxygen demand removal.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.env.gaussian_ground_max": {
+    "id": "eq.env.gaussian_ground_max",
+    "name": "Gaussian plume ground max idea",
+    "latex": "C_{\\max}\\propto\\frac{Q}{u\\sigma_y\\sigma_z}",
+    "domain": "Environmental",
+    "blurb": "Ground-level concentration scales with emission and dispersion.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.env.gaussian_plume": {
+    "id": "eq.env.gaussian_plume",
+    "name": "Gaussian plume centerline concentration",
+    "latex": "C(x,0,0)=\\frac{Q}{\\pi\\sigma_y\\sigma_z U}\\exp\\!\\left(-\\frac{H^{2}}{2\\sigma_z^{2}}\\right)",
+    "domain": "Environmental",
+    "blurb": "Ground-level centerline plume under Gaussian dispersion assumptions.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.env.gaussian_plume_centerline": {
+    "id": "eq.env.gaussian_plume_centerline",
+    "name": "Gaussian plume centerline",
+    "latex": "C=\\frac{Q}{\\pi u\\sigma_y\\sigma_z}\\exp\\!\\left(-\\frac{H^{2}}{2\\sigma_z^{2}}\\right)",
+    "domain": "Environmental",
+    "blurb": "Ground-level centerline concentration for a continuous elevated plume.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.env.hrt_cstr": {
+    "id": "eq.env.hrt_cstr",
+    "name": "Hydraulic retention time",
+    "latex": "\\tau=\\frac{V}{Q}",
+    "domain": "Environmental",
+    "blurb": "Mean residence time of a reactor volume at flow Q.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.env.pasquill_sigma_idea": {
+    "id": "eq.env.pasquill_sigma_idea",
+    "name": "Dispersion σ growth idea",
+    "latex": "\\sigma_y=\\sigma_y(x;\\mathrm{stability})",
+    "domain": "Environmental",
+    "blurb": "Lateral dispersion grows with downwind distance and stability class.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.env.reactor_hrt": {
+    "id": "eq.env.reactor_hrt",
+    "name": "Hydraulic residence time",
+    "latex": "t=\\frac{V}{Q}",
+    "domain": "Environmental",
+    "blurb": "Mean hydraulic retention time in a tank.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.env.removal_efficiency": {
+    "id": "eq.env.removal_efficiency",
+    "name": "Treatment removal efficiency",
+    "latex": "\\eta=1-\\frac{C_{\\mathrm{out}}}{C_{\\mathrm{in}}}",
+    "domain": "Environmental",
+    "blurb": "Fractional removal across a treatment process.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.env.weir_discharge": {
+    "id": "eq.env.weir_discharge",
+    "name": "Rectangular weir discharge (idea)",
+    "latex": "Q=C_d\\frac{2}{3}b\\sqrt{2g}\\,H^{3/2}",
+    "domain": "Environmental",
+    "blurb": "Empirical weir flow vs head H.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.enviro.adc_load": {
+    "id": "eq.enviro.adc_load",
+    "name": "Oxygen demand mass rate",
+    "latex": "\\dot{m}_{\\mathrm{O_2}}=Q\\,L",
+    "domain": "Environmental",
+    "blurb": "Mass rate of oxygen demand from flow and concentration load.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.enviro.bod5_idea": {
+    "id": "eq.enviro.bod5_idea",
+    "name": "BOD5 definition idea",
+    "latex": "\\mathrm{BOD}_5=C(0)-C(5\\,\\mathrm{d})",
+    "domain": "Environmental",
+    "blurb": "Oxygen consumed over five days in a BOD test.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.enviro.dilution_ratio": {
+    "id": "eq.enviro.dilution_ratio",
+    "name": "Simple dilution ratio",
+    "latex": "S=\\frac{Q_r+Q_w}{Q_w}",
+    "domain": "Environmental",
+    "blurb": "River+waste flow over waste flow as a dilution factor.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.enviro.plumes_rise_idea": {
+    "id": "eq.enviro.plumes_rise_idea",
+    "name": "Briggs plume rise idea",
+    "latex": "\\Delta h=f(F_b,u,x)",
+    "domain": "Environmental",
+    "blurb": "Buoyant plume rise depends on buoyancy flux, wind, and distance.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.enviro.raoult_henry_partition": {
+    "id": "eq.enviro.raoult_henry_partition",
+    "name": "Air–water partition idea",
+    "latex": "K_{aw}=\\frac{C_a}{C_w}",
+    "domain": "Environmental",
+    "blurb": "Air/water concentration ratio at equilibrium.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.enviro.removal_first_order_reactor": {
+    "id": "eq.enviro.removal_first_order_reactor",
+    "name": "CSTR first-order outlet",
+    "latex": "C=\\frac{C_0}{1+k\\tau}",
+    "domain": "Environmental",
+    "blurb": "Steady CSTR outlet for first-order decay.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.enviro.settling_velocity_stokes": {
+    "id": "eq.enviro.settling_velocity_stokes",
+    "name": "Stokes settling velocity",
+    "latex": "v_s=\\frac{g(\\rho_p-\\rho)d^{2}}{18\\mu}",
+    "domain": "Environmental",
+    "blurb": "Terminal settling speed of a small sphere.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.enviro.streeter_phelps_idea": {
+    "id": "eq.enviro.streeter_phelps_idea",
+    "name": "DO sag deficit idea",
+    "latex": "\\frac{dD}{dt}=k_d L-k_a D",
+    "domain": "Environmental",
+    "blurb": "Oxygen deficit from deoxygenation minus reaeration.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.enviro.thod_removal": {
+    "id": "eq.enviro.thod_removal",
+    "name": "First-order removal",
+    "latex": "C=C_0 e^{-kt}",
+    "domain": "Environmental",
+    "blurb": "Exponential concentration decay for first-order removal.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.affinity_diameter": {
+    "id": "eq.fluids.affinity_diameter",
+    "name": "Affinity law (diameter, Q)",
+    "latex": "\\frac{Q_2}{Q_1}=\\left(\\frac{D_2}{D_1}\\right)^{3}",
+    "domain": "Mechanical",
+    "blurb": "Flow scales with impeller diameter cubed (similar pumps).",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2717,12 +5340,48 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.fluids.blasius_cf": {
+    "id": "eq.fluids.blasius_cf",
+    "name": "Blasius flat-plate cf",
+    "latex": "c_f=\\frac{0.664}{\\sqrt{\\mathrm{Re}_x}}",
+    "domain": "Mechanical",
+    "blurb": "Local skin-friction coefficient for laminar flat plate.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.capillary_number": {
+    "id": "eq.fluids.capillary_number",
+    "name": "Capillary number",
+    "latex": "\\mathrm{Ca}=\\frac{\\mu V}{\\sigma}",
+    "domain": "Mechanical",
+    "blurb": "Viscous forces vs surface tension.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.colebrook_idea": {
+    "id": "eq.fluids.colebrook_idea",
+    "name": "Colebrook–White implicit f",
+    "latex": "\\frac{1}{\\sqrt{f}}=-2\\log_{10}\\!\\left(\\frac{\\varepsilon/D}{3.7}+\\frac{2.51}{\\mathrm{Re}\\sqrt{f}}\\right)",
+    "domain": "Mechanical",
+    "blurb": "Implicit turbulent friction-factor relation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.fluids.continuity": {
     "id": "eq.fluids.continuity",
     "name": "Steady-flow continuity",
     "latex": "\\sum_{in}\\rho A V = \\sum_{out}\\rho A V",
     "domain": "Mechanical",
     "blurb": "Conservation of mass at a steady-flow junction or in a duct.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.continuity_incomp": {
+    "id": "eq.fluids.continuity_incomp",
+    "name": "Incompressible continuity (1D)",
+    "latex": "A_1 V_1=A_2 V_2",
+    "domain": "Mechanical",
+    "blurb": "Volume flow conservation for incompressible 1D ducts.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2737,6 +5396,64 @@ window.CODEX_EQUATIONS = {
       "calculate_pressure_loss"
     ]
   },
+  "eq.fluids.dynamic_viscosity_def": {
+    "id": "eq.fluids.dynamic_viscosity_def",
+    "name": "Newtonian viscosity",
+    "latex": "\\tau=\\mu \\frac{du}{dy}",
+    "domain": "Mechanical",
+    "blurb": "Shear stress proportional to velocity gradient.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.euler_eq_along": {
+    "id": "eq.fluids.euler_eq_along",
+    "name": "Streamwise inviscid momentum (Euler)",
+    "latex": "\\frac{\\partial V}{\\partial t}+V\\frac{\\partial V}{\\partial s}=-\\frac{1}{\\rho}\\frac{\\partial p}{\\partial s}+g_s",
+    "domain": "Mechanical",
+    "blurb": "Unsteady inviscid acceleration along a path coordinate; Bernoulli follows only after further assumptions.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.friction_factor_darcy": {
+    "id": "eq.fluids.friction_factor_darcy",
+    "name": "Darcy friction head loss",
+    "latex": "h_f=f\\frac{L}{D}\\frac{V^{2}}{2g}",
+    "domain": "Mechanical",
+    "blurb": "Head loss form of the Darcy–Weisbach equation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.froude_number": {
+    "id": "eq.fluids.froude_number",
+    "name": "Froude number",
+    "latex": "\\mathrm{Fr}=\\frac{V}{\\sqrt{gL}}",
+    "domain": "Mechanical",
+    "blurb": "Inertia vs gravity for free-surface flows.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "froude_number"
+    ]
+  },
+  "eq.fluids.hydraulic_diameter": {
+    "id": "eq.fluids.hydraulic_diameter",
+    "name": "Hydraulic diameter",
+    "latex": "D_h=\\frac{4A}{P}",
+    "domain": "Mechanical",
+    "blurb": "Four times area over wetted perimeter.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.hydrostatic": {
+    "id": "eq.fluids.hydrostatic",
+    "name": "Hydrostatic pressure rise",
+    "latex": "\\Delta p=\\rho g h",
+    "domain": "Mechanical",
+    "blurb": "Pressure change over depth h in a static fluid.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "hydrostatic_pressure"
+    ]
+  },
   "eq.fluids.hydrostatic_pressure": {
     "id": "eq.fluids.hydrostatic_pressure",
     "name": "Hydrostatic pressure variation",
@@ -2746,12 +5463,32 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.fluids.isothermal_compressibility_factor": {
+    "id": "eq.fluids.isothermal_compressibility_factor",
+    "name": "Compressibility factor",
+    "latex": "Z=\\frac{p}{\\rho R_{\\mathrm{specific}} T}",
+    "domain": "Mechanical",
+    "blurb": "Departure of a real gas from ideal-gas p=ρRT.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "compressibility_factor"
+    ]
+  },
   "eq.fluids.laminar_friction": {
     "id": "eq.fluids.laminar_friction",
     "name": "Laminar circular-pipe Darcy friction factor",
     "latex": "f_D=\\frac{64}{\\mathrm{Re}_D}",
     "domain": "Mechanical",
     "blurb": "Fully developed laminar flow Darcy friction factor for a circular pipe.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.mach_angle": {
+    "id": "eq.fluids.mach_angle",
+    "name": "Mach angle",
+    "latex": "\\mu=\\arcsin(1/M)",
+    "domain": "Mechanical",
+    "blurb": "Mach wave angle for M>1.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2764,12 +5501,90 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.fluids.mach_number_def": {
+    "id": "eq.fluids.mach_number_def",
+    "name": "Mach number",
+    "latex": "M=\\frac{V}{c}",
+    "domain": "Mechanical",
+    "blurb": "Speed relative to local speed of sound.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "mach_number"
+    ]
+  },
+  "eq.fluids.mass_flow": {
+    "id": "eq.fluids.mass_flow",
+    "name": "Mass flow rate",
+    "latex": "\\dot{m}=\\rho A V",
+    "domain": "Mechanical",
+    "blurb": "Mass flow through area A at mean velocity V.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "mass_flow_rate"
+    ]
+  },
   "eq.fluids.minor_loss": {
     "id": "eq.fluids.minor_loss",
     "name": "Fitting minor head loss",
     "latex": "h_L=K\\frac{V^2}{2g}",
     "domain": "Mechanical",
     "blurb": "Component head loss represented by a dimensionless loss coefficient.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.minor_loss_k": {
+    "id": "eq.fluids.minor_loss_k",
+    "name": "Minor head loss",
+    "latex": "h_m=K\\frac{V^{2}}{2g}",
+    "domain": "Mechanical",
+    "blurb": "Fitting/entrance head loss via loss coefficient K.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.orifice_cd": {
+    "id": "eq.fluids.orifice_cd",
+    "name": "Discharge coefficient definition",
+    "latex": "C_d=\\frac{Q_{\\mathrm{actual}}}{Q_{\\mathrm{ideal}}}",
+    "domain": "Mechanical",
+    "blurb": "Actual orifice flow over ideal inviscid prediction.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.orifice_flow": {
+    "id": "eq.fluids.orifice_flow",
+    "name": "Orifice discharge",
+    "latex": "Q=C_d A\\sqrt{2\\Delta p/\\rho}",
+    "domain": "Mechanical",
+    "blurb": "Incompressible orifice volume flow.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.pitot": {
+    "id": "eq.fluids.pitot",
+    "name": "Pitot velocity (incompressible)",
+    "latex": "V=\\sqrt{\\frac{2(p_0-p)}{\\rho}}",
+    "domain": "Mechanical",
+    "blurb": "Speed from stagnation–static pressure difference.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "pitot_velocity"
+    ]
+  },
+  "eq.fluids.pump_affinity_flow": {
+    "id": "eq.fluids.pump_affinity_flow",
+    "name": "Pump affinity (flow)",
+    "latex": "\\frac{Q_2}{Q_1}=\\frac{N_2}{N_1}",
+    "domain": "Mechanical",
+    "blurb": "Affinity scaling of flow with speed.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.pump_power": {
+    "id": "eq.fluids.pump_power",
+    "name": "Hydraulic pump power",
+    "latex": "P=\\frac{\\rho g Q H}{\\eta}",
+    "domain": "Mechanical",
+    "blurb": "Shaft power from flow, head, and efficiency.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2784,6 +5599,84 @@ window.CODEX_EQUATIONS = {
       "reynolds_number"
     ]
   },
+  "eq.fluids.stokes_drag": {
+    "id": "eq.fluids.stokes_drag",
+    "name": "Stokes drag",
+    "latex": "F_d=6\\pi\\mu R V",
+    "domain": "Mechanical",
+    "blurb": "Low-Re drag on a sphere.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.torricelli": {
+    "id": "eq.fluids.torricelli",
+    "name": "Torricelli discharge speed",
+    "latex": "V=\\sqrt{2 g h}",
+    "domain": "Mechanical",
+    "blurb": "Ideal efflux speed from depth h under gravity.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "torricelli_discharge"
+    ]
+  },
+  "eq.fluids.venturi": {
+    "id": "eq.fluids.venturi",
+    "name": "Venturi pressure drop",
+    "latex": "p_1-p_2=\\frac{1}{2}\\rho(V_2^{2}-V_1^{2})",
+    "domain": "Mechanical",
+    "blurb": "Ideal incompressible Venturi relation from Bernoulli.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.weber_breakup_idea": {
+    "id": "eq.fluids.weber_breakup_idea",
+    "name": "Critical Weber idea",
+    "latex": "\\mathrm{We}_{\\mathrm{crit}}\\sim O(1)\\text{–}O(10)",
+    "domain": "Mechanical",
+    "blurb": "Order-of-magnitude Weber numbers where breakup regimes appear.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.fluids.weber_number": {
+    "id": "eq.fluids.weber_number",
+    "name": "Weber number",
+    "latex": "\\mathrm{We}=\\frac{\\rho V^{2}L}{\\sigma}",
+    "domain": "Mechanical",
+    "blurb": "Inertia vs surface tension.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "weber_number"
+    ]
+  },
+  "eq.heat.biot": {
+    "id": "eq.heat.biot",
+    "name": "Biot number",
+    "latex": "\\mathrm{Bi}=\\frac{h L}{k_s}",
+    "domain": "Chemical",
+    "blurb": "Internal conduction vs surface convection resistance.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "biot_number"
+    ]
+  },
+  "eq.heat.biot_number": {
+    "id": "eq.heat.biot_number",
+    "name": "Biot number",
+    "latex": "\\mathrm{Bi}=\\frac{hL}{k}",
+    "domain": "Chemical",
+    "blurb": "Surface convection vs internal conduction resistance.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.conduction_resistance": {
+    "id": "eq.heat.conduction_resistance",
+    "name": "Plane-wall conduction resistance",
+    "latex": "R_{\\mathrm{cond}}=\\frac{L}{kA}",
+    "domain": "Chemical",
+    "blurb": "Thermal resistance of a plane wall.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.heat.convection_newton": {
     "id": "eq.heat.convection_newton",
     "name": "Newton's law of cooling",
@@ -2792,6 +5685,35 @@ window.CODEX_EQUATIONS = {
     "blurb": "Lumped convective heat-transfer rate between a surface and bulk fluid.",
     "lifecycle": "reviewed",
     "harness_tools": []
+  },
+  "eq.heat.convection_resistance": {
+    "id": "eq.heat.convection_resistance",
+    "name": "Convection resistance",
+    "latex": "R_{\\mathrm{conv}}=\\frac{1}{hA}",
+    "domain": "Chemical",
+    "blurb": "Surface convection thermal resistance.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.critical_radius_insulation": {
+    "id": "eq.heat.critical_radius_insulation",
+    "name": "Critical insulation radius",
+    "latex": "r_{\\mathrm{cr}}=k/h",
+    "domain": "Chemical",
+    "blurb": "Cylinder radius minimizing heat loss for given k,h.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.dittus_boelter": {
+    "id": "eq.heat.dittus_boelter",
+    "name": "Dittus–Boelter Nusselt correlation",
+    "latex": "\\mathrm{Nu}_D=0.023\\,\\mathrm{Re}_D^{4/5}\\,\\mathrm{Pr}^{n}",
+    "domain": "Chemical",
+    "blurb": "Turbulent pipe Nu correlation (n=0.4 heating / 0.3 cooling typical).",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "dittus_boelter_nusselt"
+    ]
   },
   "eq.heat.effectiveness": {
     "id": "eq.heat.effectiveness",
@@ -2811,6 +5733,15 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.heat.fin_efficiency_idea": {
+    "id": "eq.heat.fin_efficiency_idea",
+    "name": "Fin efficiency definition",
+    "latex": "\\eta_f=\\frac{q_f}{q_{\\mathrm{ideal}}}",
+    "domain": "Chemical",
+    "blurb": "Actual fin heat transfer over ideal isothermal-fin heat transfer.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.heat.fourier_law": {
     "id": "eq.heat.fourier_law",
     "name": "Fourier’s law of conduction",
@@ -2822,6 +5753,73 @@ window.CODEX_EQUATIONS = {
       "fourier_heat_flux"
     ]
   },
+  "eq.heat.fourier_number": {
+    "id": "eq.heat.fourier_number",
+    "name": "Fourier number",
+    "latex": "\\mathrm{Fo}=\\frac{\\alpha t}{L^{2}}",
+    "domain": "Chemical",
+    "blurb": "Dimensionless time for conduction.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "fourier_number"
+    ]
+  },
+  "eq.heat.fourier_number_transient": {
+    "id": "eq.heat.fourier_number_transient",
+    "name": "Lumped Bi≪1 cooling",
+    "latex": "\\frac{T-T_{\\infty}}{T_i-T_{\\infty}}=e^{-(hA/(\\rho V c))t}",
+    "domain": "Chemical",
+    "blurb": "Lumped capacitance exponential cooling.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.fourier_plane": {
+    "id": "eq.heat.fourier_plane",
+    "name": "Plane Fourier conduction",
+    "latex": "q=-kA\\frac{\\Delta T}{L}",
+    "domain": "Chemical",
+    "blurb": "Steady 1D conduction through a plane wall.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.grashof_number": {
+    "id": "eq.heat.grashof_number",
+    "name": "Grashof number",
+    "latex": "\\mathrm{Gr}=\\frac{g\\beta\\Delta T L^{3}}{\\nu^{2}}",
+    "domain": "Chemical",
+    "blurb": "Buoyancy vs viscous forces in natural convection.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "grashof_number"
+    ]
+  },
+  "eq.heat.gray_body": {
+    "id": "eq.heat.gray_body",
+    "name": "Gray-body emission",
+    "latex": "E=\\varepsilon\\sigma T^{4}",
+    "domain": "Chemical",
+    "blurb": "Emissive power with emissivity ε.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.heat_pump_heating_cop": {
+    "id": "eq.heat.heat_pump_heating_cop",
+    "name": "Heating coefficient of performance",
+    "latex": "\\mathrm{COP}_{H}=\\frac{\\dot{Q}_{\\mathrm{delivered}}}{\\dot{W}_{\\mathrm{input}}}",
+    "domain": "Energy",
+    "blurb": "Useful heating rate delivered by a heat pump per unit of driving power or work rate.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.heisler_lumped_check": {
+    "id": "eq.heat.heisler_lumped_check",
+    "name": "Lumped criterion",
+    "latex": "\\mathrm{Bi}<0.1",
+    "domain": "Chemical",
+    "blurb": "Common rule of thumb for spatially lumped transient conduction.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.heat.lmtd": {
     "id": "eq.heat.lmtd",
     "name": "Log-mean temperature difference",
@@ -2831,12 +5829,43 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.heat.lmtd_def": {
+    "id": "eq.heat.lmtd_def",
+    "name": "Log-mean temperature difference",
+    "latex": "\\Delta T_{\\mathrm{lm}}=\\frac{\\Delta T_a-\\Delta T_b}{\\ln(\\Delta T_a/\\Delta T_b)}",
+    "domain": "Chemical",
+    "blurb": "Driving ΔT for many exchanger ratings.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "log_mean_temperature_difference"
+    ]
+  },
+  "eq.heat.newton_cooling": {
+    "id": "eq.heat.newton_cooling",
+    "name": "Newton's law of cooling",
+    "latex": "q''=h(T_s-T_{\\infty})",
+    "domain": "Chemical",
+    "blurb": "Convective heat flux linear in temperature difference.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "newton_cooling"
+    ]
+  },
   "eq.heat.ntu": {
     "id": "eq.heat.ntu",
     "name": "Heat-exchanger transfer units",
     "latex": "\\mathrm{NTU}=\\frac{UA}{C_{min}},\\quad C=\\dot{m}c_p,\\quad C_r=\\frac{C_{min}}{C_{max}}",
     "domain": "Chemical",
     "blurb": "Dimensionless exchanger conductance and heat-capacity-rate ratio used with arrangement-specific effectiveness relations.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.ntu_effectiveness_counter": {
+    "id": "eq.heat.ntu_effectiveness_counter",
+    "name": "ε–NTU counterflow (Cmin/Cmax)",
+    "latex": "\\varepsilon=\\frac{1-\\exp[-NTU(1-C_r)]}{1-C_r\\exp[-NTU(1-C_r)]}",
+    "domain": "Chemical",
+    "blurb": "Counterflow effectiveness for Cr<1.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2848,6 +5877,57 @@ window.CODEX_EQUATIONS = {
     "blurb": "Dimensionless convective heat-transfer coefficient using characteristic length.",
     "lifecycle": "reviewed",
     "harness_tools": []
+  },
+  "eq.heat.nusselt_flat_plate": {
+    "id": "eq.heat.nusselt_flat_plate",
+    "name": "Flat-plate Nu (laminar local idea)",
+    "latex": "\\mathrm{Nu}_x=0.332\\,\\mathrm{Re}_x^{1/2}\\mathrm{Pr}^{1/3}",
+    "domain": "Chemical",
+    "blurb": "Local laminar forced-convection Nu on an isothermal plate.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.nusselt_number": {
+    "id": "eq.heat.nusselt_number",
+    "name": "Nusselt number",
+    "latex": "\\mathrm{Nu}=\\frac{h L}{k}",
+    "domain": "Chemical",
+    "blurb": "Dimensionless heat-transfer coefficient.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "nusselt_number"
+    ]
+  },
+  "eq.heat.overall_u": {
+    "id": "eq.heat.overall_u",
+    "name": "Overall heat transfer coefficient (plane)",
+    "latex": "\\frac{1}{U}=\\frac{1}{h_i}+R''+\\frac{1}{h_o}",
+    "domain": "Chemical",
+    "blurb": "Series resistances defining U based on a reference area.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "overall_heat_transfer_coefficient"
+    ]
+  },
+  "eq.heat.parallel_flow_lmtd_sign": {
+    "id": "eq.heat.parallel_flow_lmtd_sign",
+    "name": "Counter vs parallel ΔT ends",
+    "latex": "\\Delta T_a=T_{h,\\mathrm{in}}-T_{c,\\mathrm{out}}",
+    "domain": "Chemical",
+    "blurb": "One end temperature difference used in LMTD bookkeeping.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.peclet_number": {
+    "id": "eq.heat.peclet_number",
+    "name": "Péclet number",
+    "latex": "\\mathrm{Pe}=\\mathrm{Re}\\,\\mathrm{Pr}=\\frac{V L}{\\alpha}",
+    "domain": "Chemical",
+    "blurb": "Advection vs diffusion of heat.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "peclet_number"
+    ]
   },
   "eq.heat.plane_wall_resistance": {
     "id": "eq.heat.plane_wall_resistance",
@@ -2861,12 +5941,299 @@ window.CODEX_EQUATIONS = {
       "heat_rate_through_resistance"
     ]
   },
+  "eq.heat.prandtl_number": {
+    "id": "eq.heat.prandtl_number",
+    "name": "Prandtl number",
+    "latex": "\\mathrm{Pr}=\\frac{\\nu}{\\alpha}=\\frac{\\mu c_p}{k}",
+    "domain": "Chemical",
+    "blurb": "Momentum vs thermal diffusivity ratio.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "prandtl_number"
+    ]
+  },
   "eq.heat.radiation_exchange": {
     "id": "eq.heat.radiation_exchange",
     "name": "Gray-surface radiation exchange",
     "latex": "\\dot{Q}=F_{eff}\\sigma A_1(T_1^4-T_2^4)",
     "domain": "Chemical",
     "blurb": "Net exchange between gray surfaces represented by an effective emissivity and view factor.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.rayleigh_number": {
+    "id": "eq.heat.rayleigh_number",
+    "name": "Rayleigh number",
+    "latex": "\\mathrm{Ra}=\\mathrm{Gr}\\,\\mathrm{Pr}",
+    "domain": "Chemical",
+    "blurb": "Natural-convection strength parameter.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "rayleigh_number"
+    ]
+  },
+  "eq.heat.schwarzschild_radiosity_idea": {
+    "id": "eq.heat.schwarzschild_radiosity_idea",
+    "name": "Radiosity definition",
+    "latex": "J=E+\\rho H",
+    "domain": "Chemical",
+    "blurb": "Radiosity as emitted plus reflected irradiation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.stanton_number": {
+    "id": "eq.heat.stanton_number",
+    "name": "Stanton number",
+    "latex": "\\mathrm{St}=\\frac{h}{\\rho V c_p}=\\frac{\\mathrm{Nu}}{\\mathrm{Re}\\,\\mathrm{Pr}}",
+    "domain": "Chemical",
+    "blurb": "Heat transfer vs thermal capacity flux.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "stanton_number"
+    ]
+  },
+  "eq.heat.stefan_boltzmann": {
+    "id": "eq.heat.stefan_boltzmann",
+    "name": "Stefan–Boltzmann law",
+    "latex": "E_b=\\sigma T^{4}",
+    "domain": "Chemical",
+    "blurb": "Blackbody emissive power.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.heat.thermal_diffusivity": {
+    "id": "eq.heat.thermal_diffusivity",
+    "name": "Thermal diffusivity",
+    "latex": "\\alpha=\\frac{k}{\\rho c_p}",
+    "domain": "Chemical",
+    "blurb": "Diffusivity of temperature in the heat equation.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "thermal_diffusivity"
+    ]
+  },
+  "eq.heat.view_factor_reciprocity": {
+    "id": "eq.heat.view_factor_reciprocity",
+    "name": "View-factor reciprocity",
+    "latex": "A_i F_{ij}=A_j F_{ji}",
+    "domain": "Chemical",
+    "blurb": "Area-weighted radiation view-factor reciprocity.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.conductivity_wiedemann": {
+    "id": "eq.materials.conductivity_wiedemann",
+    "name": "Wiedemann–Franz idea",
+    "latex": "\\frac{k}{\\sigma}=LT",
+    "domain": "Materials",
+    "blurb": "Thermal to electrical conductivity ratio proportional to T.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.creep_norton": {
+    "id": "eq.materials.creep_norton",
+    "name": "Norton creep power law",
+    "latex": "\\dot{\\varepsilon}=A\\sigma^{n}",
+    "domain": "Materials",
+    "blurb": "Steady-state creep rate vs stress.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.diffusivity_arrhenius": {
+    "id": "eq.materials.diffusivity_arrhenius",
+    "name": "Diffusivity Arrhenius",
+    "latex": "D=D_0 e^{-Q/(RT)}",
+    "domain": "Materials",
+    "blurb": "Temperature-activated solid-state diffusivity.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.fatigue_basquin": {
+    "id": "eq.materials.fatigue_basquin",
+    "name": "Basquin fatigue relation",
+    "latex": "\\sigma_a=\\sigma_f'(2N_f)^{b}",
+    "domain": "Materials",
+    "blurb": "High-cycle stress–life power law.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.hardness_brinell": {
+    "id": "eq.materials.hardness_brinell",
+    "name": "Brinell hardness number",
+    "latex": "\\mathrm{HB}=\\frac{2F}{\\pi D(D-\\sqrt{D^{2}-d^{2}})}",
+    "domain": "Materials",
+    "blurb": "Brinell hardness from load and indentation diameters.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.hardness_proxy": {
+    "id": "eq.materials.hardness_proxy",
+    "name": "Simple strength–hardness proxy",
+    "latex": "\\sigma_{u}\\approx c\\,H",
+    "domain": "Materials",
+    "blurb": "Order-of-magnitude link between hardness H and ultimate strength (material-class dependent c).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.hardness_rockwell_idea": {
+    "id": "eq.materials.hardness_rockwell_idea",
+    "name": "Rockwell hardness reading",
+    "latex": "\\mathrm{HR}=N-d/s",
+    "domain": "Materials",
+    "blurb": "Rockwell number from depth reading with scale constants.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.hardness_vickers": {
+    "id": "eq.materials.hardness_vickers",
+    "name": "Vickers hardness",
+    "latex": "\\mathrm{HV}=1.854\\frac{F}{d^{2}}",
+    "domain": "Materials",
+    "blurb": "Vickers number from load and diagonal (conventional units form).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.paris_law": {
+    "id": "eq.materials.paris_law",
+    "name": "Paris fatigue crack law",
+    "latex": "\\frac{da}{dN}=C(\\Delta K)^{m}",
+    "domain": "Materials",
+    "blurb": "Crack growth rate vs stress-intensity range.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.poisson_ratio": {
+    "id": "eq.materials.poisson_ratio",
+    "name": "Poisson's ratio",
+    "latex": "\\nu=-\\frac{\\varepsilon_{\\mathrm{lat}}}{\\varepsilon_{\\mathrm{axial}}}",
+    "domain": "Materials",
+    "blurb": "Negative ratio of lateral to axial strain under uniaxial load.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.rule_mixtures_density": {
+    "id": "eq.materials.rule_mixtures_density",
+    "name": "Composite density ROM",
+    "latex": "\\rho_c=\\rho_f V_f+\\rho_m(1-V_f)",
+    "domain": "Materials",
+    "blurb": "Volume-weighted composite density.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.rule_of_mixtures_e": {
+    "id": "eq.materials.rule_of_mixtures_e",
+    "name": "Rule of mixtures (modulus)",
+    "latex": "E_c=E_f V_f+E_m(1-V_f)",
+    "domain": "Materials",
+    "blurb": "Isostrain composite modulus estimate.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.safety_factor": {
+    "id": "eq.materials.safety_factor",
+    "name": "Deterministic safety factor",
+    "latex": "n=\\frac{\\sigma_{\\mathrm{allow}}}{\\sigma_{\\mathrm{working}}}",
+    "domain": "Materials",
+    "blurb": "Ratio of allowable to working stress.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.shear_modulus": {
+    "id": "eq.materials.shear_modulus",
+    "name": "Shear modulus (isotropic)",
+    "latex": "G=\\frac{E}{2(1+\\nu)}",
+    "domain": "Materials",
+    "blurb": "Isotropic relation among E, G, and ν.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.thermal_expansion": {
+    "id": "eq.materials.thermal_expansion",
+    "name": "Linear thermal expansion",
+    "latex": "\\frac{\\Delta L}{L}=\\alpha\\Delta T",
+    "domain": "Materials",
+    "blurb": "Fractional length change with temperature.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.thermal_stress": {
+    "id": "eq.materials.thermal_stress",
+    "name": "Constrained thermal stress",
+    "latex": "\\sigma=E\\alpha\\Delta T",
+    "domain": "Materials",
+    "blurb": "Stress from fully constrained thermal strain.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.true_strain": {
+    "id": "eq.materials.true_strain",
+    "name": "True (logarithmic) strain",
+    "latex": "\\varepsilon_t=\\ln\\!\\left(\\frac{L}{L_0}\\right)",
+    "domain": "Materials",
+    "blurb": "Integrated strain based on instantaneous length.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.true_stress": {
+    "id": "eq.materials.true_stress",
+    "name": "True stress",
+    "latex": "\\sigma_t=\\frac{F}{A}",
+    "domain": "Materials",
+    "blurb": "Load divided by instantaneous cross-section area.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.von_mises": {
+    "id": "eq.materials.von_mises",
+    "name": "von Mises yield criterion",
+    "latex": "\\sigma_v=\\sqrt{\\frac{(\\sigma_1-\\sigma_2)^{2}+(\\sigma_2-\\sigma_3)^{2}+(\\sigma_3-\\sigma_1)^{2}}{2}}",
+    "domain": "Materials",
+    "blurb": "Equivalent stress for ductile yielding comparison to σy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.materials.young_modulus": {
+    "id": "eq.materials.young_modulus",
+    "name": "Young's modulus definition",
+    "latex": "E=\\frac{\\sigma}{\\varepsilon}\\big|_{\\text{elastic}}",
+    "domain": "Materials",
+    "blurb": "Slope of the linear elastic stress–strain region.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.average_value": {
+    "id": "eq.math.average_value",
+    "name": "Average value of a function",
+    "latex": "f_{\\mathrm{avg}}=\\frac{1}{b-a}\\int_{a}^{b}f(x)\\,dx",
+    "domain": "Mathematics",
+    "blurb": "Mean value of f over [a,b].",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.bayes": {
+    "id": "eq.math.bayes",
+    "name": "Bayes' theorem",
+    "latex": "P(A\\mid B)=\\frac{P(B\\mid A)P(A)}{P(B)}",
+    "domain": "Mathematics",
+    "blurb": "Update beliefs given evidence.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.binomial_pmf": {
+    "id": "eq.math.binomial_pmf",
+    "name": "Binomial PMF",
+    "latex": "P(K=k)=\\binom{n}{k}p^{k}(1-p)^{n-k}",
+    "domain": "Mathematics",
+    "blurb": "Probability of k successes in n Bernoulli trials.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.binomial_theorem": {
+    "id": "eq.math.binomial_theorem",
+    "name": "Binomial theorem",
+    "latex": "(x+y)^{n}=\\sum_{k=0}^{n}\\binom{n}{k}x^{n-k}y^{k}",
+    "domain": "Mathematics",
+    "blurb": "Expansion of a binomial power.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2879,6 +6246,105 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "draft",
     "harness_tools": []
   },
+  "eq.math.central_difference": {
+    "id": "eq.math.central_difference",
+    "name": "Central difference derivative",
+    "latex": "f'(x)\\approx\\frac{f(x+h)-f(x-h)}{2h}",
+    "domain": "Mathematics",
+    "blurb": "Second-order finite-difference estimate of a derivative.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.chain_rule": {
+    "id": "eq.math.chain_rule",
+    "name": "Chain rule",
+    "latex": "(f\\circ g)'(x)=f'(g(x))\\,g'(x)",
+    "domain": "Mathematics",
+    "blurb": "Derivative of a composition.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.chain_rule_multi": {
+    "id": "eq.math.chain_rule_multi",
+    "name": "Multivariable chain rule",
+    "latex": "\\frac{dz}{dt}=\\frac{\\partial z}{\\partial x}\\frac{dx}{dt}+\\frac{\\partial z}{\\partial y}\\frac{dy}{dt}",
+    "domain": "Mathematics",
+    "blurb": "Total derivative via intermediate variables.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.characteristic_poly": {
+    "id": "eq.math.characteristic_poly",
+    "name": "Characteristic polynomial",
+    "latex": "p_A(\\lambda)=\\det(A-\\lambda I)",
+    "domain": "Mathematics",
+    "blurb": "Polynomial whose roots are the eigenvalues of A.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.clt_idea": {
+    "id": "eq.math.clt_idea",
+    "name": "CLT mean std-error",
+    "latex": "\\sigma_{\\bar{x}}=\\frac{\\sigma}{\\sqrt{n}}",
+    "domain": "Mathematics",
+    "blurb": "Standard error of the sample mean.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.complex_modulus": {
+    "id": "eq.math.complex_modulus",
+    "name": "Complex modulus",
+    "latex": "|z|=\\sqrt{x^{2}+y^{2}}",
+    "domain": "Mathematics",
+    "blurb": "Magnitude of z=x+iy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.continuity_point": {
+    "id": "eq.math.continuity_point",
+    "name": "Continuity at a point",
+    "latex": "\\lim_{x\\to a}f(x)=f(a)",
+    "domain": "Mathematics",
+    "blurb": "Function continuous at a if limit equals value.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.cross_product_mag": {
+    "id": "eq.math.cross_product_mag",
+    "name": "Cross product magnitude",
+    "latex": "|\\mathbf{a}\\times\\mathbf{b}|=|\\mathbf{a}||\\mathbf{b}|\\sin\\theta",
+    "domain": "Mathematics",
+    "blurb": "Area of the parallelogram spanned by a and b.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.curl": {
+    "id": "eq.math.curl",
+    "name": "Curl (Cartesian idea)",
+    "latex": "(\\nabla\\times\\mathbf{F})_z=\\partial_x F_y-\\partial_y F_x",
+    "domain": "Mathematics",
+    "blurb": "z-component of curl in Cartesian coordinates.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.de_moivre": {
+    "id": "eq.math.de_moivre",
+    "name": "De Moivre's formula",
+    "latex": "(\\cos\\theta+i\\sin\\theta)^{n}=\\cos(n\\theta)+i\\sin(n\\theta)",
+    "domain": "Mathematics",
+    "blurb": "Powers of complex numbers on the unit circle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.definite_integral": {
+    "id": "eq.math.definite_integral",
+    "name": "Definite integral (FTC idea)",
+    "latex": "\\int_{a}^{b}f(x)\\,dx=F(b)-F(a)",
+    "domain": "Mathematics",
+    "blurb": "Net accumulation equals antiderivative difference.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.math.derivative_limit": {
     "id": "eq.math.derivative_limit",
     "name": "Derivative as a limit",
@@ -2886,6 +6352,33 @@ window.CODEX_EQUATIONS = {
     "domain": "Mathematics",
     "blurb": "Instantaneous rate of change of f at x.",
     "lifecycle": "canonical",
+    "harness_tools": []
+  },
+  "eq.math.determinant_2x2": {
+    "id": "eq.math.determinant_2x2",
+    "name": "2×2 determinant",
+    "latex": "\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc",
+    "domain": "Mathematics",
+    "blurb": "Determinant of a 2×2 matrix.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.divergence": {
+    "id": "eq.math.divergence",
+    "name": "Divergence theorem (statement form)",
+    "latex": "\\iiint_{V}(\\nabla\\cdot\\mathbf{F})\\,dV=\\iint_{S}\\mathbf{F}\\cdot\\mathbf{n}\\,dS",
+    "domain": "Mathematics",
+    "blurb": "Flux through a closed surface equals volume integral of divergence.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.dot_product": {
+    "id": "eq.math.dot_product",
+    "name": "Dot product",
+    "latex": "\\mathbf{a}\\cdot\\mathbf{b}=|\\mathbf{a}||\\mathbf{b}|\\cos\\theta",
+    "domain": "Mathematics",
+    "blurb": "Geometric definition of the scalar product.",
+    "lifecycle": "reviewed",
     "harness_tools": []
   },
   "eq.math.eigen_equation": {
@@ -2897,6 +6390,87 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "canonical",
     "harness_tools": []
   },
+  "eq.math.eigen_trace": {
+    "id": "eq.math.eigen_trace",
+    "name": "Trace–eigenvalue sum",
+    "latex": "\\mathrm{tr}(A)=\\sum_i\\lambda_i",
+    "domain": "Mathematics",
+    "blurb": "Trace equals sum of eigenvalues.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.eigenvalue_problem": {
+    "id": "eq.math.eigenvalue_problem",
+    "name": "Matrix eigenvalue problem",
+    "latex": "A v=\\lambda v",
+    "domain": "Mathematics",
+    "blurb": "Eigenvector v with eigenvalue λ for matrix A.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.euler_formula": {
+    "id": "eq.math.euler_formula",
+    "name": "Euler's formula",
+    "latex": "e^{i\\theta}=\\cos\\theta+i\\sin\\theta",
+    "domain": "Mathematics",
+    "blurb": "Complex exponential on the unit circle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.euler_identity": {
+    "id": "eq.math.euler_identity",
+    "name": "Euler's formula",
+    "latex": "e^{j\\theta}=\\cos\\theta+j\\sin\\theta",
+    "domain": "Mathematics",
+    "blurb": "Complex exponential on the unit circle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.fft_complexity": {
+    "id": "eq.math.fft_complexity",
+    "name": "FFT complexity class",
+    "latex": "T_{\\mathrm{FFT}}(n)=O(n\\log n)",
+    "domain": "Mathematics",
+    "blurb": "Fast Fourier transform operation count class.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.fourier_coefficient": {
+    "id": "eq.math.fourier_coefficient",
+    "name": "Fourier cosine coefficient",
+    "latex": "a_n=\\frac{2}{L}\\int_{0}^{L}f(x)\\cos\\frac{n\\pi x}{L}\\,dx",
+    "domain": "Mathematics",
+    "blurb": "Cosine coefficient on [0,L] for even extension style expansions.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.fourier_series_def": {
+    "id": "eq.math.fourier_series_def",
+    "name": "Fourier series (compact)",
+    "latex": "f(t)=\\frac{a_0}{2}+\\sum_{n=1}^{\\infty}\\big(a_n\\cos(n\\omega t)+b_n\\sin(n\\omega t)\\big)",
+    "domain": "Mathematics",
+    "blurb": "Trigonometric Fourier series of a periodic signal.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.fubini_idea": {
+    "id": "eq.math.fubini_idea",
+    "name": "Iterated integral (rectangle)",
+    "latex": "\\iint_R f=\\int_a^b\\int_c^d f(x,y)\\,dy\\,dx",
+    "domain": "Mathematics",
+    "blurb": "Double integral as an iterated integral on a rectangle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.function_composition": {
+    "id": "eq.math.function_composition",
+    "name": "Function composition",
+    "latex": "(f\\circ g)(x)=f(g(x))",
+    "domain": "Mathematics",
+    "blurb": "Apply g then f.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.math.fundamental_theorem_calculus": {
     "id": "eq.math.fundamental_theorem_calculus",
     "name": "Fundamental theorem of calculus",
@@ -2904,6 +6478,132 @@ window.CODEX_EQUATIONS = {
     "domain": "Mathematics",
     "blurb": "Definite integrals evaluate via antiderivatives.",
     "lifecycle": "canonical",
+    "harness_tools": []
+  },
+  "eq.math.gaussian_pdf": {
+    "id": "eq.math.gaussian_pdf",
+    "name": "Normal (Gaussian) PDF",
+    "latex": "f(x)=\\frac{1}{\\sigma\\sqrt{2\\pi}}\\exp\\!\\left(-\\frac{(x-\\mu)^{2}}{2\\sigma^{2}}\\right)",
+    "domain": "Mathematics",
+    "blurb": "Continuous normal density.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.geometric_series": {
+    "id": "eq.math.geometric_series",
+    "name": "Geometric series sum",
+    "latex": "\\sum_{k=0}^{n-1}r^{k}=\\frac{1-r^{n}}{1-r}",
+    "domain": "Mathematics",
+    "blurb": "Finite geometric series closed form.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.gradient": {
+    "id": "eq.math.gradient",
+    "name": "Gradient of a scalar field",
+    "latex": "\\nabla\\phi=\\frac{\\partial\\phi}{\\partial x}\\mathbf{i}+\\frac{\\partial\\phi}{\\partial y}\\mathbf{j}+\\frac{\\partial\\phi}{\\partial z}\\mathbf{k}",
+    "domain": "Mathematics",
+    "blurb": "Direction of steepest ascent of φ.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.green_identity_2": {
+    "id": "eq.math.green_identity_2",
+    "name": "Green's first identity",
+    "latex": "\\int_V(u\\nabla^{2}v+\\nabla u\\cdot\\nabla v)=\\oint_S u\\frac{\\partial v}{\\partial n}",
+    "domain": "Mathematics",
+    "blurb": "Integration-by-parts identity for the Laplacian.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.green_identity_idea": {
+    "id": "eq.math.green_identity_idea",
+    "name": "Divergence theorem",
+    "latex": "\\int_V(\\nabla\\cdot\\mathbf{F})\\,dV=\\oint_S\\mathbf{F}\\cdot\\mathbf{n}\\,dS",
+    "domain": "Mathematics",
+    "blurb": "Volume divergence equals flux through the closed surface.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.harmonic_mean": {
+    "id": "eq.math.harmonic_mean",
+    "name": "Harmonic mean",
+    "latex": "H=\\frac{n}{\\sum_i 1/x_i}",
+    "domain": "Mathematics",
+    "blurb": "Harmonic mean of positive numbers.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.heat_equation_1d": {
+    "id": "eq.math.heat_equation_1d",
+    "name": "1D heat equation",
+    "latex": "u_t=\\alpha u_{xx}",
+    "domain": "Mathematics",
+    "blurb": "Prototype parabolic PDE for diffusion of heat.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.integration_by_parts": {
+    "id": "eq.math.integration_by_parts",
+    "name": "Integration by parts",
+    "latex": "\\int u\\,dv=uv-\\int v\\,du",
+    "domain": "Mathematics",
+    "blurb": "Product-rule rearranged for integrals.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.laplace_definition": {
+    "id": "eq.math.laplace_definition",
+    "name": "Laplace transform definition",
+    "latex": "F(s)=\\int_{0}^{\\infty}e^{-st}f(t)\\,dt",
+    "domain": "Mathematics",
+    "blurb": "Unilateral Laplace transform.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.laplacian": {
+    "id": "eq.math.laplacian",
+    "name": "Laplacian (Cartesian)",
+    "latex": "\\nabla^{2}u=u_{xx}+u_{yy}+u_{zz}",
+    "domain": "Mathematics",
+    "blurb": "Divergence of the gradient; appears in diffusion/wave PDEs.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.law_of_cosines": {
+    "id": "eq.math.law_of_cosines",
+    "name": "Law of cosines",
+    "latex": "c^{2}=a^{2}+b^{2}-2ab\\cos\\gamma",
+    "domain": "Mathematics",
+    "blurb": "Side–angle relation in a general triangle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.lhopital": {
+    "id": "eq.math.lhopital",
+    "name": "L'Hôpital's rule",
+    "latex": "\\lim\\frac{f}{g}=\\lim\\frac{f'}{g'}",
+    "domain": "Mathematics",
+    "blurb": "Indeterminate 0/0 or ∞/∞ forms via derivatives.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.limit_definition": {
+    "id": "eq.math.limit_definition",
+    "name": "Limit definition (ε–δ idea)",
+    "latex": "\\lim_{x\\to a}f(x)=L",
+    "domain": "Mathematics",
+    "blurb": "Value approached by f as x approaches a.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.line_integral": {
+    "id": "eq.math.line_integral",
+    "name": "Work line integral",
+    "latex": "W=\\int_C\\mathbf{F}\\cdot d\\mathbf{r}",
+    "domain": "Mathematics",
+    "blurb": "Work of a force field along a path.",
+    "lifecycle": "reviewed",
     "harness_tools": []
   },
   "eq.math.linear_first_order_ode": {
@@ -2915,6 +6615,105 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "canonical",
     "harness_tools": []
   },
+  "eq.math.matrix_multiply": {
+    "id": "eq.math.matrix_multiply",
+    "name": "Matrix product entry",
+    "latex": "(AB)_{ij}=\\sum_{k}A_{ik}B_{kj}",
+    "domain": "Mathematics",
+    "blurb": "Row–column definition of matrix multiplication.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.mean_variance": {
+    "id": "eq.math.mean_variance",
+    "name": "Sample mean",
+    "latex": "\\bar{x}=\\frac{1}{n}\\sum_{i=1}^{n}x_i",
+    "domain": "Mathematics",
+    "blurb": "Arithmetic mean of n samples.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.partial_derivative": {
+    "id": "eq.math.partial_derivative",
+    "name": "Partial derivative",
+    "latex": "f_x=\\frac{\\partial f}{\\partial x}",
+    "domain": "Mathematics",
+    "blurb": "Rate of change of multivariable f holding other variables fixed.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.partial_fractions_idea": {
+    "id": "eq.math.partial_fractions_idea",
+    "name": "Partial fractions split",
+    "latex": "\\frac{P(x)}{Q(x)}=\\sum_i\\frac{A_i}{x-r_i}",
+    "domain": "Mathematics",
+    "blurb": "Rational function decomposed over simple poles.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.poisson_pdf": {
+    "id": "eq.math.poisson_pdf",
+    "name": "Poisson PMF",
+    "latex": "P(K=k)=e^{-\\lambda}\\frac{\\lambda^{k}}{k!}",
+    "domain": "Mathematics",
+    "blurb": "Count distribution with mean λ.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.product_rule": {
+    "id": "eq.math.product_rule",
+    "name": "Product rule",
+    "latex": "(uv)'=u'v+uv'",
+    "domain": "Mathematics",
+    "blurb": "Derivative of a product of functions.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.pythagorean": {
+    "id": "eq.math.pythagorean",
+    "name": "Pythagorean theorem",
+    "latex": "a^{2}+b^{2}=c^{2}",
+    "domain": "Mathematics",
+    "blurb": "Right-triangle side relation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.quadratic_formula": {
+    "id": "eq.math.quadratic_formula",
+    "name": "Quadratic formula",
+    "latex": "x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}",
+    "domain": "Mathematics",
+    "blurb": "Roots of ax²+bx+c=0.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.quadratic_mean_root": {
+    "id": "eq.math.quadratic_mean_root",
+    "name": "Discriminant",
+    "latex": "\\Delta=b^{2}-4ac",
+    "domain": "Mathematics",
+    "blurb": "Discriminant of ax²+bx+c.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.rms": {
+    "id": "eq.math.rms",
+    "name": "Root-mean-square",
+    "latex": "x_{\\mathrm{rms}}=\\sqrt{\\frac{1}{T}\\int_{0}^{T}x^{2}(t)\\,dt}",
+    "domain": "Mathematics",
+    "blurb": "RMS of a periodic signal over period T.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.sample_variance": {
+    "id": "eq.math.sample_variance",
+    "name": "Sample variance",
+    "latex": "s^{2}=\\frac{1}{n-1}\\sum_{i=1}^{n}(x_i-\\bar{x})^{2}",
+    "domain": "Mathematics",
+    "blurb": "Unbiased sample variance estimator.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.math.separable_ode": {
     "id": "eq.math.separable_ode",
     "name": "Separable first-order ODE",
@@ -2924,12 +6723,174 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "canonical",
     "harness_tools": []
   },
+  "eq.math.si_coherent": {
+    "id": "eq.math.si_coherent",
+    "name": "SI coherent derived unit idea",
+    "latex": "[Q]=\\prod_i\\mathrm{B}_i^{e_i}",
+    "domain": "Mathematics",
+    "blurb": "Coherent derived quantity as product of base-unit powers.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.squeeze_idea": {
+    "id": "eq.math.squeeze_idea",
+    "name": "Squeeze theorem idea",
+    "latex": "g(x)\\le f(x)\\le h(x)\\Rightarrow\\lim f=\\lim g=\\lim h",
+    "domain": "Mathematics",
+    "blurb": "Sandwiching forces the middle limit.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.svd_idea": {
+    "id": "eq.math.svd_idea",
+    "name": "SVD factorization",
+    "latex": "A=U\\Sigma V^{T}",
+    "domain": "Mathematics",
+    "blurb": "Singular value decomposition of a real matrix.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.svd_rank": {
+    "id": "eq.math.svd_rank",
+    "name": "Numerical rank via SVD",
+    "latex": "\\mathrm{rank}(A)=\\#\\{\\sigma_i>\\varepsilon\\}",
+    "domain": "Mathematics",
+    "blurb": "Count singular values above a tolerance.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.taylor_first": {
+    "id": "eq.math.taylor_first",
+    "name": "First-order Taylor expansion",
+    "latex": "f(x)\\approx f(a)+f'(a)(x-a)",
+    "domain": "Mathematics",
+    "blurb": "Local linear approximation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.taylor_remainder": {
+    "id": "eq.math.taylor_remainder",
+    "name": "Lagrange remainder idea",
+    "latex": "R_n(x)=\\frac{f^{(n+1)}(\\xi)}{(n+1)!}(x-a)^{n+1}",
+    "domain": "Mathematics",
+    "blurb": "Lagrange form of the Taylor remainder.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.taylor_second": {
+    "id": "eq.math.taylor_second",
+    "name": "Second-order Taylor",
+    "latex": "f(x)\\approx f(a)+f'(a)(x-a)+\\tfrac{1}{2}f''(a)(x-a)^{2}",
+    "domain": "Mathematics",
+    "blurb": "Quadratic local approximation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.math.trig_identity_pythag": {
+    "id": "eq.math.trig_identity_pythag",
+    "name": "Pythagorean trig identity",
+    "latex": "\\sin^{2}\\theta+\\cos^{2}\\theta=1",
+    "domain": "Mathematics",
+    "blurb": "Fundamental circle identity.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.angular_momentum": {
+    "id": "eq.mech.angular_momentum",
+    "name": "Angular momentum (particle)",
+    "latex": "\\mathbf{H}=\\mathbf{r}\\times m\\mathbf{v}",
+    "domain": "Mechanical",
+    "blurb": "Moment of linear momentum about a point.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.centripetal_accel": {
+    "id": "eq.mech.centripetal_accel",
+    "name": "Centripetal acceleration",
+    "latex": "a_n=\\frac{v^{2}}{\\rho}",
+    "domain": "Mechanical",
+    "blurb": "Normal acceleration for path curvature radius ρ.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.coriolis": {
+    "id": "eq.mech.coriolis",
+    "name": "Coriolis acceleration",
+    "latex": "\\mathbf{a}_{\\mathrm{Cor}}=2\\boldsymbol{\\omega}\\times\\mathbf{v}_{\\mathrm{rel}}",
+    "domain": "Mechanical",
+    "blurb": "Coriolis term in rotating frames.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.damping_ratio": {
+    "id": "eq.mech.damping_ratio",
+    "name": "Viscous damping ratio",
+    "latex": "\\zeta=\\frac{c}{2\\sqrt{km}}",
+    "domain": "Mechanical",
+    "blurb": "Damping relative to critical damping.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.density_def": {
+    "id": "eq.mech.density_def",
+    "name": "Density",
+    "latex": "\\rho=\\frac{m}{V}",
+    "domain": "Mechanical",
+    "blurb": "Mass per unit volume.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.friction_coulomb": {
+    "id": "eq.mech.friction_coulomb",
+    "name": "Coulomb friction",
+    "latex": "F_f\\le\\mu N",
+    "domain": "Mechanical",
+    "blurb": "Friction force limited by coefficient times normal force.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.hooke_spring": {
+    "id": "eq.mech.hooke_spring",
+    "name": "Linear spring law",
+    "latex": "F=kx",
+    "domain": "Mechanical",
+    "blurb": "Restoring force proportional to displacement.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.impulse_momentum": {
+    "id": "eq.mech.impulse_momentum",
+    "name": "Impulse–momentum",
+    "latex": "\\int F\\,dt=\\Delta p",
+    "domain": "Mechanical",
+    "blurb": "Linear impulse equals change in momentum.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.mech.kinetic_energy": {
     "id": "eq.mech.kinetic_energy",
     "name": "Translational kinetic energy",
     "latex": "T = \\frac{1}{2} m v^{2}",
     "domain": "Mechanical",
     "blurb": "Kinetic energy of a point mass (or mass center) moving at speed v.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.kinetic_energy_rotation": {
+    "id": "eq.mech.kinetic_energy_rotation",
+    "name": "Rotational kinetic energy",
+    "latex": "K=\\tfrac{1}{2}I\\omega^{2}",
+    "domain": "Mechanical",
+    "blurb": "Kinetic energy of a rigid body rotating about a fixed axis.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.natural_frequency_mass_spring": {
+    "id": "eq.mech.natural_frequency_mass_spring",
+    "name": "Mass–spring natural frequency",
+    "latex": "\\omega_n=\\sqrt{\\frac{k}{m}}",
+    "domain": "Mechanical",
+    "blurb": "Undamped natural frequency of a 1-DOF oscillator.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2942,12 +6903,525 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.mech.parallel_axis": {
+    "id": "eq.mech.parallel_axis",
+    "name": "Parallel-axis theorem",
+    "latex": "I=I_{\\mathrm{cm}}+md^{2}",
+    "domain": "Mechanical",
+    "blurb": "Moment of inertia about a parallel axis offset by d.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.potential_energy_grav": {
+    "id": "eq.mech.potential_energy_grav",
+    "name": "Gravitational potential energy",
+    "latex": "U=m g h",
+    "domain": "Mechanical",
+    "blurb": "Near-earth gravitational potential energy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.power_force_velocity": {
+    "id": "eq.mech.power_force_velocity",
+    "name": "Mechanical power",
+    "latex": "P=\\mathbf{F}\\cdot\\mathbf{v}",
+    "domain": "Mechanical",
+    "blurb": "Instantaneous power of a force.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.pressure_def": {
+    "id": "eq.mech.pressure_def",
+    "name": "Pressure",
+    "latex": "p=\\frac{F}{A}",
+    "domain": "Mechanical",
+    "blurb": "Normal force per unit area.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.rigid_euler": {
+    "id": "eq.mech.rigid_euler",
+    "name": "Euler rotational equation (principal)",
+    "latex": "M_1=I_1\\dot{\\omega}_1-(I_2-I_3)\\omega_2\\omega_3",
+    "domain": "Mechanical",
+    "blurb": "Principal-axis Euler equation component.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.torsional_spring": {
+    "id": "eq.mech.torsional_spring",
+    "name": "Torsional spring",
+    "latex": "M=\\kappa\\theta",
+    "domain": "Mechanical",
+    "blurb": "Moment proportional to twist angle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.transmissibility": {
+    "id": "eq.mech.transmissibility",
+    "name": "Force transmissibility (approx)",
+    "latex": "TR=\\sqrt{\\frac{1+(2\\zeta r)^{2}}{(1-r^{2})^{2}+(2\\zeta r)^{2}}}",
+    "domain": "Mechanical",
+    "blurb": "Steady force transmissibility vs frequency ratio r=ω/ωn.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.virtual_work": {
+    "id": "eq.mech.virtual_work",
+    "name": "Principle of virtual work (static)",
+    "latex": "\\delta W=\\sum\\mathbf{F}\\cdot\\delta\\mathbf{r}=0",
+    "domain": "Mechanical",
+    "blurb": "Static equilibrium via vanishing virtual work of applied forces.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mech.work_energy": {
+    "id": "eq.mech.work_energy",
+    "name": "Work–kinetic energy",
+    "latex": "W=\\Delta K=\\tfrac{1}{2}m(v^{2}-v_0^{2})",
+    "domain": "Mechanical",
+    "blurb": "Net work equals change in kinetic energy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechanical.affinity_head": {
+    "id": "eq.mechanical.affinity_head",
+    "name": "Pump affinity (head)",
+    "latex": "\\frac{H_2}{H_1}=\\left(\\frac{N_2}{N_1}\\right)^{2}",
+    "domain": "Mechanical",
+    "blurb": "Affinity scaling of head with speed (geom. similar).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechanical.affinity_power": {
+    "id": "eq.mechanical.affinity_power",
+    "name": "Pump affinity (power)",
+    "latex": "\\frac{P_2}{P_1}=\\left(\\frac{N_2}{N_1}\\right)^{3}",
+    "domain": "Mechanical",
+    "blurb": "Affinity scaling of power with speed.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.mechanical.pump_affinity": {
     "id": "eq.mechanical.pump_affinity",
     "name": "Pump affinity laws",
     "latex": "\\frac{Q_2}{Q_1}=\\frac{N_2}{N_1},\\quad\\frac{H_2}{H_1}=\\left(\\frac{N_2}{N_1}\\right)^2,\\quad\\frac{P_2}{P_1}=\\left(\\frac{N_2}{N_1}\\right)^3",
     "domain": "Mechanical",
     "blurb": "Similarity scaling of flow, head, and shaft power for geometrically similar pumps.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.adc_resolution": {
+    "id": "eq.mechatronics.adc_resolution",
+    "name": "ADC LSB size",
+    "latex": "\\Delta V=\\frac{V_{\\mathrm{FS}}}{2^{n}}",
+    "domain": "Mechatronics",
+    "blurb": "Ideal voltage step for an n-bit full-scale ADC.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.back_emf": {
+    "id": "eq.mechatronics.back_emf",
+    "name": "DC motor back-EMF",
+    "latex": "E_b=K_e\\omega",
+    "domain": "Mechatronics",
+    "blurb": "Induced voltage proportional to shaft speed.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.encoder_resolution": {
+    "id": "eq.mechatronics.encoder_resolution",
+    "name": "Encoder angular resolution",
+    "latex": "\\Delta\\theta=\\frac{2\\pi}{N_{\\mathrm{cpr}}}",
+    "domain": "Mechatronics",
+    "blurb": "Angle per count for an N-cpr encoder.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.gear_ratio": {
+    "id": "eq.mechatronics.gear_ratio",
+    "name": "Gear ratio",
+    "latex": "i=\\frac{\\omega_{\\mathrm{in}}}{\\omega_{\\mathrm{out}}}=\\frac{T_{\\mathrm{out}}}{T_{\\mathrm{in}}}",
+    "domain": "Mechatronics",
+    "blurb": "Speed ratio equals inverse torque ratio (ideal gears).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.h_bridge_duty": {
+    "id": "eq.mechatronics.h_bridge_duty",
+    "name": "Signed PWM command",
+    "latex": "u= (2D-1)V_{\\mathrm{bus}}",
+    "domain": "Mechatronics",
+    "blurb": "Bipolar average voltage from duty cycle about 0.5.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.motor_torque": {
+    "id": "eq.mechatronics.motor_torque",
+    "name": "DC motor torque constant",
+    "latex": "\\tau = K_{t} I",
+    "domain": "Mechatronics",
+    "blurb": "Electromagnetic torque proportional to armature current.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.pwm_average": {
+    "id": "eq.mechatronics.pwm_average",
+    "name": "PWM average voltage",
+    "latex": "V_{\\mathrm{avg}}=D\\,V_{\\mathrm{bus}}",
+    "domain": "Mechatronics",
+    "blurb": "Average voltage from duty cycle and bus voltage.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.pwm_duty": {
+    "id": "eq.mechatronics.pwm_duty",
+    "name": "PWM duty cycle",
+    "latex": "D=\\frac{t_{\\mathrm{on}}}{T}",
+    "domain": "Mechatronics",
+    "blurb": "Fraction of period the switch is on.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.sensor_gain": {
+    "id": "eq.mechatronics.sensor_gain",
+    "name": "Linear sensor model",
+    "latex": "v = G\\,s + v_{0}",
+    "domain": "Mechatronics",
+    "blurb": "Static linear map from sensed quantity to voltage.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.sensor_sensitivity": {
+    "id": "eq.mechatronics.sensor_sensitivity",
+    "name": "Sensor sensitivity",
+    "latex": "S=\\frac{\\Delta y}{\\Delta x}",
+    "domain": "Mechatronics",
+    "blurb": "Output change per unit change in measurand.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.servo_error": {
+    "id": "eq.mechatronics.servo_error",
+    "name": "Servo tracking error",
+    "latex": "e=r-y",
+    "domain": "Mechatronics",
+    "blurb": "Command minus measured output.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mechatronics.stepper_angle": {
+    "id": "eq.mechatronics.stepper_angle",
+    "name": "Stepper step angle",
+    "latex": "\\theta_{\\mathrm{step}}=\\frac{360^{\\circ}}{N_{\\mathrm{steps}}}",
+    "domain": "Mechatronics",
+    "blurb": "Full-step angle from steps per revolution.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.am_min_wall_guideline": {
+    "id": "eq.mfg.am_min_wall_guideline",
+    "name": "Practical minimum wall thickness (LPBF guideline)",
+    "latex": "t_{\\mathrm{wall,min}}\\approx 0.4\\,\\mathrm{mm}\\ \\text{to}\\ 0.8\\,\\mathrm{mm}",
+    "domain": "Manufacturing",
+    "blurb": "OEM-style lower bound on reliable solid walls in laser powder-bed fusion (not a physics law).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.am_multilaser_productivity": {
+    "id": "eq.mfg.am_multilaser_productivity",
+    "name": "Multi-laser build-rate upper bound",
+    "latex": "\\dot{V}_{\\mathrm{eff}}\\lesssim N_{\\mathrm{laser}}\\,v\\,w\\,h",
+    "domain": "Manufacturing",
+    "blurb": "Idealized effective volumetric rate if N independent lasers each achieve the single-beam hatch rate without interference.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.am_powder_escape_diameter": {
+    "id": "eq.mfg.am_powder_escape_diameter",
+    "name": "Powder escape / evacuation hole diameter",
+    "latex": "d_{\\mathrm{escape}}\\ge 3\\,\\mathrm{mm}\\ \\text{(prefer}\\ 5\\,\\mathrm{mm}\\text{;}\\ \\ge 2\\ \\text{holes)}",
+    "domain": "Manufacturing",
+    "blurb": "Recommended minimum openings so unmelted powder can leave enclosed cavities after powder-bed builds.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.am_self_support_angle": {
+    "id": "eq.mfg.am_self_support_angle",
+    "name": "Self-supporting overhang angle (LPBF)",
+    "latex": "\\theta_{\\mathrm{overhang}}\\ge 45^{\\circ}\\ \\text{from horizontal (self-supporting rule of thumb)}",
+    "domain": "Manufacturing",
+    "blurb": "Surfaces steeper than about 45° from horizontal are commonly treated as self-supporting in laser PBF.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.am_volumetric_energy_density": {
+    "id": "eq.mfg.am_volumetric_energy_density",
+    "name": "LPBF volumetric energy density",
+    "latex": "E=\\frac{P}{v\\,h\\,t}",
+    "domain": "Manufacturing",
+    "blurb": "Common process-window grouping of laser power, speed, hatch, and layer thickness.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.build_rate_am": {
+    "id": "eq.mfg.build_rate_am",
+    "name": "AM volumetric build rate",
+    "latex": "\\dot{V}=v\\,w\\,h",
+    "domain": "Manufacturing",
+    "blurb": "Scan speed × hatch width × layer height as a build-rate proxy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.cpk_def": {
+    "id": "eq.mfg.cpk_def",
+    "name": "Process capability Cpk",
+    "latex": "C_{pk}=\\min\\!\\left(\\frac{USL-\\mu}{3\\sigma},\\frac{\\mu-LSL}{3\\sigma}\\right)",
+    "domain": "Manufacturing",
+    "blurb": "Capability index relative to nearest specification limit.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.cycle_time": {
+    "id": "eq.mfg.cycle_time",
+    "name": "Process cycle time",
+    "latex": "t_c=t_{\\mathrm{setup}}+n\\,t_{\\mathrm{unit}}",
+    "domain": "Manufacturing",
+    "blurb": "Batch cycle time from setup plus unit times.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.eoq": {
+    "id": "eq.mfg.eoq",
+    "name": "Economic order quantity",
+    "latex": "Q^{*}=\\sqrt{\\frac{2DS}{H}}",
+    "domain": "Manufacturing",
+    "blurb": "Classic EOQ minimizing order+holding cost.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.feed_rate": {
+    "id": "eq.mfg.feed_rate",
+    "name": "Turning feed speed",
+    "latex": "v_f=f\\,n",
+    "domain": "Manufacturing",
+    "blurb": "Feed speed from feed per rev and spindle speed.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.layer_time_am": {
+    "id": "eq.mfg.layer_time_am",
+    "name": "AM layer time",
+    "latex": "t_{\\mathrm{layer}}=\\frac{A_{\\mathrm{slice}}}{v\\,w}",
+    "domain": "Manufacturing",
+    "blurb": "Approximate hatch time for a slice area.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.mrr_milling": {
+    "id": "eq.mfg.mrr_milling",
+    "name": "Milling material removal rate",
+    "latex": "\\mathrm{MRR}=a_e a_p v_f",
+    "domain": "Manufacturing",
+    "blurb": "Approximate volumetric removal rate for milling.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.mrr_turning": {
+    "id": "eq.mfg.mrr_turning",
+    "name": "Turning material removal rate",
+    "latex": "\\mathrm{MRR}=v\\,f\\,d",
+    "domain": "Manufacturing",
+    "blurb": "Approximate MRR for single-point turning.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.oee": {
+    "id": "eq.mfg.oee",
+    "name": "Overall equipment effectiveness",
+    "latex": "\\mathrm{OEE}=A\\times P\\times Q",
+    "domain": "Manufacturing",
+    "blurb": "Availability × performance × quality.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.process_capability_cpk": {
+    "id": "eq.mfg.process_capability_cpk",
+    "name": "Process capability Cpk",
+    "latex": "C_{pk}=\\min\\left(\\frac{USL-\\mu}{3\\sigma},\\frac{\\mu-LSL}{3\\sigma}\\right)",
+    "domain": "Manufacturing",
+    "blurb": "Centered capability index vs specification limits.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.scrap_cost": {
+    "id": "eq.mfg.scrap_cost",
+    "name": "Scrap cost",
+    "latex": "C_s=c_u N_s",
+    "domain": "Manufacturing",
+    "blurb": "Scrap cost from unit cost and scrapped count.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.scrap_rate": {
+    "id": "eq.mfg.scrap_rate",
+    "name": "Fractional scrap rate",
+    "latex": "s=\\frac{N_{\\mathrm{scrap}}}{N_{\\mathrm{total}}}",
+    "domain": "Manufacturing",
+    "blurb": "Scrap fraction in a production lot.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.spc_ucl": {
+    "id": "eq.mfg.spc_ucl",
+    "name": "3σ control limit",
+    "latex": "\\mathrm{UCL}=\\bar{x}+3\\sigma",
+    "domain": "Manufacturing",
+    "blurb": "Upper Shewhart control limit at three standard deviations.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.surface_roughness_ra": {
+    "id": "eq.mfg.surface_roughness_ra",
+    "name": "Arithmetic roughness Ra",
+    "latex": "R_a=\\frac{1}{L}\\int_0^{L}|z(x)|\\,dx",
+    "domain": "Manufacturing",
+    "blurb": "Mean absolute deviation of the profile over sample length L.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.takt_time": {
+    "id": "eq.mfg.takt_time",
+    "name": "Takt time",
+    "latex": "t_{\\mathrm{takt}}=\\frac{T_{\\mathrm{available}}}{D}",
+    "domain": "Manufacturing",
+    "blurb": "Available production time over customer demand count.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.taylor_tool_life": {
+    "id": "eq.mfg.taylor_tool_life",
+    "name": "Taylor tool-life equation",
+    "latex": "VT^{n}=C",
+    "domain": "Manufacturing",
+    "blurb": "Cutting speed–tool life power law.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.mfg.tolerance_stack_rss": {
+    "id": "eq.mfg.tolerance_stack_rss",
+    "name": "RSS tolerance stack",
+    "latex": "t_{\\mathrm{asm}}=\\sqrt{\\sum_i t_i^{2}}",
+    "domain": "Manufacturing",
+    "blurb": "Root-sum-square assembly tolerance estimate.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.activity": {
+    "id": "eq.nuclear.activity",
+    "name": "Activity",
+    "latex": "A=\\lambda N",
+    "domain": "Nuclear",
+    "blurb": "Decay rate (becquerels) for population N.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.binding_energy_per_nucleon": {
+    "id": "eq.nuclear.binding_energy_per_nucleon",
+    "name": "Binding energy per nucleon",
+    "latex": "BE/A=\\frac{\\big[Zm_H+(A-Z)m_n-m_{\\mathrm{atom}}\\big]c^{2}}{A}",
+    "domain": "Nuclear",
+    "blurb": "Average binding energy indicating nuclear stability trends.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.boiling_crisis_qcrit_idea": {
+    "id": "eq.nuclear.boiling_crisis_qcrit_idea",
+    "name": "Critical heat flux idea",
+    "latex": "q''_{\\mathrm{CHF}}=f(\\mathrm{G},x,p,\\mathrm{geometry})",
+    "domain": "Nuclear",
+    "blurb": "CHF depends on mass flux, quality, pressure, and geometry.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.buckling_bare": {
+    "id": "eq.nuclear.buckling_bare",
+    "name": "Bare-reactor geometric buckling (sphere)",
+    "latex": "B_g^{2}=\\left(\\frac{\\pi}{R}\\right)^{2}",
+    "domain": "Nuclear",
+    "blurb": "Lowest-mode geometric buckling for a bare sphere.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.buckling_cylinder": {
+    "id": "eq.nuclear.buckling_cylinder",
+    "name": "Bare cylinder buckling",
+    "latex": "B_g^{2}=\\left(\\frac{2.405}{R}\\right)^{2}+\\left(\\frac{\\pi}{H}\\right)^{2}",
+    "domain": "Nuclear",
+    "blurb": "Geometric buckling for a bare finite cylinder.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.conduction_cylinder": {
+    "id": "eq.nuclear.conduction_cylinder",
+    "name": "Radial conduction (cylinder)",
+    "latex": "q_r=-k\\,2\\pi r L\\frac{dT}{dr}",
+    "domain": "Nuclear",
+    "blurb": "Radial heat flow through a cylindrical shell.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.decay_chain_bateman_idea": {
+    "id": "eq.nuclear.decay_chain_bateman_idea",
+    "name": "Parent–daughter activity idea",
+    "latex": "A_2(t)=\\lambda_2 N_2(t)",
+    "domain": "Nuclear",
+    "blurb": "Daughter activity from its inventory in a decay chain.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.decay_constant_half": {
+    "id": "eq.nuclear.decay_constant_half",
+    "name": "Decay constant from half-life",
+    "latex": "\\lambda=\\frac{\\ln 2}{t_{1/2}}",
+    "domain": "Nuclear",
+    "blurb": "Convert half-life to decay constant.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.decay_heat_power": {
+    "id": "eq.nuclear.decay_heat_power",
+    "name": "Decay heat power proxy",
+    "latex": "P_{\\mathrm{decay}}(t)=P_0\\,f(t)",
+    "domain": "Nuclear",
+    "blurb": "Shutdown thermal power as a fraction of prior operating power.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.decay_heat_way_wigner_idea": {
+    "id": "eq.nuclear.decay_heat_way_wigner_idea",
+    "name": "Way–Wigner decay heat idea",
+    "latex": "P(t)/P_0\\approx 0.066\\,t^{-0.2}",
+    "domain": "Nuclear",
+    "blurb": "Classic approximate decay-heat fraction vs time after shutdown (schematic).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.diffusion_length": {
+    "id": "eq.nuclear.diffusion_length",
+    "name": "Neutron diffusion length",
+    "latex": "L=\\sqrt{D/\\Sigma_a}",
+    "domain": "Nuclear",
+    "blurb": "Characteristic diffusion length from D and absorption.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.doppler_coeff_idea": {
+    "id": "eq.nuclear.doppler_coeff_idea",
+    "name": "Fuel temperature reactivity idea",
+    "latex": "\\alpha_T=\\frac{\\partial\\rho}{\\partial T_{\\mathrm{fuel}}}",
+    "domain": "Nuclear",
+    "blurb": "Reactivity derivative w.r.t. fuel temperature (Doppler).",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2969,12 +7443,401 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.nuclear.half_life": {
+    "id": "eq.nuclear.half_life",
+    "name": "Half-life from decay constant",
+    "latex": "t_{1/2}=\\frac{\\ln 2}{\\lambda}",
+    "domain": "Nuclear",
+    "blurb": "Time for population to fall by half under exponential decay.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.lethargy": {
+    "id": "eq.nuclear.lethargy",
+    "name": "Lethargy increment",
+    "latex": "u=\\ln\\frac{E_0}{E}",
+    "domain": "Nuclear",
+    "blurb": "Logarithmic energy variable used in moderation theory.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.linear_heat_rate": {
+    "id": "eq.nuclear.linear_heat_rate",
+    "name": "Linear heat rate",
+    "latex": "q'=\\frac{Q}{L}",
+    "domain": "Nuclear",
+    "blurb": "Power per unit length of fuel.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "core_average_linear_heat_rate"
+    ]
+  },
+  "eq.nuclear.linear_power_peak": {
+    "id": "eq.nuclear.linear_power_peak",
+    "name": "Peaking factor",
+    "latex": "F_q=\\frac{q''_{\\max}}{q''_{\\mathrm{avg}}}",
+    "domain": "Nuclear",
+    "blurb": "Local heat-flux peaking relative to core average.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.macroscopic_xs": {
+    "id": "eq.nuclear.macroscopic_xs",
+    "name": "Macroscopic cross section",
+    "latex": "\\Sigma=N\\sigma",
+    "domain": "Nuclear",
+    "blurb": "Macroscopic XS from number density times microscopic XS.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.mass_defect": {
+    "id": "eq.nuclear.mass_defect",
+    "name": "Mass defect",
+    "latex": "\\Delta m=Z m_p+(A-Z)m_n-m_{\\mathrm{nucleus}}",
+    "domain": "Nuclear",
+    "blurb": "Nucleon mass sum minus nuclear mass.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.nuclear.mass_energy": {
     "id": "eq.nuclear.mass_energy",
     "name": "Mass–energy equivalence",
     "latex": "E = m c^{2}",
     "domain": "Nuclear",
     "blurb": "Rest energy associated with a rest mass.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.mean_free_path": {
+    "id": "eq.nuclear.mean_free_path",
+    "name": "Neutron mean free path",
+    "latex": "\\lambda=\\frac{1}{\\Sigma_t}",
+    "domain": "Nuclear",
+    "blurb": "Average distance between interactions for total macroscopic cross section Σt.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.migration_area": {
+    "id": "eq.nuclear.migration_area",
+    "name": "Migration area",
+    "latex": "M^{2}=L^{2}+\\tau",
+    "domain": "Nuclear",
+    "blurb": "Diffusion area plus Fermi age (migration area).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.one_group_critical": {
+    "id": "eq.nuclear.one_group_critical",
+    "name": "One-group criticality condition",
+    "latex": "k_{\\mathrm{eff}}=\\frac{\\nu\\Sigma_f/D}{B_g^{2}+\\Sigma_a/D}",
+    "domain": "Nuclear",
+    "blurb": "Critical when production balances leakage+absorption (schematic).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.prompt_neutron_lifetime": {
+    "id": "eq.nuclear.prompt_neutron_lifetime",
+    "name": "Prompt neutron lifetime idea",
+    "latex": "\\ell^*=\\frac{1}{v\\Sigma_a}",
+    "domain": "Nuclear",
+    "blurb": "Characteristic prompt lifetime scale in one-group theory.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.reactivity": {
+    "id": "eq.nuclear.reactivity",
+    "name": "Reactivity",
+    "latex": "\\rho=\\frac{k-1}{k}",
+    "domain": "Nuclear",
+    "blurb": "Fractional departure of k from criticality.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.six_factor": {
+    "id": "eq.nuclear.six_factor",
+    "name": "Six-factor k∞ idea",
+    "latex": "k_{\\infty}=\\eta\\varepsilon pf",
+    "domain": "Nuclear",
+    "blurb": "Infinite-medium multiplication as product of six-factor groups (condensed).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.nuclear.void_fraction": {
+    "id": "eq.nuclear.void_fraction",
+    "name": "Homogeneous void fraction",
+    "latex": "\\alpha=\\frac{1}{1+\\frac{1-x}{x}\\frac{\\rho_g}{\\rho_f}}",
+    "domain": "Nuclear",
+    "blurb": "Void fraction from quality in a homogeneous-density model.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.antoine": {
+    "id": "eq.petro.antoine",
+    "name": "Antoine vapor pressure",
+    "latex": "\\log_{10}P^{\\mathrm{sat}}=A-\\frac{B}{T+C}",
+    "domain": "Petrochemical",
+    "blurb": "Empirical saturation pressure correlation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.fenske": {
+    "id": "eq.petro.fenske",
+    "name": "Fenske minimum stages",
+    "latex": "N_{\\min}=\\frac{\\ln\\!\\big[(x_d/(1-x_d))/(x_b/(1-x_b))\\big]}{\\ln\\alpha}",
+    "domain": "Petrochemical",
+    "blurb": "Minimum theoretical stages at total reflux for binary ideal separation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.heat_of_vaporization_balance": {
+    "id": "eq.petro.heat_of_vaporization_balance",
+    "name": "Simple vaporizer duty",
+    "latex": "Q=\\dot{m}\\,\\Delta h_{\\mathrm{vap}}",
+    "domain": "Petrochemical",
+    "blurb": "Heat rate to vaporize mass flow at latent enthalpy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.k_factor_wilson": {
+    "id": "eq.petro.k_factor_wilson",
+    "name": "Wilson K-factor estimate",
+    "latex": "K_i=\\frac{P_{c,i}}{P}\\exp\\!\\big[5.37(1+\\omega_i)(1-T_{c,i}/T)\\big]",
+    "domain": "Petrochemical",
+    "blurb": "Approximate K-value from critical properties and acentric factor.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.k_value": {
+    "id": "eq.petro.k_value",
+    "name": "Equilibrium K-value",
+    "latex": "K_i=\\frac{y_i}{x_i}",
+    "domain": "Petrochemical",
+    "blurb": "Vapor/liquid mole-fraction ratio for species i.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.material_balance_column": {
+    "id": "eq.petro.material_balance_column",
+    "name": "Binary column overall balance",
+    "latex": "F=D+B",
+    "domain": "Petrochemical",
+    "blurb": "Feed equals distillate plus bottoms molar flows.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.mccabe_thiele_step": {
+    "id": "eq.petro.mccabe_thiele_step",
+    "name": "Operating-line step idea",
+    "latex": "y=\\frac{L}{V}x+\\frac{D}{V}x_d",
+    "domain": "Petrochemical",
+    "blurb": "Rectifying-section operating line.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.rachford_rice": {
+    "id": "eq.petro.rachford_rice",
+    "name": "Rachford–Rice flash",
+    "latex": "\\sum_i\\frac{z_i(K_i-1)}{1+\\psi(K_i-1)}=0",
+    "domain": "Petrochemical",
+    "blurb": "Solve vapor fraction ψ in an isothermal flash.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.raoult_law": {
+    "id": "eq.petro.raoult_law",
+    "name": "Raoult's law (ideal)",
+    "latex": "p_i = x_i p_i^{*}(T)",
+    "domain": "Petrochemical",
+    "blurb": "Partial pressure of component i in an ideal liquid mixture.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.reflux_ratio": {
+    "id": "eq.petro.reflux_ratio",
+    "name": "Reflux ratio",
+    "latex": "R=\\frac{L}{D}",
+    "domain": "Petrochemical",
+    "blurb": "Liquid reflux returned over distillate product.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.relative_volatility": {
+    "id": "eq.petro.relative_volatility",
+    "name": "Relative volatility",
+    "latex": "\\alpha_{ij}=\\frac{y_i/x_i}{y_j/x_j}",
+    "domain": "Petrochemical",
+    "blurb": "Separation factor between components i and j.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.tray_efficiency": {
+    "id": "eq.petro.tray_efficiency",
+    "name": "Murphree tray efficiency",
+    "latex": "E_{mv}=\\frac{y_n-y_{n+1}}{y_n^{*}-y_{n+1}}",
+    "domain": "Petrochemical",
+    "blurb": "Actual vapor composition change over equilibrium change.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.underwood_min_reflux": {
+    "id": "eq.petro.underwood_min_reflux",
+    "name": "Underwood α-group idea",
+    "latex": "\\sum_i\\frac{\\alpha_i z_i}{\\alpha_i-\\theta}=1-q",
+    "domain": "Petrochemical",
+    "blurb": "Underwood equation for minimum reflux parameter θ.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.petro.wallace_ideal_stage": {
+    "id": "eq.petro.wallace_ideal_stage",
+    "name": "Ideal stage material balance",
+    "latex": "V_{n+1}y_{n+1}+L_{n-1}x_{n-1}=V_n y_n+L_n x_n",
+    "domain": "Petrochemical",
+    "blurb": "Steady binary stage envelope balance.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.availability": {
+    "id": "eq.reliability.availability",
+    "name": "Inherent availability",
+    "latex": "A=\\frac{\\mathrm{MTBF}}{\\mathrm{MTBF}+\\mathrm{MTTR}}",
+    "domain": "Reliability",
+    "blurb": "Steady availability from MTBF and MTTR.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.bathtub_regions": {
+    "id": "eq.reliability.bathtub_regions",
+    "name": "Piecewise hazard idea",
+    "latex": "h(t)=\\begin{cases}h_1&t<t_a\\\\h_2&t_a\\le t<t_b\\\\h_3&t\\ge t_b\\end{cases}",
+    "domain": "Reliability",
+    "blurb": "Bathtub curve as early-life, useful-life, and wear-out hazards.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.bayesian_update_beta": {
+    "id": "eq.reliability.bayesian_update_beta",
+    "name": "Beta–Binomial posterior mean",
+    "latex": "\\hat{p}=\\frac{\\alpha+s}{\\alpha+\\beta+n}",
+    "domain": "Reliability",
+    "blurb": "Posterior mean of a Bernoulli rate with Beta(α,β) prior.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.binomial_reliability_demo": {
+    "id": "eq.reliability.binomial_reliability_demo",
+    "name": "Success-run reliability bound idea",
+    "latex": "R\\ge (1-C)^{1/n}",
+    "domain": "Reliability",
+    "blurb": "Demonstration reliability lower bound after n successes (approx form).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.exponential_reliability": {
+    "id": "eq.reliability.exponential_reliability",
+    "name": "Constant-hazard reliability",
+    "latex": "R(t)=e^{-\\lambda t}",
+    "domain": "Reliability",
+    "blurb": "Reliability under constant failure rate λ.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.failure_rate_weibull": {
+    "id": "eq.reliability.failure_rate_weibull",
+    "name": "Weibull hazard rate",
+    "latex": "h(t)=\\frac{\\beta}{\\eta}\\left(\\frac{t}{\\eta}\\right)^{\\beta-1}",
+    "domain": "Reliability",
+    "blurb": "Instantaneous failure rate for Weibull life model.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.k_out_of_n": {
+    "id": "eq.reliability.k_out_of_n",
+    "name": "k-out-of-n reliability",
+    "latex": "R=\\sum_{i=k}^{n}\\binom{n}{i}r^{i}(1-r)^{n-i}",
+    "domain": "Reliability",
+    "blurb": "Identical independent units, need ≥k working.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.mtbf": {
+    "id": "eq.reliability.mtbf",
+    "name": "MTBF for constant hazard",
+    "latex": "\\mathrm{MTBF}=\\frac{1}{\\lambda}",
+    "domain": "Reliability",
+    "blurb": "Mean time between failures when λ is constant.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.mttf_exponential": {
+    "id": "eq.reliability.mttf_exponential",
+    "name": "MTTF exponential",
+    "latex": "\\mathrm{MTTF}=\\frac{1}{\\lambda}",
+    "domain": "Reliability",
+    "blurb": "Mean time to failure for constant hazard.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.parallel_reliability": {
+    "id": "eq.reliability.parallel_reliability",
+    "name": "Parallel reliability (1-of-n)",
+    "latex": "R_{\\mathrm{sys}}=1-\\prod_i(1-R_i)",
+    "domain": "Reliability",
+    "blurb": "Reliability of an active parallel redundant set.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.series_reliability": {
+    "id": "eq.reliability.series_reliability",
+    "name": "Series reliability",
+    "latex": "R_{\\mathrm{sys}}=\\prod_i R_i",
+    "domain": "Reliability",
+    "blurb": "System reliability for independent series components.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.weibull_cdf": {
+    "id": "eq.reliability.weibull_cdf",
+    "name": "Weibull CDF",
+    "latex": "F(t)=1-e^{-(t/\\eta)^{\\beta}}",
+    "domain": "Reliability",
+    "blurb": "Failure probability for Weibull lifetime.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.reliability.weibull_reliability": {
+    "id": "eq.reliability.weibull_reliability",
+    "name": "Weibull reliability",
+    "latex": "R(t)=\\exp\\!\\left(-\\left(\\frac{t}{\\eta}\\right)^{\\beta}\\right)",
+    "domain": "Reliability",
+    "blurb": "Two-parameter Weibull reliability function.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.dh_a_alpha": {
+    "id": "eq.robotics.dh_a_alpha",
+    "name": "DH link length/twist",
+    "latex": "a_i,\\ \\alpha_i\\ \\text{fixed};\\ d_i,\\ \\theta_i\\ \\text{joint}",
+    "domain": "Robotics",
+    "blurb": "Classic DH parameter roles for link and joint variables.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.dh_transform": {
+    "id": "eq.robotics.dh_transform",
+    "name": "Homogeneous transform idea",
+    "latex": "T=\\begin{bmatrix}R&p\\\\0&1\\end{bmatrix}",
+    "domain": "Robotics",
+    "blurb": "SE(3) pose as rotation plus translation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.forward_kinematics": {
+    "id": "eq.robotics.forward_kinematics",
+    "name": "Forward kinematics map",
+    "latex": "x=f(q)",
+    "domain": "Robotics",
+    "blurb": "End-effector pose as a function of joint configuration.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -2987,12 +7850,408 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.robotics.ik_damped_least_squares": {
+    "id": "eq.robotics.ik_damped_least_squares",
+    "name": "Damped least-squares IK",
+    "latex": "\\dot{q}=J^{T}(JJ^{T}+\\lambda^{2}I)^{-1}\\dot{x}",
+    "domain": "Robotics",
+    "blurb": "Damped Jacobian inverse for stable IK near singularities.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.inverse_kin_idea": {
+    "id": "eq.robotics.inverse_kin_idea",
+    "name": "Inverse kinematics idea",
+    "latex": "q=f^{-1}(x)",
+    "domain": "Robotics",
+    "blurb": "Joint configuration solving for a desired task pose.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.jacobian": {
+    "id": "eq.robotics.jacobian",
+    "name": "Geometric Jacobian",
+    "latex": "\\dot{x}=J(q)\\,\\dot{q}",
+    "domain": "Robotics",
+    "blurb": "Maps joint rates to end-effector twist.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.jacobian_singularity": {
+    "id": "eq.robotics.jacobian_singularity",
+    "name": "Singularity det condition",
+    "latex": "\\det(J)=0",
+    "domain": "Robotics",
+    "blurb": "Singular configurations where the Jacobian loses rank.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.jacobian_velocity": {
+    "id": "eq.robotics.jacobian_velocity",
+    "name": "Manipulator Jacobian map",
+    "latex": "\\dot{\\mathbf{x}} = J(\\mathbf{q})\\,\\dot{\\mathbf{q}}",
+    "domain": "Robotics",
+    "blurb": "Task-space velocity from joint rates via Jacobian.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.joint_limit": {
+    "id": "eq.robotics.joint_limit",
+    "name": "Joint limit inequality",
+    "latex": "q_{\\min}\\le q\\le q_{\\max}",
+    "domain": "Robotics",
+    "blurb": "Configuration must stay inside joint limits.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.manipulability": {
+    "id": "eq.robotics.manipulability",
+    "name": "Yoshikawa manipulability",
+    "latex": "w=\\sqrt{\\det(JJ^{T})}",
+    "domain": "Robotics",
+    "blurb": "Scalar measure of instantaneous kinematic dexterity.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.robotics.manipulator_dynamics": {
     "id": "eq.robotics.manipulator_dynamics",
     "name": "Joint-space manipulator dynamics",
     "latex": "M(q)\\ddot{q} + C(q,\\dot{q})\\dot{q} + g(q) = \\tau + J(q)^T F_{\\mathrm{ext}}",
     "domain": "Robotics",
     "blurb": "Standard rigid-manipulator equation separates inertial, velocity-dependent, gravity, and external-load terms.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.path_length": {
+    "id": "eq.robotics.path_length",
+    "name": "Path length (polyline)",
+    "latex": "L=\\sum_{i}\\|p_{i+1}-p_i\\|",
+    "domain": "Robotics",
+    "blurb": "Approximate geometric path length through waypoints.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.rrt_sample": {
+    "id": "eq.robotics.rrt_sample",
+    "name": "RRT sample acceptance idea",
+    "latex": "q_{\\mathrm{new}}=q_{\\mathrm{near}}+\\epsilon\\frac{q_{\\mathrm{rand}}-q_{\\mathrm{near}}}{\\|q_{\\mathrm{rand}}-q_{\\mathrm{near}}\\|}",
+    "domain": "Robotics",
+    "blurb": "Steer a fixed step toward a random sample.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.trajectory_lerp": {
+    "id": "eq.robotics.trajectory_lerp",
+    "name": "Linear pose interpolation",
+    "latex": "p(s)=(1-s)p_0+s p_1",
+    "domain": "Robotics",
+    "blurb": "Straight-line interpolation between waypoints.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.robotics.workspace_volume_proxy": {
+    "id": "eq.robotics.workspace_volume_proxy",
+    "name": "Workspace volume proxy",
+    "latex": "V_{\\mathrm{ws}}\\propto L^{3}",
+    "domain": "Robotics",
+    "blurb": "Reach envelope volume scales roughly with characteristic link length cubed.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.bowtie_barrier_fail": {
+    "id": "eq.safety.bowtie_barrier_fail",
+    "name": "Barrier failure probability product",
+    "latex": "P_{\\mathrm{path}}=P_{\\mathrm{init}}\\prod_i P_{\\mathrm{barrier},i}",
+    "domain": "Safety",
+    "blurb": "Path probability through independent failed barriers.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.event_probability_indep": {
+    "id": "eq.safety.event_probability_indep",
+    "name": "Independent AND probability",
+    "latex": "P(A\\cap B)=P(A)P(B)",
+    "domain": "Safety",
+    "blurb": "Joint probability for independent events.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.event_tree_freq": {
+    "id": "eq.safety.event_tree_freq",
+    "name": "Event-tree outcome frequency",
+    "latex": "f_{\\mathrm{out}}=f_{\\mathrm{init}}\\prod_i p_i",
+    "domain": "Safety",
+    "blurb": "Initiating frequency times path probabilities.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.far_field_overpressure_idea": {
+    "id": "eq.safety.far_field_overpressure_idea",
+    "name": "Blast scaled distance",
+    "latex": "Z=\\frac{R}{W^{1/3}}",
+    "domain": "Safety",
+    "blurb": "Hopkinson–Cranz scaled distance for blast charts.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.hazard_rate_event": {
+    "id": "eq.safety.hazard_rate_event",
+    "name": "Event frequency from exposure",
+    "latex": "f=N_{\\mathrm{exp}}\\,p_{\\mathrm{fail}}",
+    "domain": "Safety",
+    "blurb": "Initiating frequency from exposures times failure probability.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.hazop_risk_score": {
+    "id": "eq.safety.hazop_risk_score",
+    "name": "HAZOP risk score",
+    "latex": "RS=L\\times C",
+    "domain": "Safety",
+    "blurb": "Likelihood times consequence score for a deviation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.lel_fraction": {
+    "id": "eq.safety.lel_fraction",
+    "name": "LEL fraction",
+    "latex": "\\%\\mathrm{LEL}=100\\frac{C}{C_{\\mathrm{LEL}}}",
+    "domain": "Safety",
+    "blurb": "Concentration as percent of lower explosive limit.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.lopa_risk_reduction": {
+    "id": "eq.safety.lopa_risk_reduction",
+    "name": "LOPA risk reduction factor",
+    "latex": "\\mathrm{RRF}=\\frac{f_{\\mathrm{init}}}{f_{\\mathrm{tol}}}",
+    "domain": "Safety",
+    "blurb": "Required risk reduction from initiating frequency to tolerable frequency.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.risk": {
+    "id": "eq.safety.risk",
+    "name": "Risk as likelihood × consequence",
+    "latex": "R = L \\times C",
+    "domain": "Safety",
+    "blurb": "Simple risk index used in screening matrices.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.risk_matrix": {
+    "id": "eq.safety.risk_matrix",
+    "name": "Risk as likelihood × severity",
+    "latex": "R=L\\times S",
+    "domain": "Safety",
+    "blurb": "Simple risk index from likelihood and severity scores.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.risk_priority_number": {
+    "id": "eq.safety.risk_priority_number",
+    "name": "FMEA RPN",
+    "latex": "\\mathrm{RPN}=S\\times O\\times D",
+    "domain": "Safety",
+    "blurb": "Severity × occurrence × detection risk priority number.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.sil_pfd": {
+    "id": "eq.safety.sil_pfd",
+    "name": "PFDavg order-of-magnitude (SIL)",
+    "latex": "\\mathrm{PFD}_{\\mathrm{avg}} \\sim 10^{-\\mathrm{SIL}}",
+    "domain": "Safety",
+    "blurb": "Rough order linking SIL target to average probability of failure on demand.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.sil_pfd_target": {
+    "id": "eq.safety.sil_pfd_target",
+    "name": "SIL PFD band idea",
+    "latex": "10^{-(n+1)}<\\mathrm{PFD}_{\\mathrm{avg}}\\le 10^{-n}",
+    "domain": "Safety",
+    "blurb": "Order-of-magnitude PFD bands used in SIL tables.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.sil_risk_graph_idea": {
+    "id": "eq.safety.sil_risk_graph_idea",
+    "name": "Risk graph reduction idea",
+    "latex": "\\mathrm{SIL}=g(C,F,P,W)",
+    "domain": "Safety",
+    "blurb": "SIL selection from consequence/frequency/possibility/demand parameters.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.safety.sil_risk_reduction_order": {
+    "id": "eq.safety.sil_risk_reduction_order",
+    "name": "Risk reduction decades",
+    "latex": "\\mathrm{RRF}=10^{k}",
+    "domain": "Safety",
+    "blurb": "Order-of-magnitude risk reduction factor.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.coverage_matrix": {
+    "id": "eq.systems.coverage_matrix",
+    "name": "Traceability matrix fill",
+    "latex": "f=\\frac{N_{\\mathrm{links}}}{N_{\\mathrm{req}}\\,N_{\\mathrm{tests}}}",
+    "domain": "Systems",
+    "blurb": "Filled links over full req×test matrix size.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.defect_density": {
+    "id": "eq.systems.defect_density",
+    "name": "Defect density",
+    "latex": "\\rho_d=\\frac{N_{\\mathrm{defects}}}{\\mathrm{KSLOC}}",
+    "domain": "Systems",
+    "blurb": "Defects per thousand source lines.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.earned_schedule_idea": {
+    "id": "eq.systems.earned_schedule_idea",
+    "name": "Schedule variance",
+    "latex": "\\mathrm{SV}=\\mathrm{EV}-\\mathrm{PV}",
+    "domain": "Systems",
+    "blurb": "Earned value minus planned value.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.earned_value_cpi": {
+    "id": "eq.systems.earned_value_cpi",
+    "name": "Cost performance index",
+    "latex": "\\mathrm{CPI}=\\frac{\\mathrm{EV}}{\\mathrm{AC}}",
+    "domain": "Systems",
+    "blurb": "Earned value over actual cost.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.estimate_at_completion": {
+    "id": "eq.systems.estimate_at_completion",
+    "name": "EAC (CPI method)",
+    "latex": "\\mathrm{EAC}=\\frac{\\mathrm{BAC}}{\\mathrm{CPI}}",
+    "domain": "Systems",
+    "blurb": "Estimate at completion using current cost performance.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.interface_count": {
+    "id": "eq.systems.interface_count",
+    "name": "Interface density proxy",
+    "latex": "D_{\\mathrm{IF}}=\\frac{N_{\\mathrm{IF}}}{N_{\\mathrm{comp}}}",
+    "domain": "Systems",
+    "blurb": "Interfaces per component as an integration complexity proxy.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.interface_n2": {
+    "id": "eq.systems.interface_n2",
+    "name": "Interface count scaling",
+    "latex": "N_{\\mathrm{IF}}\\propto n(n-1)/2",
+    "domain": "Systems",
+    "blurb": "Pairwise interface count grows quadratically with components.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.mttr_def": {
+    "id": "eq.systems.mttr_def",
+    "name": "MTTR definition",
+    "latex": "\\mathrm{MTTR}=\\frac{1}{N}\\sum_i t_{\\mathrm{repair},i}",
+    "domain": "Systems",
+    "blurb": "Average repair duration over N repairs.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.net_present_value": {
+    "id": "eq.systems.net_present_value",
+    "name": "Net present value with terminal value",
+    "latex": "\\mathrm{NPV}=-C_{0}+\\sum_{t=1}^{N}\\frac{B_t-C_t}{(1+r)^t}+\\frac{S_N}{(1+r)^N}",
+    "domain": "Systems",
+    "blurb": "Present value of incremental benefits and costs over an analysis period, including a terminal value.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.npv_sum": {
+    "id": "eq.systems.npv_sum",
+    "name": "NPV of cash flows",
+    "latex": "\\mathrm{NPV}=\\sum_{t=0}^{N}\\frac{C_t}{(1+r)^{t}}",
+    "domain": "Systems",
+    "blurb": "Discounted sum of cash flows.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.req_volatility": {
+    "id": "eq.systems.req_volatility",
+    "name": "Requirements change rate",
+    "latex": "v_{\\mathrm{req}}=\\frac{N_{\\mathrm{changed}}}{N_{\\mathrm{req}}\\,\\Delta t}",
+    "domain": "Systems",
+    "blurb": "Fraction of requirements changed per unit time.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.requirement_trace": {
+    "id": "eq.systems.requirement_trace",
+    "name": "Requirements trace coverage",
+    "latex": "C_{\\mathrm{trace}}=\\frac{N_{\\mathrm{traced}}}{N_{\\mathrm{req}}}",
+    "domain": "Systems",
+    "blurb": "Fraction of requirements with upstream/downstream links.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.requirement_volatility_count": {
+    "id": "eq.systems.requirement_volatility_count",
+    "name": "Changed requirements count",
+    "latex": "N_{\\Delta}=N_{\\mathrm{added}}+N_{\\mathrm{modified}}+N_{\\mathrm{removed}}",
+    "domain": "Systems",
+    "blurb": "Requirements churn count over a baseline interval.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.roi": {
+    "id": "eq.systems.roi",
+    "name": "Return on investment",
+    "latex": "\\mathrm{ROI}=\\frac{\\mathrm{Gain}-\\mathrm{Cost}}{\\mathrm{Cost}}",
+    "domain": "Systems",
+    "blurb": "Net gain relative to cost.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.spi": {
+    "id": "eq.systems.spi",
+    "name": "Schedule performance index",
+    "latex": "\\mathrm{SPI}=\\frac{\\mathrm{EV}}{\\mathrm{PV}}",
+    "domain": "Systems",
+    "blurb": "Earned value over planned value.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.test_escape_rate": {
+    "id": "eq.systems.test_escape_rate",
+    "name": "Defect escape rate",
+    "latex": "E=\\frac{N_{\\mathrm{field}}}{N_{\\mathrm{field}}+N_{\\mathrm{found}}}",
+    "domain": "Systems",
+    "blurb": "Field defects over field+test-found defects.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.systems.vv_pass_rate": {
+    "id": "eq.systems.vv_pass_rate",
+    "name": "V&V pass rate",
+    "latex": "P_{\\mathrm{VV}}=\\frac{N_{\\mathrm{pass}}}{N_{\\mathrm{tests}}}",
+    "domain": "Systems",
+    "blurb": "Share of verification/validation tests that pass.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.thermo.clapeyron_slope": {
+    "id": "eq.thermo.clapeyron_slope",
+    "name": "Clapeyron saturation slope",
+    "latex": "\\frac{dp}{dT}=\\frac{\\Delta h}{T\\Delta v}",
+    "domain": "Mechanical",
+    "blurb": "Slope of the coexistence curve.",
     "lifecycle": "reviewed",
     "harness_tools": []
   },
@@ -3005,6 +8264,24 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.thermo.cp_cv": {
+    "id": "eq.thermo.cp_cv",
+    "name": "Heat capacity ratio link",
+    "latex": "c_p-c_v=R",
+    "domain": "Mechanical",
+    "blurb": "Ideal-gas molar/specific heat relation (specific gas constant form).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.thermo.enthalpy_def": {
+    "id": "eq.thermo.enthalpy_def",
+    "name": "Enthalpy definition",
+    "latex": "H=U+pV",
+    "domain": "Mechanical",
+    "blurb": "Internal energy plus pressure–volume product.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
   "eq.thermo.entropy_balance": {
     "id": "eq.thermo.entropy_balance",
     "name": "Entropy balance and generation",
@@ -3013,6 +8290,35 @@ window.CODEX_EQUATIONS = {
     "blurb": "Entropy accumulation equals entropy transfer with heat and mass plus nonnegative generation.",
     "lifecycle": "reviewed",
     "harness_tools": []
+  },
+  "eq.thermo.entropy_balance_idea": {
+    "id": "eq.thermo.entropy_balance_idea",
+    "name": "Entropy production inequality",
+    "latex": "\\dot{S}_{\\mathrm{gen}}\\ge 0",
+    "domain": "Mechanical",
+    "blurb": "Second-law statement: entropy generation is nonnegative.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.thermo.first_law_closed": {
+    "id": "eq.thermo.first_law_closed",
+    "name": "Closed-system first law",
+    "latex": "\\Delta U=Q-W",
+    "domain": "Mechanical",
+    "blurb": "Internal energy change equals heat minus work (sign convention as stated).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.thermo.gamma": {
+    "id": "eq.thermo.gamma",
+    "name": "Heat capacity ratio",
+    "latex": "\\gamma=\\frac{c_p}{c_v}",
+    "domain": "Mechanical",
+    "blurb": "Ratio of specific heats.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "ideal_gas_specific_heats"
+    ]
   },
   "eq.thermo.ideal_gas": {
     "id": "eq.thermo.ideal_gas",
@@ -3023,6 +8329,73 @@ window.CODEX_EQUATIONS = {
     "lifecycle": "reviewed",
     "harness_tools": []
   },
+  "eq.thermo.ideal_gas_state": {
+    "id": "eq.thermo.ideal_gas_state",
+    "name": "Ideal-gas specific form",
+    "latex": "p=\\rho R_{\\mathrm{specific}} T",
+    "domain": "Mechanical",
+    "blurb": "Ideal gas in mass-specific gas constant form.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "ideal_gas_state"
+    ]
+  },
+  "eq.thermo.isentropic_relation": {
+    "id": "eq.thermo.isentropic_relation",
+    "name": "Isentropic p–T relation",
+    "latex": "\\frac{T_2}{T_1}=\\left(\\frac{p_2}{p_1}\\right)^{(\\gamma-1)/\\gamma}",
+    "domain": "Mechanical",
+    "blurb": "Ideal-gas isentropic temperature–pressure relation.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.thermo.polytropic": {
+    "id": "eq.thermo.polytropic",
+    "name": "Polytropic process",
+    "latex": "pV^{n}=\\mathrm{const}",
+    "domain": "Mechanical",
+    "blurb": "Polytropic path relating pressure and volume.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.thermo.quality": {
+    "id": "eq.thermo.quality",
+    "name": "Vapor quality",
+    "latex": "x=\\frac{m_g}{m_f+m_g}",
+    "domain": "Mechanical",
+    "blurb": "Mass fraction of vapor in a saturated mixture.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.thermo.rankine_efficiency": {
+    "id": "eq.thermo.rankine_efficiency",
+    "name": "Rankine thermal efficiency",
+    "latex": "\\eta_{\\mathrm{th}}=\\frac{w_{\\mathrm{net}}}{q_{\\mathrm{in}}}",
+    "domain": "Mechanical",
+    "blurb": "Net work over heat input for a Rankine cycle.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.thermo.rankine_net_work": {
+    "id": "eq.thermo.rankine_net_work",
+    "name": "Rankine net work",
+    "latex": "w_{\\mathrm{net}}=w_t-w_p",
+    "domain": "Mechanical",
+    "blurb": "Turbine work minus pump work.",
+    "lifecycle": "reviewed",
+    "harness_tools": []
+  },
+  "eq.thermo.speed_of_sound_ideal": {
+    "id": "eq.thermo.speed_of_sound_ideal",
+    "name": "Ideal-gas speed of sound",
+    "latex": "c=\\sqrt{\\gamma R_{\\mathrm{specific}} T}",
+    "domain": "Mechanical",
+    "blurb": "Isentropic sound speed for an ideal gas.",
+    "lifecycle": "reviewed",
+    "harness_tools": [
+      "ideal_gas_speed_of_sound"
+    ]
+  },
   "eq.thermo.steady_energy_balance": {
     "id": "eq.thermo.steady_energy_balance",
     "name": "Steady control-volume energy balance",
@@ -3031,10 +8404,202 @@ window.CODEX_EQUATIONS = {
     "blurb": "Steady-flow first-law balance with heat in, shaft work out, and stream energy transport.",
     "lifecycle": "reviewed",
     "harness_tools": []
+  },
+  "eq.thermo.steady_flow_energy": {
+    "id": "eq.thermo.steady_flow_energy",
+    "name": "Steady-flow energy (simplified)",
+    "latex": "\\dot{Q}-\\dot{W}=\\dot{m}\\big(\\Delta h+\\tfrac{1}{2}\\Delta V^{2}+g\\Delta z\\big)",
+    "domain": "Chemical",
+    "blurb": "Open-system energy balance for a single stream (SFEE).",
+    "lifecycle": "reviewed",
+    "harness_tools": []
   }
 };
 
 window.CODEX_CONCEPTS = {
+  "concept.aero.induced_drag": {
+    "id": "concept.aero.induced_drag",
+    "name": "Induced drag and AR",
+    "blurb": "Aspect ratio and Oswald efficiency set the lift-dependent drag penalty.",
+    "equations": []
+  },
+  "concept.aero_coefficients": {
+    "id": "concept.aero_coefficients",
+    "name": "Aerodynamic force coefficients",
+    "blurb": "Lift and drag nondimensionalized by dynamic pressure and reference area.",
+    "equations": [
+      "eq.aerospace.dynamic_pressure",
+      "eq.aerospace.lift_coefficient",
+      "eq.aerospace.drag_coefficient"
+    ]
+  },
+  "concept.aerospace.longitudinal_static": {
+    "id": "concept.aerospace.longitudinal_static",
+    "name": "Longitudinal static stability",
+    "blurb": "Static margin links CG placement to restoring pitching behavior.",
+    "equations": []
+  },
+  "concept.biomechanics_flow": {
+    "id": "concept.biomechanics_flow",
+    "name": "Physiological tube flow",
+    "blurb": "Laminar pipe-flow idealizations (e.g. Poiseuille) approximate some vessel segments.",
+    "equations": [
+      "eq.biomed.poiseuille_flow",
+      "eq.biomed.compliance"
+    ]
+  },
+  "concept.biomed.hemodynamics": {
+    "id": "concept.biomed.hemodynamics",
+    "name": "Hemodynamics idealizations",
+    "blurb": "Laminar tube-flow models used as first-order vascular and catheter estimates.",
+    "equations": []
+  },
+  "concept.carnot_limit": {
+    "id": "concept.carnot_limit",
+    "name": "Carnot limit",
+    "blurb": "No heat engine between two reservoirs can exceed Carnot efficiency.",
+    "equations": [
+      "eq.energy.carnot"
+    ]
+  },
+  "concept.chem.packed_beds": {
+    "id": "concept.chem.packed_beds",
+    "name": "Packed-bed pressure drop",
+    "blurb": "Ergun combines viscous and inertial losses through porous media.",
+    "equations": []
+  },
+  "concept.chem.reactor_sizing": {
+    "id": "concept.chem.reactor_sizing",
+    "name": "Ideal reactor sizing",
+    "blurb": "CSTR/PFR design equations convert rate laws into volume for a target conversion.",
+    "equations": []
+  },
+  "concept.chem.stoich_extent": {
+    "id": "concept.chem.stoich_extent",
+    "name": "Stoichiometry via extent",
+    "blurb": "Extent of reaction and limiting reagent close species balances.",
+    "equations": []
+  },
+  "concept.civil.stability_geo": {
+    "id": "concept.civil.stability_geo",
+    "name": "Geotechnical strength models",
+    "blurb": "Rankine/Mohr–Coulomb and Euler buckling bound earth and column capacity ideas.",
+    "equations": []
+  },
+  "concept.comp.near_wall": {
+    "id": "concept.comp.near_wall",
+    "name": "Near-wall CFD scaling",
+    "blurb": "y+ and upwinding choices dominate practical mesh/numerics quality.",
+    "equations": []
+  },
+  "concept.conservation_of_mass": {
+    "id": "concept.conservation_of_mass",
+    "name": "Conservation of mass",
+    "blurb": "Mass is accounted by accumulation = in − out + generation for a defined control volume.",
+    "equations": [
+      "eq.chemical.mass_balance",
+      "eq.fluids.continuity",
+      "eq.fluids.mass_flow"
+    ]
+  },
+  "concept.control_volume": {
+    "id": "concept.control_volume",
+    "name": "Control volume",
+    "blurb": "A defined region in space used to write balance equations for mass, momentum, and energy.",
+    "equations": [
+      "eq.thermo.steady_energy_balance",
+      "eq.chemical.mass_balance"
+    ]
+  },
+  "concept.controls.lead_lag": {
+    "id": "concept.controls.lead_lag",
+    "name": "Lead/lag compensation",
+    "blurb": "Lead adds phase near crossover; lag boosts low-frequency gain.",
+    "equations": []
+  },
+  "concept.controls.sensitivity_pair": {
+    "id": "concept.controls.sensitivity_pair",
+    "name": "S and T sensitivity pair",
+    "blurb": "Sensitivity S and complementary sensitivity T partition disturbance vs noise tradeoffs.",
+    "equations": []
+  },
+  "concept.controls.state_space_lyapunov": {
+    "id": "concept.controls.state_space_lyapunov",
+    "name": "State-space stability tools",
+    "blurb": "Linear state-space models and Lyapunov candidates support MIMO stability arguments.",
+    "equations": []
+  },
+  "concept.controls.time_domain_specs": {
+    "id": "concept.controls.time_domain_specs",
+    "name": "Time-domain response specs",
+    "blurb": "Settling time and overshoot translate damping and ωn into commissioning targets.",
+    "equations": []
+  },
+  "concept.datacenter.pue_boundary": {
+    "id": "concept.datacenter.pue_boundary",
+    "name": "PUE metering boundary",
+    "blurb": "PUE is only meaningful with a declared facility vs IT power boundary.",
+    "equations": []
+  },
+  "concept.dimensional_homogeneity": {
+    "id": "concept.dimensional_homogeneity",
+    "name": "Dimensional homogeneity",
+    "blurb": "Every additive term in a physical equation must share the same dimensions.",
+    "equations": [
+      "eq.math.buckingham_pi"
+    ]
+  },
+  "concept.dimensional_numbers_set": {
+    "id": "concept.dimensional_numbers_set",
+    "name": "Dimensionless groups in transport",
+    "blurb": "Re, Pr, Nu, Gr, Ra, Pe, St organize convection and similarity.",
+    "equations": [
+      "eq.heat.nusselt_number",
+      "eq.heat.prandtl_number",
+      "eq.heat.grashof_number",
+      "eq.heat.rayleigh_number",
+      "eq.fluids.reynolds_number_pipe"
+    ]
+  },
+  "concept.elec.ac_power_quality": {
+    "id": "concept.elec.ac_power_quality",
+    "name": "AC power and power factor",
+    "blurb": "Three-phase power and pf connect phasor circuits to grid metrics.",
+    "equations": []
+  },
+  "concept.elec.kirchhoff_network": {
+    "id": "concept.elec.kirchhoff_network",
+    "name": "Kirchhoff network laws",
+    "blurb": "KCL/KVL plus series–parallel reduction underpin lumped circuit analysis.",
+    "equations": []
+  },
+  "concept.elec.thevenin_norton": {
+    "id": "concept.elec.thevenin_norton",
+    "name": "Thévenin–Norton equivalents",
+    "blurb": "Linear port reduction to VTh/RTh or IN/RN.",
+    "equations": []
+  },
+  "concept.energy.betz": {
+    "id": "concept.energy.betz",
+    "name": "Betz limit",
+    "blurb": "Actuator-disk theory caps ideal wind turbine Cp at 16/27.",
+    "equations": []
+  },
+  "concept.energy.renewable_flux": {
+    "id": "concept.energy.renewable_flux",
+    "name": "Renewable power flux models",
+    "blurb": "PV and wind convert irradiance or kinetic flux into electrical power estimates.",
+    "equations": []
+  },
+  "concept.exponential_lifetime": {
+    "id": "concept.exponential_lifetime",
+    "name": "Memoryless lifetimes",
+    "blurb": "Constant hazard implies exponential reliability and MTBF = 1/λ.",
+    "equations": [
+      "eq.reliability.exponential_reliability",
+      "eq.reliability.mtbf"
+    ]
+  },
   "concept.feedback_loop": {
     "id": "concept.feedback_loop",
     "name": "Negative feedback loop",
@@ -3043,6 +8608,77 @@ window.CODEX_CONCEPTS = {
       "eq.controls.unity_feedback_closed_loop",
       "eq.controls.open_loop_l",
       "eq.controls.pid_controller"
+    ]
+  },
+  "concept.feedback_stability": {
+    "id": "concept.feedback_stability",
+    "name": "Feedback stability margins",
+    "blurb": "Gain and phase margins quantify robustness of a feedback loop near the −1 point.",
+    "equations": [
+      "eq.controls.gain_margin",
+      "eq.controls.open_loop_l"
+    ]
+  },
+  "concept.floating_point_error": {
+    "id": "concept.floating_point_error",
+    "name": "Floating-point error",
+    "blurb": "Finite precision implies roundoff; relative error and ε_mach bound many numerical tests.",
+    "equations": [
+      "eq.coding.relative_error",
+      "eq.coding.machine_epsilon_idea"
+    ]
+  },
+  "concept.fluids.low_re_drag": {
+    "id": "concept.fluids.low_re_drag",
+    "name": "Low-Re drag",
+    "blurb": "Stokes drag and orifice formulas bookend viscous vs inertial discharge models.",
+    "equations": []
+  },
+  "concept.gaussian_dispersion": {
+    "id": "concept.gaussian_dispersion",
+    "name": "Gaussian atmospheric dispersion",
+    "blurb": "Steady plume model with Gaussian spreads σy, σz used for screening air assessments.",
+    "equations": [
+      "eq.env.gaussian_plume"
+    ]
+  },
+  "concept.heat.fins": {
+    "id": "concept.heat.fins",
+    "name": "Extended-surface fins",
+    "blurb": "Fin efficiency compares real conduction–convection fins to an isothermal ideal.",
+    "equations": []
+  },
+  "concept.heat.thermal_network": {
+    "id": "concept.heat.thermal_network",
+    "name": "Thermal resistance network",
+    "blurb": "Conduction and convection resistances combine like electrical networks.",
+    "equations": []
+  },
+  "concept.heat_reuse_fraction": {
+    "id": "concept.heat_reuse_fraction",
+    "name": "Recoverable heat fraction",
+    "blurb": "Only a metered share of rejected facility heat is typically recoverable for reuse.",
+    "equations": [
+      "eq.datacenter.heat_recovery_fraction",
+      "eq.datacenter.cooling_load"
+    ]
+  },
+  "concept.ideal_vle": {
+    "id": "concept.ideal_vle",
+    "name": "Ideal vapor–liquid equilibrium",
+    "blurb": "Raoult/Dalton idealizations linking composition to pressure for teaching separations.",
+    "equations": [
+      "eq.petro.raoult_law",
+      "eq.petro.relative_volatility"
+    ]
+  },
+  "concept.linear_elasticity": {
+    "id": "concept.linear_elasticity",
+    "name": "Linear elasticity",
+    "blurb": "Small-strain constitutive regime where stress is proportional to strain via elastic moduli.",
+    "equations": [
+      "eq.civil.hookes_law_uniaxial",
+      "eq.civil.beam_bending"
     ]
   },
   "concept.lumped_ode_balance": {
@@ -3054,6 +8690,167 @@ window.CODEX_CONCEPTS = {
       "eq.math.linear_first_order_ode"
     ]
   },
+  "concept.materials.elastic_constants": {
+    "id": "concept.materials.elastic_constants",
+    "name": "Elastic constants",
+    "blurb": "E, ν, G relate stress and strain for isotropic linear solids.",
+    "equations": []
+  },
+  "concept.materials.yield_safety": {
+    "id": "concept.materials.yield_safety",
+    "name": "Yield and safety factors",
+    "blurb": "von Mises equivalent stress compared against allowable stress via n.",
+    "equations": []
+  },
+  "concept.math.pde_prototypes": {
+    "id": "concept.math.pde_prototypes",
+    "name": "Prototype PDEs",
+    "blurb": "Heat equation and Laplacian structure show up across continuum engineering models.",
+    "equations": []
+  },
+  "concept.math.svd_toolkit": {
+    "id": "concept.math.svd_toolkit",
+    "name": "SVD toolkit",
+    "blurb": "SVD underpins conditioning, PCA-style reductions, and stable solves.",
+    "equations": []
+  },
+  "concept.math.vector_calculus_ops": {
+    "id": "concept.math.vector_calculus_ops",
+    "name": "Gradient and divergence",
+    "blurb": "∇f and ∇·F connect multivariable calculus to continuum balances.",
+    "equations": []
+  },
+  "concept.math.vector_integrals": {
+    "id": "concept.math.vector_integrals",
+    "name": "Vector integral theorems",
+    "blurb": "Line integrals and iterated double integrals connect field theory to work and flux.",
+    "equations": []
+  },
+  "concept.mech.1dof_vibration": {
+    "id": "concept.mech.1dof_vibration",
+    "name": "1-DOF vibration parameters",
+    "blurb": "ωn, ζ, and transmissibility characterize simple vibration isolation.",
+    "equations": []
+  },
+  "concept.mfg.am_design_sim_stack": {
+    "id": "concept.mfg.am_design_sim_stack",
+    "name": "AM design–simulation stack",
+    "blurb": "CAD/generative geometry, DfAM checks, build prep, part FEA/CFD, and process (build) simulation are different layers — not interchangeable.",
+    "equations": []
+  },
+  "concept.mfg.am_powder_control": {
+    "id": "concept.mfg.am_powder_control",
+    "name": "AM powder production and control",
+    "blurb": "Atomization route, size distribution, morphology, chemistry, flow, reuse, and sieving as essential feedstock controls for powder-bed processes.",
+    "equations": []
+  },
+  "concept.mfg.capability": {
+    "id": "concept.mfg.capability",
+    "name": "Process capability",
+    "blurb": "Cpk and PPM translate process spread into quality metrics.",
+    "equations": []
+  },
+  "concept.mfg.dfam_constraints": {
+    "id": "concept.mfg.dfam_constraints",
+    "name": "Design for additive manufacturing constraints",
+    "blurb": "Orientation, minimum walls/features, self-supporting angles, and powder-escape paths that dominate metal PBF feasibility.",
+    "equations": []
+  },
+  "concept.neutron_slowing_down": {
+    "id": "concept.neutron_slowing_down",
+    "name": "Neutron slowing-down",
+    "blurb": "Lethargy and mean free path organize moderation discussions.",
+    "equations": [
+      "eq.nuclear.lethargy",
+      "eq.nuclear.mean_free_path"
+    ]
+  },
+  "concept.numerical_stability_cfl": {
+    "id": "concept.numerical_stability_cfl",
+    "name": "CFL stability restriction",
+    "blurb": "Explicit hyperbolic schemes typically require CFL below a scheme-dependent limit.",
+    "equations": [
+      "eq.comp.cfl"
+    ]
+  },
+  "concept.orifice_efflux": {
+    "id": "concept.orifice_efflux",
+    "name": "Ideal orifice efflux",
+    "blurb": "Torricelli links head to ideal jet speed as a Bernoulli special case.",
+    "equations": [
+      "eq.fluids.torricelli",
+      "eq.fluids.bernoulli"
+    ]
+  },
+  "concept.petro.vle_separation": {
+    "id": "concept.petro.vle_separation",
+    "name": "VLE-based separation",
+    "blurb": "Raoult/K-value volatility drives stage calculations such as Fenske.",
+    "equations": []
+  },
+  "concept.process_capability": {
+    "id": "concept.process_capability",
+    "name": "Process capability",
+    "blurb": "Statistical comparison of process variation to specification width (Cp/Cpk family).",
+    "equations": [
+      "eq.mfg.process_capability_cpk"
+    ]
+  },
+  "concept.pue": {
+    "id": "concept.pue",
+    "name": "Power usage effectiveness",
+    "blurb": "Facility energy overhead metric: total energy over IT energy.",
+    "equations": [
+      "eq.datacenter.pue"
+    ]
+  },
+  "concept.reliability.logic_structures": {
+    "id": "concept.reliability.logic_structures",
+    "name": "Series/parallel reliability logic",
+    "blurb": "Independent series and parallel combinations underpin simple FTA reductions.",
+    "equations": []
+  },
+  "concept.robotics.kinematic_chain": {
+    "id": "concept.robotics.kinematic_chain",
+    "name": "Kinematic chain",
+    "blurb": "Forward map, Jacobian, and joint-space dynamics as the rigid-robot core.",
+    "equations": []
+  },
+  "concept.safety.layers_of_protection": {
+    "id": "concept.safety.layers_of_protection",
+    "name": "Layers of protection",
+    "blurb": "Independent safeguards that reduce initiating-event frequency toward a tolerable risk.",
+    "equations": []
+  },
+  "concept.second_order_prototype": {
+    "id": "concept.second_order_prototype",
+    "name": "Second-order prototype response",
+    "blurb": "Natural frequency and damping ratio classify overshoot and settling for many loops.",
+    "equations": [
+      "eq.controls.second_order_wn",
+      "eq.controls.phase_margin"
+    ]
+  },
+  "concept.sensor_linearity": {
+    "id": "concept.sensor_linearity",
+    "name": "Sensor linearity",
+    "blurb": "Many industrial sensors are modeled as affine maps in a calibrated range.",
+    "equations": [
+      "eq.mechatronics.sensor_gain"
+    ]
+  },
+  "concept.stats.bayes_binomial": {
+    "id": "concept.stats.bayes_binomial",
+    "name": "Bayes and binomial models",
+    "blurb": "Binomial likelihoods and Bayes updates support validation and reliability reasoning.",
+    "equations": []
+  },
+  "concept.stats.gaussian_summary": {
+    "id": "concept.stats.gaussian_summary",
+    "name": "Gaussian summary stats",
+    "blurb": "Mean/variance and the normal PDF underpin capability and uncertainty work.",
+    "equations": []
+  },
   "concept.thermal_electrical_analogy": {
     "id": "concept.thermal_electrical_analogy",
     "name": "Thermal–electrical analogy",
@@ -3061,6 +8858,36 @@ window.CODEX_CONCEPTS = {
     "equations": [
       "eq.elec.ohms_law",
       "eq.heat.plane_wall_resistance"
+    ]
+  },
+  "concept.thermo.isentropic_flow": {
+    "id": "concept.thermo.isentropic_flow",
+    "name": "Isentropic gas relations",
+    "blurb": "Isentropic p–T links and Mach angle structure compressible performance estimates.",
+    "equations": []
+  },
+  "concept.thermo.second_law_limits": {
+    "id": "concept.thermo.second_law_limits",
+    "name": "Second-law limits",
+    "blurb": "Carnot efficiency and entropy generation bound real thermal machines.",
+    "equations": []
+  },
+  "concept.vehicle_powertrain_efficiency": {
+    "id": "concept.vehicle_powertrain_efficiency",
+    "name": "Powertrain energy chain",
+    "blurb": "Fuel/electric energy converts through efficiencies to wheel or accessory power.",
+    "equations": [
+      "eq.automotive.brake_power",
+      "eq.automotive.fuel_economy"
+    ]
+  },
+  "concept.weibull_aging": {
+    "id": "concept.weibull_aging",
+    "name": "Weibull aging regimes",
+    "blurb": "Shape β<1 wear-in, β=1 memoryless, β>1 wear-out hazard behavior.",
+    "equations": [
+      "eq.reliability.weibull_reliability",
+      "eq.reliability.failure_rate_weibull"
     ]
   }
 };

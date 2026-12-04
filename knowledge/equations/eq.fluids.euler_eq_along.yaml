@@ -1,0 +1,36 @@
+id: eq.fluids.euler_eq_along
+name: Streamwise inviscid momentum (Euler)
+domain: Mechanical
+blurb: Unsteady inviscid acceleration along a path coordinate; Bernoulli follows only
+  after further assumptions.
+latex: \frac{\partial V}{\partial t}+V\frac{\partial V}{\partial s}=-\frac{1}{\rho}\frac{\partial
+  p}{\partial s}+g_s
+symbols:
+- symbol: V
+  meaning: Speed
+  si_unit: m/s
+- symbol: s
+  meaning: Streamwise coordinate
+  si_unit: m
+- symbol: p
+  meaning: Pressure
+  si_unit: Pa
+- symbol: \rho
+  meaning: Density
+  si_unit: kg/m^3
+assumptions:
+- Inviscid continuum
+methodologies:
+- conservation-laws
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-euler-fluid
+related_topics:
+- compressible-flow-intro
+- continuity-equation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

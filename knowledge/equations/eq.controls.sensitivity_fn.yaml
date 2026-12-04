@@ -1,0 +1,28 @@
+id: eq.controls.sensitivity_fn
+name: Sensitivity function
+domain: Controls
+blurb: Output sensitivity to disturbances given loop gain L.
+latex: S=\frac{1}{1+L}
+symbols:
+- symbol: S
+  meaning: Sensitivity
+  si_unit: '1'
+- symbol: L
+  meaning: Loop gain
+  si_unit: '1'
+assumptions:
+- Unity-feedback SISO
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-sensitivity-control
+related_topics:
+- stability-margins
+- transfer-functions
+- control-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-5 seed

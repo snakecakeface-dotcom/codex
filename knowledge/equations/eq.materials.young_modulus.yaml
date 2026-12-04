@@ -1,0 +1,25 @@
+id: eq.materials.young_modulus
+name: Young's modulus definition
+domain: Materials
+blurb: Slope of the linear elastic stress–strain region.
+latex: E=\frac{\sigma}{\varepsilon}\big|_{\text{elastic}}
+symbols:
+- symbol: E
+  meaning: Young's modulus
+  si_unit: Pa
+assumptions:
+- Uniaxial test
+- Elastic regime
+methodologies:
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-hookes-law
+related_topics:
+- stress-strain-curves
+- materials-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk knowledge seed for framework coverage.

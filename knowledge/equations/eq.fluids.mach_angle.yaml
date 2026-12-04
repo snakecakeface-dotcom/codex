@@ -1,0 +1,28 @@
+id: eq.fluids.mach_angle
+name: Mach angle
+domain: Mechanical
+blurb: Mach wave angle for M>1.
+latex: \mu=\arcsin(1/M)
+symbols:
+- symbol: \mu
+  meaning: Mach angle
+  si_unit: rad
+- symbol: M
+  meaning: Mach number
+  si_unit: '1'
+assumptions:
+- Steady freestream M>1
+methodologies:
+- dimensional-analysis
+- continuum-fields
+harness_tools: []
+citations:
+- cite.wikipedia-mach-wave
+related_topics:
+- compressible-flow-intro
+- aerodynamics-fundamentals
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

@@ -1,0 +1,32 @@
+id: eq.mech.kinetic_energy_rotation
+name: Rotational kinetic energy
+domain: Mechanical
+blurb: Kinetic energy of a rigid body rotating about a fixed axis.
+latex: K=\tfrac{1}{2}I\omega^{2}
+symbols:
+- symbol: K
+  meaning: Kinetic energy
+  si_unit: J
+- symbol: I
+  meaning: Moment of inertia
+  si_unit: kg*m^2
+- symbol: \omega
+  meaning: Angular speed
+  si_unit: rad/s
+assumptions:
+- Rotation about a fixed axis / principal axis form
+methodologies:
+- conservation-laws
+- lumped-dynamics
+harness_tools: []
+citations:
+- cite.wikipedia-rotational-ke
+related_topics:
+- vibrations-intro
+- robot-dynamics
+- vehicle-dynamics-chassis
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

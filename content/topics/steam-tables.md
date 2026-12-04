@@ -3,7 +3,8 @@ id: steam-tables
 title: Steam tables & real properties
 domain: Mechanical
 status: outline
-blurb: Obtain phase-aware water and steam properties from a validated formulation or tables.
+blurb: Obtain phase-aware water and steam properties from a validated formulation
+  or tables.
 tags:
 - thermo
 - IAPWS
@@ -16,6 +17,11 @@ requires:
 citations:
 - cite.mechchem-iapws-if97
 - cite.mechchem-nist-fluid-data
+equations:
+- eq.thermo.ideal_gas_state
+- eq.thermo.enthalpy_def
+- eq.thermo.quality
+- eq.thermo.clapeyron_slope
 ---
 
 # Steam tables & real properties

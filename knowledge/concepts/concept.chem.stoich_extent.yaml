@@ -1,0 +1,11 @@
+id: concept.chem.stoich_extent
+name: Stoichiometry via extent
+domain: Chemical
+blurb: Extent of reaction and limiting reagent close species balances.
+related_equations:
+- eq.chem.stoich_extent
+- eq.chem.limiting_reagent
+- eq.chem.mass_balance_open
+related_topics:
+- reaction-stoichiometry
+- mass-balances

@@ -1,0 +1,11 @@
+id: concept.aero_coefficients
+name: Aerodynamic force coefficients
+blurb: Lift and drag nondimensionalized by dynamic pressure and reference area.
+domain: Aerospace
+equations:
+- eq.aerospace.dynamic_pressure
+- eq.aerospace.lift_coefficient
+- eq.aerospace.drag_coefficient
+topics:
+- flight-mechanics-intro
+- aerospace-overview

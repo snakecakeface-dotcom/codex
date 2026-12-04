@@ -15,6 +15,13 @@ requires:
 - algebra-essentials
 equations:
 - eq.fluids.reynolds_number_pipe
+- eq.mech.density_def
+- eq.mech.pressure_def
+- eq.mech.newtons_second
+- eq.mech.work_energy
+- eq.mech.power_force_velocity
+- eq.mech.potential_energy_grav
+- eq.fluids.dynamic_viscosity_def
 citations:
 - cite.mechchem-nist-fluid-data
 - cite.mechchem-doe-continuity

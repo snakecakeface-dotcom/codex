@@ -12,6 +12,13 @@ methodologies:
 - property-models
 equations:
 - eq.thermo.ideal_gas
+- eq.thermo.ideal_gas_state
+- eq.thermo.gamma
+- eq.thermo.speed_of_sound_ideal
+- eq.energy.isothermal_compress_work
+- eq.thermo.cp_cv
+- eq.thermo.polytropic
+- eq.thermo.isentropic_relation
 citations:
 - cite.mechchem-nasa-mass-flow
 requires:

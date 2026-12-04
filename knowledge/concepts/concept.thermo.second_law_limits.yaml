@@ -1,0 +1,10 @@
+id: concept.thermo.second_law_limits
+name: Second-law limits
+domain: Mechanical
+blurb: Carnot efficiency and entropy generation bound real thermal machines.
+related_equations:
+- eq.energy.carnot
+- eq.thermo.entropy_balance_idea
+related_topics:
+- second-law-thermo
+- energy-balances-process

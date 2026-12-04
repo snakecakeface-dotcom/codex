@@ -1,0 +1,28 @@
+id: eq.coding.complexity_loop
+name: Nested loop complexity
+domain: Coding
+blurb: Two nested linear loops over n.
+latex: T(n)=\Theta(n^{2})
+symbols:
+- symbol: T
+  meaning: Time
+  si_unit: '1'
+- symbol: n
+  meaning: Input size
+  si_unit: '1'
+assumptions:
+- Constant work per inner iteration
+methodologies:
+- computational-workflow
+harness_tools: []
+citations:
+- cite.wikipedia-big-o
+related_topics:
+- python-functions-modules
+- numpy-arrays
+- calling-engineering-harness
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

@@ -1,0 +1,33 @@
+id: eq.biomed.allometric_idea
+name: Allometric scaling
+domain: Biomedical
+blurb: Power-law scaling of physiologic quantity Y with body mass.
+latex: Y=a M^{b}
+symbols:
+- symbol: Y
+  meaning: Quantity
+  si_unit: '1'
+- symbol: a
+  meaning: Prefactor
+  si_unit: '1'
+- symbol: M
+  meaning: Body mass
+  si_unit: kg
+- symbol: b
+  meaning: Exponent
+  si_unit: '1'
+assumptions:
+- Empirical species/cohort fit
+methodologies:
+- dimensional-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-allometry
+related_topics:
+- biomedical-engineering-overview
+- biomechanics
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-11 seed

@@ -1,0 +1,28 @@
+id: eq.controls.overshoot
+name: Percent overshoot
+domain: Controls
+blurb: Step overshoot for an underdamped second-order system.
+latex: \%OS=100\exp\!\left(\frac{-\zeta\pi}{\sqrt{1-\zeta^{2}}}\right)
+symbols:
+- symbol: \%OS
+  meaning: Percent overshoot
+  si_unit: '1'
+- symbol: \zeta
+  meaning: Damping ratio
+  si_unit: '1'
+assumptions:
+- Prototype second-order step response
+methodologies:
+- feedback-control
+harness_tools: []
+citations:
+- cite.wikipedia-overshoot
+related_topics:
+- pid-control
+- transfer-functions
+- control-systems-overview
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-3 seed

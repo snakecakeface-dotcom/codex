@@ -1,0 +1,26 @@
+id: eq.math.fft_complexity
+name: FFT complexity class
+domain: Mathematics
+blurb: Fast Fourier transform operation count class.
+latex: T_{\mathrm{FFT}}(n)=O(n\log n)
+symbols:
+- symbol: n
+  meaning: Length
+  si_unit: '1'
+assumptions:
+- Power-of-two friendly lengths typical
+methodologies:
+- numerical-approximation
+- linear-algebra-methods
+harness_tools: []
+citations:
+- cite.wikipedia-fft
+related_topics:
+- fourier-series
+- numpy-arrays
+- python-functions-modules
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-8 seed

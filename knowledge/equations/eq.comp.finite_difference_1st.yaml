@@ -1,0 +1,33 @@
+id: eq.comp.finite_difference_1st
+name: Forward difference
+domain: Computational
+blurb: First-order forward finite difference.
+latex: f'(x)\approx\frac{f(x+h)-f(x)}{h}
+symbols:
+- symbol: h
+  meaning: Step
+  si_unit: '1'
+- symbol: f
+  meaning: Function
+  si_unit: '1'
+- symbol: x
+  meaning: Point
+  si_unit: '1'
+assumptions:
+- Smooth f
+- Truncation O(h)
+methodologies:
+- numerical-approximation
+harness_tools: []
+citations:
+- cite.wikipedia-finite-difference
+related_topics:
+- numerical-methods
+- derivatives
+- cfd-intro
+- fea-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-9 seed

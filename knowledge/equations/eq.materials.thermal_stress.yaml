@@ -1,0 +1,35 @@
+id: eq.materials.thermal_stress
+name: Constrained thermal stress
+domain: Materials
+blurb: Stress from fully constrained thermal strain.
+latex: \sigma=E\alpha\Delta T
+symbols:
+- symbol: \sigma
+  meaning: Stress
+  si_unit: Pa
+- symbol: E
+  meaning: Modulus
+  si_unit: Pa
+- symbol: \alpha
+  meaning: Expansion coeff
+  si_unit: 1/K
+- symbol: \Delta T
+  meaning: Temperature change
+  si_unit: K
+assumptions:
+- Fully constrained uniaxial bar
+methodologies:
+- structural-mechanics
+- constitutive-relations
+harness_tools: []
+citations:
+- cite.wikipedia-thermal-stress
+related_topics:
+- materials-overview
+- strength-of-materials
+- materials-selection-intro
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

@@ -1,0 +1,26 @@
+id: eq.nuclear.lethargy
+name: Lethargy increment
+domain: Nuclear
+blurb: Logarithmic energy variable used in moderation theory.
+latex: u=\ln\frac{E_0}{E}
+symbols:
+- symbol: E
+  meaning: Neutron energy
+  si_unit: J
+- symbol: E_0
+  meaning: Reference energy
+  si_unit: J
+assumptions:
+- E>0
+methodologies:
+- nuclear-methods
+harness_tools: []
+citations:
+- cite.wikipedia-neutron-moderation
+related_topics:
+- neutron-moderation
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-2 seed

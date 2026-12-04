@@ -1,0 +1,29 @@
+id: eq.fluids.blasius_cf
+name: Blasius flat-plate cf
+domain: Mechanical
+blurb: Local skin-friction coefficient for laminar flat plate.
+latex: c_f=\frac{0.664}{\sqrt{\mathrm{Re}_x}}
+symbols:
+- symbol: c_f
+  meaning: Skin friction coeff
+  si_unit: '1'
+- symbol: \mathrm{Re}_x
+  meaning: Local Reynolds
+  si_unit: '1'
+assumptions:
+- Laminar zero-pressure-gradient boundary layer
+methodologies:
+- dimensionless-correlations
+- transport-phenomena
+harness_tools: []
+citations:
+- cite.wikipedia-blasius
+related_topics:
+- reynolds-number
+- convection-intro
+- aerodynamics-fundamentals
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-14 seed

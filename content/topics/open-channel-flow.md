@@ -17,6 +17,13 @@ requires:
 equations:
 - eq.fluids.bernoulli
 - eq.fluids.reynolds_number_pipe
+- eq.civil.manning
+- eq.fluids.continuity
+- eq.fluids.froude_number
+- eq.env.weir_discharge
+- eq.fluids.hydraulic_diameter
+- eq.civil.chezy
+- eq.civil.manning_n_range_idea
 citations:
 - cite.civilmaterials.usgs_open_channel
 ---

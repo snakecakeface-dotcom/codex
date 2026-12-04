@@ -1,0 +1,31 @@
+id: eq.datacenter.cop_heat_pump
+name: Heat-pump COP (heating)
+domain: Data Centers
+blurb: Useful heat delivered per work input.
+latex: \mathrm{COP}_H=\frac{Q_H}{W}
+symbols:
+- symbol: \mathrm{COP}_H
+  meaning: Heating COP
+  si_unit: '1'
+- symbol: Q_H
+  meaning: Heat delivered
+  si_unit: J
+- symbol: W
+  meaning: Work input
+  si_unit: J
+assumptions:
+- Consistent metering period
+methodologies:
+- thermodynamic-cycles
+- techno-economic-analysis
+harness_tools: []
+citations:
+- cite.wikipedia-heat-pump
+related_topics:
+- data-center-district-heating
+- data-center-cooling-heat-reuse
+canonical: true
+lifecycle:
+  status: reviewed
+  reviewed_at: '2026-12-03'
+  review_notes: Bulk wave-4 seed
