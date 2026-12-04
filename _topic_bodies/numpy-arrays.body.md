@@ -12,13 +12,7 @@ Integer dtypes and floating dtypes do not share range or precision. Casting a fl
 
 ## A 3 by 4 block of readings
 
-**Checkable example.** Three locations, four samples each:
-
-$$
-\begin{bmatrix} 1 & 2 & 3 & 4 \\ 5 & 6 & 7 & 8 \\ 9 & 10 & 11 & 12 \end{bmatrix}
-$$
-
-The array shape is `(3, 4)`. The mean along axis 1 is one value per location: \(2.5,\ 6.5,\ 10.5\), shape `(3,)`. The mean along axis 0 is one value per sample column: \(5,\ 6,\ 7,\ 8\), shape `(4,)`. A transpose swaps those interpretations. If a transposed load makes the “per location” mean suddenly have four entries, the axis index was left unchanged against a new layout. Fix the layout or the axis argument after you print `shape`, not after the plot “looks smoother.”
+**Checkable example.** Three locations, four samples each, stored row-wise as `(1, 2, 3, 4)`, `(5, 6, 7, 8)`, `(9, 10, 11, 12)`. The array shape is `(3, 4)`. The mean along axis 1 is one value per location: \(2.5,\ 6.5,\ 10.5\), shape `(3,)`. The mean along axis 0 is one value per sample column: \(5,\ 6,\ 7,\ 8\), shape `(4,)`. A transpose swaps those interpretations. If a transposed load makes the “per location” mean suddenly have four entries, the axis index was left unchanged against a new layout. Fix the layout or the axis argument after you print `shape`, not after the plot “looks smoother.”
 
 Element count of a dense rectangular array is the product of the axis lengths:
 
@@ -44,14 +38,7 @@ $$
 (AB)_{ij}=\sum_{k}A_{ik}B_{kj}
 $$
 
-[eq.math.matrix_multiply]. Take
-
-$$
-A=\begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix},\quad
-B=\begin{bmatrix} 5 & 6 \\ 7 & 8 \end{bmatrix}.
-$$
-
-Then \((AB)_{00}=1\cdot 5+2\cdot 7=19\), \((AB)_{01}=1\cdot 6+2\cdot 8=22\), \((AB)_{10}=3\cdot 5+4\cdot 7=43\), \((AB)_{11}=3\cdot 6+4\cdot 8=50\). The product is \(\begin{bmatrix} 19 & 22 \\ 43 & 50 \end{bmatrix}\). Element-wise multiplication on the same arrays is \(\begin{bmatrix} 5 & 12 \\ 21 & 32 \end{bmatrix}\). Both calls succeed. They implement different mathematics. A stiffness or a coordinate transform needs the product. A per-channel scale needs the element-wise product.
+[eq.math.matrix_multiply]. Take \(A\) with rows `(1, 2)` and `(3, 4)`, and \(B\) with rows `(5, 6)` and `(7, 8)`. Then \((AB)_{00}=1\cdot 5+2\cdot 7=19\), \((AB)_{01}=1\cdot 6+2\cdot 8=22\), \((AB)_{10}=3\cdot 5+4\cdot 7=43\), \((AB)_{11}=3\cdot 6+4\cdot 8=50\). The product rows are `(19, 22)` and `(43, 50)`. Element-wise multiplication on the same arrays has rows `(5, 12)` and `(21, 32)`. Both calls succeed. They implement different mathematics. A stiffness or a coordinate transform needs the product. A per-channel scale needs the element-wise product.
 
 Schoolbook multiplication of \(n\times n\) matrices does cubic work:
 
@@ -91,7 +78,7 @@ $$
 |---|---|---|
 | Mean on the wrong axis | Three location-means become four numbers after a transpose | Print `shape` and the expected output length |
 | View mutated later | An input array changes inside a function that only “read” a slice | Copy when the callee must own the data |
-| Element-wise product used for \(AB\) | \(\begin{bmatrix} 5 & 12 \\ 21 & 32 \end{bmatrix}\) where the product should be \(\begin{bmatrix} 19 & 22 \\ 43 & 50 \end{bmatrix}\) | Compare one entry against [eq.math.matrix_multiply] |
+| Element-wise product used for \(AB\) | Rows `(5, 12)` and `(21, 32)` where the product rows should be `(19, 22)` and `(43, 50)` | Compare one entry against [eq.math.matrix_multiply] |
 | Broadcast pairs the wrong samples | Shapes are compatible and the values are nonsense | The size product will not catch this; it is the neighbor noted above |
 | Dtype cast | A mean of 2.5 stored as an integer 2 | Check `dtype` before and after the cast, and \(B=N\cdot s\) |
 | Equality on floats | A test fails on the last bit | Compare with a tolerance scaled to the magnitude |

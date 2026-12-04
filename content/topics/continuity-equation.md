@@ -186,6 +186,20 @@ A pump does not create mass. The steady mass flow into the suction flange equals
 
 Along a header that heats a liquid, density drops and bulk velocity rises even though \(\dot{m}\) and the bore stay fixed. Water heated from 20 °C (\(\rho \approx 998\,\mathrm{kg/m^3}\)) to 80 °C (\(\rho \approx 972\,\mathrm{kg/m^3}\)) speeds up by \(998/972 \approx 2.7\%\) in the same pipe. That is a small continuity correction next to viscosity’s effect on friction, but it is the correction that keeps the mass balance honest. Gas heaters and coolers produce order-one speed changes; those belong in [Introduction to compressible flow](topic.html?id=compressible-flow-intro) once Mach number is no longer small.
 
+## A one-page audit of a balance that “almost” closes
+
+When the summed outlets miss the inlet by more than the flow-meter tolerance, walk this list before you add a fictitious leak.
+
+- Convert every stream to kg/s in one column. Percent error in mixed units is meaningless.
+- Confirm which streams are actual and which are standard volume.
+- Check that a “closed” bypass is closed in the case, not just normally closed.
+- Look for a density that was evaluated at 15 °C on a 90 °C line.
+- Look for accumulation: a level that changed during the test is a legitimate third term.
+- Check the bore used for any velocity-inferred flow. One schedule size off is a 5–15% area error on small steel pipe.
+- If two meters disagree and the pipe is full of liquid, believe the mass balance and calibrate the meters. Liquid density is the easy property; the meters are the usual fault.
+
+A balance that closes to 1% on a liquid with calibrated meters is a good plant test. A balance that closes only after \(\rho\) was adjusted by 10% has used density as a fudge factor. Water’s density between 10 °C and 30 °C changes by well under 1%.
+
 ## Limits and links
 
 [eq.fluids.continuity] is steady total mass, written with section-average port velocities. [eq.fluids.mass_flow] is one port. [eq.fluids.continuity_incomp] is the constant-density, two-port reduction. [eq.math.divergence] is the calculus identity behind the differential form, not a flange balance. [eq.fluids.euler_eq_along] is inviscid streamwise momentum; it uses the velocity field continuity helped determine and does not replace the mass sum.

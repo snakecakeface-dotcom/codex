@@ -3,7 +3,6 @@ id: robot-kinematics
 title: Robot kinematics
 domain: Robotics
 status: outline
-path: articles/robot-kinematics.html
 blurb: Mapping joint coordinates to robot pose and solving for configurations that
   achieve a desired task.
 tags:

@@ -137,6 +137,43 @@ $$
 
 The time constant is \(\rho V c /(h A)\). Metals in air often satisfy the uniform-temperature assumption because internal conduction is fast relative to the weak surface resistance. A plastic part, or the same metal in boiling water, often does not. Check the Biot number with the solid conductivity before using the exponential. The screening rule and the resistance network are on [Thermal resistance networks](topic.html?id=thermal-resistance).
 
+## Bulk temperature, film temperature, and a reporting checklist
+
+The fluid temperature in Newton’s law is part of the definition of \(h\).
+
+| Flow | Temperature that multiplies \(h\) | Property temperature |
+|---|---|---|
+| Internal forced flow | bulk mean, \(T_b(x)\), from an energy balance on the fluid that has already been heated | often the local bulk, sometimes with a wall-viscosity correction |
+| External forced flow | free stream \(T_{\infty}\) | often the film temperature \((T_s+T_{\infty})/2\) |
+| Natural convection | ambient fluid far from the plume | film temperature; \(\beta = 1/T_f\) for an ideal gas, \(T_f\) in kelvin |
+| Boiling or condensation | saturation temperature at the local pressure | liquid or two-phase properties, as the correlation states |
+
+A film temperature is a property-evaluation convention. It does not replace \(T_b\) or \(T_{\infty}\) inside [eq.heat.convection_newton]. Using \(T_{\mathrm{film}}\) as the fluid temperature in Newton’s law double-counts the wall temperature and cuts the driving difference roughly in half.
+
+Before a coefficient goes into a datasheet or a model, record:
+
+1. Geometry and orientation (vertical plate, horizontal tube, internal diameter).
+2. Forced, natural, or mixed, with the Reynolds or Rayleigh number written out.
+3. The correlation name and the Re, Pr, and \(L/D\) window it claims.
+4. Where properties were evaluated, and the numeric \(k\), \(\nu\), and \(\mathrm{Pr}\).
+5. Local versus average \(h\), and the length that average covers.
+6. The area that will multiply \(h\): bare, wetted, or finned, and any fin efficiency.
+7. Whether radiation was left beside this \(h\) or was incorrectly folded into it.
+8. The Biot number of the solid if someone will treat the metal temperature as uniform.
+
+Turbulent thermal entry on a pipe is often on the order of 10–20 diameters in engineering references. A fully developed Nu applied to a heater only a few diameters long is a low estimate of the average coefficient. Use a developing-flow relation when \(L/D\) is in that entry band, and say so.
+
+## Lumped-metal check beside the air coefficient
+
+Take an aluminum cube, 20 mm on a side, cooling in air. \(\rho = 2700\ \mathrm{kg/m^3}\), \(c = 900\ \mathrm{J/(kg\cdot K)}\), \(k = 200\ \mathrm{W/(m\cdot K)}\), \(h = 20\ \mathrm{W/(m^2\cdot K)}\), \(T_i = 80^\circ\mathrm{C}\), \(T_{\infty} = 20^\circ\mathrm{C}\).
+
+- Volume \(V = 8.0\times 10^{-6}\ \mathrm{m^3}\), area \(A = 2.4\times 10^{-3}\ \mathrm{m^2}\), so \(L_c = V/A = 3.3\ \mathrm{mm}\).
+- \(\mathrm{Bi} = h L_c / k = 20\times 0.0033/200 = 3\times 10^{-4}\). The solid is uniform. The exponential in [eq.heat.fourier_number_transient] applies.
+- Time constant \(\rho V c /(h A) = 2700\times 8.0\times 10^{-6}\times 900 / (20\times 2.4\times 10^{-3}) = 405\ \mathrm{s}\).
+- At \(t = 405\ \mathrm{s}\), \((T-20)/(80-20) = e^{-1} = 0.368\), so \(T = 42^\circ\mathrm{C}\).
+
+The same cube quenched in water at \(h = 2000\ \mathrm{W/(m^2\cdot K)}\) has \(\mathrm{Bi} \approx 0.03\), still under the usual 0.1 screen, but the time constant falls by the factor \(2000/20 = 100\), to about 4 s. The coefficient, not the metal inventory, set that change.
+
 ## Orders of magnitude for h
 
 These bands are single-phase and two-phase textbook orders for ordinary surfaces near ambient or modest process temperatures. A design value comes from a named correlation or a test.

@@ -110,6 +110,29 @@ $$
 
 A path returned by RRT is a feasible polyline in the metric that was sampled. Post-processing — shortcutting, spline fitting, time scaling — is a second stage. Skipping it and sending the tree edges to a servo is a common way to get a jerky, still technically collision-free motion.
 
+## Search families, and what each one returns
+
+Grid search (Dijkstra or A* on a lattice) returns a resolution-optimal path in the graph you built. The optimum is only as good as the cell size. Halving the cell size multiplies memory by \(2^n\) in \(n\) dimensions. A two-joint arm can live on a grid. A seven-joint arm generally cannot.
+
+A probabilistic roadmap builds a graph of free samples once, then answers many queries by search on that graph. It fits a cell whose obstacles are stable for a shift. An RRT grows a tree from the start (or from both ends) and is the usual choice for a one-off query in a changing scene. Both return a feasible polyline. Neither record in this article claims a shortest path. The only sampling formula cataloged here is the steer step.
+
+After a feasible polyline exists, a shortcutting pass deletes vertices when the straight segment between non-adjacent vertices stays free. Length from the polyline formula drops. The result is still geometric. A time-scaling pass then stretches \(s(t)\) until joint speed, acceleration, and the torque model are inside limits. Time scaling that ignores torque will still saturate a wrist when the arm is outstretched.
+
+| Planner output | You may treat it as | You may not treat it as |
+|---|---|---|
+| Free polyline in \(q\) | A collision-free geometric candidate at the checker resolution | A torque-feasible trajectory |
+| Short-cut polyline | A shorter candidate in the same metric | A unique optimum |
+| Timed path after scaling | An executable command if the dynamic check passed | Proof the real robot will track it |
+| One inverse-kinematics seed | One posture that hits the goal pose | The only posture, or a collision-free one |
+
+## Clearance, uncertainty, and replanning
+
+A path that grazes an obstacle in the nominal model will hit it when the localization error is larger than the gap. Inflate obstacles by a margin that covers map error, control error, and the robot’s body tolerance, then check the true geometry against the inflated set or check a swept body against the raw set. Do one of those consistently. Doing neither and adding a “safety factor” in a slide is not a clearance model.
+
+If obstacles move, the state needs time or the planner needs to run again. A replan that always starts from scratch at human reaction time is often too slow; a tree that can be repaired, or a short-horizon plan in front of a slower global plan, is the usual split. The steer formula is unchanged. The bookkeeping around it is the design.
+
+Typical step sizes are a fraction of the clearance you care about. A 10 mm clearance with a 50 mm steer in task space will accept segments that cut the clearance. In joint space the same \(\epsilon\) means different tool motion at different postures, because \(J\) changes. That is another reason the Jacobian is consulted after the geometric step, not inside the recorded steer.
+
 ## The Jacobian is an execution map
 
 A geometric planner does not need joint rates. A timed path does. The local map from joint rates to task-space velocity is
@@ -167,6 +190,8 @@ gives \(\dot{x} = (0.10,\ -0.01)\,\mathrm{m/s}\) by the Jacobian record. The map
 - **No time law.** A lerp in \(s\) is not a trajectory. Torque and speed limits live in time. See dynamics before sending the path to a drive.
 - **Incomplete inverse.** One returned \(q = f^{-1}(x)\) can be in collision while another inverse solution is free. The idea-level inverse record does not enumerate solutions.
 - **Checker resolution.** A step longer than a thin panel will report a false free path. Tighten the segment test before blaming the planner.
+
+A practical acceptance test, after the arithmetic, is short: plot the polyline and the body samples, confirm the minimum clearance in the same units as the map, confirm every sample satisfies the joint-limit inequality, and only then attach a time law and a torque check. A path that fails any one of those is not “mostly feasible.”
 
 ## Limits and links
 
